@@ -131,11 +131,13 @@ aside h2{font-size:24px}
 #outputs .tier{margin-left:auto}
 #outputs .buildingArt,#outputs .item .resArt{width:38px;height:38px;flex:none;border-radius:6px;background:#142c32}
 #outputs .material{display:flex;flex-wrap:wrap;align-items:center;gap:3px 9px;color:#c6d8d7;margin-top:4px}
+#outputs .materialResearch{border-left:2px solid #a68a55;padding-left:8px;margin-top:6px;color:#e8c484}
+#outputs .materialResearch span{display:block;color:#c6d8d7}
 .supply{display:inline-flex;align-items:center;gap:4px;max-width:100%;overflow-wrap:anywhere}
 .supply .resArt{width:24px;height:24px;background:#142c32}
 .projectCost{margin-top:11px;font-size:13px;color:#e3edeb;line-height:1.35}
-.projectMoney,.projectItems,.projectTotal{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
-.projectMoney,.projectTotal{justify-content:space-between;font-size:12px;color:#b9d1d2}
+.projectMoney,.projectItems{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.projectMoney{justify-content:space-between;font-size:12px;color:#b9d1d2}
 .projectMoney span,.projectCost b{display:inline-flex;align-items:center;gap:4px}
 .projectCost b{font-size:14px;color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .projectCost .statArt{margin:0;width:21px;height:21px}
@@ -151,13 +153,6 @@ aside h2{font-size:24px}
 .projectCost .resArt{width:27px;height:27px;background:#223f44}
 .alternative{color:var(--teal);font-size:12px;display:flex;gap:8px;align-items:center;margin-top:5px}
 .alternative:before,.alternative:after{content:"";height:1px;flex:1;background:#375253}
-.projectCalc{margin-top:6px;font-size:12px}
-.projectCalc summary{color:#a7dcdf;cursor:pointer;padding:4px 0}
-.projectCalc summary:hover{color:var(--gold)}
-.projectCalc p{font-size:12px;color:#b9d1d2;margin:4px 0 7px}
-.projectCalc label{display:flex;align-items:center;gap:6px;padding:2px 0;overflow-wrap:anywhere}
-.projectCalc .coinInput{margin:0 0 0 auto;flex-shrink:0;width:88px}
-.projectTotal{padding-top:6px;margin-top:4px;border-top:1px solid #375253}
 #outputs .soldierLink{width:100%;align-items:center;text-align:left;justify-content:flex-start;background:#172e36;padding:4px 9px 4px 4px;border:1px solid transparent;border-radius:6px}
 #outputs .soldierLink:hover{border-color:#ae9464;color:var(--gold)}
 .soldierLink img{width:31px;height:37px;object-fit:cover;border-radius:4px}
@@ -418,8 +413,8 @@ function translate(){
 
 
  $('guide').innerHTML=tr(
- '<h2>Reading the tree</h2><p>Drag to move. Zoom with the wheel or pinch. At low zoom, hover over a symbol for its full name. Hover over an arrow to trace a connection. Select a technology to see its unlocks on the full map. Choose Direct links to isolate adjacent technologies, or Prerequisites for all earlier steps. Press Esc to go back.</p><p>Arrows point from a prerequisite to the technology that needs it. Dashed arrows indicate alternatives within one group. The detail panel shows AND and OR explicitly.</p><h3>Age boundaries</h3><p>The guides estimate the earliest metal tier for local production. They account for prerequisite groups, project materials, and the earliest workplace for the required researcher class, including its construction materials. For example, Education needs scribes, whose first workplace requires Bronze working. Diagnosis needs Education. A building unlocked by research does not itself delay that research. Alternative projects use the earliest applicable route. Arrows show direct technology requirements. Trading and discoveries can change what is available. The two Palentir gifts have no assigned age.</p><h3>Projects</h3><p>Difficulty and upkeep are base values. The optimal team size is the number of researchers before diminishing returns. Research points measure the work needed. Use the material calculator for an estimate in coins excluding upkeep and salaries.</p><h3>Data source</h3><p>Unofficial reference for Ymir 1.0.0.77. Technology requirements come from database_techs. Names, categories and descriptions come from the game’s English and Russian txt_techs.txt and txt_ui.txt. Missing translations use the original game keys.</p><p>All matching entries from seven game tables are listed, including buildings, products, policies, units, territory types, formation actions and war goals. Entries can have other requirements such as materials or policy choices. Tier badges come from the building records. Open Warriors to see unit stats and equipment. Recruitment requirements are shown separately from the research needed to produce each item. Idea triggers and player progress are not tracked.</p>',
- '<h2>Как читать дерево</h2><p>Перетаскивайте карту мышью, меняйте масштаб колёсиком или двумя пальцами. При сильном отдалении наведите курсор на значок, чтобы увидеть название. Наведите на стрелку, чтобы проследить связь. Нажмите на технологию, чтобы открыть карточку рядом с деревом. Кнопка «Связи» оставляет на экране только соседние технологии, а «Вся цепочка» показывает все предшествующие шаги. Esc возвращает к обзору.</p><p>Стрелки ведут от требования к технологии. Пунктирные стрелки обозначают альтернативы внутри одной группы. В карточках условия разделены на «и» и «или».</p><h3>Границы эпох</h3><p>Линии показывают расчётную эпоху при собственном производстве. Учитываются обязательные технологии, материалы проекта и первое доступное рабочее место для исследователей вместе с затратами на его строительство. Например, для образования нужны писари, а их первое здание требует обработки бронзы. Поэтому диагностика, зависящая от образования, тоже попадает в бронзовый век. Материалы зданий из раздела «Анлок» не задерживают само исследование. Из альтернатив берётся самый ранний вариант. Стрелки показывают прямые требования технологий. Торговля и находки могут изменить доступность ресурсов. Два дара Палентира показаны без эпохи.</p><h3>Проекты</h3><p>Сложность и содержание указаны по базовым значениям. Оптимальное число исследователей показывает, после какого количества вклад дополнительных работников снижается. Очки исследования показывают объём работы. В калькуляторе можно оценить стартовую сумму без содержания и зарплат.</p><h3>Источник данных</h3><p>Неофициальный справочник Ymir 1.0.0.77. Требования к технологиям взяты из database_techs. Названия, категории и описания взяты из английских и русских файлов игры txt_techs.txt и txt_ui.txt. Если перевода нет, показан исходный ключ игры.</p><p>Показаны все совпадения в семи таблицах игры. Это постройки и рельеф, производство и услуги, политики, юниты, типы территорий, действия отрядов и цели войны. Тиры взяты из записей построек. В разделе «Воины» показаны характеристики, снаряжение и технологии для его производства. Требования для найма указаны отдельно. Для строительства и найма могут понадобиться дополнительные ресурсы или политики. Прогресс игрока и появление идей не учитываются. При отсутствии русского перевода используется английское название.</p>');
+ '<h2>Reading the tree</h2><p>Drag to move. Zoom with the wheel or pinch. At low zoom, hover over a symbol for its full name. Hover over an arrow to trace a connection. Select a technology to see its unlocks on the full map. Choose Direct links to isolate adjacent technologies, or Prerequisites for all earlier steps. Press Esc to go back.</p><p>Arrows point from a prerequisite to the technology that needs it. Dashed arrows indicate alternatives within one group. The detail panel shows AND and OR explicitly.</p><h3>Age boundaries</h3><p>The guides estimate the earliest metal tier for local production. They account for prerequisite groups, project materials, and the earliest workplace for the required researcher class, including its construction materials. For example, Education needs scribes, whose first workplace requires Bronze working. Diagnosis needs Education. A building unlocked by research does not itself delay that research. Alternative projects use the earliest applicable route. Arrows show direct technology requirements. Trading and discoveries can change what is available. The two Palentir gifts have no assigned age.</p><h3>Projects</h3><p>Difficulty and upkeep are base values. The optimal team size is the number of researchers before diminishing returns. Research points measure the work needed.</p><h3>Data source</h3><p>Unofficial reference for Ymir 1.0.0.77. Technology requirements come from database_techs. Names, categories and descriptions come from the game’s English and Russian txt_techs.txt and txt_ui.txt. Missing translations use the original game keys.</p><p>All matching entries from seven game tables are listed, including buildings, products, policies, units, territory types, formation actions and war goals. Entries can have other requirements such as materials or policy choices. Tier badges come from the building records. Open Warriors to see unit stats and equipment. Recruitment requirements are shown separately from the research needed to produce each item. Idea triggers and player progress are not tracked.</p>',
+ '<h2>Как читать дерево</h2><p>Перетаскивайте карту мышью, меняйте масштаб колёсиком или двумя пальцами. При сильном отдалении наведите курсор на значок, чтобы увидеть название. Наведите на стрелку, чтобы проследить связь. Нажмите на технологию, чтобы открыть карточку рядом с деревом. Кнопка «Связи» оставляет на экране только соседние технологии, а «Вся цепочка» показывает все предшествующие шаги. Esc возвращает к обзору.</p><p>Стрелки ведут от требования к технологии. Пунктирные стрелки обозначают альтернативы внутри одной группы. В карточках условия разделены на «и» и «или».</p><h3>Границы эпох</h3><p>Линии показывают расчётную эпоху при собственном производстве. Учитываются обязательные технологии, материалы проекта и первое доступное рабочее место для исследователей вместе с затратами на его строительство. Например, для образования нужны писари, а их первое здание требует обработки бронзы. Поэтому диагностика, зависящая от образования, тоже попадает в бронзовый век. Материалы зданий из раздела «Анлок» не задерживают само исследование. Из альтернатив берётся самый ранний вариант. Стрелки показывают прямые требования технологий. Торговля и находки могут изменить доступность ресурсов. Два дара Палентира показаны без эпохи.</p><h3>Проекты</h3><p>Сложность и содержание указаны по базовым значениям. Оптимальное число исследователей показывает, после какого количества вклад дополнительных работников снижается. Очки исследования показывают объём работы.</p><h3>Источник данных</h3><p>Неофициальный справочник Ymir 1.0.0.77. Требования к технологиям взяты из database_techs. Названия, категории и описания взяты из английских и русских файлов игры txt_techs.txt и txt_ui.txt. Если перевода нет, показан исходный ключ игры.</p><p>Показаны все совпадения в семи таблицах игры. Это постройки и рельеф, производство и услуги, политики, юниты, типы территорий, действия отрядов и цели войны. Тиры взяты из записей построек. В разделе «Воины» показаны характеристики, снаряжение и технологии для его производства. Требования для найма указаны отдельно. Для строительства и найма могут понадобиться дополнительные ресурсы или политики. Прогресс игрока и появление идей не учитываются. При отсутствии русского перевода используется английское название.</p>');
 }
 function ancestry(id){
  const set=new Set();function add(i){if(set.has(i))return;set.add(i);by[i].pre.forEach(add)}add(id);return set
@@ -877,13 +872,29 @@ function unlockArt(u){
 function supply([id,n]){
  return '<span class="supply">'+resourceArt(id)+'<span>'+esc(localName(data.resources[id]))+'&nbsp;×'+numberText(n)+'</span></span>';
 }
+function materialResearch(u){
+ // A building can be unlocked before all its materials can be made locally.
+ const unlocked=Math.max(...u.need.map(i=>by[i].age));
+ const later=new Map();
+ for(const [id] of u.materials){
+  const r=data.resources[id];
+  for(const tech of r.need){
+   if(by[tech].age<=unlocked)continue;
+   if(!later.has(tech))later.set(tech,[]);
+   later.get(tech).push(esc(localName(r)));
+  }
+ }
+ if(!later.size)return '';
+ const links=[...later].map(([tech,items])=>'<span>'+items.join(', ')+' → <button data-target="'+tech+'">'+esc(name(by[tech]))+'</button></span>');
+ return '<small class="materialResearch">'+tr('Local production','Своё производство')+links.join('')+'</small>';
+}
 function buildingStats(u){
  if(!u.size)return '';
  const rows=[tr('Size ','Размер ')+u.size.join(' × ')];
  if(u.households)rows.push(tr('Households ','Семей ')+u.households);
  if(u.slots)rows.push(tr('Storage slots ','Ячейки хранения ')+u.slots.join(' × '));
  const cost=u.materials.map(supply);
- return '<small class="buildingData">'+rows.join(' · ')+'</small>'+(cost.length?'<small class="material">'+tr('Materials','Материалы')+cost.join('')+'</small>':'');
+ return '<small class="buildingData">'+rows.join(' · ')+'</small>'+(cost.length?'<small class="material">'+tr('Materials','Материалы')+cost.join('')+'</small>'+materialResearch(u):'');
 }
 function fighterLink(u){
  return '<button class="item soldierLink" data-unit="'+u.id+'"><img src="'+u.img+'" alt=""><span>'+esc(localName(u))+'</span><b>›</b></button>';
@@ -944,8 +955,8 @@ function hirePrice(u){
  if(!Number.isFinite(gear))return numberText(u.cost.training)+' <small>'+tr('+ gear','+ экип.')+'</small>';
  return numberText(u.cost.training+gear);
 }
-function priceField(id,prices=itemPrices){
- const value=prices.get(id);
+function priceField(id){
+ const value=itemPrices.get(id);
  const label=tr('Price per item','Цена за штуку')+' · '+localName(data.resources[id]);
  return '<input class="coinInput" inputmode="decimal" autocomplete="off" data-price="'+id+'" value="'+(value??'')+'" aria-label="'+esc(label)+'" placeholder="'+tr('Price','Цена')+'" maxlength="12">';
 }
@@ -1004,15 +1015,6 @@ const statArt={strength:'strength',group:'form',tough:'toughness',armor:'armor',
  damage:'damage',rate:'damage',reach:'range',move:'movement',mass:'mass',carry:'carry',aim:'BS',shot:'damage',fire:'damage',range:'reach',ammo:'archery',
  hire:'price',army:'upkeep',militia:'upkeep',population:'population'};
 const iconFor=key=>'<img class="statArt" alt="" src="'+data.icons[statArt[key]]+'">';
-const projectPrices=new Map();
-function estimate(p){
- let total=p.base;
- for(const [id,n] of p.items){
-  if(!projectPrices.has(id))return '—';
-  total+=n*projectPrices.get(id);
- }
- return numberText(total);
-}
 function projectCost(t){
  const variants=data.projects[t.i];
  if(!variants.length)return '';
@@ -1023,21 +1025,9 @@ function projectCost(t){
  const effort='<div class="projectWork">'+(split?'':level(variants[0]))+'<span>'+tr('Research points','Очки исследования')+' <b><img class="statArt" alt="" src="'+data.icons.rsrch+'">'+numberText(work)+'</b></span></div>';
  const stat=(label,key,value)=>'<span>'+label+' <b>'+iconFor(key)+numberText(value)+'</b></span>';
  const amounts=stat(tr('Base cost','Базовая цена'),'hire',base)+(upkeep?stat(tr('Base upkeep','Содержание'),'army',upkeep):'');
- const ids=[...new Set(variants.flatMap(p=>p.items.map(([id])=>id)))];
- const materials=ids.length?variants.map(p=>'<div class="projectItems">'+(split?level(p):'')+p.items.map(supply).join('')+'</div>').join('<div class="alternative">'+tr('or','или')+'</div>'):'';
- const fields=ids.map(id=>'<label>'+resourceArt(id)+'<span>'+esc(localName(data.resources[id]))+'</span>'+priceField(id,projectPrices)+'</label>').join('');
- const totals=variants.map((p,index)=>'<div class="projectTotal"><span>'+tr('Estimated start','Итого на старте')+(variants.length>1?' · '+esc(localName(data.resources[p.items.at(-1)[0]])):'')+'</span><b>'+iconFor('hire')+'<output data-estimate="'+index+'">'+estimate(p)+'</output></b></div>').join('');
- const calc=ids.length?'<details class="projectCalc"><summary>'+tr('Calculate with material prices','Рассчитать с ценами материалов')+'</summary><p>'+tr('Enter prices per item. The estimate includes the base cost and materials only.','Укажите цену за штуку. В сумму входят базовая цена и материалы.')+'</p>'+fields+totals+'</details>':'';
- return '<section class="projectCost" aria-label="'+tr('Research project','Проект исследования')+'">'+team+effort+'<div class="projectMoney">'+amounts+'</div>'+materials+calc+'</section>';
+ const materials=variants.some(p=>p.items.length)?variants.map(p=>'<div class="projectItems">'+(split?level(p):'')+p.items.map(supply).join('')+'</div>').join('<div class="alternative">'+tr('or','или')+'</div>'):'';
+ return '<section class="projectCost" aria-label="'+tr('Research project','Проект исследования')+'">'+team+effort+'<div class="projectMoney">'+amounts+'</div>'+materials+'</section>';
 }
-$('details').addEventListener('input',e=>{
- const input=e.target.closest('.projectCalc [data-price]');
- if(!input)return;
- readPrice(input,projectPrices);
- for(const out of $('details').querySelectorAll('[data-estimate]')){
-  out.textContent=estimate(data.projects[selected][out.dataset.estimate]);
- }
-});
 const sharedStats=[
  ['strength','Strength','Сила'],['group','Max troop size','Макс. отряд'],
  ['tough','Toughness','Стойкость'],['armor','Melee armor','Броня вблизи'],['protection','Ballistic armor','Броня от стрел'],

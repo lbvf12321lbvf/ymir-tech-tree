@@ -11,7 +11,7 @@ An unofficial, bilingual technology tree for Ymir 1.0.0.77. English opens by def
 
 ## Research costs
 
-Each project shows the researcher class, optimal headcount, base difficulty and required research points. Extra researchers have diminishing returns. Select a technology to see its base price in coins, required items and any base upkeep. Open **Calculate with material prices** and enter a price per item to estimate the starting total. The estimate adds the base price and the quantities multiplied by your prices. Upkeep and researchers’ salaries are separate expenses. A dash means a price is missing. The calculator accepts zero and keeps prices until the page reloads.
+Each project shows the researcher class, optimal headcount, base difficulty and required research points. Extra researchers have diminishing returns. Select a technology to see its base price in coins, required items and any base upkeep.
 
 The Ymir 1.0.0.77 database_projects table supplies 197 project records for 196 technologies. Horseback riding has two alternative projects, using horses or camels. Leadership is matched by its project key because the record has no direct technology ID. The two Palentir gifts have no research price.
 
@@ -47,7 +47,7 @@ The site is a single self-contained index.html. Publish the root of the main bra
 
 ## На русском
 
-Для проекта показаны профессия, оптимальное число исследователей, базовая сложность и объём работы в очках исследования. Вклад дополнительных работников сверх оптимума снижается. В карточке технологии указаны базовая цена в монетах, необходимые предметы и базовое содержание проекта, если оно есть. Откройте **«Рассчитать с ценами материалов»** и введите цену за штуку. Сумма на старте складывается из базовой цены и стоимости материалов. Содержание и зарплата исследователей в неё не входят. Прочерк означает, что указаны не все цены. Можно вводить ноль. Цены хранятся до перезагрузки страницы.
+Для проекта показаны профессия, оптимальное число исследователей, базовая сложность и объём работы в очках исследования. Вклад дополнительных работников сверх оптимума снижается. В карточке технологии указаны базовая цена в монетах, необходимые предметы и базовое содержание проекта, если оно есть.
 
 В таблице database_projects версии Ymir 1.0.0.77 найдено 197 проектов для 196 технологий. Для верховой езды доступны два варианта, с лошадьми или верблюдами. Проект лидерства сопоставлен по ключу, поскольку в нём нет прямой ссылки на технологию. У двух даров Палентира нет цены исследования.
 
