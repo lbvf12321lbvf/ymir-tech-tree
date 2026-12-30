@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0.77",
+  "markers": [
+    2,
+    79,
+    81,
+    83,
+    87
+  ],
+  "unclassified": [
+    175,
+    176
+  ],
+  "toolResources": [
+    3,
+    4
+  ],
+  "categories": {
+    "en": [
+      "Uncategorized",
+      "Society",
+      "Economy",
+      "Sciences",
+      "Construction",
+      "Agriculture",
+      "Production",
+      "Metallurgy",
+      "Military"
+    ],
+    "ru": [
+      "Без категории",
+      "Общество",
+      "Экономика",
+      "Наука",
+      "Строительство",
+      "сельское хозяйство",
+      "Производство",
+      "Металлургия",
+      "Военный"
+    ]
+  },
+  "ages": {
+    "en": [
+      "Stone Age",
+      "Copper Age",
+      "Bronze Age",
+      "Iron Age",
+      "Steel Age"
+    ],
+    "ru": [
+      "Каменный век",
+      "Медный век",
+      "Бронзовый век",
+      "Железный век",
+      "Стальной век"
+    ]
+  }
+}

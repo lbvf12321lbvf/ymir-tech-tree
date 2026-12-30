@@ -1,0 +1,125 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import { mkdir } from 'node:fs/promises';
+import { serve } from '../scripts/serve.mjs';
+import { nodes, data } from '../src/catalog.js';
+
+test('Site and standalone file', async (t) => {
+  const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
+  t.after(() => browser.close());
+  const { server, url } = await serve();
+  t.after(() => server.close());
+  for (const address of [url, new URL('../dist/Ymir-Tech-Tree.html', import.meta.url).href]) {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    page.on('response', (r) => {
+      if (r.status() >= 400) errors.push(r.url());
+    });
+    page.on('request', (r) => {
+      if (/^https?:/.test(r.url()) && !r.url().startsWith(url)) errors.push(r.url());
+    });
+    page.setDefaultTimeout(5000);
+    await page.goto(address);
+    assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+    assert.equal(await page.locator('.node').count(), nodes.length);
+    const pairs = nodes.flatMap((n) => n.pre.map((id) => id + '-' + n.id)).sort();
+    assert.deepEqual(
+      await page.locator('#normal [data-pair]').evaluateAll((es) =>
+        es
+          .filter((el) => el.querySelector('[marker-end]'))
+          .map((e) => e.dataset.pair)
+          .sort(),
+      ),
+      pairs,
+    );
+    await page.click('.node[data-id="21"]');
+    await page.click('#direct');
+    assert.equal(await page.locator('#direct').getAttribute('aria-pressed'), 'true');
+    await page.click('#back');
+    await page.click('#chain');
+    await page.keyboard.press('Escape');
+    await page.click('#close');
+    await page.click('#fit');
+    await page.click('#home');
+    await page.fill('#q', 'Diagnosis');
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#details h2').textContent(), 'Diagnosis');
+    await page.click('#lang');
+    assert.equal(await page.locator('.projectTeam strong').textContent(), 'Врачи ×5');
+    await page.locator('.usage').scrollIntoViewIfNeeded();
+    assert.equal(await page.locator('.usage h3').textContent(), 'Применение');
+    if (process.env.SCREENSHOTS) {
+      await mkdir('test-results', { recursive: true });
+      await page.locator('#side').screenshot({ path: 'test-results/diagnosis.png' });
+    }
+    await page.click('#close');
+    await page.click('#lang');
+    if (address === url) {
+      for (const lang of ['en', 'ru']) {
+        if (lang === 'ru') await page.click('#lang');
+        const checked = await page.evaluate(async () => {
+          const { nodes } = await import('./src/catalog.js');
+          const { renderDetails } = await import('./src/tree/details.js');
+          const side = document.getElementById('side');
+          const paths = new Set();
+          for (const t of nodes) {
+            renderDetails(t.id, side, () => {});
+            const el = side.querySelector('.usage');
+            if (
+              !el?.querySelector('p').textContent.trim() ||
+              el.querySelector('a') ||
+              el !== side.querySelector('#details').lastElementChild
+            )
+              throw Error('Use ' + t.key);
+            if (
+              Number(side.querySelector('.knowledgeSpace b').textContent.replace(/[^0-9]/g, '')) !==
+                t.knowledgeSpace ||
+              side.querySelectorAll('[data-unlock]').length !== t.gives.length ||
+              side.querySelector('.projectCost input')
+            )
+              throw Error('Details ' + t.key);
+            for (const img of side.querySelectorAll('img')) paths.add(img.src);
+          }
+          await Promise.all(
+            [...paths].map(async (path) => {
+              const img = new Image();
+              img.src = path;
+              await img.decode();
+            }),
+          );
+          return nodes.length;
+        });
+        assert.equal(checked, nodes.length);
+      }
+      await page.click('#lang');
+    }
+    await page.click('#warriors');
+    assert.equal(await page.locator('.portrait').count(), data.fighters.length);
+    await page.click('[data-unit="14"].portrait');
+    await page.click('#compareStart');
+    await page.click('[data-unit="16"].portrait');
+    await page.click('[data-compare-view="gear"]');
+    assert.deepEqual(await page.locator('tr[data-cost="hire"] td').allTextContents(), [
+      '4 + gear',
+      '28 + gear',
+    ]);
+    await page.click('#unitLang');
+    for (const id of [97, 110, 103, 114]) await page.fill('[data-price="' + id + '"]', '1,5');
+    await page.fill('[data-price="78"]', '8.25');
+    await page.click('#compareSwap');
+    assert.deepEqual(await page.locator('tr[data-cost="hire"] td').allTextContents(), [
+      '42,25',
+      '10',
+    ]);
+    await page.click('[data-unit="62"].portrait');
+    await page.setViewportSize({ width: 360, height: 820 });
+    await page.click('[data-gear="109"] [data-target="164"]');
+    assert.equal(await page.locator('#details h2').textContent(), 'Латные доспехи');
+    await page.locator('.usage').scrollIntoViewIfNeeded();
+    assert(await page.locator('#side').evaluate((el) => el.scrollWidth <= el.clientWidth));
+    assert.deepEqual(errors, []);
+    await page.close();
+  }
+});

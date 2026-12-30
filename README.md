@@ -2,7 +2,7 @@
 
 An unofficial, bilingual technology tree for Ymir 1.0.0.77. English opens by default. Select **RU** to switch to Russian.
 
-[Open the interactive tree](https://lbvf12321lbvf.github.io/ymir-tech-tree/) or download [index.html](index.html) and open it in a browser. The page runs offline with no build step, network requests or player data.
+[Open the interactive tree](https://lbvf12321lbvf.github.io/ymir-tech-tree/). Scroll to **Uses** at the bottom of a technology panel for a short practical tip. The site loads its own static files and needs no game installation or player data.
 
 - Drag the tree to pan. Zoom with the wheel or pinch. Use the miniature map to jump across the tree. At low zoom, hover over a symbol to see its name and category.
 - Search by English or Russian name or game key.
@@ -11,7 +11,7 @@ An unofficial, bilingual technology tree for Ymir 1.0.0.77. English opens by def
 
 ## Research costs
 
-Each project shows the researcher class, optimal headcount, base difficulty and required research points. Extra researchers have diminishing returns. Select a technology to see its base price in coins, required items and any base upkeep.
+Each project shows the researcher class, optimal headcount, base difficulty and required research points. Extra researchers have diminishing returns. Knowledge space shows how much capacity the technology occupies once learned. It comes from the fourth field of the game’s database_techs records, cross-checked against the Knowledge column of the community spreadsheet (Master List). Select a technology to see its base price in coins, required items and any base upkeep.
 
 The Ymir 1.0.0.77 database_projects table supplies 197 project records for 196 technologies. Horseback riding has two alternative projects, using horses or camels. Leadership is matched by its project key because the record has no direct technology ID. The two Palentir gifts have no research price.
 
@@ -25,7 +25,7 @@ Hover over a stat icon to see its name. The first icon shows Strength from the u
 
 The figures are per unit, based on the installed Ymir 1.0.0.77 unit table and the calculations in stat_unit_price and refresh_form_upkeep. The training component for one regular recruit is ten times the base equipment upkeep. The army adds 0.3 in pay per unit to militia upkeep. The estimates exclude troop overhead, policies, state-owned stock and final in-game rounding. Special entries have no ordinary recruitment quote.
 
-The roster includes 42 combat units and three special entries. The latter have a negative requirement in the game table and are listed separately. Stat names are mapped from the numeric columns of the unit records using the game’s UI terminology. They have not been individually verified in live combat. This unofficial reference embeds Ymir portraits, equipment and stat icons from the installed game. These assets belong to their respective owners.
+The roster includes 42 combat units and three special entries. The latter have a negative requirement in the game table and are listed separately. Stat names are mapped from the numeric columns of the unit records using the game’s UI terminology. They have not been individually verified in live combat. This unofficial reference uses Ymir portraits, equipment and stat icons from the installed game. These assets belong to their respective owners.
 
 Building rows show dimensions, materials and, when present, storage slots or households. Quantities are the base values for the listed tier.
 
@@ -41,13 +41,23 @@ The unlock panel lists all 447 records with 573 direct technology requirements a
 
 Recruitment requirements are separate from the technologies needed to produce equipment. Materials, training equipment, idea triggers and other conditions can also affect availability. English is used when a Russian string is missing. If neither translation is available, the original key is retained.
 
-## GitHub Pages
+The bilingual usage notes summarize game data and contributions to Porcopedia (Ymir Wiki on Fandom, CC BY-NC-SA). The notes are paraphrased and translated. `data/sources.json` records the article title and revision for each wiki-based note, or the game version for notes based solely on game data. Gameplay values come from the game tables.
 
-The site is a single self-contained index.html. Publish the root of the main branch with GitHub Pages.
+## Development and offline use
+
+With Node.js 22.13 or newer, run `npm run dev` from the repository root and open `http://127.0.0.1:8080/`. This works without installing packages. Use a recent browser with support for JavaScript modules and JSON imports. The source page requires an HTTP server.
+
+For a standalone file, run `npm ci` followed by `npm run offline`. Open `dist/Ymir-Tech-Tree.html` directly from disk. Rebuild it after editing the sources.
+
+See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves the root of the main branch directly. Keep the generated offline file out of Git.
 
 ## На русском
 
-Для проекта показаны профессия, оптимальное число исследователей, базовая сложность и объём работы в очках исследования. Вклад дополнительных работников сверх оптимума снижается. В карточке технологии указаны базовая цена в монетах, необходимые предметы и базовое содержание проекта, если оно есть.
+В конце карточки каждой технологии есть «Применение». В основе подсказок лежат данные игры и материалы участников Porcopedia (Ymir Wiki на Fandom, CC BY-NC-SA). Названия статей и номера версий сохранены в `data/sources.json`.
+
+Для локального запуска нужен Node.js версии 22.13 или новее. Выполните `npm run dev` и откройте `http://127.0.0.1:8080/`. Для работы без сервера выполните `npm ci`, затем `npm run offline`. Полученный файл `dist/Ymir-Tech-Tree.html` открывается двойным щелчком. Инструкция для участников проекта есть в CONTRIBUTING.md.
+
+Для проекта показаны профессия, оптимальное число исследователей, базовая сложность и объём работы в очках исследования. Вклад дополнительных работников сверх оптимума снижается. «Объём знаний» показывает, сколько места займёт технология после изучения. В карточке технологии указаны базовая цена в монетах, необходимые предметы и базовое содержание проекта, если оно есть.
 
 В таблице database_projects версии Ymir 1.0.0.77 найдено 197 проектов для 196 технологий. Для верховой езды доступны два варианта, с лошадьми или верблюдами. Проект лидерства сопоставлен по ключу, поскольку в нём нет прямой ссылки на технологию. У двух даров Палентира нет цены исследования.
 

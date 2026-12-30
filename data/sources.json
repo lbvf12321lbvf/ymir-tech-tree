@@ -1,0 +1,783 @@
+{
+  "tech_ptry": {
+    "article": "Pottery (Knowledge)",
+    "revision": 9829
+  },
+  "tech_sedent": {
+    "article": "Sedentism",
+    "revision": 8794
+  },
+  "tech_herb": {
+    "article": "Herbalism",
+    "revision": 11940
+  },
+  "tech_eldcncl": {
+    "article": "Tribal Council (Knowledge)",
+    "revision": 11700
+  },
+  "tech_privl": {
+    "article": "Priviledges (Knowledge)",
+    "revision": 8792
+  },
+  "tech_lead": {
+    "article": "Leadership (Knowledge)",
+    "revision": 12004
+  },
+  "tech_gov": {
+    "article": "Governance",
+    "revision": 9432
+  },
+  "tech_guard": {
+    "article": "Guards",
+    "revision": 11984
+  },
+  "tech_tribut": {
+    "article": "Tributes",
+    "revision": 11889
+  },
+  "tech_prprt": {
+    "article": "Property",
+    "revision": 8791
+  },
+  "tech_barter": {
+    "article": "Barter",
+    "revision": 9541
+  },
+  "tech_currcy": {
+    "article": "Currency (Knowledge)",
+    "revision": 11975
+  },
+  "tech_coing": {
+    "article": "Coinage (Knowledge)",
+    "revision": 9555
+  },
+  "tech_market": {
+    "article": "Market (Knowledge)",
+    "revision": 11983
+  },
+  "tech_transac": {
+    "article": "Transaction tracking",
+    "revision": 11946
+  },
+  "tech_tax": {
+    "article": "Taxation (Knowledge)",
+    "revision": 9444
+  },
+  "tech_laws": {
+    "article": "Code of Laws",
+    "revision": 10939
+  },
+  "tech_portage": {
+    "article": "Portage",
+    "revision": 8795
+  },
+  "tech_packanim": {
+    "article": "Pack animals",
+    "revision": 9315
+  },
+  "tech_tradewg": {
+    "article": "Trade wagons",
+    "revision": 9374
+  },
+  "tech_agrcultr": {
+    "article": "Agriculture",
+    "revision": 8814
+  },
+  "tech_plantselect": {
+    "article": "Plant selection",
+    "revision": 11941
+  },
+  "tech_ard": {
+    "article": "Ard",
+    "revision": 8885
+  },
+  "tech_plough": {
+    "article": "Plough",
+    "revision": 9371
+  },
+  "tech_domdog": {
+    "article": "Domestic dog",
+    "revision": 8813
+  },
+  "tech_animcaptr": {
+    "article": "Animal capture",
+    "revision": 11996
+  },
+  "tech_animhusb": {
+    "article": "Animal husbandry",
+    "revision": 11776
+  },
+  "tech_manure": {
+    "article": "Manure fertilizing",
+    "revision": 9022
+  },
+  "tech_horsebckrid": {
+    "article": "Horseback riding",
+    "revision": 9403
+  },
+  "tech_soilcol": {
+    "article": "Soil collectors",
+    "revision": 9462
+  },
+  "tech_well": {
+    "article": "Well Digging",
+    "revision": 11698
+  },
+  "tech_irrig": {
+    "article": "Irrigation",
+    "revision": 8804
+  },
+  "tech_watres": {
+    "article": "Water reservoirs",
+    "revision": 8933
+  },
+  "tech_sewers": {
+    "article": "Sewers",
+    "revision": 8923
+  },
+  "tech_wheel": {
+    "article": "Wheel",
+    "revision": 8854
+  },
+  "tech_foodstor": {
+    "article": "Food storing",
+    "revision": 8803
+  },
+  "tech_warehous": {
+    "article": "Warehouses",
+    "revision": 8869
+  },
+  "tech_storhaul": {
+    "article": "Storage hauling",
+    "revision": 11777
+  },
+  "tech_storheav": {
+    "article": "Heavy lifting",
+    "revision": 11177
+  },
+  "tech_granary": {
+    "article": "Granary (knowledge)",
+    "revision": 8961
+  },
+  "tech_pictgrm": {
+    "article": "Pictogram writting",
+    "revision": 11705
+  },
+  "tech_phonetic": {
+    "article": "Phonetic writting",
+    "revision": 9358
+  },
+  "tech_educ": {
+    "article": "Education",
+    "revision": 11992
+  },
+  "tech_paper": {
+    "article": "Paper (Knowledge)",
+    "revision": 11933
+  },
+  "tech_paparmor": {
+    "game": "1.0.0.77"
+  },
+  "tech_diagnos": {
+    "article": "Diagnosis",
+    "revision": 8898
+  },
+  "tech_academ": {
+    "article": "Academia (Knowledge)",
+    "revision": 8881
+  },
+  "tech_philo": {
+    "article": "Philosophy",
+    "revision": 8974
+  },
+  "tech_aritmet": {
+    "article": "Aritmetics",
+    "revision": 9101
+  },
+  "tech_algebr": {
+    "article": "Algebra",
+    "revision": 9429
+  },
+  "tech_calculus": {
+    "game": "1.0.0.77"
+  },
+  "tech_geometry": {
+    "article": "Geometry",
+    "revision": 9428
+  },
+  "tech_metrolog": {
+    "article": "Metrology",
+    "revision": 9399
+  },
+  "tech_engineer": {
+    "article": "Engineering",
+    "revision": 11026
+  },
+  "tech_runwat": {
+    "article": "Running water",
+    "revision": 11761
+  },
+  "tech_baths": {
+    "article": "Baths (Knowledge)",
+    "revision": 8939
+  },
+  "tech_mudbdg": {
+    "article": "Mud building",
+    "revision": 11794
+  },
+  "tech_mudbrick": {
+    "article": "Mud bricks",
+    "revision": 8806
+  },
+  "tech_charcoal": {
+    "article": "Charcoal (Knowledge)",
+    "revision": 8859
+  },
+  "tech_kiln": {
+    "article": "Kiln (Knowledge)",
+    "revision": 11604
+  },
+  "tech_plaster": {
+    "article": "Plaster (Knowledge)",
+    "revision": 11707
+  },
+  "tech_concrete": {
+    "article": "Concrete",
+    "revision": 9865
+  },
+  "tech_stonebdg": {
+    "article": "Stone building",
+    "revision": 10942
+  },
+  "tech_stonecut": {
+    "article": "Stonecutting",
+    "revision": 8925
+  },
+  "tech_quarr": {
+    "article": "Quarrying",
+    "revision": 9461
+  },
+  "tech_builders": {
+    "article": "Builders (Knowledge)",
+    "revision": 8805
+  },
+  "tech_constrct": {
+    "article": "Construction foremanship",
+    "revision": 8802
+  },
+  "tech_sledge": {
+    "article": "Sledge",
+    "revision": 8924
+  },
+  "tech_masonry": {
+    "article": "Masonry",
+    "revision": 11920
+  },
+  "tech_constrplan": {
+    "article": "Construction planning",
+    "revision": 11679
+  },
+  "tech_archtct": {
+    "article": "Architects",
+    "revision": 9490
+  },
+  "tech_corbarch": {
+    "article": "Corbelled arch",
+    "revision": 9542
+  },
+  "tech_column": {
+    "game": "1.0.0.77"
+  },
+  "tech_archbdg": {
+    "article": "Arch building",
+    "revision": 9547
+  },
+  "tech_domebdg": {
+    "article": "Dome building",
+    "revision": 11173
+  },
+  "tech_multistor": {
+    "article": "Multistorey building",
+    "revision": 11176
+  },
+  "tech_lever": {
+    "article": "Lever",
+    "revision": 11804
+  },
+  "tech_trdwheelcr": {
+    "article": "Treadwheel crane",
+    "revision": 11174
+  },
+  "tech_metalrgy": {
+    "article": "Metallurgy",
+    "revision": 11666
+  },
+  "tech_smelt": {
+    "article": "Smelting",
+    "revision": 8867
+  },
+  "tech_bronze": {
+    "article": "Bronze working",
+    "revision": 12043
+  },
+  "tech_bloomry": {
+    "article": "Bloomery",
+    "revision": 11608
+  },
+  "tech_iron": {
+    "article": "Iron working",
+    "revision": 11607
+  },
+  "tech_blastfurn": {
+    "article": "Blast Furnace",
+    "revision": 9762
+  },
+  "tech_fineryforg": {
+    "article": "Finery forge",
+    "revision": 8280
+  },
+  "tech_puddlngforg": {
+    "game": "1.0.0.77"
+  },
+  "tech_steel": {
+    "article": "Steel knowledge",
+    "revision": 11791
+  },
+  "tech_decarb": {
+    "article": "Puddling",
+    "revision": 9783
+  },
+  "tech_cementation": {
+    "game": "1.0.0.77"
+  },
+  "tech_airblstl": {
+    "game": "1.0.0.77"
+  },
+  "tech_miningtl": {
+    "article": "Mining tools",
+    "revision": 11603
+  },
+  "tech_pickaxe": {
+    "article": "Pickaxe (Knowledge)",
+    "revision": 11253
+  },
+  "tech_orecrush": {
+    "article": "Ore crusher mill",
+    "revision": 9741
+  },
+  "tech_grndmining": {
+    "article": "Underground mining",
+    "revision": 8930
+  },
+  "tech_ventshaft": {
+    "article": "Ventilation Shafts",
+    "revision": 9493
+  },
+  "tech_coke": {
+    "article": "Coke (Knowledge)",
+    "revision": 11405
+  },
+  "tech_gear": {
+    "article": "Tech gear",
+    "revision": 11178
+  },
+  "tech_windpow": {
+    "article": "Wind power",
+    "revision": 11179
+  },
+  "tech_hydropow": {
+    "article": "Hydro power",
+    "revision": 11180
+  },
+  "tech_mchinry": {
+    "game": "1.0.0.77"
+  },
+  "tech_weaving": {
+    "article": "Weaving",
+    "revision": 11611
+  },
+  "tech_loom2": {
+    "article": "Warp weighted loom",
+    "revision": 11712
+  },
+  "tech_loom3": {
+    "article": "Handloom",
+    "revision": 11714
+  },
+  "tech_loom4": {
+    "article": "Foot-treadle floor loom",
+    "revision": 11171
+  },
+  "tech_loom5": {
+    "article": "Flying shuttle loom",
+    "revision": 9873
+  },
+  "tech_loom6": {
+    "game": "1.0.0.77"
+  },
+  "tech_pulley": {
+    "article": "Pulley",
+    "revision": 9533
+  },
+  "tech_animdom": {
+    "article": "Animal breeding",
+    "revision": 8811
+  },
+  "tech_rotgraz": {
+    "article": "Rotational grazing",
+    "revision": 8921
+  },
+  "tech_cattleliers": {
+    "article": "Cattleliers",
+    "revision": 8944
+  },
+  "tech_quarrhv": {
+    "article": "Heavy quarrying",
+    "revision": 11175
+  },
+  "tech_cloth": {
+    "article": "Clothing",
+    "revision": 11806
+  },
+  "tech_tanning": {
+    "article": "Tanning",
+    "revision": 8852
+  },
+  "tech_urunhair": {
+    "article": "Urine unhairing",
+    "revision": 11717
+  },
+  "tech_vegettan": {
+    "article": "Vegetable tanning",
+    "revision": 9407
+  },
+  "tech_carpet": {
+    "article": "Carpet making",
+    "revision": 11612
+  },
+  "tech_metcast": {
+    "article": "Metal casting",
+    "revision": 12058
+  },
+  "tech_bllws": {
+    "article": "Bellows",
+    "revision": 9701
+  },
+  "tech_forg": {
+    "article": "Forging",
+    "revision": 9367
+  },
+  "tech_salt": {
+    "article": "Salt",
+    "revision": 11715
+  },
+  "tech_knives": {
+    "article": "Knives",
+    "revision": 11723
+  },
+  "tech_sausg": {
+    "article": "Sausages",
+    "revision": 11730
+  },
+  "tech_sprfish": {
+    "article": "Spear fishing",
+    "revision": 12032
+  },
+  "tech_castnet": {
+    "article": "Cast nets",
+    "revision": 11939
+  },
+  "tech_fishboat": {
+    "article": "Fishing boats",
+    "revision": 9395
+  },
+  "tech_gillnet": {
+    "article": "Gillnets",
+    "revision": 9398
+  },
+  "tech_beer": {
+    "article": "Beer (Knowledge)",
+    "revision": 8838
+  },
+  "tech_cuves": {
+    "article": "Cuves",
+    "revision": 10831
+  },
+  "tech_hops": {
+    "article": "Hops",
+    "revision": 9864
+  },
+  "tech_bread": {
+    "article": "Bread leavening",
+    "revision": 8889
+  },
+  "tech_yeast": {
+    "article": "Yeast dough",
+    "revision": 9830
+  },
+  "tech_rum": {
+    "article": "Rum (Knowledge)",
+    "revision": 8849
+  },
+  "tech_alambic": {
+    "article": "Alambic",
+    "revision": 9863
+  },
+  "tech_wine": {
+    "article": "Wine (Knowledge)",
+    "revision": 11846
+  },
+  "tech_barrel": {
+    "article": "Barrel",
+    "revision": 10950
+  },
+  "tech_baskpress": {
+    "article": "Basket Press",
+    "revision": 11918
+  },
+  "tech_cider": {
+    "article": "Cider (Knowledge)",
+    "revision": 8839
+  },
+  "tech_oliveoil": {
+    "article": "Olive oil (Knowledge)",
+    "revision": 11449
+  },
+  "tech_beamprss": {
+    "article": "Beam press",
+    "revision": 9532
+  },
+  "tech_furnitr": {
+    "article": "Furniture making",
+    "revision": 9857
+  },
+  "tech_glue": {
+    "article": "Glue",
+    "revision": 9406
+  },
+  "tech_verneer": {
+    "article": "Vermeering",
+    "revision": 8110
+  },
+  "tech_javelin": {
+    "article": "Javelin",
+    "revision": 8843
+  },
+  "tech_spear": {
+    "article": "Spear",
+    "revision": 11945
+  },
+  "tech_battleaxe": {
+    "article": "Battleaxe",
+    "revision": 11774
+  },
+  "tech_sword": {
+    "article": "Sword",
+    "revision": 11279
+  },
+  "tech_warham": {
+    "article": "Warhammer",
+    "revision": 11258
+  },
+  "tech_longsword": {
+    "article": "Longsword",
+    "revision": 11278
+  },
+  "tech_helbard": {
+    "article": "Helbard",
+    "revision": 11277
+  },
+  "tech_archery": {
+    "article": "Archery",
+    "revision": 11944
+  },
+  "tech_longbow": {
+    "article": "Longbow",
+    "revision": 12053
+  },
+  "tech_crossbow": {
+    "article": "Crossbow",
+    "revision": 11181
+  },
+  "tech_compbow": {
+    "article": "Composite bow",
+    "revision": 9426
+  },
+  "tech_shield": {
+    "article": "Shield",
+    "revision": 11986
+  },
+  "tech_metshield": {
+    "article": "Metal shield",
+    "revision": 8913
+  },
+  "tech_hvshield": {
+    "article": "Heavy shield",
+    "revision": 9431
+  },
+  "tech_stlshld": {
+    "article": "Steel shield",
+    "revision": 10529
+  },
+  "tech_paddarm": {
+    "article": "Padded armor",
+    "revision": 9402
+  },
+  "tech_scalearm": {
+    "article": "Scale armor",
+    "revision": 11617
+  },
+  "tech_brigdn": {
+    "article": "Brigandine",
+    "revision": 11722
+  },
+  "tech_chnmail": {
+    "article": "Chainmail",
+    "revision": 9853
+  },
+  "tech_cuirass": {
+    "article": "Cuirass",
+    "revision": 11807
+  },
+  "tech_lamnrarm": {
+    "article": "Laminar armor",
+    "revision": 9855
+  },
+  "tech_platearm": {
+    "article": "Plate armor",
+    "revision": 11256
+  },
+  "tech_lhelmet": {
+    "article": "Helmet",
+    "revision": 8860
+  },
+  "tech_hvhelmet": {
+    "article": "Heavy helmet",
+    "revision": 8906
+  },
+  "tech_ferment": {
+    "article": "Fermentation",
+    "revision": 8810
+  },
+  "tech_domcat": {
+    "article": "Domestic cat",
+    "revision": 8841
+  },
+  "tech_ptrwhl": {
+    "article": "Potter's wheel",
+    "revision": 8865
+  },
+  "tech_glaz": {
+    "article": "Glazing",
+    "revision": 9348
+  },
+  "tech_garden": {
+    "article": "Gardens",
+    "revision": 9492
+  },
+  "tech_elephrid": {
+    "article": "Elephant riding",
+    "revision": 11809
+  },
+  "tech_obsidn": {
+    "article": "Obsidian weaponry",
+    "revision": 8846
+  },
+  "tech_beastwr": {
+    "article": "Elite Warriors",
+    "revision": 8842
+  },
+  "tech_godmono": {
+    "game": "1.0.0.77"
+  },
+  "tech_godmord": {
+    "game": "1.0.0.77"
+  },
+  "tech_jewelry": {
+    "article": "Jewelry (Knowledge)",
+    "revision": 10484
+  },
+  "tech_goldsmth": {
+    "article": "Goldsmithing",
+    "revision": 11720
+  },
+  "tech_marriages": {
+    "article": "Alliance Marriages",
+    "revision": 8790
+  },
+  "tech_tercntrl": {
+    "article": "Territorial Control",
+    "revision": 9697
+  },
+  "tech_village": {
+    "article": "Village Center",
+    "revision": 8872
+  },
+  "tech_town": {
+    "article": "Town Administration",
+    "revision": 11989
+  },
+  "tech_city": {
+    "article": "City Administration",
+    "revision": 11924
+  },
+  "tech_council": {
+    "article": "Council (Knowledge)",
+    "revision": 12031
+  },
+  "tech_treaties": {
+    "article": "Diplomatic Treaties",
+    "revision": 11847
+  },
+  "tech_regions": {
+    "article": "Regional Administration (Knowledge)",
+    "revision": 9363
+  },
+  "tech_vassalage": {
+    "game": "1.0.0.77"
+  },
+  "tech_court": {
+    "article": "Court (Knowledge)",
+    "revision": 11241
+  },
+  "tech_tributaries": {
+    "article": "Tributaries Hostages",
+    "revision": 11800
+  },
+  "tech_seals": {
+    "article": "Authentication Seals",
+    "revision": 8887
+  },
+  "tech_postal": {
+    "article": "Postal Service",
+    "revision": 9446
+  },
+  "tech_democracy": {
+    "article": "Democracy (Knowledge)",
+    "revision": 9736
+  },
+  "tech_lawmaking": {
+    "article": "Lawmaking",
+    "revision": 9704
+  },
+  "tech_republic": {
+    "article": "Republic (Knowledge)",
+    "revision": 11650
+  },
+  "tech_statedprt": {
+    "article": "State Departments",
+    "revision": 10853
+  },
+  "tech_archives": {
+    "article": "Archiving",
+    "revision": 9771
+  },
+  "tech_prefects": {
+    "article": "Prefects (Knowledge)",
+    "revision": 9810
+  },
+  "tech_treasury": {
+    "article": "Treasury (Knowledge)",
+    "revision": 10940
+  }
+}

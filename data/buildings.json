@@ -1,0 +1,7470 @@
+[
+  {
+    "id": 5,
+    "en": "House",
+    "ru": "Дом",
+    "need": [
+      2
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        1
+      ],
+      [
+        29,
+        1
+      ]
+    ],
+    "households": 1,
+    "tier": 1,
+    "about": [
+      "Rustic dwellings that provide low life quality and health bonuses.",
+      "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_rustic.png"
+  },
+  {
+    "id": 6,
+    "en": "House",
+    "ru": "Дом",
+    "need": [
+      57,
+      63,
+      79
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "households": 1,
+    "tier": 2,
+    "about": [
+      "Rustic dwellings that provide low life quality and health bonuses.",
+      "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_rustic.png"
+  },
+  {
+    "id": 7,
+    "en": "House",
+    "ru": "Дом",
+    "need": [
+      69,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        20,
+        2
+      ]
+    ],
+    "households": 1,
+    "tier": 3,
+    "about": [
+      "Rustic dwellings that provide low life quality and health bonuses.",
+      "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_rustic.png"
+  },
+  {
+    "id": 8,
+    "en": "House",
+    "ru": "Дом",
+    "need": [
+      83,
+      69,
+      73,
+      61
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        20,
+        2
+      ],
+      [
+        21,
+        2
+      ]
+    ],
+    "households": 1,
+    "tier": 4,
+    "about": [
+      "Rustic dwellings that provide low life quality and health bonuses.",
+      "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_rustic.png"
+  },
+  {
+    "id": 9,
+    "en": "Large house",
+    "ru": "Большой дом",
+    "need": [
+      63,
+      10,
+      57
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "households": 1,
+    "tier": 1,
+    "about": [
+      "Comfortable dwellings that provide high life quality and health bonuses.",
+      "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_comfort.png"
+  },
+  {
+    "id": 10,
+    "en": "Large house",
+    "ru": "Большой дом",
+    "need": [
+      66,
+      81,
+      58,
+      10
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        1
+      ],
+      [
+        19,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "households": 1,
+    "tier": 2,
+    "about": [
+      "Comfortable dwellings that provide high life quality and health bonuses.",
+      "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_comfort.png"
+  },
+  {
+    "id": 11,
+    "en": "Large house",
+    "ru": "Большой дом",
+    "need": [
+      69,
+      83,
+      61,
+      10
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "households": 1,
+    "tier": 3,
+    "about": [
+      "Comfortable dwellings that provide high life quality and health bonuses.",
+      "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_comfort.png"
+  },
+  {
+    "id": 12,
+    "en": "Large house",
+    "ru": "Большой дом",
+    "need": [
+      83,
+      74,
+      61,
+      10
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        4,
+        1
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        21,
+        4
+      ]
+    ],
+    "households": 1,
+    "tier": 4,
+    "about": [
+      "Comfortable dwellings that provide high life quality and health bonuses.",
+      "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_comfort.png"
+  },
+  {
+    "id": 14,
+    "en": "Warehouse",
+    "ru": "Склад",
+    "need": [
+      37
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "slots": [
+      8,
+      40
+    ],
+    "tier": 2,
+    "about": [
+      "Warehouses can store all types of basic materials. They are guarded and can store a larger number of resources than ground storages.",
+      "Склады могут хранить все типы базовых материалов. Они охраняются и вмещают гораздо больше чем наземные хранилища."
+    ],
+    "img": "assets/buildings/icon_bdg_storage.png"
+  },
+  {
+    "id": 15,
+    "en": "Warehouse",
+    "ru": "Склад",
+    "need": [
+      38
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "slots": [
+      8,
+      80
+    ],
+    "tier": 3,
+    "about": [
+      "Warehouses can store all types of basic materials. They are guarded and can store a larger number of resources than ground storages.",
+      "Склады могут хранить все типы базовых материалов. Они охраняются и вмещают гораздо больше чем наземные хранилища."
+    ],
+    "img": "assets/buildings/icon_bdg_storage.png"
+  },
+  {
+    "id": 16,
+    "en": "Warehouse",
+    "ru": "Склад",
+    "need": [
+      39
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        11,
+        5
+      ]
+    ],
+    "slots": [
+      8,
+      160
+    ],
+    "tier": 4,
+    "about": [
+      "Warehouses can store all types of basic materials. They are guarded and can store a larger number of resources than ground storages.",
+      "Склады могут хранить все типы базовых материалов. Они охраняются и вмещают гораздо больше чем наземные хранилища."
+    ],
+    "img": "assets/buildings/icon_bdg_storage.png"
+  },
+  {
+    "id": 17,
+    "en": "Paddock",
+    "ru": "Загон",
+    "need": [
+      26
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        8,
+        5
+      ],
+      [
+        29,
+        1
+      ]
+    ],
+    "slots": [
+      4,
+      2
+    ],
+    "tier": 1,
+    "about": [
+      "Paddocks allow the storage of livestock resources.",
+      "Загон позволяет хранить скот."
+    ],
+    "img": "assets/buildings/icon_bdg_paddock.png"
+  },
+  {
+    "id": 18,
+    "en": "Paddock",
+    "ru": "Загон",
+    "need": [
+      27
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        8,
+        6
+      ]
+    ],
+    "slots": [
+      4,
+      4
+    ],
+    "tier": 2,
+    "about": [
+      "Paddocks allow the storage of livestock resources.",
+      "Загон позволяет хранить скот."
+    ],
+    "img": "assets/buildings/icon_bdg_paddock.png"
+  },
+  {
+    "id": 19,
+    "en": "Paddock",
+    "ru": "Загон",
+    "need": [
+      109
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "slots": [
+      4,
+      8
+    ],
+    "tier": 3,
+    "about": [
+      "Paddocks allow the storage of livestock resources.",
+      "Загон позволяет хранить скот."
+    ],
+    "img": "assets/buildings/icon_bdg_paddock.png"
+  },
+  {
+    "id": 20,
+    "en": "Paddock",
+    "ru": "Загон",
+    "need": [
+      110
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "slots": [
+      4,
+      16
+    ],
+    "tier": 4,
+    "about": [
+      "Paddocks allow the storage of livestock resources.",
+      "Загон позволяет хранить скот."
+    ],
+    "img": "assets/buildings/icon_bdg_paddock.png"
+  },
+  {
+    "id": 21,
+    "en": "Granary",
+    "ru": "Амбар",
+    "need": [
+      36
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        1
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "slots": [
+      4,
+      80
+    ],
+    "tier": 1,
+    "about": [
+      "Can store food resources.",
+      "Хранит продовольствие."
+    ],
+    "img": "assets/buildings/icon_bdg_granary.png"
+  },
+  {
+    "id": 22,
+    "en": "Granary",
+    "ru": "Амбар",
+    "need": [
+      168
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "slots": [
+      4,
+      160
+    ],
+    "tier": 2,
+    "about": [
+      "Can store food resources.",
+      "Хранит продовольствие."
+    ],
+    "img": "assets/buildings/icon_bdg_granary.png"
+  },
+  {
+    "id": 23,
+    "en": "Granary",
+    "ru": "Амбар",
+    "need": [
+      38
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "slots": [
+      4,
+      240
+    ],
+    "tier": 3,
+    "about": [
+      "Can store food resources.",
+      "Хранит продовольствие."
+    ],
+    "img": "assets/buildings/icon_bdg_granary.png"
+  },
+  {
+    "id": 24,
+    "en": "Granary",
+    "ru": "Амбар",
+    "need": [
+      40
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "slots": [
+      4,
+      640
+    ],
+    "tier": 4,
+    "about": [
+      "Can store food resources.",
+      "Хранит продовольствие."
+    ],
+    "img": "assets/buildings/icon_bdg_granary.png"
+  },
+  {
+    "id": 26,
+    "en": "Farm",
+    "ru": "Ферма",
+    "need": [
+      22,
+      79
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        121,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Can create fields to produce a variety of agricultural resources. Can also exploit naturally present ones in range.",
+      "Может создавать поля и выращивать агрокультурные ресурсы. Также использует дикие растения в зоне досягаемости."
+    ],
+    "img": "assets/buildings/icon_bdg_farm.png"
+  },
+  {
+    "id": 27,
+    "en": "Farm",
+    "ru": "Ферма",
+    "need": [
+      23,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Can create fields to produce a variety of agricultural resources. Can also exploit naturally present ones in range.",
+      "Может создавать поля и выращивать агрокультурные ресурсы. Также использует дикие растения в зоне досягаемости."
+    ],
+    "img": "assets/buildings/icon_bdg_farm.png"
+  },
+  {
+    "id": 28,
+    "en": "Farm",
+    "ru": "Ферма",
+    "need": [
+      24,
+      83,
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Can create fields to produce a variety of agricultural resources. Can also exploit naturally present ones in range.",
+      "Может создавать поля и выращивать агрокультурные ресурсы. Также использует дикие растения в зоне досягаемости."
+    ],
+    "img": "assets/buildings/icon_bdg_farm.png"
+  },
+  {
+    "id": 30,
+    "en": "Hunter",
+    "ru": "Охотник",
+    "need": [
+      25,
+      143
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        91,
+        3
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Can exploit wild animals to produce fresh meat and hides. Needs to be placed in range of a wild animals spot.",
+      "Охотится на диких животных,производя свежее мясо и кожу. Должен находится поблизости от мест обитания дичи."
+    ],
+    "img": "assets/buildings/icon_bdg_hunter.png"
+  },
+  {
+    "id": 31,
+    "en": "Hunter",
+    "ru": "Охотник",
+    "need": [
+      150,
+      83,
+      144
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        92,
+        3
+      ],
+      [
+        97,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Can exploit wild animals to produce fresh meat and hides. Needs to be placed in range of a wild animals spot.",
+      "Охотится на диких животных,производя свежее мясо и кожу. Должен находится поблизости от мест обитания дичи."
+    ],
+    "img": "assets/buildings/icon_bdg_hunter.png"
+  },
+  {
+    "id": 32,
+    "en": "Hunter",
+    "ru": "Охотник",
+    "need": [
+      29,
+      83,
+      151,
+      144
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        93,
+        3
+      ],
+      [
+        97,
+        3
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Can exploit wild animals to produce fresh meat and hides. Needs to be placed in range of a wild animals spot.",
+      "Охотится на диких животных,производя свежее мясо и кожу. Должен находится поблизости от мест обитания дичи."
+    ],
+    "img": "assets/buildings/icon_bdg_hunter.png"
+  },
+  {
+    "id": 33,
+    "en": "Fisherpig",
+    "ru": "Рыбак",
+    "need": [
+      123
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        91,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
+      "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
+    ],
+    "img": "assets/buildings/icon_bdg_fish.png"
+  },
+  {
+    "id": 34,
+    "en": "Fisherpig",
+    "ru": "Рыбак",
+    "need": [
+      124,
+      79
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        97,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
+      "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
+    ],
+    "img": "assets/buildings/icon_bdg_fish.png"
+  },
+  {
+    "id": 35,
+    "en": "Fisherpig",
+    "ru": "Рыбак",
+    "need": [
+      125,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        28,
+        1
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
+      "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
+    ],
+    "img": "assets/buildings/icon_bdg_fish.png"
+  },
+  {
+    "id": 36,
+    "en": "Fisherpig",
+    "ru": "Рыбак",
+    "need": [
+      126,
+      83
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        28,
+        1
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
+      "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
+    ],
+    "img": "assets/buildings/icon_bdg_fish.png"
+  },
+  {
+    "id": 38,
+    "en": "Woodcutter",
+    "ru": "Лесоруб",
+    "need": [
+      79
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        29,
+        2
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Woodcutters can exploit most of the available trees in range to produce wood.",
+      "Лесорубы используют большинство из имеющихся в досягаемости деревьев для производства древесины."
+    ],
+    "img": "assets/buildings/icon_bdg_lumber.png"
+  },
+  {
+    "id": 39,
+    "en": "Woodcutter",
+    "ru": "Лесоруб",
+    "need": [
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Woodcutters can exploit most of the available trees in range to produce wood.",
+      "Лесорубы используют большинство из имеющихся в досягаемости деревьев для производства древесины."
+    ],
+    "img": "assets/buildings/icon_bdg_lumber.png"
+  },
+  {
+    "id": 40,
+    "en": "Woodcutter",
+    "ru": "Лесоруб",
+    "need": [
+      87
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Woodcutters can exploit most of the available trees in range to produce wood.",
+      "Лесорубы используют большинство из имеющихся в досягаемости деревьев для производства древесины."
+    ],
+    "img": "assets/buildings/icon_bdg_lumber.png"
+  },
+  {
+    "id": 42,
+    "en": "Stonecutter camp",
+    "ru": "Лагерь камнетёсов",
+    "need": [
+      64
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        29,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Can exploit rock tiles in range to produce crude stone. Quarry annexes produce stone blocks or specialized blocks over tiles of a valid rock type.",
+      "Может использовать каменные тайлы в зоне досягаемости, производя грубый камень, или возводить пристройки-Карьеры, производящие каменные блоки или специальные блоки на тайлах соответствующего типа."
+    ],
+    "img": "assets/buildings/icon_bdg_stonemason.png"
+  },
+  {
+    "id": 43,
+    "en": "Stonecutter camp",
+    "ru": "Лагерь камнетёсов",
+    "need": [
+      65
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Can exploit rock tiles in range to produce crude stone. Quarry annexes produce stone blocks or specialized blocks over tiles of a valid rock type.",
+      "Может использовать каменные тайлы в зоне досягаемости, производя грубый камень, или возводить пристройки-Карьеры, производящие каменные блоки или специальные блоки на тайлах соответствующего типа."
+    ],
+    "img": "assets/buildings/icon_bdg_stonemason.png"
+  },
+  {
+    "id": 44,
+    "en": "Stonecutter camp",
+    "ru": "Лагерь камнетёсов",
+    "need": [
+      111
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Can exploit rock tiles in range to produce crude stone. Quarry annexes produce stone blocks or specialized blocks over tiles of a valid rock type.",
+      "Может использовать каменные тайлы в зоне досягаемости, производя грубый камень, или возводить пристройки-Карьеры, производящие каменные блоки или специальные блоки на тайлах соответствующего типа."
+    ],
+    "img": "assets/buildings/icon_bdg_stonemason.png"
+  },
+  {
+    "id": 45,
+    "en": "Mining camp",
+    "ru": "Рудник",
+    "need": [
+      79
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
+      "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
+    ],
+    "img": "assets/buildings/icon_bdg_mine.png"
+  },
+  {
+    "id": 46,
+    "en": "Mining camp",
+    "ru": "Рудник",
+    "need": [
+      91
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        29,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
+      "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
+    ],
+    "img": "assets/buildings/icon_bdg_mine.png"
+  },
+  {
+    "id": 47,
+    "en": "Mining camp",
+    "ru": "Рудник",
+    "need": [
+      92
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        5
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
+      "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
+    ],
+    "img": "assets/buildings/icon_bdg_mine.png"
+  },
+  {
+    "id": 48,
+    "en": "Mining camp",
+    "ru": "Рудник",
+    "need": [
+      93
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        6
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        4
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
+      "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
+    ],
+    "img": "assets/buildings/icon_bdg_mine.png"
+  },
+  {
+    "id": 49,
+    "en": "Clay exploitation",
+    "ru": "Добыча глины",
+    "need": [
+      1
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
+      "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
+    ],
+    "img": "assets/buildings/icon_bdg_clay.png"
+  },
+  {
+    "id": 50,
+    "en": "Clay exploitation",
+    "ru": "Добыча глины",
+    "need": [
+      66
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        8,
+        5
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
+      "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
+    ],
+    "img": "assets/buildings/icon_bdg_clay.png"
+  },
+  {
+    "id": 51,
+    "en": "Clay exploitation",
+    "ru": "Добыча глины",
+    "need": [
+      91
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
+      "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
+    ],
+    "img": "assets/buildings/icon_bdg_clay.png"
+  },
+  {
+    "id": 52,
+    "en": "Clay exploitation",
+    "ru": "Добыча глины",
+    "need": [
+      111
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
+      "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
+    ],
+    "img": "assets/buildings/icon_bdg_clay.png"
+  },
+  {
+    "id": 54,
+    "en": "Tool-maker",
+    "ru": "Мастерская",
+    "need": [
+      79
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        1
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Tool-makers produce different types of tools. Tools are used for many things, especially as a building material.",
+      "Изготавливает разные орудия. Орудия используются много где, но в основном как строительный материал."
+    ],
+    "img": "assets/buildings/icon_bdg_tools.png"
+  },
+  {
+    "id": 55,
+    "en": "Tool-maker",
+    "ru": "Мастерская",
+    "need": [
+      83
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Tool-makers produce different types of tools. Tools are used for many things, especially as a building material.",
+      "Изготавливает разные орудия. Орудия используются много где, но в основном как строительный материал."
+    ],
+    "img": "assets/buildings/icon_bdg_tools.png"
+  },
+  {
+    "id": 56,
+    "en": "Tool-maker",
+    "ru": "Мастерская",
+    "need": [
+      118
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        3
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Tool-makers produce different types of tools. Tools are used for many things, especially as a building material.",
+      "Изготавливает разные орудия. Орудия используются много где, но в основном как строительный материал."
+    ],
+    "img": "assets/buildings/icon_bdg_tools.png"
+  },
+  {
+    "id": 57,
+    "en": "Potter",
+    "ru": "Гончар",
+    "need": [
+      1
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
+      "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_pottery.png"
+  },
+  {
+    "id": 58,
+    "en": "Potter",
+    "ru": "Гончар",
+    "need": [
+      169
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
+      "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_pottery.png"
+  },
+  {
+    "id": 59,
+    "en": "Potter",
+    "ru": "Гончар",
+    "need": [
+      60,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
+      "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_pottery.png"
+  },
+  {
+    "id": 60,
+    "en": "Potter",
+    "ru": "Гончар",
+    "need": [
+      170,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
+      "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_pottery.png"
+  },
+  {
+    "id": 62,
+    "en": "Brewery",
+    "ru": "Пивоварня",
+    "need": [
+      127
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces beer from barley. Beer is a distributable resource that satisfies the population's need for alcohols.",
+      "Делает из ячменя пиво. Пиво - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
+    ],
+    "img": "assets/buildings/icon_bdg_brewery.png"
+  },
+  {
+    "id": 63,
+    "en": "Brewery",
+    "ru": "Пивоварня",
+    "need": [
+      128,
+      127
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces beer from barley. Beer is a distributable resource that satisfies the population's need for alcohols.",
+      "Делает из ячменя пиво. Пиво - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
+    ],
+    "img": "assets/buildings/icon_bdg_brewery.png"
+  },
+  {
+    "id": 64,
+    "en": "Brewery",
+    "ru": "Пивоварня",
+    "need": [
+      129
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces beer from barley. Beer is a distributable resource that satisfies the population's need for alcohols.",
+      "Делает из ячменя пиво. Пиво - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
+    ],
+    "img": "assets/buildings/icon_bdg_brewery.png"
+  },
+  {
+    "id": 65,
+    "en": "Weapon-maker",
+    "ru": "Оружейник",
+    "need": [
+      143
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        5
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
+      "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
+    ],
+    "img": "assets/buildings/icon_bdg_weapon.png"
+  },
+  {
+    "id": 66,
+    "en": "Weapon-maker",
+    "ru": "Оружейник",
+    "need": [
+      117
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
+      "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
+    ],
+    "img": "assets/buildings/icon_bdg_weapon.png"
+  },
+  {
+    "id": 67,
+    "en": "Weapon-maker",
+    "ru": "Оружейник",
+    "need": [
+      119
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        5
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
+      "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
+    ],
+    "img": "assets/buildings/icon_bdg_weapon.png"
+  },
+  {
+    "id": 68,
+    "en": "Weapon-maker",
+    "ru": "Оружейник",
+    "need": [
+      118
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        5
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
+      "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
+    ],
+    "img": "assets/buildings/icon_bdg_weapon.png"
+  },
+  {
+    "id": 69,
+    "en": "Tannery",
+    "ru": "Дубильня",
+    "need": [
+      112
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
+      "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_tannery.png"
+  },
+  {
+    "id": 70,
+    "en": "Tannery",
+    "ru": "Дубильня",
+    "need": [
+      113
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
+      "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_tannery.png"
+  },
+  {
+    "id": 71,
+    "en": "Tannery",
+    "ru": "Дубильня",
+    "need": [
+      114
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
+      "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_tannery.png"
+  },
+  {
+    "id": 72,
+    "en": "Tannery",
+    "ru": "Дубильня",
+    "need": [
+      115
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
+      "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_tannery.png"
+  },
+  {
+    "id": 73,
+    "en": "Weaver",
+    "ru": "Ткач",
+    "need": [
+      101
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
+      "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
+    ],
+    "img": "assets/buildings/icon_bdg_weaver.png"
+  },
+  {
+    "id": 74,
+    "en": "Weaver",
+    "ru": "Ткач",
+    "need": [
+      102
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        8,
+        3
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
+      "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
+    ],
+    "img": "assets/buildings/icon_bdg_weaver.png"
+  },
+  {
+    "id": 75,
+    "en": "Weaver",
+    "ru": "Ткач",
+    "need": [
+      103
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
+      "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
+    ],
+    "img": "assets/buildings/icon_bdg_weaver.png"
+  },
+  {
+    "id": 76,
+    "en": "Weaver",
+    "ru": "Ткач",
+    "need": [
+      104
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
+      "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
+    ],
+    "img": "assets/buildings/icon_bdg_weaver.png"
+  },
+  {
+    "id": 78,
+    "en": "Merchant",
+    "ru": "Торговец",
+    "need": [
+      11
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        29,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Specialized distributors who make one selectable resource available to the population.",
+      "Посредники, делающие один ресурс на выбор доступным для населения."
+    ],
+    "img": "assets/buildings/icon_bdg_merchant.png"
+  },
+  {
+    "id": 79,
+    "en": "Merchant",
+    "ru": "Торговец",
+    "need": [
+      12,
+      79,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Specialized distributors who make one selectable resource available to the population.",
+      "Посредники, делающие один ресурс на выбор доступным для населения."
+    ],
+    "img": "assets/buildings/icon_bdg_merchant.png"
+  },
+  {
+    "id": 80,
+    "en": "Merchant",
+    "ru": "Торговец",
+    "need": [
+      13
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        28,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Specialized distributors who make one selectable resource available to the population.",
+      "Посредники, делающие один ресурс на выбор доступным для населения."
+    ],
+    "img": "assets/buildings/icon_bdg_merchant.png"
+  },
+  {
+    "id": 81,
+    "en": "Field",
+    "ru": "Поле",
+    "need": [
+      21
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        32,
+        0.015625
+      ],
+      [
+        6,
+        0.015625
+      ]
+    ],
+    "about": [
+      "Fields are workable only by the farm they belong to. They produce a wide range of agricultural products.",
+      "Поля обрабатываются только фермой, которой они принадлежат. Производят широкий перечень агрокультур."
+    ],
+    "img": "assets/buildings/icon_bdg_field.png"
+  },
+  {
+    "id": 82,
+    "en": "Dirt road",
+    "ru": "Грязевая дорога",
+    "need": [
+      6
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        1,
+        0.1
+      ],
+      [
+        121,
+        1
+      ]
+    ],
+    "about": [
+      "A basic road that is free to build.",
+      "Базовая и бесплатная дорога."
+    ],
+    "img": "assets/buildings/icon_road_dirt.png"
+  },
+  {
+    "id": 83,
+    "en": "Cobblestone road",
+    "ru": "Булыжная дорога",
+    "need": [
+      81,
+      66
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        2,
+        0.1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "about": [
+      "A road paved with crude cobblestones.",
+      "Дорога мощёная булыжником."
+    ],
+    "img": "assets/buildings/icon_road_cobble.png"
+  },
+  {
+    "id": 84,
+    "en": "Stone road",
+    "ru": "Каменная",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        0.2
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "about": [
+      "An expensive road made of large stone blocks",
+      "Дорогая дорога из больших каменных блоков."
+    ],
+    "img": "assets/buildings/icon_road_stone.png"
+  },
+  {
+    "id": 85,
+    "en": "Paved road",
+    "ru": "Мощёная дорога",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        11,
+        1
+      ]
+    ],
+    "about": [
+      "A road made of small stone blocks composed artistically.",
+      "Дорога из маленьких каменных блоков, выложенных в прихотливый узор."
+    ],
+    "img": "assets/buildings/icon_road_paved.png"
+  },
+  {
+    "id": 87,
+    "en": "Mining shaft",
+    "ru": "Шахта",
+    "need": [
+      94
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        5
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Essential annex of the mining camp. Mining shafts increase the production of the mining camp they belong to. Must be built over tiles with valid deposits.",
+      "Важная пристройка рудника. Шахты увеличивают добычу рудника, которому принадлежат. Располагаются только на тайлах с соответствующим ресурсом."
+    ],
+    "img": "assets/buildings/icon_bdg_miningshaft.png"
+  },
+  {
+    "id": 88,
+    "en": "Quarry",
+    "ru": "Карьер",
+    "need": [
+      65
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Essential annex of the Stonecutter, quarries can produce stone blocks or specialized blocks over special rock types.",
+      "Важная пристройка Камнетёса, карьеры производят каменные блоки или специальные блоки, в зависимости от подстилающих тайлов."
+    ],
+    "img": "assets/buildings/icon_bdg_quarry.png"
+  },
+  {
+    "id": 89,
+    "en": "Clay pit",
+    "ru": "Глиняная яма",
+    "need": [
+      94
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        5,
+        5
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Place directly over clay tiles. Increases clay production of these tiles.",
+      "Ставится непосредственно на глиняные тайлы. Увеличивает выход глины с этих тайлов."
+    ],
+    "img": "assets/buildings/icon_bdg_claypit.png"
+  },
+  {
+    "id": 90,
+    "en": "Sawmill",
+    "ru": "Лесопилка",
+    "need": [
+      81
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "The sawmill refines crude wood into wooden planks, a material required to build many buildings.",
+      "Пилит бревна на доски, материал, требующийся для строительства многих зданий."
+    ],
+    "img": "assets/buildings/icon_bdg_sawmill.png"
+  },
+  {
+    "id": 91,
+    "en": "Sawmill",
+    "ru": "Лесопилка",
+    "need": [
+      87
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "The sawmill refines crude wood into wooden planks, a material required to build many buildings.",
+      "Пилит бревна на доски, материал, требующийся для строительства многих зданий."
+    ],
+    "img": "assets/buildings/icon_bdg_sawmill.png"
+  },
+  {
+    "id": 92,
+    "en": "Clothesmaker",
+    "ru": "Портной",
+    "need": [
+      112
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
+      "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_cloth.png"
+  },
+  {
+    "id": 93,
+    "en": "Clothesmaker",
+    "ru": "Портной",
+    "need": [
+      102
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        8,
+        3
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
+      "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_cloth.png"
+  },
+  {
+    "id": 94,
+    "en": "Clothesmaker",
+    "ru": "Портной",
+    "need": [
+      103
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
+      "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_cloth.png"
+  },
+  {
+    "id": 95,
+    "en": "Clothesmaker",
+    "ru": "Портной",
+    "need": [
+      104
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
+      "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
+    ],
+    "img": "assets/buildings/icon_bdg_cloth.png"
+  },
+  {
+    "id": 97,
+    "en": "Flatten",
+    "ru": "Flatten",
+    "need": [
+      66
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        2,
+        0.5
+      ]
+    ],
+    "about": [
+      "Averages the heights within the selected area to create a unified flat area.",
+      "Averages the heights within the selected area to create a unified flat area."
+    ],
+    "img": "assets/buildings/icon_terrain_flatten.png"
+  },
+  {
+    "id": 98,
+    "en": "Wooden platform",
+    "ru": "Деревянная платформа",
+    "need": [
+      67,
+      81
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "about": [
+      "A cheap low resistance platform. Used to make cheap defenses and bridges.",
+      "Дешевая, непрочная платформа. Удобна при строительстве дешёвых укреплений и мостов"
+    ],
+    "img": "assets/buildings/icon_platform_2.png"
+  },
+  {
+    "id": 99,
+    "en": "Cobblestones platform",
+    "ru": "Каменная платформа",
+    "need": [
+      67,
+      64
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        10,
+        10
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "about": [
+      "A solid platform built with cobblestones and filled with dirt.",
+      "Крепкая каменная платформа. Подходит для создания надёжных стен."
+    ],
+    "img": "assets/buildings/icon_platform_3.png"
+  },
+  {
+    "id": 100,
+    "en": "Watchtower",
+    "ru": "Сторожевая башня",
+    "need": [
+      8,
+      150,
+      81,
+      67
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        92,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "A cheap but weak defensive tower made of leather covered wood. Fires arrows.",
+      "Дешёвая, но непрочная сторожевая башня из дерева, покрытого кожами. Пускает стрелы."
+    ],
+    "img": "assets/buildings/icon_tower_1.png"
+  },
+  {
+    "id": 101,
+    "en": "Wooden tower",
+    "ru": "Деревянная башня",
+    "need": [
+      8,
+      150,
+      81,
+      67
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        2,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        92,
+        2
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "A defensive tower made of thick wooden beams. Fires arrows.",
+      "Крепостная башня сделанная из толстых брёвен. Пускает стрелы"
+    ],
+    "img": "assets/buildings/icon_tower_2.png"
+  },
+  {
+    "id": 102,
+    "en": "Stone tower",
+    "ru": "Каменная башня",
+    "need": [
+      8,
+      151,
+      83,
+      70
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        3,
+        4
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        93,
+        2
+      ],
+      [
+        18,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Stone towers are much sturdier than their wooden counterparts. Fires arrows.",
+      "Каменные башни гораздо прочнее деревянных аналогов. Пускает стрелы."
+    ],
+    "img": "assets/buildings/icon_tower_3.png"
+  },
+  {
+    "id": 103,
+    "en": "Heavy tower",
+    "ru": "Тяжелая башня",
+    "need": [
+      8,
+      151,
+      61,
+      83,
+      70
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        3,
+        4
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        93,
+        3
+      ],
+      [
+        21,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "This tower is built out of solid stone blocks to increase resistance to enemy artillery. Fires arrows.",
+      "Эта башня построена из прочных каменных блоков, чтобы повысить устойчивость к огню вражеской артиллерии. Пускает стрелы"
+    ],
+    "img": "assets/buildings/icon_tower_4.png"
+  },
+  {
+    "id": 104,
+    "en": "Wooden battlements",
+    "ru": "Деревянные зубцы",
+    "need": [
+      81,
+      67
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        1
+      ]
+    ],
+    "about": [
+      "Crude wooden battlements providing basic cover from enemy fire to units standing on the platform during battles.",
+      "Грубо сделанные деревянные зубцы. Обеспечивают юнитам, стоящим на платформе, базовую защиту от вражеского огня во время битв."
+    ],
+    "img": "assets/buildings/icon_btlmts_1.png"
+  },
+  {
+    "id": 105,
+    "en": "Stone battlements",
+    "ru": "Каменные зубцы",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        10,
+        2
+      ]
+    ],
+    "about": [
+      "Stone battlements providing cover from enemy fire to units on standing on the platform during battles.",
+      "Каменные зубцы. Обеспечивают юнитам, стоящим на платформе, защиту от вражеского огня во время битв."
+    ],
+    "img": "assets/buildings/icon_btlmts_2.png"
+  },
+  {
+    "id": 106,
+    "en": "Machicolated stone battlements",
+    "ru": "Каменные зубцы с машикулями",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        11,
+        1
+      ]
+    ],
+    "about": [
+      "Heavy battlements made of solid stone blocs with machicolations providing excellent cover from enemy fire to units standing on the platform during battles.",
+      "Массивные зубцы из прочных каменных блоков с машикулями, обеспечивающие отличную защиту от вражеского огня всем стоящим на платформе во время битвы."
+    ],
+    "img": "assets/buildings/icon_btlmts_3.png"
+  },
+  {
+    "id": 107,
+    "en": "Hoardings",
+    "ru": "Гурдиция",
+    "need": [
+      70,
+      81
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        2
+      ]
+    ],
+    "about": [
+      "Excellent cover but weaker than stone battlements.",
+      "Отличное укрытие, но не такое крепкое, как каменные зубцы."
+    ],
+    "img": "assets/buildings/icon_btlmts_4.png"
+  },
+  {
+    "id": 111,
+    "en": "Strong gate",
+    "ru": "Крепкие ворота",
+    "need": [
+      81
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        3
+      ],
+      [
+        64,
+        3
+      ]
+    ],
+    "about": [
+      "A strong gate made of wood held together by bronze.",
+      "Крепкие ворота из дерева, скреплённого бронзой."
+    ],
+    "img": "assets/buildings/icon_gate_2.png"
+  },
+  {
+    "id": 112,
+    "en": "Reinforced gate",
+    "ru": "Укреплённые ворота",
+    "need": [
+      70,
+      83
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        3
+      ],
+      [
+        65,
+        3
+      ]
+    ],
+    "about": [
+      "A solid gate reinforced with iron.",
+      "Прочные ворота усиленные железом."
+    ],
+    "img": "assets/buildings/icon_gate_3.png"
+  },
+  {
+    "id": 113,
+    "en": "Apartment",
+    "ru": "Апартаменты",
+    "need": [
+      76,
+      83,
+      65
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        10
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        21,
+        3
+      ]
+    ],
+    "households": 2,
+    "tier": 4,
+    "about": [
+      "Multistorey buildings that provide housing for multiple households.",
+      "Многоэтажное здание, вмещающее несколько домохозяйств."
+    ],
+    "img": "assets/buildings/icon_bdg_apt.png"
+  },
+  {
+    "id": 114,
+    "en": "Steel mill",
+    "ru": "Сталеплавильная мастерская",
+    "need": [
+      87
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        20,
+        6
+      ],
+      [
+        18,
+        3
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces steel by carburization of wrought iron through smithing.",
+      "Получает сталь, насыщая углеродом железо во время ковки."
+    ],
+    "img": "assets/buildings/icon_bdg_steel.png"
+  },
+  {
+    "id": 115,
+    "en": "Steel mill",
+    "ru": "Сталеплавильная мастерская",
+    "need": [
+      88
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        4,
+        3
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        22,
+        5
+      ],
+      [
+        11,
+        3
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces steel by decarburization of cast iron by melting it.",
+      "Получает сталь, плавя чугун и уменьшая содержание углерода в нем."
+    ],
+    "img": "assets/buildings/icon_bdg_steel.png"
+  },
+  {
+    "id": 116,
+    "en": "Well",
+    "ru": "Колодец",
+    "need": [
+      31
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        1,
+        8
+      ],
+      [
+        8,
+        5
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Extracts water from the ground.",
+      "Добывает воду из-под земли."
+    ],
+    "img": "assets/buildings/icon_bdg_well.png"
+  },
+  {
+    "id": 117,
+    "en": "Well",
+    "ru": "Колодец",
+    "need": [
+      31,
+      71
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        6
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Extracts water from the ground.",
+      "Добывает воду из-под земли."
+    ],
+    "img": "assets/buildings/icon_bdg_well.png"
+  },
+  {
+    "id": 118,
+    "en": "Olives press",
+    "ru": "Пресс.",
+    "need": [
+      138
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces olive oil from olives.",
+      "Отжимает масло из оливок."
+    ],
+    "img": "assets/buildings/icon_bdg_oilpress.png"
+  },
+  {
+    "id": 119,
+    "en": "Olives press",
+    "ru": "Пресс.",
+    "need": [
+      139
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces olive oil from olives.",
+      "Отжимает масло из оливок."
+    ],
+    "img": "assets/buildings/icon_bdg_oilpress.png"
+  },
+  {
+    "id": 120,
+    "en": "Olives press",
+    "ru": "Пресс.",
+    "need": [
+      136,
+      138
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces olive oil from olives.",
+      "Отжимает масло из оливок."
+    ],
+    "img": "assets/buildings/icon_bdg_oilpress.png"
+  },
+  {
+    "id": 121,
+    "en": "Architect",
+    "ru": "Архитектор",
+    "need": [
+      67
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Produces the service Plans, required for important monuments.",
+      "Производит услугу Чертежи, требующуюся для важных строений."
+    ],
+    "img": "assets/buildings/icon_bdg_architect.png"
+  },
+  {
+    "id": 122,
+    "en": "Architect",
+    "ru": "Архитектор",
+    "need": [
+      71
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        10
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        21,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces the service Plans, required for important monuments.",
+      "Производит услугу Чертежи, требующуюся для важных строений."
+    ],
+    "img": "assets/buildings/icon_bdg_architect.png"
+  },
+  {
+    "id": 123,
+    "en": "Foundry",
+    "ru": "Плавильня",
+    "need": [
+      79
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        18,
+        4
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Refines metallic ores into ingots.",
+      "Переплавляет металлическую руду в слитки."
+    ],
+    "img": "assets/buildings/icon_bdg_fundry.png"
+  },
+  {
+    "id": 124,
+    "en": "Foundry",
+    "ru": "Плавильня",
+    "need": [
+      80
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        18,
+        4
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Refines metallic ores into ingots.",
+      "Переплавляет металлическую руду в слитки."
+    ],
+    "img": "assets/buildings/icon_bdg_fundry.png"
+  },
+  {
+    "id": 125,
+    "en": "Foundry",
+    "ru": "Плавильня",
+    "need": [
+      82
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        5,
+        3
+      ],
+      [
+        19,
+        8
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        18,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Refines metallic ores into ingots.",
+      "Переплавляет металлическую руду в слитки."
+    ],
+    "img": "assets/buildings/icon_bdg_fundry.png"
+  },
+  {
+    "id": 126,
+    "en": "Foundry",
+    "ru": "Плавильня",
+    "need": [
+      84
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        20,
+        8
+      ],
+      [
+        22,
+        4
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Refines metallic ores into ingots.",
+      "Переплавляет металлическую руду в слитки."
+    ],
+    "img": "assets/buildings/icon_bdg_fundry.png"
+  },
+  {
+    "id": 127,
+    "en": "Soil miner",
+    "ru": "Землекоп",
+    "need": [
+      57
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "A simple camp where workers collect and gather exploitable soil types such as mud, peat or ashes.",
+      "Простой лагерь, работники которого добывают такие типы почвы как грязь, торф и пепел."
+    ],
+    "img": "assets/buildings/icon_bdg_mud.png"
+  },
+  {
+    "id": 128,
+    "en": "Brickworks",
+    "ru": "Кирпичная мастерская",
+    "need": [
+      58
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces bricks, a basic construction material.",
+      "Производит кирпичи, основной строительный материал."
+    ],
+    "img": "assets/buildings/icon_bdg_brickworks.png"
+  },
+  {
+    "id": 129,
+    "en": "Brickworks",
+    "ru": "Кирпичная мастерская",
+    "need": [
+      69,
+      60,
+      81
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        5,
+        5
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        19,
+        10
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces bricks, a basic construction material.",
+      "Производит кирпичи, основной строительный материал."
+    ],
+    "img": "assets/buildings/icon_bdg_brickworks.png"
+  },
+  {
+    "id": 130,
+    "en": "Butcher",
+    "ru": "Мясник",
+    "need": [
+      26
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        29,
+        1
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Slaughters live cattle to produce fresh meat.",
+      "Забивает скотину и разделывает на мясо."
+    ],
+    "img": "assets/buildings/icon_bdg_butcher.png"
+  },
+  {
+    "id": 131,
+    "en": "Butcher",
+    "ru": "Мясник",
+    "need": [
+      120,
+      117
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Slaughters live cattle to produce fresh meat.",
+      "Забивает скотину и разделывает на мясо."
+    ],
+    "img": "assets/buildings/icon_bdg_butcher.png"
+  },
+  {
+    "id": 132,
+    "en": "Butcher",
+    "ru": "Мясник",
+    "need": [
+      121
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Slaughters live cattle to produce fresh meat.",
+      "Забивает скотину и разделывает на мясо."
+    ],
+    "img": "assets/buildings/icon_bdg_butcher.png"
+  },
+  {
+    "id": 133,
+    "en": "Butcher",
+    "ru": "Мясник",
+    "need": [
+      122,
+      83
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Slaughters live cattle to produce fresh meat.",
+      "Забивает скотину и разделывает на мясо."
+    ],
+    "img": "assets/buildings/icon_bdg_butcher.png"
+  },
+  {
+    "id": 134,
+    "en": "Carpet maker",
+    "ru": "Ковродел",
+    "need": [
+      116
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        3
+      ],
+      [
+        121,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces rugs, a distributable resource filling the population's need for Furnishings.",
+      "Делает ковры, распространяемый материал, утоляющий потребность в Убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_carpet.png"
+  },
+  {
+    "id": 135,
+    "en": "Carpet maker",
+    "ru": "Ковродел",
+    "need": [
+      103,
+      116
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces rugs, a distributable resource filling the population's need for Furnishings.",
+      "Делает ковры, распространяемый материал, утоляющий потребность в Убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_carpet.png"
+  },
+  {
+    "id": 136,
+    "en": "Carpet maker",
+    "ru": "Ковродел",
+    "need": [
+      104,
+      116
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        21,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces rugs, a distributable resource filling the population's need for Furnishings.",
+      "Делает ковры, распространяемый материал, утоляющий потребность в Убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_carpet.png"
+  },
+  {
+    "id": 137,
+    "en": "Cattle farm",
+    "ru": "Животноводческая ферма",
+    "need": [
+      108
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        1
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
+      "Позволяет создавать пастбища для разведения скота."
+    ],
+    "img": "assets/buildings/icon_bdg_cattle.png"
+  },
+  {
+    "id": 138,
+    "en": "Cattle farm",
+    "ru": "Животноводческая ферма",
+    "need": [
+      27,
+      79
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
+      "Позволяет создавать пастбища для разведения скота."
+    ],
+    "img": "assets/buildings/icon_bdg_cattle.png"
+  },
+  {
+    "id": 139,
+    "en": "Cattle farm",
+    "ru": "Животноводческая ферма",
+    "need": [
+      109,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
+      "Позволяет создавать пастбища для разведения скота."
+    ],
+    "img": "assets/buildings/icon_bdg_cattle.png"
+  },
+  {
+    "id": 140,
+    "en": "Cattle farm",
+    "ru": "Животноводческая ферма",
+    "need": [
+      110,
+      83,
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
+      "Позволяет создавать пастбища для разведения скота."
+    ],
+    "img": "assets/buildings/icon_bdg_cattle.png"
+  },
+  {
+    "id": 141,
+    "en": "Charcoal clamps",
+    "ru": "Углежог",
+    "need": [
+      59
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        2
+      ],
+      [
+        18,
+        5
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Carbonizes wood into charcoal.",
+      "Делает древесный уголь."
+    ],
+    "img": "assets/buildings/icon_bdg_charcoal.png"
+  },
+  {
+    "id": 142,
+    "en": "Cider mill",
+    "ru": "Сидроварня",
+    "need": [
+      137
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces cider from apples. Cider is a distributable resource than satisfies the population's need for alcohols.",
+      "Делает из яблок сидр. Сидр - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
+    ],
+    "img": "assets/buildings/icon_bdg_cider.png"
+  },
+  {
+    "id": 143,
+    "en": "Cider mill",
+    "ru": "Сидроварня",
+    "need": [
+      137,
+      135
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces cider from apples. Cider is a distributable resource than satisfies the population's need for alcohols.",
+      "Делает из яблок сидр. Сидр - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
+    ],
+    "img": "assets/buildings/icon_bdg_cider.png"
+  },
+  {
+    "id": 144,
+    "en": "Cider mill",
+    "ru": "Сидроварня",
+    "need": [
+      137,
+      136
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces cider from apples. Cider is a distributable resource than satisfies the population's need for alcohols.",
+      "Делает из яблок сидр. Сидр - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
+    ],
+    "img": "assets/buildings/icon_bdg_cider.png"
+  },
+  {
+    "id": 151,
+    "en": "Forum",
+    "ru": "Форум",
+    "need": [
+      63
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        1,
+        10
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "A place of social gathering to discuss matters concerning the community.",
+      "Место для встреч и обсуждения общественных вопросов."
+    ],
+    "img": "assets/buildings/icon_bdg_forum.png"
+  },
+  {
+    "id": 152,
+    "en": "Forum",
+    "ru": "Форум",
+    "need": [
+      83,
+      69
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        5,
+        10
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A place of social gathering to discuss matters concerning the community.",
+      "Место для встреч и обсуждения общественных вопросов."
+    ],
+    "img": "assets/buildings/icon_bdg_forum.png"
+  },
+  {
+    "id": 153,
+    "en": "Furniture maker",
+    "ru": "Мебельная мастерская",
+    "need": [
+      140
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        121,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces furniture, a distributable resource filling the population's need for Furnishings.",
+      "Производит мебель, распределяемый ресурс, утоляющий потребность населения в Убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_furniture.png"
+  },
+  {
+    "id": 154,
+    "en": "Furniture maker",
+    "ru": "Мебельная мастерская",
+    "need": [
+      141
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces furniture, a distributable resource filling the population's need for Furnishings.",
+      "Производит мебель, распределяемый ресурс, утоляющий потребность населения в Убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_furniture.png"
+  },
+  {
+    "id": 155,
+    "en": "Furniture maker",
+    "ru": "Мебельная мастерская",
+    "need": [
+      142
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        21,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces furniture, a distributable resource filling the population's need for Furnishings.",
+      "Производит мебель, распределяемый ресурс, утоляющий потребность населения в Убранстве."
+    ],
+    "img": "assets/buildings/icon_bdg_furniture.png"
+  },
+  {
+    "id": 156,
+    "en": "Kiln",
+    "ru": "Килн",
+    "need": [
+      60
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        5
+      ],
+      [
+        19,
+        10
+      ],
+      [
+        18,
+        6
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces fuels like charcoal and coke and building materials like plaster.",
+      "Производит различные материалы."
+    ],
+    "img": "assets/buildings/icon_bdg_kiln.png"
+  },
+  {
+    "id": 157,
+    "en": "Library",
+    "ru": "Библиотека",
+    "need": [
+      41
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        5,
+        5
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        18,
+        100
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Stores knowledge.",
+      "Хранилище знаний."
+    ],
+    "img": "assets/buildings/icon_bdg_library.png"
+  },
+  {
+    "id": 158,
+    "en": "Library",
+    "ru": "Библиотека",
+    "need": [
+      42
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        3,
+        5
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        119,
+        100
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Stores knowledge.",
+      "Хранилище знаний."
+    ],
+    "img": "assets/buildings/icon_bdg_library.png"
+  },
+  {
+    "id": 159,
+    "en": "Tribal council",
+    "ru": "Совет старейшин",
+    "need": [
+      4
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        10
+      ],
+      [
+        29,
+        6
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "A council of family leaders that attempts to solve conflicts amongst the tribe members and provides an early form of law.",
+      "Совет старейшин пытается решать конфликты внутри племени и представляет раннюю форму правосудия."
+    ],
+    "img": "assets/buildings/icon_bdg_magistrate.png"
+  },
+  {
+    "id": 160,
+    "en": "Magistrate",
+    "ru": "Магистрат",
+    "need": [
+      17
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        5,
+        10
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        18,
+        4
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A service building that provides the Justice service to the population, reducing conflict.",
+      "Служебное здание, обеспечивающее население услугой Правосудия, уменьшает конфликт."
+    ],
+    "img": "assets/buildings/icon_bdg_magistrate.png"
+  },
+  {
+    "id": 161,
+    "en": "Mill",
+    "ru": "Мельница",
+    "need": [
+      130
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Crushes cereals to produce flour which is easier to stock and is used to make bread.",
+      "Мелет злаки в муку, которую легче хранить и использовать для производства хлеба."
+    ],
+    "img": "assets/buildings/icon_bdg_mill.png"
+  },
+  {
+    "id": 162,
+    "en": "Mill",
+    "ru": "Мельница",
+    "need": [
+      131
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        4,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        65,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Crushes cereals to produce flour which is easier to stock and is used to make bread.",
+      "Мелет злаки в муку, которую легче хранить и использовать для производства хлеба."
+    ],
+    "img": "assets/buildings/icon_bdg_mill.png"
+  },
+  {
+    "id": 163,
+    "en": "Paper mill",
+    "ru": "Производство бумаги",
+    "need": [
+      44
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        18,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces paper",
+      "Производит бумагу"
+    ],
+    "img": "assets/buildings/icon_bdg_paper.png"
+  },
+  {
+    "id": 164,
+    "en": "Paper mill",
+    "ru": "Производство бумаги",
+    "need": [
+      97,
+      44
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        21,
+        3
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces paper",
+      "Производит бумагу"
+    ],
+    "img": "assets/buildings/icon_bdg_paper.png"
+  },
+  {
+    "id": 165,
+    "en": "Rumery",
+    "ru": "Перегонщик рома",
+    "need": [
+      132
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "A distillery that produces rum from sugarcane.",
+      "Гонит ром из сахарного тростника."
+    ],
+    "img": "assets/buildings/icon_bdg_rum.png"
+  },
+  {
+    "id": 166,
+    "en": "Rumery",
+    "ru": "Перегонщик рома",
+    "need": [
+      128,
+      132
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A distillery that produces rum from sugarcane.",
+      "Гонит ром из сахарного тростника."
+    ],
+    "img": "assets/buildings/icon_bdg_rum.png"
+  },
+  {
+    "id": 167,
+    "en": "Rumery",
+    "ru": "Перегонщик рома",
+    "need": [
+      133,
+      132
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "A distillery that produces rum from sugarcane.",
+      "Гонит ром из сахарного тростника."
+    ],
+    "img": "assets/buildings/icon_bdg_rum.png"
+  },
+  {
+    "id": 168,
+    "en": "School",
+    "ru": "Школа",
+    "need": [
+      43
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        5
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        18,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Schools increase the intelligence of the population.",
+      "Увеличивает интеллект населения."
+    ],
+    "img": "assets/buildings/icon_bdg_school.png"
+  },
+  {
+    "id": 169,
+    "en": "Scribe",
+    "ru": "Писарь",
+    "need": [
+      15,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        8
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        10,
+        15
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Scribes in the service of the state help keep track of administrative matters.",
+      "Писари на государевой службе занимаются бумажной работой, повышая администрацию."
+    ],
+    "img": "assets/buildings/icon_bdg_scribe.png"
+  },
+  {
+    "id": 170,
+    "en": "Scribe",
+    "ru": "Писарь",
+    "need": [
+      42,
+      83,
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        6
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        21,
+        5
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Scribes in the service of the state help keep track of administrative matters.",
+      "Писари на государевой службе занимаются бумажной работой, повышая администрацию."
+    ],
+    "img": "assets/buildings/icon_bdg_scribe.png"
+  },
+  {
+    "id": 171,
+    "en": "Tavern",
+    "ru": "Таверна",
+    "need": [
+      167,
+      11,
+      79
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        121,
+        5
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "A place of social gathering to drink and party.",
+      "Место, где общаются, пьют и веселятся."
+    ],
+    "img": "assets/buildings/icon_bdg_tavern.png"
+  },
+  {
+    "id": 172,
+    "en": "Tavern",
+    "ru": "Таверна",
+    "need": [
+      167,
+      12,
+      140,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        121,
+        5
+      ],
+      [
+        89,
+        4
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A place of social gathering to drink and party.",
+      "Место, где общаются, пьют и веселятся."
+    ],
+    "img": "assets/buildings/icon_bdg_tavern.png"
+  },
+  {
+    "id": 173,
+    "en": "Tavern",
+    "ru": "Таверна",
+    "need": [
+      167,
+      13,
+      140,
+      83,
+      61
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        21,
+        4
+      ],
+      [
+        89,
+        4
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "A place of social gathering to drink and party.",
+      "Место, где общаются, пьют и веселятся."
+    ],
+    "img": "assets/buildings/icon_bdg_tavern.png"
+  },
+  {
+    "id": 174,
+    "en": "Tax collector",
+    "ru": "Сборщик налогов",
+    "need": [
+      9,
+      81
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        10
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        10,
+        15
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Reduces waste by ensuring population pays their taxes correctly.",
+      "Уменьшает траты, следя, чтобы все платили налоги и спали спокойно."
+    ],
+    "img": "assets/buildings/icon_bdg_tax.png"
+  },
+  {
+    "id": 175,
+    "en": "Tax collector",
+    "ru": "Сборщик налогов",
+    "need": [
+      16,
+      83,
+      61
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        10
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        21,
+        5
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Reduces waste by ensuring population pays their taxes correctly.",
+      "Уменьшает траты, следя, чтобы все платили налоги и спали спокойно."
+    ],
+    "img": "assets/buildings/icon_bdg_tax.png"
+  },
+  {
+    "id": 176,
+    "en": "Theater",
+    "ru": "Театр",
+    "need": [
+      42
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        3,
+        5
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        21,
+        4
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Provides entertainment to the Porcos.",
+      "Обеспечивает свинов развлечениями."
+    ],
+    "img": "assets/buildings/icon_bdg_theater.png"
+  },
+  {
+    "id": 177,
+    "en": "Washhouse",
+    "ru": "Прачечная",
+    "need": [
+      33,
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        2
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        18,
+        5
+      ],
+      [
+        11,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A place where people can come wash their laundry.",
+      "Место где свины могут постирать свои вещи."
+    ],
+    "img": "assets/buildings/icon_bdg_wash.png"
+  },
+  {
+    "id": 179,
+    "en": "Waterwheel",
+    "ru": "Водяная мельница",
+    "need": [
+      99
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        65,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Provides mechanical power to the building, improving its efficiency.",
+      "Обеспечивает механической энергией здание, повышая его эффективность."
+    ],
+    "img": "assets/buildings/icon_bdg_waterwheel.png"
+  },
+  {
+    "id": 180,
+    "en": "Windwheel",
+    "ru": "Ветряная мельница",
+    "need": [
+      98
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        28,
+        3
+      ],
+      [
+        65,
+        1
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Provides mechanical power to the building, improving its efficiency.",
+      "Обеспечивает механической энергией здание, повышая его эффективность."
+    ],
+    "img": "assets/buildings/icon_bdg_windwheel.png"
+  },
+  {
+    "id": 181,
+    "en": "Wine cellar",
+    "ru": "Винодел",
+    "need": [
+      134
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Produces wine from grapes.",
+      "Делает из винограда вино."
+    ],
+    "img": "assets/buildings/icon_bdg_winery.png"
+  },
+  {
+    "id": 182,
+    "en": "Wine cellar",
+    "ru": "Винодел",
+    "need": [
+      135,
+      134
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Produces wine from grapes.",
+      "Делает из винограда вино."
+    ],
+    "img": "assets/buildings/icon_bdg_winery.png"
+  },
+  {
+    "id": 183,
+    "en": "Wine cellar",
+    "ru": "Винодел",
+    "need": [
+      136,
+      134
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces wine from grapes.",
+      "Делает из винограда вино."
+    ],
+    "img": "assets/buildings/icon_bdg_winery.png"
+  },
+  {
+    "id": 184,
+    "en": "Wooden road",
+    "ru": "Дорога с щепой",
+    "need": [
+      117
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        2,
+        0.1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "about": [
+      "A road with pieces of wood embedded in dirt to limit mud during rainy weather.",
+      "Дорога, посыпанная щепой, чтобы меньше развозить грязь в дождливую погоду."
+    ],
+    "img": "assets/buildings/icon_road_wood.png"
+  },
+  {
+    "id": 185,
+    "en": "Marble plaza",
+    "ru": "Площадь из мрамора",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        14,
+        2
+      ]
+    ],
+    "about": [
+      "A fancy floor made of shiny marble blocks",
+      "Прихотливый пол из блестящих мраморных блоков."
+    ],
+    "img": "assets/buildings/icon_floor_marble.png"
+  },
+  {
+    "id": 186,
+    "en": "Mosaic plaza",
+    "ru": "Площадь с мозаикой",
+    "need": [
+      70,
+      61
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        10,
+        1
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "about": [
+      "A fancy floor made of small, colourful tiles of stone, glass and other materials.",
+      "Затейливое покрытие из небольших разноцветных кусков камня, стекла и других материалов."
+    ],
+    "img": "assets/buildings/icon_floor_mosaics.png"
+  },
+  {
+    "id": 187,
+    "en": "Flower gardens",
+    "ru": "Цветочные сады",
+    "need": [
+      171
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [],
+    "about": [
+      "Decorative gardens with flowers.",
+      "Декоративные пространства с цветами."
+    ],
+    "img": "assets/buildings/icon_gardens_flower.png"
+  },
+  {
+    "id": 188,
+    "en": "Tree gardens",
+    "ru": "Сады",
+    "need": [
+      171
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [],
+    "about": [
+      "Decorative gardens with trees.",
+      "Декоративные пространства с деревьями."
+    ],
+    "img": "assets/buildings/icon_gardens_tree.png"
+  },
+  {
+    "id": 189,
+    "en": "Lawn",
+    "ru": "Газон",
+    "need": [
+      171
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [],
+    "about": [
+      "An area of soil covered with carefully maintained grass for aesthetic and recreational purposes.",
+      "Участок почвы со специально высаженной и оберегаемой травой для красоты и отдыха."
+    ],
+    "img": "assets/buildings/icon_gardens_grass.png"
+  },
+  {
+    "id": 190,
+    "en": "Wooden fence",
+    "ru": "Деревянный забор",
+    "need": [
+      2
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        8,
+        0.25
+      ]
+    ],
+    "about": [
+      "Rustic fences made of wood.",
+      "Непритязательный забор из дерева."
+    ],
+    "img": "assets/buildings/icon_fences.png"
+  },
+  {
+    "id": 191,
+    "en": "Fancy fence",
+    "ru": "Изгородь",
+    "need": [
+      71,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        0.5
+      ],
+      [
+        13,
+        0.5
+      ]
+    ],
+    "about": [
+      "Decorative fences worthy of gardens and avenues.",
+      "Декоративный забор, подходящий для садов и бульваров."
+    ],
+    "img": "assets/buildings/icon_nicefences.png"
+  },
+  {
+    "id": 192,
+    "en": "Flowerbed",
+    "ru": "Клумба",
+    "need": [
+      171
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [],
+    "about": [
+      "A plain patch of flowers for decoration.",
+      "Обычный покров из цветов для украшения."
+    ],
+    "img": "assets/buildings/icon_bdg_flowerbed.png"
+  },
+  {
+    "id": 193,
+    "en": "Limestone road",
+    "ru": "Известняковая дорога",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        0.2
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    "about": [
+      "An expensive road made of large, white limestone blocks",
+      "Дорогая дорога из крупных блоков известняка."
+    ],
+    "img": "assets/buildings/icon_road_limestone.png"
+  },
+  {
+    "id": 194,
+    "en": "Sandstone road",
+    "ru": "Дорога из песчаника",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        0.2
+      ],
+      [
+        16,
+        1
+      ]
+    ],
+    "about": [
+      "An expensive road made of large sandstone blocks",
+      "Дорогая дорога из крупных блоков песчаника."
+    ],
+    "img": "assets/buildings/icon_road_sandstone.png"
+  },
+  {
+    "id": 195,
+    "en": "Pasture",
+    "ru": "Пастбище",
+    "need": [
+      108
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        32,
+        0.006944444444444444
+      ],
+      [
+        1,
+        0.006944444444444444
+      ],
+      [
+        8,
+        0.034722222222222224
+      ]
+    ],
+    "about": [
+      "An enclosed area of land where cattle can feed and breed.",
+      "Огороженные участок, где скот плодится и кормится."
+    ],
+    "img": "assets/buildings/icon_bdg_pasture.png"
+  },
+  {
+    "id": 196,
+    "en": "Builders",
+    "ru": "Строители",
+    "need": [
+      66
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Many buildings can only be constructed by professional teams of builders.",
+      "Многие здания могут быть возведены только профессионалами."
+    ],
+    "img": "assets/buildings/icon_bdg_builders.png"
+  },
+  {
+    "id": 197,
+    "en": "Builders",
+    "ru": "Строители",
+    "need": [
+      68,
+      81,
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        10
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        11,
+        5
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Many buildings can only be constructed by professional teams of builders.",
+      "Многие здания могут быть возведены только профессионалами."
+    ],
+    "img": "assets/buildings/icon_bdg_builders.png"
+  },
+  {
+    "id": 198,
+    "en": "Builders",
+    "ru": "Строители",
+    "need": [
+      77
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        5
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Many buildings can only be constructed by professional teams of builders.",
+      "Многие здания могут быть возведены только профессионалами."
+    ],
+    "img": "assets/buildings/icon_bdg_builders.png"
+  },
+  {
+    "id": 199,
+    "en": "Builders",
+    "ru": "Строители",
+    "need": [
+      78
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        6
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Many buildings can only be constructed by professional teams of builders.",
+      "Многие здания могут быть возведены только профессионалами."
+    ],
+    "img": "assets/buildings/icon_bdg_builders.png"
+  },
+  {
+    "id": 200,
+    "en": "Wool Pasture",
+    "ru": "Выпас под шерсть",
+    "need": [
+      108
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        32,
+        0.006944444444444444
+      ],
+      [
+        1,
+        0.006944444444444444
+      ],
+      [
+        8,
+        0.034722222222222224
+      ]
+    ],
+    "about": [
+      "Pastures of wool-producing animals, regularly sheared to collect their wool.",
+      "Здесь пасутся животные, с которых регулярно стригут шерсть."
+    ],
+    "img": "assets/buildings/icon_bdg_woolpasture.png"
+  },
+  {
+    "id": 201,
+    "en": "Mining shaft",
+    "ru": "Шахта",
+    "need": [
+      95
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        4,
+        5
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Essential annex of the mining camp. Mining shafts increase the production of the mining camp they belong to. Must be built over tiles with valid deposits.",
+      "Важная пристройка рудника. Шахты увеличивают добычу рудника, которому принадлежат. Располагаются только на тайлах с соответствующим ресурсом."
+    ],
+    "img": "assets/buildings/icon_bdg_miningshaft.png"
+  },
+  {
+    "id": 202,
+    "en": "Market",
+    "ru": "Рынок",
+    "need": [
+      14,
+      81
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        5,
+        4
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        18,
+        5
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Allows the creation of bulk trade offers to exchange goods with other territories.",
+      "Позволяет создавать торговые предложения для обмена товарами с другими территориями"
+    ],
+    "img": "assets/buildings/icon_bdg_market.png"
+  },
+  {
+    "id": 203,
+    "en": "Bakery",
+    "ru": "Пекарня",
+    "need": [
+      130
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Makes bread from flour.",
+      "Делает хлеб из муки."
+    ],
+    "img": "assets/buildings/icon_bdg_bakery.png"
+  },
+  {
+    "id": 204,
+    "en": "Bakery",
+    "ru": "Пекарня",
+    "need": [
+      131
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        21,
+        2
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Makes bread from flour.",
+      "Делает хлеб из муки."
+    ],
+    "img": "assets/buildings/icon_bdg_bakery.png"
+  },
+  {
+    "id": 205,
+    "en": "Public baths",
+    "ru": "Общественные бани",
+    "need": [
+      56
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        3,
+        5
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        11,
+        10
+      ],
+      [
+        21,
+        10
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "A place of social gathering and relaxation which also improves health.",
+      "Место встреч и отдыха. Также повышает здоровье."
+    ],
+    "img": "assets/buildings/icon_bdg_baths.png"
+  },
+  {
+    "id": 206,
+    "en": "Doctor",
+    "ru": "Доктор",
+    "need": [
+      3,
+      63
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        18,
+        5
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Increases the health of the population.",
+      "Повышает здоровье населения."
+    ],
+    "img": "assets/buildings/icon_bdg_doctor.png"
+  },
+  {
+    "id": 207,
+    "en": "Doctor",
+    "ru": "Доктор",
+    "need": [
+      46,
+      61,
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        3
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        21,
+        5
+      ],
+      [
+        11,
+        3
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Increases the health of the population.",
+      "Повышает здоровье населения."
+    ],
+    "img": "assets/buildings/icon_bdg_doctor.png"
+  },
+  {
+    "id": 208,
+    "en": "Quarry",
+    "ru": "Карьер",
+    "need": [
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        2,
+        5
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "Essential annex of the Stonecutter, quarries can produce stone blocks or specialized blocks over special rock types.",
+      "Важная пристройка Камнетёса, карьеры производят каменные блоки или специальные блоки, в зависимости от подстилающих тайлов."
+    ],
+    "img": "assets/buildings/icon_bdg_quarry.png"
+  },
+  {
+    "id": 209,
+    "en": "Academia",
+    "ru": "Академия",
+    "need": [
+      47
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        5,
+        8
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        21,
+        5
+      ]
+    ],
+    "tier": 4,
+    "img": "assets/buildings/icon_bdg_academia.png"
+  },
+  {
+    "id": 210,
+    "en": "Primitive tower",
+    "ru": "Примитивная башня",
+    "need": [
+      8,
+      143
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        1,
+        3
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        91,
+        2
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "A primitive defensive tower made of wood. Fires javelins.",
+      "Примитивная сторожевая башня из дерева. Пускает дротики."
+    ],
+    "img": "assets/buildings/icon_freetower_1.png"
+  },
+  {
+    "id": 212,
+    "en": "Mudbrick wall",
+    "ru": "Саманная стена",
+    "need": [
+      58
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        19,
+        2
+      ]
+    ],
+    "about": [
+      "A simple defensive wall made of mudbricks and is weaker but cheaper to maintain than a palissade.",
+      "Простая стена из необожженного кирпича"
+    ],
+    "img": "assets/buildings/icon_wall_2.png"
+  },
+  {
+    "id": 214,
+    "en": "Stone fence",
+    "ru": "Каменный забор",
+    "need": [
+      2
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        10,
+        0.25
+      ]
+    ],
+    "about": [
+      "Rustic fences made of stone.",
+      "Обычный забор из камней."
+    ],
+    "img": "assets/buildings/icon_stonefences.png"
+  },
+  {
+    "id": 215,
+    "en": "Elephant pen",
+    "ru": "Слоновий вольер",
+    "need": [
+      26,
+      64
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        5,
+        2
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        64,
+        2
+      ]
+    ],
+    "slots": [
+      1,
+      1
+    ],
+    "tier": 3,
+    "about": [
+      "Elephant pens allow the storage of a single large animal such as Elephants.",
+      "Позволяет хранить одно большое животное, такое как Слон."
+    ],
+    "img": "assets/buildings/icon_bdg_elephantpen.png"
+  },
+  {
+    "id": 216,
+    "en": "Cobblestone wall",
+    "ru": "Булыжная стена",
+    "need": [
+      63,
+      57,
+      66
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        10,
+        3
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "about": [
+      "A simple defensive wall made of cobblestone held together with crude masonry.",
+      "Простая стена из булыжников, грубо скреплённых между собой."
+    ],
+    "img": "assets/buildings/icon_wall_3.png"
+  },
+  {
+    "id": 217,
+    "en": "Brick wall",
+    "ru": "Кирпичная стена",
+    "need": [
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        20,
+        2
+      ]
+    ],
+    "about": [
+      "A simple defensive wall made of fired bricks. Stronger than mudbricks.",
+      "Простая стена из обожжённого кирпича."
+    ],
+    "img": "assets/buildings/icon_wall_4.png"
+  },
+  {
+    "id": 218,
+    "en": "Stoneblocks wall",
+    "ru": "Стена из каменных блоков",
+    "need": [
+      64
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        11,
+        2
+      ]
+    ],
+    "about": [
+      "A solid defensive wall made of stone blocks.",
+      "Крепкая стена из каменных блоков"
+    ],
+    "img": "assets/buildings/icon_wall_5.png"
+  },
+  {
+    "id": 219,
+    "en": "Stone stairs",
+    "ru": "Каменная лестница",
+    "need": [
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        10,
+        3
+      ]
+    ],
+    "about": [
+      "Stairs that can be placed against cliffs or walls of any height to allow for passage.  Press Spacebar to change their direction.",
+      "Располагается рядом с уступами и стенами любой высоты, обеспечивая проход."
+    ],
+    "img": "assets/buildings/icon_stairs_2.png"
+  },
+  {
+    "id": 220,
+    "en": "Elder's circle",
+    "ru": "Круг старейшин",
+    "need": [
+      2
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        1,
+        8
+      ],
+      [
+        10,
+        20
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "A primitive way to store knowledge based on oral tradition.",
+      "Примитивный способ хранения знаний, основанный на устной традиции."
+    ],
+    "img": "assets/buildings/icon_bdg_library.png"
+  },
+  {
+    "id": 221,
+    "en": "Primitive tower",
+    "ru": "Примитивная башня",
+    "need": [
+      175
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        15,
+        40
+      ],
+      [
+        67,
+        20
+      ],
+      [
+        14,
+        10
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "A primitive defensive tower made of wood. Fires javelins.",
+      "Примитивная сторожевая башня из дерева. Пускает дротики."
+    ],
+    "img": "assets/buildings/icon_bdg_monolith.png"
+  },
+  {
+    "id": 222,
+    "en": "The Black Tower",
+    "ru": "Темная Башня",
+    "need": [
+      176
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        11,
+        100
+      ],
+      [
+        120,
+        15
+      ],
+      [
+        15,
+        30
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Home of the Black King and source of its evil powers gifted by the Palentir.",
+      "Обитель Темного Властелина и источник его силы, дарованный Палентиром."
+    ],
+    "img": "assets/buildings/icon_darktower.png"
+  },
+  {
+    "id": 223,
+    "en": "Market",
+    "ru": "Рынок",
+    "need": [
+      14
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        6
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        18,
+        5
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Allows the creation of bulk trade offers to exchange goods with other territories.",
+      "Позволяет создавать торговые предложения для обмена товарами с другими территориями"
+    ],
+    "img": "assets/buildings/icon_bdg_market.png"
+  },
+  {
+    "id": 232,
+    "en": "Jewelry maker",
+    "ru": "Ювелир",
+    "need": [
+      177
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        1,
+        5
+      ],
+      [
+        29,
+        5
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Crafts Jewelry out of precious materials.",
+      "Делает украшения из драгоценных материалов."
+    ],
+    "img": "assets/buildings/icon_bdg_jewelry.png"
+  },
+  {
+    "id": 233,
+    "en": "Jewelry maker",
+    "ru": "Ювелир",
+    "need": [
+      178
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "Crafts Jewelry out of precious materials.",
+      "Делает украшения из драгоценных материалов."
+    ],
+    "img": "assets/buildings/icon_bdg_jewelry.png"
+  },
+  {
+    "id": 234,
+    "en": "Community Hall",
+    "ru": "Общественный зал",
+    "need": [
+      181
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        1,
+        20
+      ],
+      [
+        8,
+        30
+      ],
+      [
+        10,
+        15
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "The regional administration center building required for a Village. A large communal house where matters of the village can be discussed and managed.",
+      "Для поселка необходимо здание областного административного центра.  Большой коммунальный дом, в котором обсуждается управление деревней."
+    ],
+    "img": "assets/buildings/icon_bdg_comunhall.png"
+  },
+  {
+    "id": 235,
+    "en": "Town Hall",
+    "ru": "Ратуша",
+    "need": [
+      182
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        2,
+        20
+      ],
+      [
+        8,
+        40
+      ],
+      [
+        10,
+        25
+      ],
+      [
+        19,
+        15
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "The regional administration center building required for a Town.",
+      "Здание областного административного центра, необходимое для города."
+    ],
+    "img": "assets/buildings/icon_bdg_townhall.png"
+  },
+  {
+    "id": 236,
+    "en": "City Hall",
+    "ru": "Мэрия",
+    "need": [
+      183
+    ],
+    "size": [
+      4,
+      4
+    ],
+    "materials": [
+      [
+        5,
+        35
+      ],
+      [
+        9,
+        40
+      ],
+      [
+        14,
+        30
+      ],
+      [
+        20,
+        25
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "The regional administration center building required for a City.",
+      "Здание областного административного центра, необходимое для города."
+    ],
+    "img": "assets/buildings/icon_bdg_cityhall.png"
+  },
+  {
+    "id": 237,
+    "en": "Chief's hut",
+    "ru": "Хижина начальника",
+    "need": [
+      6
+    ],
+    "size": [
+      5,
+      5
+    ],
+    "materials": [
+      [
+        1,
+        30
+      ],
+      [
+        8,
+        50
+      ],
+      [
+        10,
+        40
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "A unique early capital building linked to the 'Leadership' policy that produces State Power. Lavish hut where the leader resides and exercises his power.",
+      "Уникальное раннее капитальное здание, связанное с политикой «лидерства», которая порождает государственную власть.  Шикарная хижина, где лидер пребывает и осуществляет свою власть."
+    ],
+    "img": "assets/buildings/icon_bdg_palace.png"
+  },
+  {
+    "id": 238,
+    "en": "Palace",
+    "ru": "Дворец",
+    "need": [
+      184
+    ],
+    "size": [
+      5,
+      5
+    ],
+    "materials": [
+      [
+        2,
+        20
+      ],
+      [
+        8,
+        70
+      ],
+      [
+        10,
+        40
+      ],
+      [
+        19,
+        50
+      ]
+    ],
+    "tier": 2,
+    "about": [
+      "A unique capital building linked to the 'Leadership' policy that produces State Power. Luxurious place of residence of the State's leader and his council exercice power.",
+      "Уникальное капитальное здание, связанное с политикой «лидерства», порождающей государственную власть.  Роскошное место жительства главы государства и его совета осуществляют власть."
+    ],
+    "img": "assets/buildings/icon_bdg_palace.png"
+  },
+  {
+    "id": 239,
+    "en": "Great Hall",
+    "ru": "Большой Зал",
+    "need": [
+      188
+    ],
+    "size": [
+      5,
+      5
+    ],
+    "materials": [
+      [
+        5,
+        40
+      ],
+      [
+        9,
+        60
+      ],
+      [
+        14,
+        50
+      ],
+      [
+        89,
+        30
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "An expensive unique capital building linked to the 'Court' policy and produces some State Power. A luxurious building used to host subordinates and vassals in splendor in order to better control them.",
+      "Дорогостоящее уникальное капитальное здание, связанное с политикой «Суда» и производящее некоторую государственную власть.  Роскошное здание используется для размещения подчиненных и вассалов в великолепии, чтобы лучше контролировать их."
+    ],
+    "img": "assets/buildings/icon_bdg_court.png"
+  },
+  {
+    "id": 240,
+    "en": "Treasury",
+    "ru": "Казначейство",
+    "need": [
+      198
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        5,
+        25
+      ],
+      [
+        9,
+        40
+      ],
+      [
+        10,
+        40
+      ],
+      [
+        20,
+        30
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A unique capital building linked to the 'Treasury' policy that produces State Power. Manages the State's treasury.",
+      "Уникальное капитальное здание, связанное с политикой казначейства, которое производит государственную власть.  Управляет государственной казной."
+    ],
+    "img": "assets/buildings/icon_bdg_treasury.png"
+  },
+  {
+    "id": 241,
+    "en": "Ministry",
+    "ru": "Министерство",
+    "need": [
+      7
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        20
+      ],
+      [
+        9,
+        40
+      ],
+      [
+        11,
+        25
+      ],
+      [
+        20,
+        30
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A unique capital building linked to the 'Ministry' policy that produces State Power.",
+      "Уникальное капитальное здание, связанное с политикой «Министерства», которое производит государственную власть."
+    ],
+    "img": "assets/buildings/icon_bdg_ministry.png"
+  },
+  {
+    "id": 242,
+    "en": "Lawmaker's House",
+    "ru": "Дом Законодателя",
+    "need": [
+      193
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        20
+      ],
+      [
+        9,
+        40
+      ],
+      [
+        14,
+        20
+      ],
+      [
+        20,
+        30
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A unique capital building linked to the 'Lawmaking' policy that produces State Power. An early legislative building where Civil servants specialized in Lawmaking gather to discuss and make new laws.",
+      "Уникальное капитальное здание, связанное с политикой «законотворчества», порождающей государственную власть.  Раннее законодательное здание где государственные служащие, специализирующиеся в области законотворчества, собираются для обсуждения и принятия новых законов."
+    ],
+    "img": "assets/buildings/icon_bdg_lawmkr.png"
+  },
+  {
+    "id": 243,
+    "en": "Senate",
+    "ru": "Сенат",
+    "need": [
+      194
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        30
+      ],
+      [
+        9,
+        50
+      ],
+      [
+        14,
+        30
+      ],
+      [
+        20,
+        40
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A unique capital building linked to the 'Republic' policy that produces State Power. A legislative building where Senators gather to discuss and make new laws.",
+      "Уникальное капитальное здание, связанное с политикой «республики», порождающей государственную власть.  Законодательное здание, где сенаторы собираются, чтобы обсудить и принять новые законы."
+    ],
+    "img": "assets/buildings/icon_bdg_lawmkr.png"
+  },
+  {
+    "id": 244,
+    "en": "Government Archives",
+    "ru": "Государственный архив",
+    "need": [
+      196
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        20
+      ],
+      [
+        9,
+        40
+      ],
+      [
+        14,
+        25
+      ],
+      [
+        20,
+        40
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "A unique capital building that produces State Power. A building dedicated to keeping Government documents, improving its administration.",
+      "Уникальное капитальное здание, производящее государственную власть.  Здание, предназначенное для хранения государственных документов, улучшения его администрирования."
+    ],
+    "img": "assets/buildings/icon_bdg_state_rcrds.png"
+  },
+  {
+    "id": 245,
+    "en": "State Department",
+    "ru": "Государственный департамент",
+    "need": [
+      195
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        3,
+        30
+      ],
+      [
+        9,
+        50
+      ],
+      [
+        14,
+        20
+      ],
+      [
+        20,
+        40
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "A costly capital building that produces some additional State Power. A governmental administrative building where Civil Servants specialize in managing specific domains of governance, improving its administration.",
+      "Дорогостоящее капитальное здание, которое производит дополнительную государственную власть.  Государственное административное здание где государственные служащие специализируются на управлении конкретными сферами управления, улучшая его администрирование."
+    ],
+    "img": "assets/buildings/icon_bdg_state_dptmnt.png"
+  },
+  {
+    "id": 246,
+    "en": "Agora",
+    "ru": "Агора",
+    "need": [
+      192
+    ],
+    "size": [
+      5,
+      5
+    ],
+    "materials": [
+      [
+        5,
+        40
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        14,
+        30
+      ]
+    ],
+    "tier": 3,
+    "about": [
+      "A unique capital building linked to the 'Democracy' policy that produces State Power. A large plaza where the Citizens gather to vote and discuss matters of the City's governance directly.",
+      "Уникальное капитальное здание, связанное с политикой «демократии», которая порождает государственную власть.  Большая площадь, где граждане собираются для голосования и непосредственного обсуждения вопросов управления городом."
+    ],
+    "img": "assets/buildings/icon_bdg_agora.png"
+  },
+  {
+    "id": 247,
+    "en": "Postal Office",
+    "ru": "Почтовое отделение",
+    "need": [
+      191
+    ],
+    "size": [
+      2,
+      2
+    ],
+    "materials": [
+      [
+        3,
+        20
+      ],
+      [
+        9,
+        40
+      ],
+      [
+        20,
+        35
+      ]
+    ],
+    "tier": 4,
+    "about": [
+      "Produces a communication service reducing distance factors of the regional centers to the capital and of nation subordinates, thus improving administration.",
+      "Предоставляет услуги связи, снижающие факторы удаленности областных центров от столицы и страны. подчиненные, тем самым улучшая администрирование."
+    ],
+    "img": "assets/buildings/icon_bdg_postoffice.png"
+  },
+  {
+    "id": 248,
+    "en": "Brutes hut",
+    "ru": "Хижина скотов",
+    "need": [
+      6
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        10
+      ],
+      [
+        29,
+        8
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        8,
+        6
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Powerful warriors of the tribe whose loyalty is bought in nature and who keep protestors in check.",
+      "Могущественные воины племени, чья лояльность куплена природой и которые держат протестующих под контролем."
+    ],
+    "img": "assets/buildings/icon_bdg_police.png"
+  },
+  {
+    "id": 250,
+    "en": "Primitive platform",
+    "ru": "Primitive platform",
+    "need": [
+      66
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        8,
+        3
+      ],
+      [
+        121,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "about": [
+      "A primitive platform made of mud and wood.",
+      "A primitive platform made of mud and wood."
+    ],
+    "img": "assets/buildings/icon_platform_1.png"
+  },
+  {
+    "id": 251,
+    "en": "Stoneblocs platform",
+    "ru": "Stoneblocs platform",
+    "need": [
+      65
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        11,
+        8
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "about": [
+      "A solid platform built with heavy stoneblocs.",
+      "A solid platform built with heavy stoneblocs."
+    ],
+    "img": "assets/buildings/icon_platform_4.png"
+  },
+  {
+    "id": 252,
+    "en": "Mudbricks platform",
+    "ru": "Mudbricks platform",
+    "need": [
+      67,
+      58
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        19,
+        5
+      ],
+      [
+        2,
+        1.5
+      ]
+    ],
+    "about": [
+      "A platform made of mudbricks.",
+      "A platform made of mudbricks."
+    ],
+    "img": "assets/buildings/icon_platform_mudbrick.png"
+  },
+  {
+    "id": 253,
+    "en": "Bricks platform",
+    "ru": "Bricks platform",
+    "need": [
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        3
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "about": [
+      "A solid platform built with bricks.",
+      "A solid platform built with bricks."
+    ],
+    "img": "assets/buildings/icon_platform_brick.png"
+  },
+  {
+    "id": 254,
+    "en": "Bricks high platform",
+    "ru": "Bricks high platform",
+    "need": [
+      74
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        3
+      ],
+      [
+        121,
+        2
+      ]
+    ],
+    "about": [
+      "A tall platform built with bricks.",
+      "A tall platform built with bricks."
+    ],
+    "img": "assets/buildings/icon_platform_brickh.png"
+  },
+  {
+    "id": 255,
+    "en": "Stoneblocs high platform",
+    "ru": "Stoneblocs high platform",
+    "need": [
+      74
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        11,
+        16
+      ],
+      [
+        3,
+        8
+      ]
+    ],
+    "about": [
+      "A tall platform built with heavy stoneblocs.",
+      "A tall platform built with heavy stoneblocs."
+    ],
+    "img": "assets/buildings/icon_platform_stonebloch.png"
+  },
+  {
+    "id": 256,
+    "en": "Wooden bridge",
+    "ru": "Wooden bridge",
+    "need": [
+      81
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        9,
+        4
+      ]
+    ],
+    "about": [
+      "Wooden bridges can be built over deeper water than pontoons, have higher traffic capacity, and allow navigation below.",
+      "Wooden bridges can be built over deeper water than pontoons, have higher traffic capacity, and allow navigation below."
+    ],
+    "img": "assets/buildings/icon_bridge_wood.png"
+  },
+  {
+    "id": 257,
+    "en": "Stone bridge",
+    "ru": "Stone bridge",
+    "need": [
+      74
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        11,
+        2
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "about": [
+      "Stone bridges are expensive but they can be built over deep water and have higher traffic capacity than wooden bridges.",
+      "Stone bridges are expensive but they can be built over deep water and have higher traffic capacity than wooden bridges."
+    ],
+    "img": "assets/buildings/icon_bridge_stone.png"
+  },
+  {
+    "id": 259,
+    "en": "Rise",
+    "ru": "Rise",
+    "need": [
+      68,
+      81
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        1
+      ]
+    ],
+    "about": [
+      "Rises height of the selected area. Hold Shift to dig instead of rising.",
+      "Rises height of the selected area. Hold Shift to dig instead of rising."
+    ],
+    "img": "assets/buildings/icon_terrain_rise.png"
+  },
+  {
+    "id": 260,
+    "en": "Level",
+    "ru": "Level",
+    "need": [
+      70,
+      81
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        1
+      ]
+    ],
+    "about": [
+      "Propagates height of the first selected tile onto the rest of the surface, creating a flat area.",
+      "Propagates height of the first selected tile onto the rest of the surface, creating a flat area."
+    ],
+    "img": "assets/buildings/icon_terrain_level.png"
+  },
+  {
+    "id": 263,
+    "en": "Saltworks",
+    "ru": "Saltworks",
+    "need": [
+      120
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        1,
+        4
+      ],
+      [
+        24,
+        6
+      ]
+    ],
+    "tier": 1,
+    "about": [
+      "Produces Salt from saline springs.",
+      "Produces Salt from saline springs."
+    ],
+    "img": "assets/buildings/icon_bdg_saltworks.png"
+  },
+  {
+    "id": 264,
+    "en": "Milk Pasture",
+    "ru": "Milk Pasture",
+    "need": [
+      108
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        32,
+        0.006944444444444444
+      ],
+      [
+        1,
+        0.006944444444444444
+      ],
+      [
+        8,
+        0.034722222222222224
+      ]
+    ],
+    "about": [
+      "Pastures of milk-producing animals, regularly milked to collect dairy.",
+      "Pastures of milk-producing animals, regularly milked to collect dairy."
+    ],
+    "img": "assets/buildings/icon_bdg_milkpasture.png"
+  },
+  {
+    "id": 265,
+    "en": "Egg Pasture",
+    "ru": "Egg Pasture",
+    "need": [
+      108
+    ],
+    "size": [
+      3,
+      3
+    ],
+    "materials": [
+      [
+        32,
+        0.006944444444444444
+      ],
+      [
+        1,
+        0.006944444444444444
+      ],
+      [
+        8,
+        0.034722222222222224
+      ]
+    ],
+    "about": [
+      "Pastures of egg-laying fowl, regularly gathered to collect eggs.",
+      "Pastures of egg-laying fowl, regularly gathered to collect eggs."
+    ],
+    "img": "assets/buildings/icon_bdg_eggpasture.png"
+  },
+  {
+    "id": 266,
+    "en": "Sustainment walls",
+    "ru": "Sustainment walls",
+    "need": [
+      70,
+      64
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        11,
+        4
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "about": [
+      "Sustains steeper terrain slopes: place them first around the area you wish to rise or lower in order to prevent terrain propagation.",
+      "Sustains steeper terrain slopes: place them first around the area you wish to rise or lower in order to prevent terrain propagation."
+    ],
+    "img": "assets/buildings/icon_terrain_wall.png"
+  },
+  {
+    "id": 267,
+    "en": "txt_roadbrck_n",
+    "ru": "txt_roadbrck_n",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        5,
+        0.15
+      ],
+      [
+        20,
+        1
+      ]
+    ],
+    "img": "assets/buildings/icon_road_bricks.png"
+  },
+  {
+    "id": 268,
+    "en": "Cobblestone sidewalks",
+    "ru": "Cobblestone sidewalks",
+    "need": [
+      81,
+      66
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        2,
+        0.1
+      ],
+      [
+        10,
+        0.5
+      ]
+    ],
+    "about": [
+      "Sidewalks made of simple stones stuck on the ground. Sidewalks slightly improve desirability around the road but have no effect on traffic.",
+      "Sidewalks made of simple stones stuck on the ground. Sidewalks slightly improve desirability around the road but have no effect on traffic."
+    ],
+    "img": "assets/buildings/icon_swlk_coblstn.png"
+  },
+  {
+    "id": 269,
+    "en": "Bricks fence",
+    "ru": "Bricks fence",
+    "need": [
+      70,
+      69
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        20,
+        0.25
+      ]
+    ],
+    "about": [
+      "Decorative fences made of bricks.",
+      "Decorative fences made of bricks."
+    ],
+    "img": "assets/buildings/icon_brickfences.png"
+  },
+  {
+    "id": 270,
+    "en": "Hedges",
+    "ru": "Hedges",
+    "need": [
+      2
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        1,
+        0.25
+      ]
+    ],
+    "about": [
+      "Basic hedges to mark delimitations.",
+      "Basic hedges to mark delimitations."
+    ],
+    "img": "assets/buildings/icon_hedgefences.png"
+  },
+  {
+    "id": 271,
+    "en": "Megalithic colonnade",
+    "ru": "Megalithic colonnade",
+    "need": [
+      66
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        1,
+        4
+      ],
+      [
+        10,
+        15
+      ]
+    ],
+    "about": [
+      "Colonnades made of massive stones.",
+      "Colonnades made of massive stones."
+    ],
+    "img": "assets/buildings/icon_megalithicfences.png"
+  },
+  {
+    "id": 272,
+    "en": "Megalithic wall",
+    "ru": "Megalithic wall",
+    "need": [
+      63,
+      66
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "materials": [
+      [
+        1,
+        5
+      ],
+      [
+        10,
+        20
+      ]
+    ],
+    "about": [
+      "A megalithic defensive wall made of massive stones and boulders.",
+      "A megalithic defensive wall made of massive stones and boulders."
+    ],
+    "img": "assets/buildings/icon_megalithwall.png"
+  }
+]

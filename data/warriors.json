@@ -1,0 +1,2195 @@
+[
+  {
+    "id": 10,
+    "en": "Javelineer",
+    "ru": "Метатель дротиков",
+    "cat": 3,
+    "img": "assets/warriors/10-javelineer.png",
+    "tech": 0,
+    "stats": {
+      "strength": 7,
+      "move": 2.3,
+      "attack": 1,
+      "defense": 1,
+      "aim": 3,
+      "damage": 2,
+      "shot": 4,
+      "tough": 2,
+      "range": 10,
+      "reach": 1,
+      "rate": 0.1,
+      "fire": 1,
+      "armor": 0,
+      "mass": 70,
+      "group": 15,
+      "carry": 3,
+      "ammo": 10,
+      "protection": 0
+    },
+    "gear": [
+      [
+        91,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 1.0,
+      "militia": 0.1,
+      "army": 0.4,
+      "population": 1
+    }
+  },
+  {
+    "id": 11,
+    "en": "Bowpig",
+    "ru": "Лукосвин",
+    "cat": 3,
+    "img": "assets/warriors/11-bowpig.png",
+    "tech": 0,
+    "stats": {
+      "strength": 6,
+      "move": 2.1,
+      "attack": 1,
+      "defense": 1,
+      "aim": 3,
+      "damage": 2,
+      "shot": 2,
+      "tough": 2,
+      "range": 20,
+      "reach": 1,
+      "rate": 0.1,
+      "fire": 1,
+      "armor": 0,
+      "mass": 70,
+      "group": 20,
+      "carry": 3,
+      "ammo": 20,
+      "protection": 0
+    },
+    "gear": [
+      [
+        92,
+        1
+      ],
+      [
+        85,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 2.0,
+      "militia": 0.2,
+      "army": 0.5,
+      "population": 1
+    }
+  },
+  {
+    "id": 12,
+    "en": "Voulger",
+    "ru": "Вульж'эр",
+    "cat": 2,
+    "img": "assets/warriors/12-voulger.png",
+    "tech": 0,
+    "stats": {
+      "strength": 17,
+      "move": 1.8,
+      "attack": 3.5,
+      "defense": 3.5,
+      "aim": 0,
+      "damage": 8,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 3,
+      "rate": 0.8,
+      "fire": 0,
+      "armor": 1,
+      "mass": 96,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 1
+    },
+    "gear": [
+      [
+        98,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 4.0,
+      "militia": 0.4,
+      "army": 0.7,
+      "population": 1
+    }
+  },
+  {
+    "id": 13,
+    "en": "Snout",
+    "ru": "Рыло",
+    "cat": 2,
+    "img": "assets/warriors/13-snout.png",
+    "tech": 0,
+    "stats": {
+      "strength": 11,
+      "move": 2,
+      "attack": 3,
+      "defense": 2.5,
+      "aim": 0,
+      "damage": 3,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 3.5,
+      "rate": 1,
+      "fire": 0,
+      "armor": 0,
+      "mass": 75,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        97,
+        1
+      ],
+      [
+        85,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 2.0,
+      "militia": 0.2,
+      "army": 0.5,
+      "population": 1
+    }
+  },
+  {
+    "id": 14,
+    "en": "Spearpig",
+    "ru": "Копьесвин",
+    "cat": 2,
+    "img": "assets/warriors/14-spearpig.png",
+    "tech": 0,
+    "stats": {
+      "strength": 18,
+      "move": 1.9,
+      "attack": 2.7,
+      "defense": 3.5,
+      "aim": 0,
+      "damage": 3,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 3.5,
+      "rate": 0.9,
+      "fire": 0,
+      "armor": 2,
+      "mass": 111,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 3
+    },
+    "gear": [
+      [
+        97,
+        1
+      ],
+      [
+        110,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 4.0,
+      "militia": 0.4,
+      "army": 0.7,
+      "population": 1
+    }
+  },
+  {
+    "id": 16,
+    "en": "Horsepig",
+    "ru": "Конесвин",
+    "cat": 4,
+    "img": "assets/warriors/16-horsepig.png",
+    "tech": 29,
+    "stats": {
+      "strength": 37,
+      "move": 3.9,
+      "attack": 5.2,
+      "defense": 3.5,
+      "aim": 0.5,
+      "damage": 6,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 5.2,
+      "rate": 1.4,
+      "fire": 0,
+      "armor": 1,
+      "mass": 611,
+      "group": 10,
+      "carry": 6,
+      "ammo": 10,
+      "protection": 1.5
+    },
+    "gear": [
+      [
+        78,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        110,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 28.0,
+      "militia": 2.8,
+      "army": 3.1,
+      "population": 1
+    }
+  },
+  {
+    "id": 18,
+    "en": "Stomper",
+    "ru": "Топотун",
+    "cat": 5,
+    "img": "assets/warriors/18-stomper.png",
+    "tech": 172,
+    "stats": {
+      "strength": 28,
+      "move": 2.5,
+      "attack": 6,
+      "defense": 1.5,
+      "aim": 2,
+      "damage": 13,
+      "shot": 0,
+      "tough": 11,
+      "range": 1,
+      "reach": 7.5,
+      "rate": 5,
+      "fire": 0,
+      "armor": 0.3333,
+      "mass": 8091,
+      "group": 1,
+      "carry": 13,
+      "ammo": 20,
+      "protection": 0.3333
+    },
+    "gear": [
+      [
+        80,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        114,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        29,
+        10
+      ]
+    ],
+    "cost": {
+      "training": 323.0,
+      "militia": 32.3,
+      "army": 32.6,
+      "population": 1
+    }
+  },
+  {
+    "id": 20,
+    "en": "Crusher",
+    "ru": "Крушитель",
+    "cat": 5,
+    "img": "assets/warriors/20-crusher.png",
+    "tech": 172,
+    "stats": {
+      "strength": 31,
+      "move": 2.4,
+      "attack": 7,
+      "defense": 2.5,
+      "aim": 2.5,
+      "damage": 18,
+      "shot": 0,
+      "tough": 13,
+      "range": 1,
+      "reach": 8.5,
+      "rate": 6,
+      "fire": 0,
+      "armor": 0.3333,
+      "mass": 10091,
+      "group": 1,
+      "carry": 15,
+      "ammo": 25,
+      "protection": 0.3333
+    },
+    "gear": [
+      [
+        81,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        114,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        29,
+        10
+      ]
+    ],
+    "cost": {
+      "training": 483.0,
+      "militia": 48.3,
+      "army": 48.6,
+      "population": 1
+    }
+  },
+  {
+    "id": 37,
+    "en": "Warrior",
+    "ru": "Воин",
+    "cat": 2,
+    "img": "assets/warriors/37-warrior.png",
+    "tech": 0,
+    "stats": {
+      "strength": 8,
+      "move": 2,
+      "attack": 3,
+      "defense": 2.7,
+      "aim": 0,
+      "damage": 4,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 1,
+      "rate": 1,
+      "fire": 0,
+      "armor": 0,
+      "mass": 72,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        8,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 1.0,
+      "militia": 0.1,
+      "army": 0.4,
+      "population": 1
+    }
+  },
+  {
+    "id": 42,
+    "en": "Axepig",
+    "ru": "Топоросвин",
+    "cat": 2,
+    "img": "assets/warriors/42-axepig.png",
+    "tech": 0,
+    "stats": {
+      "strength": 14,
+      "move": 1.9,
+      "attack": 6.6,
+      "defense": 2.8,
+      "aim": 0,
+      "damage": 9,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 1.6,
+      "rate": 0.85,
+      "fire": 0,
+      "armor": 1,
+      "mass": 84,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 1
+    },
+    "gear": [
+      [
+        101,
+        1
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 2.0,
+      "militia": 0.2,
+      "army": 0.5,
+      "population": 1
+    }
+  },
+  {
+    "id": 43,
+    "en": "Swordpig",
+    "ru": "Мечесвин",
+    "cat": 2,
+    "img": "assets/warriors/43-swordpig.png",
+    "tech": 0,
+    "stats": {
+      "strength": 16,
+      "move": 1.9,
+      "attack": 2.7,
+      "defense": 3.7,
+      "aim": 0,
+      "damage": 4,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 1,
+      "rate": 0.9,
+      "fire": 0,
+      "armor": 2,
+      "mass": 108,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 3
+    },
+    "gear": [
+      [
+        99,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ],
+      [
+        110,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 3.0,
+      "militia": 0.3,
+      "army": 0.6,
+      "population": 1
+    }
+  },
+  {
+    "id": 44,
+    "en": "Swordboar",
+    "ru": "Мечевепрь",
+    "cat": 2,
+    "img": "assets/warriors/44-swordboar.png",
+    "tech": 0,
+    "stats": {
+      "strength": 24,
+      "move": 1.7,
+      "attack": 2.4,
+      "defense": 3.4,
+      "aim": 0,
+      "damage": 4,
+      "shot": 0,
+      "tough": 6,
+      "range": 0,
+      "reach": 1,
+      "rate": 0.9,
+      "fire": 0,
+      "armor": 4.75,
+      "mass": 127,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 5.75
+    },
+    "gear": [
+      [
+        99,
+        1
+      ],
+      [
+        108,
+        1
+      ],
+      [
+        115,
+        1
+      ],
+      [
+        110,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 6.0,
+      "militia": 0.6,
+      "army": 0.9,
+      "population": 1
+    }
+  },
+  {
+    "id": 45,
+    "en": "Porcus",
+    "ru": "Поркус",
+    "cat": 2,
+    "img": "assets/warriors/45-porcus.png",
+    "tech": 0,
+    "stats": {
+      "strength": 26,
+      "move": 1.3,
+      "attack": 1.6,
+      "defense": 5.3,
+      "aim": 0,
+      "damage": 4,
+      "shot": 0,
+      "tough": 4.5,
+      "range": 0,
+      "reach": 1,
+      "rate": 0.8,
+      "fire": 0,
+      "armor": 6,
+      "mass": 148,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 8
+    },
+    "gear": [
+      [
+        99,
+        1
+      ],
+      [
+        107,
+        1
+      ],
+      [
+        114,
+        1
+      ],
+      [
+        113,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 9.0,
+      "militia": 0.9,
+      "army": 1.2,
+      "population": 1
+    }
+  },
+  {
+    "id": 46,
+    "en": "Longbowpig",
+    "ru": "Длиннолукосвин",
+    "cat": 3,
+    "img": "assets/warriors/46-longbowpig.png",
+    "tech": 0,
+    "stats": {
+      "strength": 12,
+      "move": 2,
+      "attack": 1,
+      "defense": 1,
+      "aim": 3,
+      "damage": 2,
+      "shot": 2,
+      "tough": 4,
+      "range": 26,
+      "reach": 1,
+      "rate": 0.1,
+      "fire": 1.3,
+      "armor": 1,
+      "mass": 86,
+      "group": 20,
+      "carry": 3,
+      "ammo": 25,
+      "protection": 1
+    },
+    "gear": [
+      [
+        93,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 3.0,
+      "militia": 0.3,
+      "army": 0.6,
+      "population": 1
+    }
+  },
+  {
+    "id": 47,
+    "en": "Crossbowpig",
+    "ru": "Арбалетосвин",
+    "cat": 3,
+    "img": "assets/warriors/47-crossbowpig.png",
+    "tech": 0,
+    "stats": {
+      "strength": 21,
+      "move": 1.7,
+      "attack": 0.8,
+      "defense": 0.8,
+      "aim": 5,
+      "damage": 2,
+      "shot": 8,
+      "tough": 5,
+      "range": 16,
+      "reach": 1,
+      "rate": 0.1,
+      "fire": 0.4,
+      "armor": 2.5,
+      "mass": 102,
+      "group": 20,
+      "carry": 3,
+      "ammo": 20,
+      "protection": 2.5
+    },
+    "gear": [
+      [
+        94,
+        1
+      ],
+      [
+        104,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 4.0,
+      "militia": 0.4,
+      "army": 0.7,
+      "population": 1
+    }
+  },
+  {
+    "id": 48,
+    "en": "Immortal",
+    "ru": "Бессмертный",
+    "cat": 2,
+    "img": "assets/warriors/48-immortal.png",
+    "tech": 0,
+    "stats": {
+      "strength": 21,
+      "move": 1.7,
+      "attack": 2.4,
+      "defense": 3.2,
+      "aim": 0,
+      "damage": 3,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 3.5,
+      "rate": 0.9,
+      "fire": 0,
+      "armor": 3,
+      "mass": 121,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 4
+    },
+    "gear": [
+      [
+        97,
+        1
+      ],
+      [
+        110,
+        1
+      ],
+      [
+        106,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 6.0,
+      "militia": 0.6,
+      "army": 0.9,
+      "population": 1
+    }
+  },
+  {
+    "id": 49,
+    "en": "Hoglite",
+    "ru": "Гоплит",
+    "cat": 2,
+    "img": "assets/warriors/49-hoglite.png",
+    "tech": 0,
+    "stats": {
+      "strength": 26,
+      "move": 1.4,
+      "attack": 1.9,
+      "defense": 3.9,
+      "aim": 0,
+      "damage": 3,
+      "shot": 0,
+      "tough": 3,
+      "range": 0,
+      "reach": 3.5,
+      "rate": 0.8,
+      "fire": 0,
+      "armor": 5.5,
+      "mass": 150,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 6.5
+    },
+    "gear": [
+      [
+        97,
+        1
+      ],
+      [
+        111,
+        1
+      ],
+      [
+        105,
+        1
+      ],
+      [
+        115,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 7.0,
+      "militia": 0.7,
+      "army": 1.0,
+      "population": 1
+    }
+  },
+  {
+    "id": 50,
+    "en": "Camelpig",
+    "ru": "Верблюдосвин",
+    "cat": 4,
+    "img": "assets/warriors/50-camelpig.png",
+    "tech": 29,
+    "stats": {
+      "strength": 35,
+      "move": 3.4,
+      "attack": 5.45,
+      "defense": 3.5,
+      "aim": 0.75,
+      "damage": 5.5,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 6,
+      "rate": 1.4,
+      "fire": 0,
+      "armor": 0.8,
+      "mass": 511,
+      "group": 10,
+      "carry": 8,
+      "ammo": 10,
+      "protection": 1.2
+    },
+    "gear": [
+      [
+        79,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        110,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 28.0,
+      "militia": 2.8,
+      "army": 3.1,
+      "population": 1
+    }
+  },
+  {
+    "id": 51,
+    "en": "Camephract",
+    "ru": "Катафрактарий на верблюде",
+    "cat": 4,
+    "img": "assets/warriors/51-camephract.png",
+    "tech": 29,
+    "stats": {
+      "strength": 37,
+      "move": 2.9,
+      "attack": 4.95,
+      "defense": 4.2,
+      "aim": 0.75,
+      "damage": 5.5,
+      "shot": 0,
+      "tough": 6,
+      "range": 0,
+      "reach": 6,
+      "rate": 1.3,
+      "fire": 0,
+      "armor": 2,
+      "mass": 551,
+      "group": 10,
+      "carry": 8,
+      "ammo": 10,
+      "protection": 2.4
+    },
+    "gear": [
+      [
+        79,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        111,
+        1
+      ],
+      [
+        106,
+        2
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 34.0,
+      "militia": 3.4,
+      "army": 3.7,
+      "population": 1
+    }
+  },
+  {
+    "id": 52,
+    "en": "Saladin",
+    "ru": "Саладин",
+    "cat": 4,
+    "img": "assets/warriors/52-saladin.png",
+    "tech": 29,
+    "stats": {
+      "strength": 43,
+      "move": 2.5,
+      "attack": 4.75,
+      "defense": 4.2,
+      "aim": 0.75,
+      "damage": 6.5,
+      "shot": 0,
+      "tough": 9,
+      "range": 0,
+      "reach": 3.5,
+      "rate": 1.3,
+      "fire": 0,
+      "armor": 5.2,
+      "mass": 577,
+      "group": 10,
+      "carry": 8,
+      "ammo": 10,
+      "protection": 5.6
+    },
+    "gear": [
+      [
+        79,
+        1
+      ],
+      [
+        99,
+        1
+      ],
+      [
+        111,
+        1
+      ],
+      [
+        109,
+        2
+      ],
+      [
+        115,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 38.0,
+      "militia": 3.8,
+      "army": 4.1,
+      "population": 1
+    }
+  },
+  {
+    "id": 53,
+    "en": "Camelbow",
+    "ru": "Верблюдолук",
+    "cat": 4,
+    "img": "assets/warriors/53-camelbow.png",
+    "tech": 153,
+    "stats": {
+      "strength": 17,
+      "move": 3.6,
+      "attack": 3.75,
+      "defense": 1,
+      "aim": 3.75,
+      "damage": 4.5,
+      "shot": 2,
+      "tough": 4,
+      "range": 19,
+      "reach": 3.5,
+      "rate": 0.5,
+      "fire": 1,
+      "armor": 0.4,
+      "mass": 486,
+      "group": 10,
+      "carry": 8,
+      "ammo": 30,
+      "protection": 0.4
+    },
+    "gear": [
+      [
+        79,
+        1
+      ],
+      [
+        92,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 27.0,
+      "militia": 2.7,
+      "army": 3.0,
+      "population": 1
+    }
+  },
+  {
+    "id": 54,
+    "en": "Cataphract",
+    "ru": "Катафрактарий",
+    "cat": 4,
+    "img": "assets/warriors/54-cataphract.png",
+    "tech": 29,
+    "stats": {
+      "strength": 40,
+      "move": 3.4,
+      "attack": 4.7,
+      "defense": 4.2,
+      "aim": 0.5,
+      "damage": 6,
+      "shot": 0,
+      "tough": 6,
+      "range": 0,
+      "reach": 5.2,
+      "rate": 1.3,
+      "fire": 0,
+      "armor": 2.5,
+      "mass": 651,
+      "group": 10,
+      "carry": 6,
+      "ammo": 10,
+      "protection": 3
+    },
+    "gear": [
+      [
+        78,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        111,
+        1
+      ],
+      [
+        106,
+        2
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 34.0,
+      "militia": 3.4,
+      "army": 3.7,
+      "population": 1
+    }
+  },
+  {
+    "id": 55,
+    "en": "Pig-at-arms",
+    "ru": "Свин д'армэ",
+    "cat": 4,
+    "img": "assets/warriors/55-pig-at-arms.png",
+    "tech": 29,
+    "stats": {
+      "strength": 55,
+      "move": 3,
+      "attack": 4.5,
+      "defense": 4.8,
+      "aim": 0.5,
+      "damage": 6,
+      "shot": 0,
+      "tough": 9,
+      "range": 0,
+      "reach": 5.2,
+      "rate": 1.3,
+      "fire": 0,
+      "armor": 7.5,
+      "mass": 675,
+      "group": 10,
+      "carry": 6,
+      "ammo": 10,
+      "protection": 8
+    },
+    "gear": [
+      [
+        78,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        112,
+        1
+      ],
+      [
+        109,
+        2
+      ],
+      [
+        116,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 42.0,
+      "militia": 4.2,
+      "army": 4.5,
+      "population": 1
+    }
+  },
+  {
+    "id": 56,
+    "en": "Horsebow",
+    "ru": "Конный лучник",
+    "cat": 4,
+    "img": "assets/warriors/56-horsebow.png",
+    "tech": 153,
+    "stats": {
+      "strength": 18,
+      "move": 4.1,
+      "attack": 3.5,
+      "defense": 1,
+      "aim": 3.5,
+      "damage": 5,
+      "shot": 2,
+      "tough": 4,
+      "range": 19,
+      "reach": 2.7,
+      "rate": 0.5,
+      "fire": 1,
+      "armor": 0.5,
+      "mass": 586,
+      "group": 10,
+      "carry": 6,
+      "ammo": 30,
+      "protection": 0.5
+    },
+    "gear": [
+      [
+        78,
+        1
+      ],
+      [
+        92,
+        1
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 27.0,
+      "militia": 2.7,
+      "army": 3.0,
+      "population": 1
+    }
+  },
+  {
+    "id": 57,
+    "en": "Warhog",
+    "ru": "Хряк войны",
+    "cat": 2,
+    "img": "assets/warriors/57-warhog.png",
+    "tech": 0,
+    "stats": {
+      "strength": 34,
+      "move": 1.4,
+      "attack": 2.8,
+      "defense": 2.8,
+      "aim": 0,
+      "damage": 8,
+      "shot": 0,
+      "tough": 5.5,
+      "range": 0,
+      "reach": 3,
+      "rate": 0.8,
+      "fire": 0,
+      "armor": 7.5,
+      "mass": 120,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 7.5
+    },
+    "gear": [
+      [
+        98,
+        1
+      ],
+      [
+        109,
+        1
+      ],
+      [
+        116,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 10,
+      "militia": 1,
+      "army": 1.3,
+      "population": 1
+    }
+  },
+  {
+    "id": 58,
+    "en": "Martelsnout",
+    "ru": "Молоторыл",
+    "cat": 2,
+    "img": "assets/warriors/58-martelsnout.png",
+    "tech": 0,
+    "stats": {
+      "strength": 42,
+      "move": 1.1,
+      "attack": 5,
+      "defense": 5.3,
+      "aim": 0,
+      "damage": 11,
+      "shot": 0,
+      "tough": 5.5,
+      "range": 0,
+      "reach": 1.25,
+      "rate": 0.8,
+      "fire": 0,
+      "armor": 10.5,
+      "mass": 150,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 11.5
+    },
+    "gear": [
+      [
+        102,
+        1
+      ],
+      [
+        112,
+        1
+      ],
+      [
+        109,
+        1
+      ],
+      [
+        116,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 13.0,
+      "militia": 1.3,
+      "army": 1.6,
+      "population": 1
+    }
+  },
+  {
+    "id": 59,
+    "en": "Battleswine",
+    "ru": "Боевая Свинья",
+    "cat": 2,
+    "img": "assets/warriors/59-battleswine.png",
+    "tech": 0,
+    "stats": {
+      "strength": 22,
+      "move": 1.7,
+      "attack": 6,
+      "defense": 4.3,
+      "aim": 0,
+      "damage": 7.5,
+      "shot": 0,
+      "tough": 5,
+      "range": 0,
+      "reach": 2,
+      "rate": 1,
+      "fire": 0,
+      "armor": 2.5,
+      "mass": 104,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 2.5
+    },
+    "gear": [
+      [
+        100,
+        1
+      ],
+      [
+        104,
+        1
+      ],
+      [
+        114,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 4.0,
+      "militia": 0.4,
+      "army": 0.7,
+      "population": 1
+    }
+  },
+  {
+    "id": 60,
+    "en": "Baconeer",
+    "ru": "Беконир",
+    "cat": 2,
+    "img": "assets/warriors/60-baconeer.png",
+    "tech": 0,
+    "stats": {
+      "strength": 34,
+      "move": 1.5,
+      "attack": 5.5,
+      "defense": 3.8,
+      "aim": 0,
+      "damage": 7.5,
+      "shot": 0,
+      "tough": 5.5,
+      "range": 0,
+      "reach": 2,
+      "rate": 1,
+      "fire": 0,
+      "armor": 7.5,
+      "mass": 118,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 7.5
+    },
+    "gear": [
+      [
+        100,
+        1
+      ],
+      [
+        109,
+        1
+      ],
+      [
+        116,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 10,
+      "militia": 1,
+      "army": 1.3,
+      "population": 1
+    }
+  },
+  {
+    "id": 61,
+    "en": "Cubiphant",
+    "ru": "Кубифант",
+    "cat": 5,
+    "img": "assets/warriors/61-cubiphant.png",
+    "tech": 172,
+    "stats": {
+      "strength": 102,
+      "move": 1.8,
+      "attack": 3.8,
+      "defense": 0.5,
+      "aim": 5,
+      "damage": 12,
+      "shot": 6,
+      "tough": 24,
+      "range": 21,
+      "reach": 5,
+      "rate": 4,
+      "fire": 3,
+      "armor": 2.8333,
+      "mass": 8176,
+      "group": 1,
+      "carry": 13,
+      "ammo": 40,
+      "protection": 2.8333
+    },
+    "gear": [
+      [
+        80,
+        1
+      ],
+      [
+        92,
+        3
+      ],
+      [
+        114,
+        1
+      ],
+      [
+        104,
+        5
+      ],
+      [
+        29,
+        10
+      ]
+    ],
+    "cost": {
+      "training": 330,
+      "militia": 33,
+      "army": 33.3,
+      "population": 3
+    }
+  },
+  {
+    "id": 62,
+    "en": "Megaphant",
+    "ru": "Мегафант",
+    "cat": 5,
+    "img": "assets/warriors/62-megaphant.png",
+    "tech": 172,
+    "stats": {
+      "strength": 109,
+      "move": 0.5,
+      "attack": 4.5,
+      "defense": 0.5,
+      "aim": 5.5,
+      "damage": 17,
+      "shot": 6,
+      "tough": 34,
+      "range": 21,
+      "reach": 6,
+      "rate": 5,
+      "fire": 3,
+      "armor": 8.5,
+      "mass": 10268,
+      "group": 1,
+      "carry": 15,
+      "ammo": 45,
+      "protection": 8.5
+    },
+    "gear": [
+      [
+        81,
+        1
+      ],
+      [
+        92,
+        3
+      ],
+      [
+        114,
+        3
+      ],
+      [
+        104,
+        3
+      ],
+      [
+        109,
+        4
+      ]
+    ],
+    "cost": {
+      "training": 509.0,
+      "militia": 50.9,
+      "army": 51.2,
+      "population": 4
+    }
+  },
+  {
+    "id": 64,
+    "en": "Porkoderthal",
+    "ru": "Свинодертальцы",
+    "cat": 2,
+    "img": "assets/warriors/64-porkoderthal.png",
+    "tech": -1,
+    "stats": {
+      "strength": 10,
+      "move": 1.8,
+      "attack": 3,
+      "defense": 2.7,
+      "aim": 0,
+      "damage": 4,
+      "shot": 0,
+      "tough": 3,
+      "range": 0,
+      "reach": 1.5,
+      "rate": 1,
+      "fire": 0,
+      "armor": 0,
+      "mass": 120,
+      "group": 20,
+      "carry": 4,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        8,
+        1
+      ]
+    ],
+    "cost": null
+  },
+  {
+    "id": 69,
+    "en": "Pitsotl",
+    "ru": "Питсотль",
+    "cat": 2,
+    "img": "assets/warriors/69-pitsotl.png",
+    "tech": 0,
+    "stats": {
+      "strength": 13,
+      "move": 1.9,
+      "attack": 2.7,
+      "defense": 3.5,
+      "aim": 0,
+      "damage": 3.5,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 3,
+      "rate": 0.9,
+      "fire": 0,
+      "armor": 1,
+      "mass": 95,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 2
+    },
+    "gear": [
+      [
+        144,
+        1
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        110,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 2.0,
+      "militia": 0.2,
+      "army": 0.5,
+      "population": 1
+    }
+  },
+  {
+    "id": 70,
+    "en": "Eagle warrior",
+    "ru": "Воин-орел",
+    "cat": 2,
+    "img": "assets/warriors/70-eagle-warrior.png",
+    "tech": 0,
+    "stats": {
+      "strength": 10,
+      "move": 1.8,
+      "attack": 4.5,
+      "defense": 3,
+      "aim": 0,
+      "damage": 7,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 1.5,
+      "rate": 0.75,
+      "fire": 0,
+      "armor": 0,
+      "mass": 78,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        143,
+        1
+      ],
+      [
+        85,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 2.0,
+      "militia": 0.2,
+      "army": 0.5,
+      "population": 1
+    }
+  },
+  {
+    "id": 71,
+    "en": "Wolf warrior",
+    "ru": "Волковоин",
+    "cat": 2,
+    "img": "assets/warriors/71-wolf-warrior.png",
+    "tech": 174,
+    "stats": {
+      "strength": 14,
+      "move": 3,
+      "attack": 6.2,
+      "defense": 5.2,
+      "aim": 0,
+      "damage": 3,
+      "shot": 0,
+      "tough": 2.5,
+      "range": 0,
+      "reach": 1,
+      "rate": 1.5,
+      "fire": 0,
+      "armor": 0,
+      "mass": 80,
+      "group": 15,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        31,
+        15
+      ],
+      [
+        29,
+        5
+      ],
+      [
+        148,
+        2
+      ]
+    ],
+    "cost": {
+      "training": 10,
+      "militia": 1,
+      "army": 1.3,
+      "population": 1
+    }
+  },
+  {
+    "id": 72,
+    "en": "Manbearpig",
+    "ru": "Челмедведосвин",
+    "cat": 2,
+    "img": "assets/warriors/72-manbearpig.png",
+    "tech": 174,
+    "stats": {
+      "strength": 11,
+      "move": 1.5,
+      "attack": 6.6,
+      "defense": 5,
+      "aim": 0,
+      "damage": 5,
+      "shot": 0,
+      "tough": 3,
+      "range": 0,
+      "reach": 1,
+      "rate": 0.8,
+      "fire": 0,
+      "armor": 0,
+      "mass": 90,
+      "group": 10,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        31,
+        20
+      ],
+      [
+        29,
+        10
+      ],
+      [
+        148,
+        4
+      ]
+    ],
+    "cost": {
+      "training": 16.0,
+      "militia": 1.6,
+      "army": 1.9,
+      "population": 1
+    }
+  },
+  {
+    "id": 73,
+    "en": "Rock thrower",
+    "ru": "Камнеметатель",
+    "cat": 3,
+    "img": "assets/warriors/73-rock-thrower.png",
+    "tech": 0,
+    "stats": {
+      "strength": 3,
+      "move": 1,
+      "attack": 1,
+      "defense": 1,
+      "aim": 2,
+      "damage": 2,
+      "shot": 3,
+      "tough": 2,
+      "range": 4,
+      "reach": 1,
+      "rate": 0.1,
+      "fire": 1,
+      "armor": 0,
+      "mass": 70,
+      "group": 10,
+      "carry": 3,
+      "ammo": 10,
+      "protection": 0
+    },
+    "gear": [
+      [
+        10,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 0,
+      "militia": 0,
+      "army": 0.3,
+      "population": 1
+    }
+  },
+  {
+    "id": 76,
+    "en": "Elemental",
+    "ru": "Элементаль",
+    "cat": 5,
+    "img": "assets/warriors/76-elemental.png",
+    "tech": -1,
+    "stats": {
+      "strength": 61,
+      "move": 1,
+      "attack": 5,
+      "defense": 1,
+      "aim": 0,
+      "damage": 10,
+      "shot": 30,
+      "tough": 10,
+      "range": 0,
+      "reach": 2,
+      "rate": 5,
+      "fire": 10,
+      "armor": 5,
+      "mass": 1000,
+      "group": 1,
+      "carry": 3,
+      "ammo": 10,
+      "protection": 0
+    },
+    "gear": [
+      [
+        10,
+        10
+      ],
+      [
+        65,
+        5
+      ]
+    ],
+    "cost": null
+  },
+  {
+    "id": 77,
+    "en": "Goblin",
+    "ru": "Гоблин",
+    "cat": 2,
+    "img": "assets/warriors/77-goblin.png",
+    "tech": 176,
+    "stats": {
+      "strength": 12,
+      "move": 3,
+      "attack": 3,
+      "defense": 1,
+      "aim": 0,
+      "damage": 3,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 1,
+      "rate": 1.5,
+      "fire": 0,
+      "armor": 1,
+      "mass": 60,
+      "group": 50,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        85,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 0,
+      "militia": 0,
+      "army": 0.3,
+      "population": 0
+    }
+  },
+  {
+    "id": 78,
+    "en": "Orc",
+    "ru": "Орк",
+    "cat": 2,
+    "img": "assets/warriors/78-orc.png",
+    "tech": 176,
+    "stats": {
+      "strength": 16,
+      "move": 2,
+      "attack": 4,
+      "defense": 2,
+      "aim": 0,
+      "damage": 4,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 1.3,
+      "rate": 1,
+      "fire": 0,
+      "armor": 2,
+      "mass": 100,
+      "group": 30,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        103,
+        1
+      ],
+      [
+        99,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 0,
+      "militia": 0,
+      "army": 0.3,
+      "population": 0
+    }
+  },
+  {
+    "id": 79,
+    "en": "Fimyr",
+    "ru": "Фимир",
+    "cat": 2,
+    "img": "assets/warriors/79-fimyr.png",
+    "tech": 176,
+    "stats": {
+      "strength": 21,
+      "move": 1.8,
+      "attack": 5,
+      "defense": 2,
+      "aim": 0,
+      "damage": 8,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 1.5,
+      "rate": 1,
+      "fire": 0,
+      "armor": 3,
+      "mass": 150,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 1.5
+    },
+    "gear": [
+      [
+        105,
+        1
+      ],
+      [
+        101,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 0,
+      "militia": 0,
+      "army": 0.3,
+      "population": 0
+    }
+  },
+  {
+    "id": 80,
+    "en": "Armor Golem",
+    "ru": "Голем в броне",
+    "cat": 2,
+    "img": "assets/warriors/80-armor-golem.png",
+    "tech": 176,
+    "stats": {
+      "strength": 37,
+      "move": 1.8,
+      "attack": 4,
+      "defense": 1,
+      "aim": 0,
+      "damage": 6,
+      "shot": 0,
+      "tough": 6,
+      "range": 0,
+      "reach": 1.2,
+      "rate": 1,
+      "fire": 0,
+      "armor": 6,
+      "mass": 1500,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 4.5
+    },
+    "gear": [
+      [
+        109,
+        1
+      ],
+      [
+        101,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 0,
+      "militia": 0,
+      "army": 0.3,
+      "population": 0
+    }
+  },
+  {
+    "id": 83,
+    "en": "Light Horsepig",
+    "ru": "Легкий всадник",
+    "cat": 4,
+    "img": "assets/warriors/83-light-horsepig.png",
+    "tech": 29,
+    "stats": {
+      "strength": 35,
+      "move": 4,
+      "attack": 5.5,
+      "defense": 2.5,
+      "aim": 0.5,
+      "damage": 6,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 5.2,
+      "rate": 1.5,
+      "fire": 0,
+      "armor": 0,
+      "mass": 585,
+      "group": 10,
+      "carry": 6,
+      "ammo": 10,
+      "protection": 0
+    },
+    "gear": [
+      [
+        78,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        103,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 26.0,
+      "militia": 2.6,
+      "army": 2.9,
+      "population": 1
+    }
+  },
+  {
+    "id": 84,
+    "en": "Light Camelpig",
+    "ru": "Легковой наездник на верблюде",
+    "cat": 4,
+    "img": "assets/warriors/84-light-camelpig.png",
+    "tech": 29,
+    "stats": {
+      "strength": 33,
+      "move": 3.5,
+      "attack": 5.75,
+      "defense": 2.5,
+      "aim": 0.75,
+      "damage": 5.5,
+      "shot": 0,
+      "tough": 4,
+      "range": 0,
+      "reach": 6,
+      "rate": 1.5,
+      "fire": 0,
+      "armor": 0,
+      "mass": 485,
+      "group": 10,
+      "carry": 8,
+      "ammo": 10,
+      "protection": 0
+    },
+    "gear": [
+      [
+        79,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        103,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 26.0,
+      "militia": 2.6,
+      "army": 2.9,
+      "population": 1
+    }
+  },
+  {
+    "id": 85,
+    "en": "Shielded Snout",
+    "ru": "Рыло с щитом",
+    "cat": 2,
+    "img": "assets/warriors/85-shielded-snout.png",
+    "tech": 0,
+    "stats": {
+      "strength": 14,
+      "move": 1.9,
+      "attack": 2.7,
+      "defense": 3.5,
+      "aim": 0,
+      "damage": 3,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 3.5,
+      "rate": 0.9,
+      "fire": 0,
+      "armor": 1,
+      "mass": 95,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 2
+    },
+    "gear": [
+      [
+        97,
+        1
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        110,
+        1
+      ]
+    ],
+    "cost": {
+      "training": 2.0,
+      "militia": 0.2,
+      "army": 0.5,
+      "population": 1
+    }
+  },
+  {
+    "id": 86,
+    "en": "Peon",
+    "ru": "Peon",
+    "cat": 2,
+    "img": "assets/warriors/86-peon.png",
+    "tech": -1,
+    "stats": {
+      "strength": 6,
+      "move": 2,
+      "attack": 4,
+      "defense": 4,
+      "aim": 0,
+      "damage": 2,
+      "shot": 0,
+      "tough": 2,
+      "range": 0,
+      "reach": 1,
+      "rate": 0.1,
+      "fire": 0,
+      "armor": 0,
+      "mass": 70,
+      "group": 20,
+      "carry": 3,
+      "ammo": 0,
+      "protection": 0
+    },
+    "gear": [
+      [
+        6,
+        1
+      ],
+      [
+        85,
+        1
+      ]
+    ],
+    "cost": null
+  }
+]

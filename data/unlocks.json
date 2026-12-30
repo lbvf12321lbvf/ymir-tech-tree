@@ -1,0 +1,625 @@
+[
+  {
+    "type": "civ",
+    "id": 2,
+    "en": "Leadership",
+    "ru": "Руководство",
+    "need": [
+      6
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 3,
+    "en": "Regional Administration",
+    "ru": "Местные власти",
+    "need": [
+      186
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 4,
+    "en": "Court",
+    "ru": "Суд",
+    "need": [
+      188
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 5,
+    "en": "Republic",
+    "ru": "Республика",
+    "need": [
+      194
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 7,
+    "en": "Barter",
+    "ru": "Честный обмен",
+    "need": [
+      11
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 8,
+    "en": "Currency",
+    "ru": "Валюта",
+    "need": [
+      12
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 9,
+    "en": "Coinage",
+    "ru": "Чеканка",
+    "need": [
+      13
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 10,
+    "en": "Superior leader",
+    "ru": "Высший лидер",
+    "need": [
+      5
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 13,
+    "en": "By the People",
+    "ru": "Общее благо",
+    "need": [
+      192
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 14,
+    "en": "People representatives",
+    "ru": "Представитель народа",
+    "need": [
+      194
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 15,
+    "en": "Taxation",
+    "ru": "Налогообложение",
+    "need": [
+      198
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 16,
+    "en": "Privileges",
+    "ru": "Привилегии",
+    "need": [
+      5
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 17,
+    "en": "Government salaries",
+    "ru": "Государственные зарплаты",
+    "need": [
+      11
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 19,
+    "en": "Agricultural levies",
+    "ru": "Сельскохозяйственные сборы.",
+    "need": [
+      9
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 20,
+    "en": "Lawmaking",
+    "ru": "Законотворчество",
+    "need": [
+      193
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 21,
+    "en": "Ministry",
+    "ru": "Министерство",
+    "need": [
+      7
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 23,
+    "en": "Subvention",
+    "ru": "Субсидия",
+    "need": [
+      7,
+      12
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 24,
+    "en": "Paid researchers",
+    "ru": "Платные исследователи",
+    "need": [
+      184,
+      12
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 25,
+    "en": "Protector of the people",
+    "ru": "Защитник народа",
+    "need": [
+      6
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 26,
+    "en": "Treasury",
+    "ru": "Казначейство",
+    "need": [
+      198
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 28,
+    "en": "Democracy",
+    "ru": "Демократия",
+    "need": [
+      192
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 29,
+    "en": "Council",
+    "ru": "Совет",
+    "need": [
+      184
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 30,
+    "en": "For the Elites",
+    "ru": "Для элиты",
+    "need": [
+      184
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 31,
+    "en": "Aristocracy",
+    "ru": "Аристократия",
+    "need": [
+      184
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 33,
+    "en": "Political bribes",
+    "ru": "Политические взятки",
+    "need": [
+      6
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 34,
+    "en": "Prefects",
+    "ru": "Префект",
+    "need": [
+      197
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 35,
+    "en": "Tribal council",
+    "ru": "Совет племени",
+    "need": [
+      4
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 36,
+    "en": "Code of Laws",
+    "ru": "Свод законов",
+    "need": [
+      17
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 37,
+    "en": "Nepotism",
+    "ru": "Непотизм",
+    "need": [
+      6
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 38,
+    "en": "Terror patrols",
+    "ru": "Патрули террора",
+    "need": [
+      6
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 39,
+    "en": "Summary executions",
+    "ru": "Казни без надлежащего судебного разбирательства",
+    "need": [
+      6
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 40,
+    "en": "Banditry extortion",
+    "ru": "Вымогательство",
+    "need": [
+      9
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 41,
+    "en": "Bannishment",
+    "ru": "Изгнание",
+    "need": [
+      4
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 42,
+    "en": "Blood feuds",
+    "ru": "Кровная месть",
+    "need": [
+      4
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 43,
+    "en": "Delegated Forced Labor",
+    "ru": "Делегированный Принудительный Труд",
+    "need": [
+      6
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 44,
+    "en": "City State",
+    "ru": "Город Государство",
+    "need": [
+      184
+    ]
+  },
+  {
+    "type": "civ",
+    "id": 45,
+    "en": "Subsidies",
+    "ru": "Subsidies",
+    "need": [
+      198
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 2,
+    "en": "Porco",
+    "ru": "Свин",
+    "need": [
+      112
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 4,
+    "en": "Sow",
+    "ru": "Свиноматка",
+    "need": [
+      112
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 16,
+    "en": "Horsepig",
+    "ru": "Конесвин",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 18,
+    "en": "Stomper",
+    "ru": "Топотун",
+    "need": [
+      172
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 20,
+    "en": "Crusher",
+    "ru": "Крушитель",
+    "need": [
+      172
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 50,
+    "en": "Camelpig",
+    "ru": "Верблюдосвин",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 51,
+    "en": "Camephract",
+    "ru": "Катафрактарий на верблюде",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 52,
+    "en": "Saladin",
+    "ru": "Саладин",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 53,
+    "en": "Camelbow",
+    "ru": "Верблюдолук",
+    "need": [
+      153
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 54,
+    "en": "Cataphract",
+    "ru": "Катафрактарий",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 55,
+    "en": "Pig-at-arms",
+    "ru": "Свин д'армэ",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 56,
+    "en": "Horsebow",
+    "ru": "Конный лучник",
+    "need": [
+      153
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 61,
+    "en": "Cubiphant",
+    "ru": "Кубифант",
+    "need": [
+      172
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 62,
+    "en": "Megaphant",
+    "ru": "Мегафант",
+    "need": [
+      172
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 71,
+    "en": "Wolf warrior",
+    "ru": "Волковоин",
+    "need": [
+      174
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 72,
+    "en": "Manbearpig",
+    "ru": "Челмедведосвин",
+    "need": [
+      174
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 77,
+    "en": "Goblin",
+    "ru": "Гоблин",
+    "need": [
+      176
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 78,
+    "en": "Orc",
+    "ru": "Орк",
+    "need": [
+      176
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 79,
+    "en": "Fimyr",
+    "ru": "Фимир",
+    "need": [
+      176
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 80,
+    "en": "Armor Golem",
+    "ru": "Голем в броне",
+    "need": [
+      176
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 83,
+    "en": "Light Horsepig",
+    "ru": "Легкий всадник",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "unit",
+    "id": 84,
+    "en": "Light Camelpig",
+    "ru": "Легковой наездник на верблюде",
+    "need": [
+      29
+    ]
+  },
+  {
+    "type": "territory",
+    "id": 1,
+    "en": "Staked territory",
+    "ru": "Запрос",
+    "need": [
+      180
+    ]
+  },
+  {
+    "type": "territory",
+    "id": 3,
+    "en": "Outpost",
+    "ru": "аванпост",
+    "need": [
+      180
+    ]
+  },
+  {
+    "type": "territory",
+    "id": 5,
+    "en": "Village",
+    "ru": "Деревня",
+    "need": [
+      181
+    ]
+  },
+  {
+    "type": "territory",
+    "id": 6,
+    "en": "Town",
+    "ru": "Город",
+    "need": [
+      182
+    ]
+  },
+  {
+    "type": "territory",
+    "id": 7,
+    "en": "City",
+    "ru": "город",
+    "need": [
+      183
+    ]
+  },
+  {
+    "type": "war",
+    "id": 4,
+    "en": "Subjugation",
+    "ru": "Подчинение",
+    "need": [
+      189
+    ]
+  },
+  {
+    "type": "war",
+    "id": 9,
+    "en": "Stealing Tributary",
+    "ru": "Кража Данника",
+    "need": [
+      189
+    ]
+  },
+  {
+    "type": "action",
+    "id": 3,
+    "en": "Stake territory",
+    "ru": "Претендовать",
+    "need": [
+      180
+    ]
+  },
+  {
+    "type": "action",
+    "id": 9,
+    "en": "Seize territory",
+    "ru": "Повторно претендовать на территорию",
+    "need": [
+      180
+    ]
+  },
+  {
+    "type": "action",
+    "id": 16,
+    "en": "Fish",
+    "ru": "Рыба",
+    "need": [
+      123
+    ]
+  }
+]

@@ -1,0 +1,3808 @@
+[
+  {
+    "id": 2,
+    "key": "tech_sedent",
+    "ru": "Оседлый образ жизни",
+    "en": "Sedentism",
+    "descriptionRu": "Практика постоянного проживания в одном месте.",
+    "descriptionEn": "The practice of living in one place permanently.",
+    "category": 1,
+    "requires": [],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 2
+  },
+  {
+    "id": 175,
+    "key": "tech_godmono",
+    "ru": "Дар Мудрости",
+    "en": "Gift of Wisdom",
+    "descriptionRu": "Знание, дарованное Палентиром, о том, как построить монолиты, приносящие процветание, счастье и мудрость всем обитающим рядом.",
+    "descriptionEn": "A knowledge gifted by the Palentir of how to build monolithic artefacts that bring prosperity, happiness and wisdom to the inhabitants around it.",
+    "category": 0,
+    "requires": [],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 1
+  },
+  {
+    "id": 176,
+    "key": "tech_godmord",
+    "ru": "Дар Власти",
+    "en": "Gift of Power",
+    "descriptionRu": "Знание, дарованное Палентиром, о том, как воздвигнуть гигантскую черную башню, обещающую вам утолить жажду власти над миром после постройки.",
+    "descriptionEn": "A knowledge gifted by the Palentir instructing you how to build a giant black tower promissing you to grant your wish of world domination once completed.",
+    "category": 0,
+    "requires": [],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 1
+  },
+  {
+    "id": 1,
+    "key": "tech_ptry",
+    "ru": "Гончарное дело",
+    "en": "Pottery",
+    "descriptionRu": "Гончарное дело - это ремесло изготовления керамического материала в горшках или гончарах. Это делается путем формирования глинистого тела в объекты требуемой формы и нагрева их до высоких температур в печи, которая удаляет всю воду из глины, постоянно ее затвердевая и устанавливая ее форму. Герметичные горшки позволяют лучше хранить продукты.",
+    "descriptionEn": "Pottery is the craft of making ceramic material into pots or potterywares. It is made by forming a clay body into objects of a required shape and heating them to high temperatures in a kiln which removes all the water from the clay, permanently hardening it and setting its shape. The hermetic pots allow for better conservation of foods.",
+    "category": 6,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 4
+  },
+  {
+    "id": 3,
+    "key": "tech_herb",
+    "ru": "Травничество",
+    "en": "Herbalism",
+    "descriptionRu": "Изучение растений, плодов и корней и их влияние на людей, лечение болезней и других болезней плоти.",
+    "descriptionEn": "The study of plants, fruits and roots and their effects on people, to cure diseases and other afflictions of the flesh.",
+    "category": 3,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 4,
+    "key": "tech_eldcncl",
+    "ru": "Совет старейшин",
+    "en": "Tribal council",
+    "descriptionRu": "Совет старейшин каждой семьи племени, которые собираются для решения проблем и конфликтов внутри племени: мудрые старики, которые сумели остаться в живых, это, безусловно, заслуживают некоторого уважения и заслуживают внимания.",
+    "descriptionEn": "A council of elders of every family of the tribe that gather to resolve issues and conflicts within the tribe: wise oldpigs who managed to stay alive this far sure deserve some respect and are worth hearing.",
+    "category": 1,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 12
+  },
+  {
+    "id": 10,
+    "key": "tech_prprt",
+    "ru": "Имущество",
+    "en": "Property",
+    "descriptionRu": "Понятие о том, что все вещи и жилища больше не разделяются всем племенем, но могут использоваться только одним конкретным Порко.",
+    "descriptionEn": "The concept that things and dwellings are no longer shared by the whole tribe, but only usable by one specific Porco.",
+    "category": 1,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 2
+  },
+  {
+    "id": 18,
+    "key": "tech_portage",
+    "ru": "Волок",
+    "en": "Portage",
+    "descriptionRu": "Теперь у нас есть люди, специализирующиеся на перевозке грузов по территориям, чтобы обеспечить постоянную передачу ресурсов вместо того, чтобы полагаться на ручные одноразовые караваны.",
+    "descriptionEn": "We can now have people specialized in carrying goods across territories to ensure a constant transfer of resources instead of relying on manual one-time caravans.",
+    "category": 2,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 5
+  },
+  {
+    "id": 21,
+    "key": "tech_agrcultr",
+    "ru": "Агрокультура",
+    "en": "Agriculture",
+    "descriptionRu": "Умение культивировать растения.",
+    "descriptionEn": "The knowledge of cultivating plants.",
+    "category": 5,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 8
+  },
+  {
+    "id": 25,
+    "key": "tech_domdog",
+    "ru": "Домашние собаки",
+    "en": "Domestic dog",
+    "descriptionRu": "Одомашнивание диких волков, чтобы те помогали свинам в их повседневной жизни, в особенности, на охоте и охране.",
+    "descriptionEn": "Befriending wild wolves to assist porcos in their daily tasks, especially hunting and guarding.",
+    "category": 5,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 3
+  },
+  {
+    "id": 31,
+    "key": "tech_well",
+    "ru": "Создание колодцев",
+    "en": "Well digging",
+    "descriptionRu": "Как рыть глубокие норы, чтобы добраться до подземных вод.",
+    "descriptionEn": "How to dig holes in the ground to exploit underground water sources.",
+    "category": 4,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 5
+  },
+  {
+    "id": 35,
+    "key": "tech_wheel",
+    "ru": "Колесо",
+    "en": "Wheel",
+    "descriptionRu": "Оно крутится!",
+    "descriptionEn": "It spins!",
+    "category": 6,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 3
+  },
+  {
+    "id": 57,
+    "key": "tech_mudbdg",
+    "ru": "Строительство из грязи",
+    "en": "Mud building",
+    "descriptionRu": "Практика строительства конструкций из различных растворов, полученных из грязи и воды.",
+    "descriptionEn": "The practice of building structures made of various mortars derived from mud and water.",
+    "category": 4,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 15
+  },
+  {
+    "id": 63,
+    "key": "tech_stonebdg",
+    "ru": "Каменное строительство",
+    "en": "Stone building",
+    "descriptionRu": "Практика строительства сооружений из булыжников, сложенных вместе и скрепленных грубым раствором.",
+    "descriptionEn": "The practice of building structures with cobble stones stacked together and held by crude mortar.",
+    "category": 4,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 12
+  },
+  {
+    "id": 112,
+    "key": "tech_cloth",
+    "ru": "Одежда",
+    "en": "Clothing",
+    "descriptionRu": "Представление о ношении одежды, вместо того, чтобы разгуливать голым.",
+    "descriptionEn": "The concept of wearing clothes instead of walking around naked.",
+    "category": 6,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 5
+  },
+  {
+    "id": 138,
+    "key": "tech_oliveoil",
+    "ru": "Оливковое масло",
+    "en": "Olive oil",
+    "descriptionRu": "Оливковое масло - это растительный жир, получаемый из оливок и используемый в качестве ингредиента в приготовлении пищи, а также лекарство от болезней кожи.",
+    "descriptionEn": "Olive oil is a liquid fat obtained from olives, used as a cooking ingredient but also as a medecine and for skin care application.",
+    "category": 6,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 143,
+    "key": "tech_javelin",
+    "ru": "Дротик",
+    "en": "Javelin",
+    "descriptionRu": "Легкое копье, предназначенное в первую очередь для метания в качестве оружия дальнего боя, наносящего высокий урон даже против бронированных врагов.",
+    "descriptionEn": "A light spear designed primarily to be thrown as a ranged weapon dealing high damage even against armored foes.",
+    "category": 8,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 4
+  },
+  {
+    "id": 173,
+    "key": "tech_obsidn",
+    "ru": "Обсидиановое оружие",
+    "en": "Obsidian weaponry",
+    "descriptionRu": "Искусство создания смертоносного оружия из дерева и обсидиана (вулканического стекла), более острого чем любой вид кремнёвого оружия. Обсидиан бывает острее стали, но как стекло, очень хрупкий и может быть только расколот для получения нужной формы.",
+    "descriptionEn": "The art of crafting deadly weapons out of wood and obsidian (volcanic glass) that are sharper than any other types of flint weapons. Obsidian can be sharper than steel but being glass it is also brittle and it can only be sculpted into desired shapes.",
+    "category": 8,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 4
+  },
+  {
+    "id": 174,
+    "key": "tech_beastwr",
+    "ru": "Элитные воины",
+    "en": "Elite warriors",
+    "descriptionRu": "Элитная каста воинов, вдохновлённая духом свирепых диких животных.",
+    "descriptionEn": "Elite casts of warriors inspired by the spirit of fierce wild animals.",
+    "category": 8,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 4
+  },
+  {
+    "id": 181,
+    "key": "tech_village",
+    "ru": "Центр Деревни",
+    "en": "Village center",
+    "descriptionRu": "Идея создания общинного здания использовалась для обсуждения и организации вопросов поселения и найма государственных служащих, занимающихся управлением местными делами.",
+    "descriptionEn": "The idea of having a community building used to discuss and organize matters of the settlement and employing civil servants dedicated to administering local affairs.",
+    "category": 1,
+    "requires": [
+      [
+        2
+      ]
+    ],
+    "expand": 1,
+    "effects": [],
+    "knowledgeSpace": 10
+  },
+  {
+    "id": 36,
+    "key": "tech_foodstor",
+    "ru": "Хранение еды",
+    "en": "Food storing",
+    "descriptionRu": "Как построить хранилища, оптимизированные для хранения продуктов питания и защиты их от влажности и вредителей.",
+    "descriptionEn": "How to build storages optimized for storing food and protecting it against humidity and pests.",
+    "category": 4,
+    "requires": [
+      [
+        1
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 5
+  },
+  {
+    "id": 120,
+    "key": "tech_salt",
+    "ru": "Соль",
+    "en": "Salt making",
+    "descriptionRu": "Соль очень полезна для консервации свежего мяса.",
+    "descriptionEn": "Salt is really useful to improve conservation of fresh meat and other foods.",
+    "category": 6,
+    "requires": [
+      [
+        1
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 5
+  },
+  {
+    "id": 6,
+    "key": "tech_lead",
+    "ru": "Лидерство",
+    "en": "Leadership",
+    "descriptionRu": "Один Порко, чтобы управлять ими всеми. Это, безусловно, более эффективно, чем тратить время на обсуждение с каждым о том, какая грязь лучше другой грязи.",
+    "descriptionEn": "One Porco to rule them all. It sure is more efficient than wasting time discussing with everyone of the tribe about which mud is the best mud.",
+    "category": 1,
+    "requires": [
+      [
+        4
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Unlocks fabricating claims",
+        "Разблокирует фабрикацию претензий (клаймов)"
+      ]
+    ],
+    "knowledgeSpace": 8
+  },
+  {
+    "id": 22,
+    "key": "tech_plantselect",
+    "ru": "Селекция растений",
+    "en": "Plant selection",
+    "descriptionRu": "Процесс тщательного отбора растений с наилучшими свойствами поколение за поколением, чтобы развить конкретные признаки, такие как урожайность, скорость роста и устойчивость.",
+    "descriptionEn": "The process of carefully selecting plants with the best desired properties generation after generation to develop certain traits such as their yielding, growth speed and resistence.",
+    "category": 5,
+    "requires": [
+      [
+        21
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 15
+  },
+  {
+    "id": 79,
+    "key": "tech_metalrgy",
+    "ru": "Металлургия",
+    "en": "Metallurgy",
+    "descriptionRu": "Знание металлов, твердых и податливых при ударе молотком, в отличие от хрупких камней.",
+    "descriptionEn": "The knowledge of metals, hard and malleable through hammering unlike brittle stones.",
+    "category": 7,
+    "requires": [
+      [
+        21
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 167,
+    "key": "tech_ferment",
+    "ru": "Ферментация",
+    "en": "Fermentation",
+    "descriptionRu": "Знание контроля ферментации пищевых продуктов для изменения их свойств.",
+    "descriptionEn": "The knowledge of controlling the fermentation of foods to change its properties.",
+    "category": 5,
+    "requires": [
+      [
+        21
+      ],
+      [
+        1
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 10
+  },
+  {
+    "id": 26,
+    "key": "tech_animcaptr",
+    "ru": "Захват животных",
+    "en": "Animal capture",
+    "descriptionRu": "Как захватить, приручить и заботиться о диких животных, чтобы иметь под рукой скот, когда он понадобится.",
+    "descriptionEn": "How to capture, tame and take care of wild animals to keep them as livestock for times of need.",
+    "category": 5,
+    "requires": [
+      [
+        25
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 10
+  },
+  {
+    "id": 169,
+    "key": "tech_ptrwhl",
+    "ru": "Гончарный круг",
+    "en": "Potter's wheel",
+    "descriptionRu": "Гончарный круг - это устройство для изготовления округлых керамических товаров, улучшающее качество керамики и повышающее производительность. Оно позволяет использовать новый способ формования глины, называемый \"бросание\", при котором кусок глины размещают на быстро вращающееся колесо, а затем придают ему форму пока колесо вращается. Оно позволяет оказаться от примитивной технологии \"змейки\", при которой глина скатывается в длинные колбаски, из которых потом формируются стеки посуды.",
+    "descriptionEn": "The potter's wheel is a machine used in the shaping of round ceramic ware, improving pottery quality and production. It enables a new process of pottery-making to develop called 'throwing' in which a lump of clay is placed on a fast spining wheel and then shaped as the wheel turns. It replaces the more primitive technique of 'coiling' in which clay was rolled into long threads to form the pottery.",
+    "category": 6,
+    "requires": [
+      [
+        1
+      ],
+      [
+        35
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 58,
+    "key": "tech_mudbrick",
+    "ru": "Саманные кирпичи",
+    "en": "Mud bricks",
+    "descriptionRu": "Как сформовать и обработать землю, чтобы получить твёрдые кирпичи, строя сооружения из дешёвых материалов.",
+    "descriptionEn": "How to use and process soil into solid bricks, facilitating construction out of cheap materials.",
+    "category": 4,
+    "requires": [
+      [
+        57
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 8
+  },
+  {
+    "id": 101,
+    "key": "tech_weaving",
+    "ru": "Ткачество",
+    "en": "Weaving",
+    "descriptionRu": "Мы теперь можем делать странные шкуры из единственной нити, сделанной из растения!",
+    "descriptionEn": "We can now create strange hides out of a single thread made out of plants!",
+    "category": 6,
+    "requires": [
+      [
+        21
+      ],
+      [
+        112
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 113,
+    "key": "tech_tanning",
+    "ru": "Дубление",
+    "en": "Tanning",
+    "descriptionRu": "Больше не нужно носить гнилые шкуры животных. Очищая шкуры от волос, высушивая и коптя их, мы получаем кожу. Она дольше служит, более гибкая и не так сильно воняет для чувствительных пятачков.",
+    "descriptionEn": "No need to wear putrid dead animal skins anymore. By unhairing, drying and smoking the hides we can produce proper leather. It lasts longer, its more flexible, and its less smelly for delicate snouts.",
+    "category": 6,
+    "requires": [
+      [
+        112
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 10
+  },
+  {
+    "id": 177,
+    "key": "tech_jewelry",
+    "ru": "Ювелирные украшения",
+    "en": "Jewelry",
+    "descriptionRu": "Искусство создания украшений, декоративных предметов, которые носят для личного украшения, часто используется для рекламы социального статуса.",
+    "descriptionEn": "The art of creating jewelry, decorative items worn for personal adornment often used to advertise a social status.",
+    "category": 6,
+    "requires": [
+      [
+        112
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 10
+  },
+  {
+    "id": 123,
+    "key": "tech_sprfish",
+    "ru": "Рыбалка копьём",
+    "en": "Spear fishing",
+    "descriptionRu": "Опыт использования копий для убийства и ловли рыбы на берегах или на мелководье.",
+    "descriptionEn": "The expertise of using spears to kill and catch fishes on the shores or in shallow waters.",
+    "category": 6,
+    "requires": [
+      [
+        2
+      ],
+      [
+        143
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 5
+  },
+  {
+    "id": 150,
+    "key": "tech_archery",
+    "ru": "Стрельба из лука",
+    "en": "Archery",
+    "descriptionRu": "Искусство, практика и умение использовать луки для стрельбы из лука.",
+    "descriptionEn": "The art, practice, and skill of using bows to shoot arrows.",
+    "category": 8,
+    "requires": [
+      [
+        143
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 10
+  },
+  {
+    "id": 5,
+    "key": "tech_privl",
+    "ru": "Привилегии",
+    "en": "Privileges",
+    "descriptionRu": "Некоторые Порконы более достойны, чем другие, и, безусловно, их время слишком дорого, чтобы быть потраченным на работу. Тем не менее, им все ещё нужно жить. Потому что они тратят своё время на благо всех, каждый должен участвовать и отдавать им свою работу!",
+    "descriptionEn": "Some Porcos are more worthy than others, and surely their time is too precious to be spent working. They still need things to live though. Because they spend their time for the good of everyone, everyone should participate and give a bit of their work to them!",
+    "category": 1,
+    "requires": [
+      [
+        6
+      ],
+      [
+        10
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 8
+  },
+  {
+    "id": 8,
+    "key": "tech_guard",
+    "ru": "Стража",
+    "en": "Guards",
+    "descriptionRu": "Гвардейцы осуществляют власть правительства, патрулируя города и защищая правительство и его должностных лиц.",
+    "descriptionEn": "Guards enforce the authority of the government by patrolling the cities and protecting the government and its officials.",
+    "category": 0,
+    "requires": [
+      [
+        6
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 22
+  },
+  {
+    "id": 179,
+    "key": "tech_marriages",
+    "ru": "Союзные браки",
+    "en": "Alliance marriages",
+    "descriptionRu": "Практика организации политических браков для скрепления союзов между государствами.",
+    "descriptionEn": "The practice of organizing political marriages to seal alliances between states.",
+    "category": 1,
+    "requires": [
+      [
+        6
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows +1 Nation subordinate for Nation leaders.",
+        "Допускает подчинение 1 нации."
+      ]
+    ],
+    "knowledgeSpace": 6
+  },
+  {
+    "id": 180,
+    "key": "tech_tercntrl",
+    "ru": "Территориальный контроль",
+    "en": "Territorial control",
+    "descriptionRu": "Организация патрулей для наблюдения за заявленными пустыми территориями.",
+    "descriptionEn": "The organization of patrols to watch over staked empty territories.",
+    "category": 1,
+    "requires": [
+      [
+        6
+      ]
+    ],
+    "expand": 1,
+    "effects": [],
+    "knowledgeSpace": 6
+  },
+  {
+    "id": 59,
+    "key": "tech_charcoal",
+    "ru": "Древесный уголь",
+    "en": "Charcoal",
+    "descriptionRu": "Как получить древесный уголь из дерева с помощью пиролиза: нагревания дерева без доступа кислорода. Древесный уголь можно использовать в качестве топлива более эффективно, чем древесину, так как он даёт гораздо больше жара!",
+    "descriptionEn": "How to produce charcoal from wood by slow pyrolisis: the heating of wood without oxygen. Charcoal can then be used as a combustibe more efficient than wood, as it produces much more heat!",
+    "category": 6,
+    "requires": [
+      [
+        1
+      ],
+      [
+        79
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 15
+  },
+  {
+    "id": 66,
+    "key": "tech_builders",
+    "ru": "Строители",
+    "en": "Builders",
+    "descriptionRu": "Рабочие специализировались на строительстве, что позволяло применять более сложные и продуманные методы строительства.",
+    "descriptionEn": "Workers specialized in construction, allowing for more complex and elaborate methods of construction.",
+    "category": 4,
+    "requires": [
+      [
+        57,
+        63
+      ],
+      [
+        79
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 15
+  },
+  {
+    "id": 80,
+    "key": "tech_smelt",
+    "ru": "Плавка",
+    "en": "Smelting",
+    "descriptionRu": "Знание того, как извлекать чистые металлы, скрытые в минеральных рудах, путем нагрева.",
+    "descriptionEn": "The knowledge of how to extract pure metals hidden in mineral ores through heating.",
+    "category": 7,
+    "requires": [
+      [
+        79
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 144,
+    "key": "tech_spear",
+    "ru": "Копьё",
+    "en": "Spear",
+    "descriptionRu": "Основное шестовое оружие, состоящее из древка, обычно деревянного, с заостренной головкой.",
+    "descriptionEn": "A basic pole weapon consisting of a shaft, usually of wood, with a pointed head.",
+    "category": 8,
+    "requires": [
+      [
+        143
+      ],
+      [
+        79
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 127,
+    "key": "tech_beer",
+    "ru": "Пиво",
+    "en": "Beer",
+    "descriptionRu": "Алкогольный напиток, сваренный из зерен злаков.",
+    "descriptionEn": "An alcoholic beverage brewed from cereal grains.",
+    "category": 6,
+    "requires": [
+      [
+        167
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 132,
+    "key": "tech_rum",
+    "ru": "Ром",
+    "en": "Rum",
+    "descriptionRu": "Алкогольный напиток из сахарного тростника.",
+    "descriptionEn": "An alcoholic beverage made from sugarcane.",
+    "category": 6,
+    "requires": [
+      [
+        167
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 134,
+    "key": "tech_wine",
+    "ru": "Вино",
+    "en": "Wine",
+    "descriptionRu": "Как сделать алкогольный напиток из винограда.",
+    "descriptionEn": "How to make an intoxicating beverage out of grapes.",
+    "category": 6,
+    "requires": [
+      [
+        167
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 137,
+    "key": "tech_cider",
+    "ru": "Сидр",
+    "en": "Cider",
+    "descriptionRu": "Алкогольный напиток из перебродившего яблочного сока.",
+    "descriptionEn": "An alcoholic beverage made from fermented juice of apples.",
+    "category": 6,
+    "requires": [
+      [
+        167
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 108,
+    "key": "tech_animdom",
+    "ru": "Разведение животных",
+    "en": "Animal breeding",
+    "descriptionRu": "Научившись заботится о пойманных животных, мы отныне знаем, как управлять их размножением, благодаря чему мы можем выращивать животных сами по себе!",
+    "descriptionEn": "After knowing how to take care of captured animals, we now know how to handle their breeding, allowing us to produce new animals on our own!",
+    "category": 5,
+    "requires": [
+      [
+        26
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 102,
+    "key": "tech_loom2",
+    "ru": "Простой ткацкий станок",
+    "en": "Warp weighted loom",
+    "descriptionRu": "Ткацкий станок - это устройство, используемое для изготовления ткани вместо ручного прядения и ускоряющее процесс.",
+    "descriptionEn": "The loom is a device used to weave cloth instead of manually weaving it, improving its production.",
+    "category": 6,
+    "requires": [
+      [
+        101
+      ],
+      [
+        79
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 158,
+    "key": "tech_paddarm",
+    "ru": "Мягкие доспехи",
+    "en": "Padded armor",
+    "descriptionRu": "Дешевая защитная куртка с подкладкой, которую носят отдельно или в сочетании с кольчугой или пластинчатыми доспехами, обычно изготовленными из льна или шерсти и изготовленными в технике стеганого шитья.",
+    "descriptionEn": "A cheap padded defensive jacket worn as a stand alone or combined with mail or plate armor, usually made of linen or wool and produced with the quilting sewing technique.",
+    "category": 8,
+    "requires": [
+      [
+        101
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 114,
+    "key": "tech_urunhair",
+    "ru": "Удаление волос вымачиванием в мочевине",
+    "en": "Urine unhairing",
+    "descriptionRu": "Кто бы мог подумать, что моча может быть полезна: вымачивая в ней шкуры в течение нескольких дней избавляет нас от трудоёмкого труда по удалению шерсти, улучшая производительность.",
+    "descriptionEn": "Who thought urine could be useful: soaking the pelts in it for days facilitate the laborious process of unhairing them, improving the production of leather.",
+    "category": 6,
+    "requires": [
+      [
+        113
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 124,
+    "key": "tech_castnet",
+    "ru": "Рыболовецкие сети",
+    "en": "Cast nets",
+    "descriptionRu": "Опыт плетения сетей и как их забрасывать, чтобы поймать рыбу на берегу или на мелководье.",
+    "descriptionEn": "The expertise of weaving nets and how to throw them to entrap fishes on the shores or in shallow waters.",
+    "category": 6,
+    "requires": [
+      [
+        123
+      ],
+      [
+        79
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 11,
+    "key": "tech_barter",
+    "ru": "Бартер",
+    "en": "Barter",
+    "descriptionRu": "Теперь люди будут торговать товарами эквивалентных ценностей вместо «дарственных» услуг, ожидая более поздних окупаемости. Это уменьшает конфликты между более крупными сообществами, которые не могут отслеживать друг друга.",
+    "descriptionEn": "People will now trade commodities of equivalent values instead of 'gifting' services while expecting later paybacks. This reduces conflicts amongst larger communities that can't keep track of every each other.",
+    "category": 2,
+    "requires": [
+      [
+        5
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows stockable money with the Barter policy.",
+        "Позволяет получать наличные деньги с помощью бартерной политики."
+      ],
+      [
+        "Disabling Gift-Economy unlocks regional production transfers.",
+        "Отключение подарочной экономики открывает региональные производственные трансферты."
+      ]
+    ],
+    "knowledgeSpace": 4
+  },
+  {
+    "id": 17,
+    "key": "tech_laws",
+    "ru": "Кодекс законов",
+    "en": "Code of laws",
+    "descriptionRu": "Теперь у нас есть универсальный набор правил для определения того, что разрешено, а что нет в нашем обществе, чтобы все были справедливо подчинены тем же правилам и наказаниям.",
+    "descriptionEn": "We now have a universal set of rules to define what is allowed and what is not in our society, so that everyone is fairly subject to the same rules and penalties.",
+    "category": 1,
+    "requires": [
+      [
+        8
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 190,
+    "key": "tech_seals",
+    "ru": "Печати аутентификации",
+    "en": "Authentication seals",
+    "descriptionRu": "Практика использования официальных печатей и штампов в администрации для подтверждения происхождения документов и посланий, поступающих из отдаленных мест.",
+    "descriptionEn": "The practice of using official stamps and seals in administration to authenticate the origin of documents and missives coming from distant places.",
+    "category": 1,
+    "requires": [
+      [
+        8
+      ]
+    ],
+    "expand": 1,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 96,
+    "key": "tech_coke",
+    "ru": "Коксовая добыча",
+    "en": "Coke",
+    "descriptionRu": "Как получить из ископаемого угля кокс, новое топливо, которое можно использовать вместо древесного угля.",
+    "descriptionEn": "How to process mineral coal into coke, a new combustible that can then be used in place of charcoal.",
+    "category": 7,
+    "requires": [
+      [
+        59
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 32,
+    "key": "tech_irrig",
+    "ru": "Ирригация",
+    "en": "Irrigation",
+    "descriptionRu": "Техника управления водными ресурсами и транспортировки для поддержания больших площадей полей хорошо орошаемыми.",
+    "descriptionEn": "The technique of water management and transportation to keep large areas of fields well irrigated.",
+    "category": 4,
+    "requires": [
+      [
+        31
+      ],
+      [
+        66
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Fields efficiency +0.1",
+        "Эффективность полей +0,1"
+      ]
+    ],
+    "knowledgeSpace": 25
+  },
+  {
+    "id": 67,
+    "key": "tech_constrct",
+    "ru": "Продвинутое строительство",
+    "en": "Construction foremanship",
+    "descriptionRu": "Опытные строители, которые контролируют, организуют и координируют работу других работников для повышения качества и эффективности строительных проектов.",
+    "descriptionEn": "Expert builders that oversee, organize, and coordinate the work of other workers to increase the quality and efficiency of construction projects.",
+    "category": 4,
+    "requires": [
+      [
+        66
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 117,
+    "key": "tech_metcast",
+    "ru": "Литье метала",
+    "en": "Metal casting",
+    "descriptionRu": "Опыт использования полностью сжиженных металлов, заливаемых в отливки, для эффективного производства металлических предметов.",
+    "descriptionEn": "The expertise of using fully liquified metals poured into casts to efficiently produce metallic objects.",
+    "category": 7,
+    "requires": [
+      [
+        80
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 154,
+    "key": "tech_shield",
+    "ru": "Щит",
+    "en": "Shield",
+    "descriptionRu": "Часть личной брони из дерева и кожи, которую держат в руке для отражения ударов в ближнем бою или снарядов, таких как стрелы.",
+    "descriptionEn": "A piece of personal armor made of wood and leather, held in the hand to counter blows in melee or projectiles such as arrows.",
+    "category": 8,
+    "requires": [
+      [
+        144,
+        173
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 27,
+    "key": "tech_animhusb",
+    "ru": "Искусственный отбор животных",
+    "en": "Animal husbandry",
+    "descriptionRu": "Оказалось, что выборочно случая животных с тихим норовом и желанными качествами, мы можем изменять их и получать новых животных, производящих больше и более дружелюбных по отношению к нам. Они совсем не похожи на своих диких собратьев. Мы одомашнили их!",
+    "descriptionEn": "It appear that by selective breeding of animals with desired behaviors and traits, we can change them and make new animals that produce more and are friendlier to us, much different than the wild original ones. We domesticated them!",
+    "category": 5,
+    "requires": [
+      [
+        108
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 168,
+    "key": "tech_domcat",
+    "ru": "Домашние кошки",
+    "en": "Domestic cat",
+    "descriptionRu": "Содержание домашних кошек для защиты запасов продовольствия от вредителей.",
+    "descriptionEn": "The keeping of domesticated felines to protect food reserves against pests.",
+    "category": 4,
+    "requires": [
+      [
+        36
+      ],
+      [
+        108
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 4
+  },
+  {
+    "id": 116,
+    "key": "tech_carpet",
+    "ru": "Изготовление ковров",
+    "en": "Carpet making",
+    "descriptionRu": "Опыт ткачества ковров для изоляции и отделки домов.",
+    "descriptionEn": "The expertise of weaving carpets to isolate and furbish homes.",
+    "category": 6,
+    "requires": [
+      [
+        102
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 115,
+    "key": "tech_vegettan",
+    "ru": "Овощное дубление",
+    "en": "Vegetable taning",
+    "descriptionRu": "Эко-свины, возрадуйтесь, ибо грядёт овощное дубление, дружелюбный к окружающей среде метод, новый шаг в дублении, и он уже доступен вам! Больше никаких мерзких мозгов и дыма: танин, получаемый из коры деревьев, делает кожу более гибкой, долговечной и водонепроницаемой!",
+    "descriptionEn": "Eco-pigs rejoice for vegetable tanning, the environmentally friendly evolution of tanning, is now available. No more using disgusting brains and smoke: tannis, which comes from tree barks, makes leather more flexible, durable and water repellent!",
+    "category": 6,
+    "requires": [
+      [
+        114
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 9,
+    "key": "tech_tribut",
+    "ru": "Налоги",
+    "en": "Tributes",
+    "descriptionRu": "Правительство полно порко, посвятивших все своё время управлению: у них нет времени на скромную крестьянскую работу! Но, конечно, им все ещё нужно есть и иметь красивые блестящие вещи. Поэтому вполне естественно, что все остальные отдают часть своего труда «сообществу» за общее благо всех.",
+    "descriptionEn": "The government is full of porcos devoting their entire time to manage things: they have no time for lowly peasant work! But of course they still need to eat, and have nice shiny things. Its therefore only natural to have everyone else give a share of their work to 'the community' for the common good of all.",
+    "category": 2,
+    "requires": [
+      [
+        5
+      ],
+      [
+        11
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows +1 Nation subordinate for Nation leaders.",
+        "Допускает подчинение 1 нации."
+      ]
+    ],
+    "knowledgeSpace": 22
+  },
+  {
+    "id": 12,
+    "key": "tech_currcy",
+    "ru": "Валюта",
+    "en": "Currency",
+    "descriptionRu": "Выбор общего товара, такого как металлические слитки, для проведения всех обменов, облегчения торговли, а также складирования и измерения богатства.",
+    "descriptionEn": "The choice of a common commodity, such as metal ingots, to make all exchanges, facilitating trading as well as stocking and measuring wealth.",
+    "category": 2,
+    "requires": [
+      [
+        11
+      ],
+      [
+        79
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 14,
+    "key": "tech_market",
+    "ru": "Рынок",
+    "en": "Market",
+    "descriptionRu": "Рынки - это места со специализированными трейдерами, которые поддерживают контакты с иностранными городами и предлагают предложения, позволяющие легко покупать и продавать товары из городов вашей торговой сети.",
+    "descriptionEn": "Markets are places with specialized traders that keep contact with foreign cities needs and offers, allowing easily buy and sell goods from cities of your trading network.",
+    "category": 2,
+    "requires": [
+      [
+        11
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 35
+  },
+  {
+    "id": 37,
+    "key": "tech_warehous",
+    "ru": "Склады",
+    "en": "Warehouses",
+    "descriptionRu": "Строительство специализированных зданий для хранения и транспортировки больших объемов ресурсов.",
+    "descriptionEn": "The construction of specialized buildings for the storing and hauling of large amounts of resources.",
+    "category": 4,
+    "requires": [
+      [
+        36
+      ],
+      [
+        11
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 33,
+    "key": "tech_watres",
+    "ru": "Водные резервуары",
+    "en": "Water reservoirs",
+    "descriptionRu": "Как построить непроницаемые большие резервуары для хранения воды.",
+    "descriptionEn": "How to build impermeable large water reservoirs to store water.",
+    "category": 4,
+    "requires": [
+      [
+        32
+      ],
+      [
+        67
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 25
+  },
+  {
+    "id": 34,
+    "key": "tech_sewers",
+    "ru": "Канализация",
+    "en": "Sewers",
+    "descriptionRu": "Как управлять сточными водами с помощью сети каналов с проточной водой для удаления отходов.",
+    "descriptionEn": "How to manage sewage with a network of canals with running water to evacuate waste.",
+    "category": 4,
+    "requires": [
+      [
+        32
+      ],
+      [
+        67
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 68,
+    "key": "tech_sledge",
+    "ru": "Салазки",
+    "en": "Sledge",
+    "descriptionRu": "Несущая мобильная платформа, установленная на деревянных рельсах и использующая животный жир для перемещения тяжелых грузов по земле с ограниченной рабочей силой, что повышает скорость и возможности строительства.",
+    "descriptionEn": "A load-bearing mobile platform mounted on wooden rails and using animal grease in order to move heavy loads across the ground with a limited workforce, improving construction speed and capabilities.",
+    "category": 4,
+    "requires": [
+      [
+        67
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 81,
+    "key": "tech_bronze",
+    "ru": "Обработка бронзы",
+    "en": "Bronze working",
+    "descriptionRu": "Знание того, как производить бронзу путем смешивания меди и олова, значительно повышая долговечность и прочность меди.",
+    "descriptionEn": "The knowledge of how to produce Bronze by mixing copper and tin, improving greatly the durability and solidity of copper.",
+    "category": 7,
+    "requires": [
+      [
+        117
+      ],
+      [
+        59
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 145,
+    "key": "tech_battleaxe",
+    "ru": "Боевой топор",
+    "en": "Battleaxe",
+    "descriptionRu": "Топор, специально предназначенный для боя.",
+    "descriptionEn": "An axe specifically designed for combat.",
+    "category": 8,
+    "requires": [
+      [
+        117
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 165,
+    "key": "tech_lhelmet",
+    "ru": "Шлем",
+    "en": "Helmet",
+    "descriptionRu": "Защитная часть брони, надетая на голову.",
+    "descriptionEn": "A protective piece of armor worn on the head.",
+    "category": 8,
+    "requires": [
+      [
+        117
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 178,
+    "key": "tech_goldsmth",
+    "ru": "Ювелирное дело",
+    "en": "Goldsmithing",
+    "descriptionRu": "Искусство работы с золотом и другими драгоценными металлами для изготовления декоративных предметов, таких как ювелирные изделия.",
+    "descriptionEn": "The art of working with Gold and other precious metals to craft decorative things such as jewelry.",
+    "category": 6,
+    "requires": [
+      [
+        177
+      ],
+      [
+        117
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 28,
+    "key": "tech_manure",
+    "ru": "Удобрение навозом",
+    "en": "Manure fertilizing",
+    "descriptionRu": "Оказывается добавление навоза в почву заставляет растения расти быстрее и выше, кто бы мог подумать?",
+    "descriptionEn": "It turns out that putting manure on the ground makes plants grow faster and bigger, who would have guessed ?",
+    "category": 5,
+    "requires": [
+      [
+        27
+      ],
+      [
+        21
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Fields efficiency +0.1",
+        "Эффективность полей +0,1"
+      ]
+    ],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 29,
+    "key": "tech_horsebckrid",
+    "ru": "Верховая езда",
+    "en": "Horseback riding",
+    "descriptionRu": "Мы одомашнили и обучили животных, чтобы ездить, сидя у них на спине!",
+    "descriptionEn": "We have trained and domesticated animals in order to be able to ride them directly sitting on their backs!",
+    "category": 8,
+    "requires": [
+      [
+        27
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 172,
+    "key": "tech_elephrid",
+    "ru": "Езда на слонах",
+    "en": "Elephant riding",
+    "descriptionRu": "Знание о том, как заботиться и приручать диких толстокожих, как обучать их разным задачам, например войне.",
+    "descriptionEn": "The knowledge of how to take care and tame wild pachyderms and how to train them for various tasks such as combat.",
+    "category": 8,
+    "requires": [
+      [
+        27
+      ],
+      [
+        144
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 15,
+    "key": "tech_transac",
+    "ru": "Отслеживание транзакций",
+    "en": "Transaction tracking",
+    "descriptionRu": "Мы отслеживаем акции, операции и платежи, делая небольшие следы в мокрой глине особым образом, известным только некоторым Поркосам, которые мы называем книжками. Больше не нужно все помнить! Это облегчает управление городом, и мы можем убедиться, что вещи перестают «забываться» или «теряться» ...",
+    "descriptionEn": "We keep track of stocks, transactions and payments by doing little marks in wet clay in a special way known only to some Porcos that we call the Scribes. No more need to remember everything! It makes managing the city much easier, and we can make sure things no longer get 'forgotten' or 'lost'...",
+    "category": 1,
+    "requires": [
+      [
+        9
+      ],
+      [
+        1
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 182,
+    "key": "tech_town",
+    "ru": "Администрация города",
+    "en": "Town administration",
+    "descriptionRu": "Развитие местной администрации, в которой работают государственные служащие, занимающиеся управлением делами города и прилегающих к нему региональных территорий.",
+    "descriptionEn": "The development of a local administration employing civil servants dedicad to administering affairs of the city and its attached Countryside territories.",
+    "category": 1,
+    "requires": [
+      [
+        181
+      ],
+      [
+        9
+      ]
+    ],
+    "expand": 1,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 38,
+    "key": "tech_storhaul",
+    "ru": "Перенос хранилищ",
+    "en": "Storage hauling",
+    "descriptionRu": "Использование вьючных животных и колесниц для улучшения хранения товаров на складах.",
+    "descriptionEn": "Using  pack animals and chariots to improve the manutention of goods in warehouses.",
+    "category": 4,
+    "requires": [
+      [
+        37
+      ],
+      [
+        66
+      ],
+      [
+        27
+      ],
+      [
+        35
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 19,
+    "key": "tech_packanim",
+    "ru": "Вьючные животные",
+    "en": "Pack animals",
+    "descriptionRu": "Теперь мы можем использовать некоторых животных для перевозки грузов, помещая тяжёлые мешки на спину и направляя их пешком.",
+    "descriptionEn": "We can now use some animals to carry cargo by placing heavy bags on their backs and leading them on foot.",
+    "category": 2,
+    "requires": [
+      [
+        18
+      ],
+      [
+        27
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 23,
+    "key": "tech_ard",
+    "ru": "Арг",
+    "en": "Ard",
+    "descriptionRu": "Сельскохозяйственный инструмент, состоящий из простого шипа, который тянут по почве тягловые животные. Делает вспашку полей проще и быстрее.",
+    "descriptionEn": "An agricultural tool consisting of a simple spike dragged through the soil and pulled by draft animals, making the preparation of fields much faster and easier.",
+    "category": 5,
+    "requires": [
+      [
+        22
+      ],
+      [
+        27
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 60,
+    "key": "tech_kiln",
+    "ru": "Килн",
+    "en": "Kiln",
+    "descriptionRu": "Килн - это теплоизолированная камера, дающая температуры, достаточные для завершения некоторых процессов, таких как затвердение, высыхание или химические превращения.",
+    "descriptionEn": "A kiln is a thermally insulated chamber that produces temperatures sufficient to complete some process, such as hardening, drying, or chemical changes.",
+    "category": 6,
+    "requires": [
+      [
+        58
+      ],
+      [
+        59
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 64,
+    "key": "tech_stonecut",
+    "ru": "Обработка камня",
+    "en": "Stonecutting",
+    "descriptionRu": "Возможность прорезать камень металлическими инструментами, чтобы придать им нужную форму.",
+    "descriptionEn": "The ability to cut through stone with metallic tools to shape them as desired.",
+    "category": 4,
+    "requires": [
+      [
+        63
+      ],
+      [
+        68
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 25
+  },
+  {
+    "id": 103,
+    "key": "tech_loom3",
+    "ru": "Ткацкий станок",
+    "en": "Handloom",
+    "descriptionRu": "Улучшенный станок, обеспечивающий более быстрое и эффективное производство ткани.",
+    "descriptionEn": "An improved loom allowing faster and more practical production of cloth.",
+    "category": 6,
+    "requires": [
+      [
+        102
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 109,
+    "key": "tech_rotgraz",
+    "ru": "Ротационный выпас",
+    "en": "Rotational grazing",
+    "descriptionRu": "Скот теперь регулярно перегоняется в загоны со свежей травой, чтобы исключить перевыпас и оптимизировать рост травы.",
+    "descriptionEn": "Livestock are now regularly rotated to fresh paddocks at the right time to prevent overgrazing and optimize grass growth.",
+    "category": 5,
+    "requires": [
+      [
+        27
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 121,
+    "key": "tech_knives",
+    "ru": "Нож мясника",
+    "en": "Knives",
+    "descriptionRu": "Как изготовить новые инструменты, специально предназначенные для разделывания туш.",
+    "descriptionEn": "How to make new tools specifically designed to facilitate butchery.",
+    "category": 6,
+    "requires": [
+      [
+        120
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 15
+  },
+  {
+    "id": 125,
+    "key": "tech_fishboat",
+    "ru": "Рыболовецкие лодки",
+    "en": "Fishing boats",
+    "descriptionRu": "Использование лодок для ловли крупной рыбы непосредственно в высоких водах вместо того, чтобы ограничиваться берегами.",
+    "descriptionEn": "Using boats to catch bigger fishes directly in high waters instead of being limited to the shores.",
+    "category": 6,
+    "requires": [
+      [
+        124
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 45
+  },
+  {
+    "id": 128,
+    "key": "tech_cuves",
+    "ru": "Баки",
+    "en": "Cuves",
+    "descriptionRu": "Мастерство создания больших металлических резервуаров для жидкостей, повышение качества и производительности в таких отраслях, как пивоваренные заводы.",
+    "descriptionEn": "The craftsmanship of building large metallic reservoirs for liquids, improving the quality and productivity of industries such as breweries.",
+    "category": 6,
+    "requires": [
+      [
+        127,
+        132
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 135,
+    "key": "tech_barrel",
+    "ru": "Бочки",
+    "en": "Barrel",
+    "descriptionRu": "Контейнер из досок, скреплённых металлическими обручами. Крепкая, разборная, оптимально использующая пространство и отлично подходит для выдержки и хранения алкоголя.",
+    "descriptionEn": "A container made of wooden planks held together with hoops of metal. Solid, dismountable, optimized space usage and perfect to age and store alcohols.",
+    "category": 6,
+    "requires": [
+      [
+        134,
+        137
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 140,
+    "key": "tech_furnitr",
+    "ru": "Изготовление мебели",
+    "en": "Furniture making",
+    "descriptionRu": "Как делать прекрасные предметы интерьера из дерева и металла.",
+    "descriptionEn": "How to produce fine pieces of furnitures for homes out of wood and metal.",
+    "category": 6,
+    "requires": [
+      [
+        81
+      ],
+      [
+        10
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 155,
+    "key": "tech_metshield",
+    "ru": "Металлический Щит",
+    "en": "Metal shield",
+    "descriptionRu": "Щит, усиленный металлическим покрытием, таким как бронза или железо, для дополнительного сопротивления.",
+    "descriptionEn": "A shield reinforced with metal plating such as bronze or iron for additional resistance.",
+    "category": 8,
+    "requires": [
+      [
+        154
+      ],
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 159,
+    "key": "tech_scalearm",
+    "ru": "Чешуйчатые доспехи",
+    "en": "Scale armor",
+    "descriptionRu": "Тип брони, состоящий из множества отдельных небольших чешуек брони, прикрепленных друг к другу и к подкладке из ткани или кожи в перекрывающихся рядах, обеспечивая хорошую защиту от ударов тупым предметом.",
+    "descriptionEn": "A type of armor made of many individual small armor scales attached to each other and to a backing of cloth or leather in overlapping rows, offering good protection against blunt force hits.",
+    "category": 8,
+    "requires": [
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 162,
+    "key": "tech_cuirass",
+    "ru": "Кираса",
+    "en": "Cuirass",
+    "descriptionRu": "Кусок тяжелой брони, состоящий из одного или нескольких кусков металла, покрывающий туловище.",
+    "descriptionEn": "A piece of heavy armor that is formed of a single or multiple pieces of metal which covers the torso.",
+    "category": 8,
+    "requires": [
+      [
+        81
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 166,
+    "key": "tech_hvhelmet",
+    "ru": "Тяжелый шлем",
+    "en": "Heavy helmet",
+    "descriptionRu": "Знание проектирования и изготовления шлемов из тяжелого металла для повышения защиты.",
+    "descriptionEn": "The knowledge of designing and crafting heavy metal helemets for increased protection.",
+    "category": 8,
+    "requires": [
+      [
+        165
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 153,
+    "key": "tech_compbow",
+    "ru": "Композитный лук",
+    "en": "Composite bow",
+    "descriptionRu": "Лук, изготовленный из рога, дерева и сухожилий, ламинированных вместе для лучшей производительности и меньшего размера, что делает его идеальным для конных лучников.",
+    "descriptionEn": "A bow made from horn, wood, and sinew laminated together for better performances and with a smaller size making it ideal for mounted archers.",
+    "category": 8,
+    "requires": [
+      [
+        150
+      ],
+      [
+        29
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 41,
+    "key": "tech_pictgrm",
+    "ru": "Письмо пиктограммами",
+    "en": "Pictogram writing",
+    "descriptionRu": "Написание об объектах, действиях и идеях с графическими знаками.",
+    "descriptionEn": "Writing about objects, actions and ideas with picture signs.",
+    "category": 3,
+    "requires": [
+      [
+        15
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 49,
+    "key": "tech_aritmet",
+    "ru": "Арифметика",
+    "en": "Aritmetics",
+    "descriptionRu": "Учение о цифрах, концентрирующееся на свойствах базовых операций сложения, вычитания, умножения и деления",
+    "descriptionEn": "The study of numbers, especially the properties of the traditional operations of addition, subtraction, multiplication and division.",
+    "category": 3,
+    "requires": [
+      [
+        15
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 300
+  },
+  {
+    "id": 184,
+    "key": "tech_council",
+    "ru": "Совет",
+    "en": "Council",
+    "descriptionRu": "Совет советников, исключительно посвященный оказанию помощи Лидеру в управлении. Они проводят свое время, вынюхивая вещи и время от времени решая проблемы или принимая решения от имени Лидера.",
+    "descriptionEn": "A council of advisors exclusively devoted in assisting the Leader in governance. They spend their time sniffing things and occasionally solving issues or taking decisions in behalf of the Leader.",
+    "category": 1,
+    "requires": [
+      [
+        15
+      ],
+      [
+        12
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows +1 Nation subordinate for Nation leaders.",
+        "Допускает подчинение 1 нации."
+      ]
+    ],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 82,
+    "key": "tech_bloomry",
+    "ru": "Примитивная глиняная печь",
+    "en": "Bloomery",
+    "descriptionRu": "Простая печь, способная достигать достаточно высоких температур, чтобы плавить большинство металлов.",
+    "descriptionEn": "A simple furnace capable of reaching temperatures high enough to smelt most metals.",
+    "category": 7,
+    "requires": [
+      [
+        80
+      ],
+      [
+        60
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 90
+  },
+  {
+    "id": 170,
+    "key": "tech_glaz",
+    "ru": "Глазурование",
+    "en": "Glazing",
+    "descriptionRu": "Глазурование - это процесс покрытия керамики стекловидными субстанциями, улучшающими внешний вид и прочность изделия. Кроме того, оно делает посуду непроницаемой для жидкости, что позволяет хранить её более эффективно.",
+    "descriptionEn": "Glazing is the process of coating ceramic with vitreous substances, improving the esthetic and solidity of pottery. It also makes it impermeable which allows it to hold liquids more efficiently.",
+    "category": 6,
+    "requires": [
+      [
+        169
+      ],
+      [
+        60
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 69,
+    "key": "tech_masonry",
+    "ru": "Масонство",
+    "en": "Masonry",
+    "descriptionRu": "Строительство сооружений из отдельных блоков, таких как камни или кирпичи, которые часто укладываются и скрепляются раствором.",
+    "descriptionEn": "The building of structures from individual units such as stones or bricks which are often laid in and bound together by mortar.",
+    "category": 4,
+    "requires": [
+      [
+        67
+      ],
+      [
+        60,
+        64
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 130,
+    "key": "tech_bread",
+    "ru": "Хлеб",
+    "en": "Bread leavening",
+    "descriptionRu": "Практика выпечки дрожжевого хлеба.",
+    "descriptionEn": "The practice of baking leavened bread.",
+    "category": 6,
+    "requires": [
+      [
+        167
+      ],
+      [
+        64
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 146,
+    "key": "tech_sword",
+    "ru": "Меч",
+    "en": "Sword",
+    "descriptionRu": "Холодное оружие ближнего боя, предназначенное для нанесения ударов или ударов противнику.",
+    "descriptionEn": "A bladed melee weapon intended for cutting or thrusting the opponent.",
+    "category": 8,
+    "requires": [
+      [
+        145
+      ],
+      [
+        81
+      ],
+      [
+        121
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 141,
+    "key": "tech_glue",
+    "ru": "Клей",
+    "en": "Glue",
+    "descriptionRu": "Клейкое вещество, получаемое из варёных частей животных, используемое для работы с деревом и производства мебели.",
+    "descriptionEn": "An adhesive substance produced from boiled animal materials, used for woodworking and the production of furniture.",
+    "category": 6,
+    "requires": [
+      [
+        140
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 42,
+    "key": "tech_phonetic",
+    "ru": "Фонетическое письмо",
+    "en": "Phonetic writing",
+    "descriptionRu": "Написание с ограниченным числом знаков, алфавит, представляющих разговорные звуки вместо вещей.",
+    "descriptionEn": "Writing with a limited number of signs, an alphabet, representing spoken sounds instead of things.",
+    "category": 3,
+    "requires": [
+      [
+        41
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 43,
+    "key": "tech_educ",
+    "ru": "Образование",
+    "en": "Education",
+    "descriptionRu": "Процесс облегчения обучения и передачи знаний, традиций, навыков, ценностей, убеждений и привычек.",
+    "descriptionEn": "The process of facilitating learning and the transmition of knowledge, traditions, skills, values, beliefs, and habits.",
+    "category": 3,
+    "requires": [
+      [
+        41
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 53,
+    "key": "tech_metrolog",
+    "ru": "Метрология",
+    "en": "Metrology",
+    "descriptionRu": "Использование стандартизованных единиц для измерения расстояния, объёма, веса и т.д.",
+    "descriptionEn": "The use of standardized units of measurements for things like distances, volumes or weights.",
+    "category": 3,
+    "requires": [
+      [
+        49
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 200
+  },
+  {
+    "id": 185,
+    "key": "tech_treaties",
+    "ru": "Дипломатические договоры",
+    "en": "Diplomatic treaties",
+    "descriptionRu": "Практика соблюдения официальных дипломатических договоров и обязательств.",
+    "descriptionEn": "The practice of upholding formal diplomatic treaties and engagements.",
+    "category": 1,
+    "requires": [
+      [
+        184
+      ],
+      [
+        41
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows +7 Nation subordinates for Nation leaders.",
+        "Позволяет иметь до 10 подчиненных из разных стран."
+      ]
+    ],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 189,
+    "key": "tech_tributaries",
+    "ru": "Заложники притоков",
+    "en": "Tributaries",
+    "descriptionRu": "Практика удержания заложников из государств, вассализированных силой, для обеспечения их лояльности и подчинения.",
+    "descriptionEn": "The practice of keeping hostages from states vassalized by force to ensure their loyalty and submission.",
+    "category": 1,
+    "requires": [
+      [
+        184
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 198,
+    "key": "tech_treasury",
+    "ru": "Казначейство",
+    "en": "Treasury",
+    "descriptionRu": "Разделение финансов Лидера и правительства.",
+    "descriptionEn": "The separation of the Leader and the Government's finances.",
+    "category": 1,
+    "requires": [
+      [
+        184
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 83,
+    "key": "tech_iron",
+    "ru": "Обработка металла",
+    "en": "Iron working",
+    "descriptionRu": "Знание железа, его различных руд, его добычи с помощью печей и того, как с ним работать.",
+    "descriptionEn": "The knowledge of Iron, its different ores, its extraction with furnaces, and how to work with it.",
+    "category": 7,
+    "requires": [
+      [
+        82
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 120
+  },
+  {
+    "id": 61,
+    "key": "tech_plaster",
+    "ru": "Штукатурка",
+    "en": "Plaster",
+    "descriptionRu": "Строительный материал, используемый как защитное или декоративное покрытие стен и перекрытий. Получается при нагревании Известняка до больших температур.",
+    "descriptionEn": "A building material used for the protective or decorative coating of walls and ceilings made by heating Lime at high temperature.",
+    "category": 4,
+    "requires": [
+      [
+        69
+      ],
+      [
+        60
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 131,
+    "key": "tech_yeast",
+    "ru": "Дрожжевое тесто",
+    "en": "Yeast dough",
+    "descriptionRu": "Как сохранить желанные свойства, полученные в случайной смеси дрожжей, оставляя и используя заново образцы с предыдущих партий, подмешивая их в тесто новых, и тем самым улучшить качество хлебной продукции.",
+    "descriptionEn": "How to preserve desired properties given by a randomly obtained mixture of yeasts by keeping and reusing samples of previous batches to mix them with the dough of the next ones, improving bread production.",
+    "category": 6,
+    "requires": [
+      [
+        130
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 44,
+    "key": "tech_paper",
+    "ru": "Бумага",
+    "en": "Paper",
+    "descriptionRu": "Тонкий листовой материал, полученный путем механической обработки волокон, полученных из дерева, тряпья, травы или других овощей, и используемый в качестве основы для письма.",
+    "descriptionEn": "A thin sheet material produced by mechanically processing fibres derived from wood, rags, grasses or other vegetables and used a support for writing.",
+    "category": 6,
+    "requires": [
+      [
+        41
+      ],
+      [
+        141
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 142,
+    "key": "tech_verneer",
+    "ru": "Фанера",
+    "en": "Vermeering",
+    "descriptionRu": "Технология склеивания тонких листов дерева для производства боле экономичного материала, сохраняющего прежние эстетические качества.",
+    "descriptionEn": "A technique of gluing thin sheets of wood together to produce a stronger and more economic piece of wood while retaining the same esthetic qualities.",
+    "category": 6,
+    "requires": [
+      [
+        141
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 46,
+    "key": "tech_diagnos",
+    "ru": "Диагностика",
+    "en": "Diagnosis",
+    "descriptionRu": "Процесс определения того, какое заболевание или состояние объясняет симптомы и признаки человека.",
+    "descriptionEn": "The process of determining which disease or condition explains a person's symptoms and signs.",
+    "category": 3,
+    "requires": [
+      [
+        3
+      ],
+      [
+        43
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 47,
+    "key": "tech_academ",
+    "ru": "Академия",
+    "en": "Academia",
+    "descriptionRu": "Учреждения высшего образования и исследования.",
+    "descriptionEn": "Institutions of higher learning and research.",
+    "category": 3,
+    "requires": [
+      [
+        43
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 200
+  },
+  {
+    "id": 187,
+    "key": "tech_vassalage",
+    "ru": "Вассалитет",
+    "en": "Vassalage",
+    "descriptionRu": "Установление более сложных иерархических отношений, в которых Лорды и Лорды устанавливают взаимные обязательства и обязуются быть лояльными.",
+    "descriptionEn": "The establishment of more complex laddered hierachic relations where Liedges and Lords establish mutual obligations and commit to loyalty.",
+    "category": 1,
+    "requires": [
+      [
+        17
+      ],
+      [
+        185
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows having Nation subordinates even if you're not the Nation leader.",
+        "Позволяет иметь подчиненных нации, даже если вы не являетесь лидером нации."
+      ]
+    ],
+    "knowledgeSpace": 75
+  },
+  {
+    "id": 13,
+    "key": "tech_coing",
+    "ru": "Чеканка монет",
+    "en": "Coinage",
+    "descriptionRu": "Правительство гарантировало и стандартизовала валюту для увеличения доверия и возможности обмена.",
+    "descriptionEn": "A government garanteed and standardized currency to increase trust and facility of exchanges.",
+    "category": 2,
+    "requires": [
+      [
+        198
+      ],
+      [
+        14
+      ],
+      [
+        15
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 186,
+    "key": "tech_regions",
+    "ru": "Региональные администрации",
+    "en": "Regional administrations",
+    "descriptionRu": "Организация территории на отдельные регионы, каждый из которых имеет свою собственную администрацию и надзор, объединенные под управлением центрального правительства.",
+    "descriptionEn": "The organization of territory into separated regions each one with its own administration and oversight, federated under a central government.",
+    "category": 1,
+    "requires": [
+      [
+        198
+      ],
+      [
+        182
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 20,
+    "key": "tech_tradewg",
+    "ru": "Торговые вагоны",
+    "en": "Trade Wagons",
+    "descriptionRu": "Теперь мы используем колёсные тележки, вытащенные животными для перевозки больших грузов.",
+    "descriptionEn": "We now use wheeled carts pulled by animals to carry large amounts of cargo.",
+    "category": 2,
+    "requires": [
+      [
+        19
+      ],
+      [
+        35
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 24,
+    "key": "tech_plough",
+    "ru": "Плуг",
+    "en": "Plough",
+    "descriptionRu": "Большое приспособление с одним или несколькими лезвиями, закрепленными на раме, которое тянут по почве, чтобы перевернуть верхний слой и прорезать борозду, перед посадкой семян. Увеличивает урожайность и однородность полей.",
+    "descriptionEn": "A large farming tool with one or more blades fixed in a frame, drawn over soil to turn it over and cut furrows in preparation for the planting of seeds, increasing fertility and homogeneity of the fields.",
+    "category": 5,
+    "requires": [
+      [
+        23
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 91,
+    "key": "tech_miningtl",
+    "ru": "Инструменты добычи",
+    "en": "Mining tools",
+    "descriptionRu": "Опыт создания инструментов и оборудования, специализирующихся на добыче полезных ископаемых.",
+    "descriptionEn": "The expertise of crafting tools and equipment specialized for mining.",
+    "category": 7,
+    "requires": [
+      [
+        79
+      ],
+      [
+        81,
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 110,
+    "key": "tech_cattleliers",
+    "ru": "Выпас на лошади",
+    "en": "Cattleliers",
+    "descriptionRu": "Справляться и направлять скотину, сидя на лошади, гораздо легче и эффективней!",
+    "descriptionEn": "Handling and managing the livestocks is much easier and efficient on horseback!",
+    "category": 5,
+    "requires": [
+      [
+        109
+      ],
+      [
+        29
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 119,
+    "key": "tech_forg",
+    "ru": "Ковка",
+    "en": "Forging",
+    "descriptionRu": "Искусство обработки железа молотком.",
+    "descriptionEn": "The art of working iron by hammering it.",
+    "category": 7,
+    "requires": [
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 1000
+  },
+  {
+    "id": 122,
+    "key": "tech_sausg",
+    "ru": "Сосиски",
+    "en": "Sausages",
+    "descriptionRu": "Способ переработки свежего мяса, позволяющий хранить его дольше.",
+    "descriptionEn": "Sausages are a way to process fresh meat allowing for a longer conservation.",
+    "category": 6,
+    "requires": [
+      [
+        121
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 25
+  },
+  {
+    "id": 126,
+    "key": "tech_gillnet",
+    "ru": "Жаберные рыболовецкие сети",
+    "en": "Gillnets",
+    "descriptionRu": "Жаберные сети состоят из вертикальных панелей сетки, которые свисают с лески с равномерно расположенными поплавками, удерживающими леску на поверхности воды, запутывая рыб, которые сталкиваются с сетью.",
+    "descriptionEn": "Gill nets are composed of vertical panels of netting that hang from a line with regularly spaced floaters that hold the line on the surface of the water, entangling fishes who collide with the net.",
+    "category": 6,
+    "requires": [
+      [
+        125
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 129,
+    "key": "tech_hops",
+    "ru": "Хмель",
+    "en": "Hops",
+    "descriptionRu": "Практика добавления хмеля в пивоварение, который не только придает пиву горечь и аромат, но и действует как агент стабильности, увеличивая срок его хранения.",
+    "descriptionEn": "The practice of adding Hops in brewing which not only adds bitterness and flavouring to beer but also acts as a stability agent increasing its shelf life.",
+    "category": 6,
+    "requires": [
+      [
+        127
+      ],
+      [
+        128
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 90
+  },
+  {
+    "id": 133,
+    "key": "tech_alambic",
+    "ru": "Медный перегонный куб",
+    "en": "Alambic",
+    "descriptionRu": "Устройство, позволяющее отделять различные вещества от жидкости, применяемое в основном для дистилляции алкогольных напитков.",
+    "descriptionEn": "A device that allows to separate different substances from a liquid, used mainly to distillate alcoholic beverages.",
+    "category": 6,
+    "requires": [
+      [
+        132
+      ],
+      [
+        128
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 90
+  },
+  {
+    "id": 151,
+    "key": "tech_longbow",
+    "ru": "Большой лук",
+    "en": "Longbow",
+    "descriptionRu": "Тип лука, который является высоким, позволяя опытным лучникам довольно долго и мощно натягивать его.",
+    "descriptionEn": "A type of bow that is tall, allowing experienced archers a fairly long and powerful draw.",
+    "category": 8,
+    "requires": [
+      [
+        150
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 156,
+    "key": "tech_hvshield",
+    "ru": "Тяжёлый Щит",
+    "en": "Heavy shield",
+    "descriptionRu": "Очень большой щит, усиленный металлическим покрытием, таким как бронза или железо.",
+    "descriptionEn": "A very large shield reinforced with metal plating such as bronze or iron.",
+    "category": 8,
+    "requires": [
+      [
+        155
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 160,
+    "key": "tech_brigdn",
+    "ru": "Бригандина",
+    "en": "Brigandine",
+    "descriptionRu": "Предмет одежды из плотной ткани и кожи с подкладкой из небольших продолговатых стальных пластин, приклепанных к ткани, обеспечивает хороший компромисс между мобильностью, стоимостью и защитой.",
+    "descriptionEn": "A garment of heavy cloth and leather lined with small oblong steel plates riveted to the fabric providing a good compromise of mobility, cost, and protection.",
+    "category": 8,
+    "requires": [
+      [
+        159
+      ],
+      [
+        158
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 62,
+    "key": "tech_concrete",
+    "ru": "Бетон",
+    "en": "Concrete",
+    "descriptionRu": "Тип раствора, который застывает за счет гидратации (с водой) вместо карбонизации (поглощения CO2), позволяя ему застывать и противостоять присутствию воды.",
+    "descriptionEn": "A type of mortar that sets through hydration (with water) instead of carbonation (absorbing CO2), allowing it to set and resist the presence of water.",
+    "category": 4,
+    "requires": [
+      [
+        61
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 45,
+    "key": "tech_paparmor",
+    "ru": "Бумажные доспехи",
+    "en": "Paper armor",
+    "descriptionRu": "Броня из слоистой бумаги, которая удивительно эффективна для своей себестоимости.",
+    "descriptionEn": "An armor made of layered paper that is surprisingly efficient for its production cost.",
+    "category": 8,
+    "requires": [
+      [
+        44
+      ],
+      [
+        159
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 7,
+    "key": "tech_gov",
+    "ru": "Правительство",
+    "en": "Governance",
+    "descriptionRu": "Группа Порко, исключительно посвященная управлению и контролю сообщества. Они проводят время, обнюхивая вещи и время от времени решая вопросы или принимая решения для всего населения.",
+    "descriptionEn": "An organized and hierarchized gorvernment composed of Civil Servants and regulated by formal laws.",
+    "category": 1,
+    "requires": [
+      [
+        17
+      ],
+      [
+        47
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 48,
+    "key": "tech_philo",
+    "ru": "Философия",
+    "en": "Philosophy",
+    "descriptionRu": "Изучение общих и фундаментальных проблем, касающихся таких понятий, как бытие, знание, ценности, сознание, разум и язык.",
+    "descriptionEn": "The study of general and fundamental problems concerning matters such as existence, knowledge, values, reason, mind, and language.",
+    "category": 3,
+    "requires": [
+      [
+        47
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 300
+  },
+  {
+    "id": 50,
+    "key": "tech_algebr",
+    "ru": "Алгебра",
+    "en": "Algebra",
+    "descriptionRu": "Язык чисел и операций над ними, алгебра - это раздел математики, изучающий символы и правила их преобразования.",
+    "descriptionEn": "A 'language' for numbers and operations, algebra is the study of mathematical symbols and the rules for manipulating these symbols.",
+    "category": 3,
+    "requires": [
+      [
+        47
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 400
+  },
+  {
+    "id": 52,
+    "key": "tech_geometry",
+    "ru": "Геометрия",
+    "en": "Geometry",
+    "descriptionRu": "Раздел математики занимающийся вопросами формы, размера, относительного расположения фигур и свойствами пространства.",
+    "descriptionEn": "A branch of mathematics concerned with questions of shape, size, relative position of figures, and the properties of space.",
+    "category": 3,
+    "requires": [
+      [
+        47
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 200
+  },
+  {
+    "id": 94,
+    "key": "tech_grndmining",
+    "ru": "Подземная добыча",
+    "en": "Underground mining",
+    "descriptionRu": "Опыт рытья подземных галерей, а также разведки и разработки подземных рудных месторождений.",
+    "descriptionEn": "The expertise of digging underground galleries and of surveying and exploiting underground ore deposits.",
+    "category": 7,
+    "requires": [
+      [
+        91
+      ],
+      [
+        67
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 87,
+    "key": "tech_steel",
+    "ru": "Сталь",
+    "en": "Steel",
+    "descriptionRu": "Сплав железа с углеродом большой стойкости и гибкости, используемый для улучшения инструментов и оружия.",
+    "descriptionEn": "An alloy of Iron with carbon of great resistance and flexibility used to improve tools and weapons.",
+    "category": 7,
+    "requires": [
+      [
+        119
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 1000
+  },
+  {
+    "id": 148,
+    "key": "tech_longsword",
+    "ru": "Длинный меч",
+    "en": "Longsword",
+    "descriptionRu": "Тип меча, характеризующийся наличием крестообразной рукояти с рукоятью для двуручного использования и значительной длины.",
+    "descriptionEn": "A type of sword characterized as having a cruciform hilt with a grip for two-handed use and of significant length.",
+    "category": 8,
+    "requires": [
+      [
+        146
+      ],
+      [
+        119
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 163,
+    "key": "tech_lamnrarm",
+    "ru": "Ламеллярные доспехи",
+    "en": "Laminar armor",
+    "descriptionRu": "Броня, изготовленная из перекрывающихся рядов или полос сплошных броневых пластин, обеспечивающих лучшую подвижность, чем сплошные кирасы.",
+    "descriptionEn": "An armor made from overlapping rows or bands of solid armor plates providing better mobility than solid cuirasses.",
+    "category": 8,
+    "requires": [
+      [
+        162
+      ],
+      [
+        159
+      ],
+      [
+        119
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 16,
+    "key": "tech_tax",
+    "ru": "Налогообложение",
+    "en": "Taxation",
+    "descriptionRu": "Лучшая система налогообложения, позволяющая более эффективный сбор.",
+    "descriptionEn": "An organized system of monetary taxation.",
+    "category": 1,
+    "requires": [
+      [
+        7
+      ],
+      [
+        13
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 30,
+    "key": "tech_soilcol",
+    "ru": "Сборщики земли",
+    "en": "Soil collectors",
+    "descriptionRu": "Сбор отходов населения для использования в качестве удобрения в сельском хозяйстве.",
+    "descriptionEn": "Collecting population waste to use as fertilizer in agriculture.",
+    "category": 5,
+    "requires": [
+      [
+        7
+      ],
+      [
+        28
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 70,
+    "key": "tech_constrplan",
+    "ru": "Планирование строительства",
+    "en": "Construction planning",
+    "descriptionRu": "Управление землепользованием и координация всех строительных работ центральным административным органом, также отвечающим за развитие инфраструктуры, которая приносит пользу всем, например, отслеживание городских улиц и дорог общего пользования.",
+    "descriptionEn": "The management of land use and coordination of all constructions by a central administrative authority also in charge of developing infrastructures that benefit all such as tracing public city streets and roads.",
+    "category": 4,
+    "requires": [
+      [
+        67
+      ],
+      [
+        7
+      ],
+      [
+        53
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 188,
+    "key": "tech_court",
+    "ru": "Суд",
+    "en": "Court",
+    "descriptionRu": "Создание Двора для приема и развлечения вассалов и подчиненных с целью улучшения их управления и лучшего контроля над ними.",
+    "descriptionEn": "The establishment of a Court to host and entertain vassals and subordinates in order to improve their management and better control them.",
+    "category": 1,
+    "requires": [
+      [
+        7
+      ],
+      [
+        187
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 191,
+    "key": "tech_postal",
+    "ru": "Почтовая служба",
+    "en": "Postal service",
+    "descriptionRu": "Организованная служба курьеров и ретрансляторов, специализирующаяся на передаче письменных документов и сообщений между городами.",
+    "descriptionEn": "An organized service of messengers and relays specialized in carrying written documents and messages between cities.",
+    "category": 1,
+    "requires": [
+      [
+        190
+      ],
+      [
+        29
+      ],
+      [
+        7
+      ]
+    ],
+    "expand": 2,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 192,
+    "key": "tech_democracy",
+    "ru": "Демократия",
+    "en": "Democracy",
+    "descriptionRu": "Управление как прямая демократия, где граждане голосуют и участвуют в управлении напрямую, и где большинство правит без какого-либо лидера или представителей.",
+    "descriptionEn": "Governance as a direct democracy where citizens vote and participate in governance directly, and where the majority rules without any leader or representatives.",
+    "category": 1,
+    "requires": [
+      [
+        7
+      ],
+      [
+        48
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 150
+  },
+  {
+    "id": 193,
+    "key": "tech_lawmaking",
+    "ru": "Законотворчество",
+    "en": "Lawmaking",
+    "descriptionRu": "Институт государственных служащих, специализирующийся на законотворчестве.",
+    "descriptionEn": "An institution of Civil Servants specialized in Lawmaking.",
+    "category": 1,
+    "requires": [
+      [
+        7
+      ],
+      [
+        48
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 150
+  },
+  {
+    "id": 51,
+    "key": "tech_calculus",
+    "ru": "Высшая математика",
+    "en": "Calculus",
+    "descriptionRu": "Математическое учение о непрерывности, соединяющее алгебру и геометрию.",
+    "descriptionEn": "The mathematical study of continuous change through the reunion of algebra and geometry.",
+    "category": 3,
+    "requires": [
+      [
+        50
+      ],
+      [
+        52
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 500
+  },
+  {
+    "id": 77,
+    "key": "tech_lever",
+    "ru": "Рычаги",
+    "en": "Lever",
+    "descriptionRu": "Простая машина, состоящая из балки или жесткого стержня, вращающегося на неподвижном шарнире, что позволяет усилить входное усилие для обеспечения большего выходного усилия, значительно улучшая способность управлять тяжелыми нагрузками при управлении и строительстве.",
+    "descriptionEn": "A simple machine consisting of a beam or rigid rod pivoted at a fixed hinge that allows to amplify an input force to provide a greater output force, improving greatly the ability to manipulate heavy loads in manutention and construction.",
+    "category": 4,
+    "requires": [
+      [
+        66
+      ],
+      [
+        52
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows rising terrain underwater",
+        "Allows rising terrain underwater"
+      ]
+    ],
+    "knowledgeSpace": 20
+  },
+  {
+    "id": 89,
+    "key": "tech_cementation",
+    "ru": "Цементирование",
+    "en": "Cementation",
+    "descriptionRu": "Процесс производства стали путем науглероживания \"кованого\" железа (без углерода) с помощью специализированных печей, нагревающих железные прутки и древесный уголь, упакованные вместе чередующимися слоями для вливания углерода в железо.",
+    "descriptionEn": "A process for making steel by carburization of 'wrought' iron (no carbon) with specialized furnaces heating iron bars and charcoal packed together in alternating layers to infuse carbon into iron.",
+    "category": 7,
+    "requires": [
+      [
+        87
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 10000
+  },
+  {
+    "id": 92,
+    "key": "tech_pickaxe",
+    "ru": "Кирка",
+    "en": "Pickaxe",
+    "descriptionRu": "Стальной инструмент для разрушения горных пород.",
+    "descriptionEn": "A steel tool for breaking rock.",
+    "category": 7,
+    "requires": [
+      [
+        87
+      ],
+      [
+        91
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 147,
+    "key": "tech_warham",
+    "ru": "Боевой молот",
+    "en": "Warhammer",
+    "descriptionRu": "Оружие с длинной рукоятью, полученное из этого инструмента и особенно эффективное против тяжелой брони, такой как стальные пластины.",
+    "descriptionEn": "A long-handled weapon derived from the tool and especially efficient against heavy armor such as steel plates.",
+    "category": 8,
+    "requires": [
+      [
+        145
+      ],
+      [
+        87
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 149,
+    "key": "tech_helbard",
+    "ru": "Алебарда",
+    "en": "Helbard",
+    "descriptionRu": "Двуручное шестовое оружие, сочетающее в себе пронзительную атаку копьями и режущими или боевыми топорами.",
+    "descriptionEn": "A two-handed pole weapon combining the piercing attack of spears and the cutting or battle axes.",
+    "category": 8,
+    "requires": [
+      [
+        144
+      ],
+      [
+        87
+      ],
+      [
+        146
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 157,
+    "key": "tech_stlshld",
+    "ru": "Стальной Щит",
+    "en": "Steel shield",
+    "descriptionRu": "Щит, усиленный сталью для дополнительного сопротивления, оставаясь при этом легче, чем другие металлические щиты.",
+    "descriptionEn": "Shield reinforced with steel for addionnal resistance while remaining lighter than other metallic shields.",
+    "category": 8,
+    "requires": [
+      [
+        155
+      ],
+      [
+        87
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 161,
+    "key": "tech_chnmail",
+    "ru": "Кольчуга",
+    "en": "Chainmail",
+    "descriptionRu": "Тип брони, состоящий из небольших металлических колец, соединенных вместе в виде сетки, обеспечивающей отличную защиту от колющих и режущих ударов.",
+    "descriptionEn": "A type of armor consisting of small metal rings linked together in a pattern to form a mesh providing great protection against piercing and slashing blows.",
+    "category": 8,
+    "requires": [
+      [
+        160
+      ],
+      [
+        87
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 164,
+    "key": "tech_platearm",
+    "ru": "Латные доспехи",
+    "en": "Plate armor",
+    "descriptionRu": "Тип брони, изготовленной из тщательно сочлененных стальных пластин, полностью закрывающих владельца и обеспечивающих его максимальную защиту, оставаясь при этом максимально легким.",
+    "descriptionEn": "A type of armor made from carefully articulated steel plates entirely encasing the wearer and providing extreme protection to its wearer while remaining as light as possible.",
+    "category": 8,
+    "requires": [
+      [
+        163
+      ],
+      [
+        87
+      ],
+      [
+        166
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 120
+  },
+  {
+    "id": 71,
+    "key": "tech_archtct",
+    "ru": "Архитекторы",
+    "en": "Architects",
+    "descriptionRu": "Опытные строители сосредоточились только на проектировании и планировке зданий. Их специализированные знания в области математики и планирования позволяют строить гораздо более совершенные и сложные конструкции.",
+    "descriptionEn": "Expert builders focused only on the design and planning of buildings. Their specialized knowledges in mathematics and plan making allows for the construction of much more refined and complex structures.",
+    "category": 4,
+    "requires": [
+      [
+        70
+      ],
+      [
+        52
+      ]
+    ],
+    "expand": 0,
+    "effects": [
+      [
+        "Allows underwater sustainment walls",
+        "Allows underwater sustainment walls"
+      ]
+    ],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 171,
+    "key": "tech_garden",
+    "ru": "Садоводство",
+    "en": "Gardens",
+    "descriptionRu": "Искусство ухаживания, выращивания и высаживания растение для эстетических целей.",
+    "descriptionEn": "The art of tending, cultivating and arranging plants for esthetical purposes.",
+    "category": 4,
+    "requires": [
+      [
+        70
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 183,
+    "key": "tech_city",
+    "ru": "Администрация города",
+    "en": "City administration",
+    "descriptionRu": "Развитие организованного регионального правительства, в котором работают государственные служащие, управляющие региональной столицей и всеми территориями региона.",
+    "descriptionEn": "The development of an organized regional government employing civil servants administering the regional capital and all the territories of the region.",
+    "category": 1,
+    "requires": [
+      [
+        182
+      ],
+      [
+        70
+      ],
+      [
+        16
+      ]
+    ],
+    "expand": 1,
+    "effects": [],
+    "knowledgeSpace": 250
+  },
+  {
+    "id": 194,
+    "key": "tech_republic",
+    "ru": "Республика",
+    "en": "Republic",
+    "descriptionRu": "Управление как республика, где государственные деятели правят от имени народа.",
+    "descriptionEn": "Governance as a republic where statespigs rule in the name of the people.",
+    "category": 1,
+    "requires": [
+      [
+        192
+      ],
+      [
+        193
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 300
+  },
+  {
+    "id": 195,
+    "key": "tech_statedprt",
+    "ru": "Государственные департаменты",
+    "en": "State Departments",
+    "descriptionRu": "Расширение административной деятельности в различных департаментах со специализированными государственными служащими, сосредоточенными на управлении уникальным аспектом управления, повышении административного потенциала правительства.",
+    "descriptionEn": "Expanding administration into different departments with specialized civil servants focusing on the management of a unique aspect of governance, improving the administrative capacity of the government.",
+    "category": 1,
+    "requires": [
+      [
+        193
+      ]
+    ],
+    "expand": 1,
+    "effects": [],
+    "knowledgeSpace": 500
+  },
+  {
+    "id": 196,
+    "key": "tech_archives",
+    "ru": "Архивирование",
+    "en": "Archiving",
+    "descriptionRu": "Практика организации и ведения архивов для улучшения администрирования.",
+    "descriptionEn": "The practice of organizing and maintaining archives to improve administration.",
+    "category": 1,
+    "requires": [
+      [
+        193
+      ]
+    ],
+    "expand": 1,
+    "effects": [],
+    "knowledgeSpace": 500
+  },
+  {
+    "id": 65,
+    "key": "tech_quarr",
+    "ru": "Карьерная добыча",
+    "en": "Quarrying",
+    "descriptionRu": "Организованная выемка тяжелых каменных блоков.",
+    "descriptionEn": "The organized excavaction of heavy stone blocs.",
+    "category": 4,
+    "requires": [
+      [
+        64
+      ],
+      [
+        83
+      ],
+      [
+        77
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 107,
+    "key": "tech_pulley",
+    "ru": "Тележки",
+    "en": "Pulley",
+    "descriptionRu": "Колесо на оси или валу, предназначенное для поддержки движения и изменения направления натянутого троса или ремня или передачи мощности между валом и тросом или ремнем.",
+    "descriptionEn": "A wheel on an axle or shaft that is designed to support movement and change of direction of a taut cable or belt, or transfer of power between the shaft and cable or belt.",
+    "category": 4,
+    "requires": [
+      [
+        77
+      ],
+      [
+        35
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 139,
+    "key": "tech_beamprss",
+    "ru": "Рычажный пресс",
+    "en": "Beam press",
+    "descriptionRu": "Рычажный пресс позволяет извлекать сок из фруктов более эффективно, чем при давке руками или ногами. Использует принцип рычага. Имеет большую горизонтальную балку, закреплённую на верху приподнятой платформы с углублением, в которое кладутся фрукты.",
+    "descriptionEn": "The beam press allows to extract juice out of fruits more efficiently than hand or foot crushing, using the principle of the lever with a large horizontal beam on top of an elevated platform that contains a shallow basin where the fruits are placed.",
+    "category": 6,
+    "requires": [
+      [
+        138
+      ],
+      [
+        77
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 120
+  },
+  {
+    "id": 54,
+    "key": "tech_engineer",
+    "ru": "Инженерия",
+    "en": "Engineering",
+    "descriptionRu": "Применение математики и научных знаний, чтобы изобретать, строить, исследовать и улучшать орудия и механизмы.",
+    "descriptionEn": "The application of mathematics and scientific knowledges to invent, build, research, and improve things like machines and tools.",
+    "category": 3,
+    "requires": [
+      [
+        47
+      ],
+      [
+        71
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 400
+  },
+  {
+    "id": 55,
+    "key": "tech_runwat",
+    "ru": "Текущая вода",
+    "en": "Running water",
+    "descriptionRu": "Опыт управления транспортировкой воды на большие расстояния для ее подачи непосредственно в здания.",
+    "descriptionEn": "The expertise of managing the transportation of water across distance to provide it directly into buildings.",
+    "category": 4,
+    "requires": [
+      [
+        34
+      ],
+      [
+        71
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 72,
+    "key": "tech_corbarch",
+    "ru": "Скошенная арка",
+    "en": "Corbelled arch",
+    "descriptionRu": "Повышая эффективность несущей способности по сравнению с конструкцией столбов и перемычек, этот тип арочного метода строительства использует архитектурную технику карнизов для перекрытия больших пространств в стенах.",
+    "descriptionEn": "An improvement in load-bearing efficiency over the post and lintel design, this type of arch construction method uses the architectural technique of corbeling to span larger spaces in walls.",
+    "category": 4,
+    "requires": [
+      [
+        71
+      ],
+      [
+        69
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 40
+  },
+  {
+    "id": 73,
+    "key": "tech_column",
+    "ru": "Строительство опор и перекладин",
+    "en": "Post & lintel building",
+    "descriptionRu": "Строительная система, в которой прочные горизонтальные элементы удерживаются прочными вертикальными элементами с большими промежутками между ними.",
+    "descriptionEn": "A building system where strong horizontal elements are held up by strong vertical elements with large spaces between them.",
+    "category": 4,
+    "requires": [
+      [
+        71
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30
+  },
+  {
+    "id": 95,
+    "key": "tech_ventshaft",
+    "ru": "Вентиляционные шахты",
+    "en": "Ventilation shafts",
+    "descriptionRu": "Как улучшить и управлять подачей воздуха в штреках, чтобы строить более глубокие и продуктивные шахты.",
+    "descriptionEn": "How to improve and manage the air ventilation of mining galleries, allowing for deeper and more productive mines.",
+    "category": 7,
+    "requires": [
+      [
+        94
+      ],
+      [
+        71
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 120
+  },
+  {
+    "id": 197,
+    "key": "tech_prefects",
+    "ru": "Префекты",
+    "en": "Prefects",
+    "descriptionRu": "Государственные служащие правительства, созданные в подчиненных штатах для улучшения их управления и связи с ними.",
+    "descriptionEn": "Civil servants of the government established in subordinate states to improve their management and communication with them.",
+    "category": 1,
+    "requires": [
+      [
+        195
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 300
+  },
+  {
+    "id": 78,
+    "key": "tech_trdwheelcr",
+    "ru": "Колёсный кран",
+    "en": "Treadwheel crane",
+    "descriptionRu": "Деревянный, приводимый в действие свиньями, подъемно-опускной кран, используемый в строительстве и эксплуатации с использованием шкивов и противовесов для обработки тяжелых грузов с небольшой мощностью свиньи.",
+    "descriptionEn": "A wooden, swine powered, hoisting and lowering crane used in construction and manutention using pulleys and counterweights to handle heavy loads with little pigpower.",
+    "category": 4,
+    "requires": [
+      [
+        107
+      ],
+      [
+        54
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 97,
+    "key": "tech_gear",
+    "ru": "tech_gear",
+    "en": "tech_gear",
+    "descriptionRu": "",
+    "descriptionEn": "",
+    "category": 4,
+    "requires": [
+      [
+        54
+      ],
+      [
+        83
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 104,
+    "key": "tech_loom4",
+    "ru": "Большой ткацкий станок",
+    "en": "Foot-treadle floor loom",
+    "descriptionRu": "Большой ткацкий станок стоящий прямо на полу и использующий педали, называемые подножками, для управления.",
+    "descriptionEn": "A larger loom that sits directly on the floor and uses foot pedals called treadles to control its mechanisms.",
+    "category": 6,
+    "requires": [
+      [
+        103
+      ],
+      [
+        54
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 118,
+    "key": "tech_bllws",
+    "ru": "Кузнечные меха",
+    "en": "Bellows",
+    "descriptionRu": "Механическое устройство, позволяющее вдувать воздух в печи, повышая их эффективность и качество.",
+    "descriptionEn": "A mechanical device that allows to blow air into furnaces, improving their efficiency and quality.",
+    "category": 7,
+    "requires": [
+      [
+        83
+      ],
+      [
+        54
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 140
+  },
+  {
+    "id": 56,
+    "key": "tech_baths",
+    "ru": "Ванны",
+    "en": "Baths",
+    "descriptionRu": "Опыт строительства комплексных общественных бань с бассейнами, подогреваемой водой и саунами.",
+    "descriptionEn": "The expertise of building complex public baths with pools, heated water, and saunas.",
+    "category": 4,
+    "requires": [
+      [
+        55
+      ],
+      [
+        61
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 74,
+    "key": "tech_archbdg",
+    "ru": "Строительство арок",
+    "en": "Arch building",
+    "descriptionRu": "Архитектурный опыт строительства полностью самонесущих арок. Эта улучшенная несущая система позволяет создавать более легкие и высокие конструкции с большим количеством отверстий.",
+    "descriptionEn": "The architectural expertise of building fully self-supporting arches. This improved load-bearing system allows to create lighter and taller structures with more openings.",
+    "category": 4,
+    "requires": [
+      [
+        73
+      ],
+      [
+        72
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 39,
+    "key": "tech_storheav",
+    "ru": "Перенос тяжёлого",
+    "en": "Heavy lifting",
+    "descriptionRu": "Использование инженерных и беговых колес для улучшения хранения товаров на складах.",
+    "descriptionEn": "Using engineering and treadwheels to improve the manutention of goods in warehouses.",
+    "category": 4,
+    "requires": [
+      [
+        38
+      ],
+      [
+        78
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 60
+  },
+  {
+    "id": 111,
+    "key": "tech_quarrhv",
+    "ru": "Тяжёлая карьерная добыча",
+    "en": "Heavy quarrying",
+    "descriptionRu": "Улучшение разработки карьеров с помощью инженерной механики и колесных кранов.",
+    "descriptionEn": "Improving quarrying with engineering mechanics and treadwheel cranes.",
+    "category": 4,
+    "requires": [
+      [
+        65
+      ],
+      [
+        78
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 50
+  },
+  {
+    "id": 93,
+    "key": "tech_orecrush",
+    "ru": "Рудоломная мельница",
+    "en": "Ore crusher mill",
+    "descriptionRu": "Мельница, используемая для механического дробления руды на более мелкие куски, повышающая эффективность и качество переработки руды.",
+    "descriptionEn": "A mill used to mechanically crush ores in smaller pieces, improving the efficiency and quality of ore refinement.",
+    "category": 7,
+    "requires": [
+      [
+        92
+      ],
+      [
+        97
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 98,
+    "key": "tech_windpow",
+    "ru": "tech_windpow",
+    "en": "tech_windpow",
+    "descriptionRu": "",
+    "descriptionEn": "",
+    "category": 4,
+    "requires": [
+      [
+        97
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 99,
+    "key": "tech_hydropow",
+    "ru": "tech_hydropow",
+    "en": "tech_hydropow",
+    "descriptionRu": "",
+    "descriptionEn": "",
+    "category": 4,
+    "requires": [
+      [
+        97
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 136,
+    "key": "tech_baskpress",
+    "ru": "Корзинный пресс",
+    "en": "Basket press",
+    "descriptionRu": "Механический пресс, использующий кабестан, чтобы давить фрукты в деревянной корзине с вертикальными направляющими. Заменяет старый рычажный  пресс.",
+    "descriptionEn": "A mechanical press using a capstan to provide pressure over fruits placed in a wooden basket with vertical slats, replacing older beam press technique.",
+    "category": 6,
+    "requires": [
+      [
+        135
+      ],
+      [
+        97
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 152,
+    "key": "tech_crossbow",
+    "ru": "Арбалет",
+    "en": "Crossbow",
+    "descriptionRu": "Механический лук, который не требует силы для поддержания натянутости лука и требует меньше тренировок от владельца.",
+    "descriptionEn": "A mechanical bow that does not require force to maintain the bow's draw and requires less training from the wielder.",
+    "category": 8,
+    "requires": [
+      [
+        150
+      ],
+      [
+        83
+      ],
+      [
+        97
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 84,
+    "key": "tech_blastfurn",
+    "ru": "Доменная печь",
+    "en": "Blast furnace",
+    "descriptionRu": "Печь, достаточно мощная, чтобы полностью расплавить железо и быстро получить большое количество железа из руды. Однако из-за высокого содержания углерода и других примесей (серы), делающих его очень хрупким, получаемый \"чугун\" часто требует дорогостоящей дальнейшей обработки.",
+    "descriptionEn": "A furnace powerful enough to fully melt iron and quickly produce large amounts of iron out of ore. However, with high carbon content and other impurities (sulphur) making it very brittle, the produced 'cast' iron often requires expensive further processing.",
+    "category": 7,
+    "requires": [
+      [
+        118
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 3000
+  },
+  {
+    "id": 40,
+    "key": "tech_granary",
+    "ru": "Амбар",
+    "en": "Granary",
+    "descriptionRu": "Как возводить специальные здания для долговременного хранения и защиты еды от вредителей.",
+    "descriptionEn": "How to build structures specifically designed for storing food and protecting it from vermins for a longer conservation.",
+    "category": 4,
+    "requires": [
+      [
+        38
+      ],
+      [
+        74
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 75,
+    "key": "tech_domebdg",
+    "ru": "Строительство куполов",
+    "en": "Dome building",
+    "descriptionRu": "Архитектурный опыт строительства больших куполов для создания монументальных внутренних пространств.",
+    "descriptionEn": "The architectural expertise of building large domes to create monumental indoor spaces.",
+    "category": 4,
+    "requires": [
+      [
+        74
+      ],
+      [
+        78
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  },
+  {
+    "id": 76,
+    "key": "tech_multistor",
+    "ru": "Многоэтажное строительство",
+    "en": "Multistorey building",
+    "descriptionRu": "Архитектурный опыт строительства более высоких многоэтажных зданий.",
+    "descriptionEn": "The architectural expertise of building taller multistorey buildings.",
+    "category": 4,
+    "requires": [
+      [
+        74
+      ],
+      [
+        78
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 80
+  },
+  {
+    "id": 100,
+    "key": "tech_mchinry",
+    "ru": "tech_mchinry",
+    "en": "tech_mchinry",
+    "descriptionRu": "",
+    "descriptionEn": "",
+    "category": 4,
+    "requires": [
+      [
+        99
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 120
+  },
+  {
+    "id": 85,
+    "key": "tech_fineryforg",
+    "ru": "Кузнечный цех",
+    "en": "Finery forge",
+    "descriptionRu": "Рафинирование \"литого\" железа (полного углерода) в чистое \"кованое\" железо путем нагревания его окислителями и механической обработки в течение длительных периодов времени для удаления примесей.",
+    "descriptionEn": "The refinement of 'cast' iron (full of carbon) into pure 'wrought' iron by heating it with oxydants and hammering it mechanically for extended periods of time to draw impurities out.",
+    "category": 7,
+    "requires": [
+      [
+        84
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 10000
+  },
+  {
+    "id": 88,
+    "key": "tech_decarb",
+    "ru": "Обезуглероживание",
+    "en": "Puddling",
+    "descriptionRu": "Процесс производства стали путем обезуглероживания \"чугуна\" (полного углерода) путем его плавления и смешивания с окислителями в течение длительных периодов времени вместо цементации \"кованого\" железа (без углерода) путем ручной ковки древесным углем. Благодаря использованию \"литого\" чугуна в качестве материала, который намного легче массово производить в доменных печах, этот процесс делает производство стали намного более эффективным.",
+    "descriptionEn": "The process of making steel by decarburization of 'cast' iron (full of carbon) by melting it and mixing it with oxydants for extended periods of time instead of carburizing 'wrought' iron (no carbon) through manual forging with charcoal. By using 'cast' iron as a material which is much easier to mass produce via blast furnaces, this process makes steel production much more efficient.",
+    "category": 7,
+    "requires": [
+      [
+        87
+      ],
+      [
+        84
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 3000
+  },
+  {
+    "id": 105,
+    "key": "tech_loom5",
+    "ru": "Летающий челночный ткацкий станок",
+    "en": "Flying shuttle loom",
+    "descriptionRu": "С летающим челноком, один ткач может произвести ткань шире, чем длина его руки и гораздо большей скоростью, чем было доступно на прежних станках.",
+    "descriptionEn": "With the flying shuttle, a single weaver can now produce fabric wider than an arm�s length and at much greater speeds than what had been achieved with previous looms.",
+    "category": 6,
+    "requires": [
+      [
+        104
+      ],
+      [
+        100
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 70
+  },
+  {
+    "id": 86,
+    "key": "tech_puddlngforg",
+    "ru": "Печь для пудлингования",
+    "en": "Reverberation furnace",
+    "descriptionRu": "Металлургическая печь, которая позволяет изолировать обрабатываемое железо от контакта с топливом, производя более высококачественное \"кованое\" железо (без углерода) путем лужения.",
+    "descriptionEn": "A metallurgical furnace that allows for the isolation of the iron being processed from being in contact with the fuel, producing higher grade 'wrought' iron (no carbon) through puddling.",
+    "category": 7,
+    "requires": [
+      [
+        85
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30000
+  },
+  {
+    "id": 90,
+    "key": "tech_airblstl",
+    "ru": "Воздушный сталелитейный процесс",
+    "en": "Air-blowing decarburization",
+    "descriptionRu": "Очень эффективный процесс производства стали путем обезуглероживания \"литого\" чугуна (полного углерода) с впрыском горячего воздуха в расплавленный чугун в тигле. Это позволяет удалять углерод и другие примеси путем их сжигания, одновременно выделяя достаточно тепла, чтобы железо оставалось расплавленным.",
+    "descriptionEn": "A very efficient steel making process by decarburization of 'cast' iron (full of carbon) with the injection of hot air in melted iron in a crucible. This allows for the removal of carbon and other impurities through their combustion, while generating enough heat at the same time to keep the iron melted.",
+    "category": 7,
+    "requires": [
+      [
+        88
+      ],
+      [
+        96
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 30000
+  },
+  {
+    "id": 106,
+    "key": "tech_loom6",
+    "ru": "Силовой ткацкий станок",
+    "en": "Power loom",
+    "descriptionRu": "Механизированный ткацкий станок.",
+    "descriptionEn": "A mechanized loom.",
+    "category": 6,
+    "requires": [
+      [
+        105
+      ]
+    ],
+    "expand": 0,
+    "effects": [],
+    "knowledgeSpace": 100
+  }
+]

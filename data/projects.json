@@ -1,0 +1,3346 @@
+{
+  "1": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          20
+        ]
+      ],
+      "difficulty": 10,
+      "role": 39,
+      "work": 100,
+      "count": 3
+    }
+  ],
+  "2": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 5,
+      "role": 3,
+      "work": 6,
+      "count": 5
+    }
+  ],
+  "3": [
+    {
+      "base": 0,
+      "upkeep": 1,
+      "items": [],
+      "difficulty": 50,
+      "role": 3,
+      "work": 700,
+      "count": 5
+    }
+  ],
+  "4": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          31,
+          20
+        ]
+      ],
+      "difficulty": 30,
+      "role": 3,
+      "work": 20,
+      "count": 5
+    }
+  ],
+  "5": [
+    {
+      "base": 0,
+      "upkeep": 1,
+      "items": [
+        [
+          31,
+          30
+        ],
+        [
+          148,
+          5
+        ]
+      ],
+      "difficulty": 42,
+      "role": 11,
+      "work": 80,
+      "count": 4
+    }
+  ],
+  "6": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 40,
+      "role": 11,
+      "work": 100,
+      "count": 6
+    }
+  ],
+  "7": [
+    {
+      "base": 1800,
+      "upkeep": 50,
+      "items": [
+        [
+          148,
+          25
+        ]
+      ],
+      "difficulty": 120,
+      "role": 11,
+      "work": 4000,
+      "count": 20
+    }
+  ],
+  "8": [
+    {
+      "base": 200,
+      "upkeep": 5,
+      "items": [
+        [
+          91,
+          20
+        ],
+        [
+          85,
+          15
+        ]
+      ],
+      "difficulty": 50,
+      "role": 11,
+      "work": 800,
+      "count": 8
+    }
+  ],
+  "9": [
+    {
+      "base": 30,
+      "upkeep": 2,
+      "items": [],
+      "difficulty": 50,
+      "role": 11,
+      "work": 150,
+      "count": 5
+    }
+  ],
+  "10": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          31,
+          50
+        ]
+      ],
+      "difficulty": 10,
+      "role": 3,
+      "work": 80,
+      "count": 10
+    }
+  ],
+  "11": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 10,
+      "role": 6,
+      "work": 100,
+      "count": 5
+    }
+  ],
+  "12": [
+    {
+      "base": 500,
+      "upkeep": 10,
+      "items": [
+        [
+          62,
+          20
+        ]
+      ],
+      "difficulty": 20,
+      "role": 7,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "13": [
+    {
+      "base": 1000,
+      "upkeep": 30,
+      "items": [
+        [
+          62,
+          20
+        ],
+        [
+          66,
+          10
+        ]
+      ],
+      "difficulty": 30,
+      "role": 11,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "14": [
+    {
+      "base": 150,
+      "upkeep": 2,
+      "items": [],
+      "difficulty": 50,
+      "role": 7,
+      "work": 500,
+      "count": 8
+    }
+  ],
+  "15": [
+    {
+      "base": 450,
+      "upkeep": 5,
+      "items": [
+        [
+          18,
+          60
+        ]
+      ],
+      "difficulty": 55,
+      "role": 11,
+      "work": 800,
+      "count": 10
+    }
+  ],
+  "16": [
+    {
+      "base": 3500,
+      "upkeep": 40,
+      "items": [],
+      "difficulty": 110,
+      "role": 11,
+      "work": 3000,
+      "count": 15
+    }
+  ],
+  "17": [
+    {
+      "base": 900,
+      "upkeep": 15,
+      "items": [
+        [
+          148,
+          10
+        ],
+        [
+          10,
+          50
+        ]
+      ],
+      "difficulty": 100,
+      "role": 11,
+      "work": 1600,
+      "count": 15
+    }
+  ],
+  "18": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 30,
+      "role": 7,
+      "work": 100,
+      "count": 5
+    }
+  ],
+  "19": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 50,
+      "role": 3,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "20": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 50,
+      "role": 6,
+      "work": 350,
+      "count": 5
+    }
+  ],
+  "21": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          24,
+          20
+        ]
+      ],
+      "difficulty": 40,
+      "role": 3,
+      "work": 200,
+      "count": 6
+    }
+  ],
+  "22": [
+    {
+      "base": 60,
+      "upkeep": 3,
+      "items": [
+        [
+          6,
+          20
+        ],
+        [
+          24,
+          20
+        ]
+      ],
+      "difficulty": 40,
+      "role": 3,
+      "work": 1000,
+      "count": 8
+    }
+  ],
+  "23": [
+    {
+      "base": 500,
+      "upkeep": 10,
+      "items": [
+        [
+          64,
+          10
+        ],
+        [
+          6,
+          20
+        ]
+      ],
+      "difficulty": 50,
+      "role": 3,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "24": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          120,
+          10
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "difficulty": 50,
+      "role": 3,
+      "work": 2000,
+      "count": 5
+    }
+  ],
+  "25": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          31,
+          8
+        ]
+      ],
+      "difficulty": 10,
+      "role": 2,
+      "work": 25,
+      "count": 4
+    }
+  ],
+  "26": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          10
+        ]
+      ],
+      "difficulty": 20,
+      "role": 3,
+      "work": 100,
+      "count": 5
+    }
+  ],
+  "27": [
+    {
+      "base": 100,
+      "upkeep": 2,
+      "items": [],
+      "difficulty": 50,
+      "role": 3,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "28": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 50,
+      "role": 3,
+      "work": 700,
+      "count": 5
+    }
+  ],
+  "29": [
+    {
+      "base": 300,
+      "upkeep": 5,
+      "items": [
+        [
+          32,
+          50
+        ],
+        [
+          78,
+          8
+        ]
+      ],
+      "difficulty": 80,
+      "role": 3,
+      "work": 1000,
+      "count": 8
+    },
+    {
+      "base": 300,
+      "upkeep": 5,
+      "items": [
+        [
+          32,
+          50
+        ],
+        [
+          79,
+          8
+        ]
+      ],
+      "difficulty": 85,
+      "role": 3,
+      "work": 1000,
+      "count": 8
+    }
+  ],
+  "30": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 30,
+      "role": 3,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "31": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          8
+        ]
+      ],
+      "difficulty": 25,
+      "role": 6,
+      "work": 50,
+      "count": 5
+    }
+  ],
+  "32": [
+    {
+      "base": 200,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          20
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "difficulty": 50,
+      "role": 15,
+      "work": 800,
+      "count": 5
+    }
+  ],
+  "33": [
+    {
+      "base": 200,
+      "upkeep": 0,
+      "items": [
+        [
+          5,
+          20
+        ]
+      ],
+      "difficulty": 30,
+      "role": 15,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "34": [
+    {
+      "base": 1000,
+      "upkeep": 0,
+      "items": [
+        [
+          5,
+          20
+        ]
+      ],
+      "difficulty": 80,
+      "role": 15,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "35": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          5
+        ]
+      ],
+      "difficulty": 10,
+      "role": 6,
+      "work": 30,
+      "count": 3
+    }
+  ],
+  "36": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          10
+        ],
+        [
+          24,
+          10
+        ]
+      ],
+      "difficulty": 10,
+      "role": 3,
+      "work": 75,
+      "count": 5
+    }
+  ],
+  "37": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          24,
+          10
+        ]
+      ],
+      "difficulty": 30,
+      "role": 7,
+      "work": 160,
+      "count": 6
+    }
+  ],
+  "38": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          16
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          24,
+          15
+        ]
+      ],
+      "difficulty": 80,
+      "role": 15,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "39": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          16
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          24,
+          20
+        ]
+      ],
+      "difficulty": 100,
+      "role": 15,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "40": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          11,
+          10
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "difficulty": 100,
+      "role": 15,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "41": [
+    {
+      "base": 0,
+      "upkeep": 2,
+      "items": [],
+      "difficulty": 100,
+      "role": 21,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "42": [
+    {
+      "base": 0,
+      "upkeep": 4,
+      "items": [],
+      "difficulty": 90,
+      "role": 21,
+      "work": 2000,
+      "count": 5
+    }
+  ],
+  "43": [
+    {
+      "base": 500,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 50,
+      "role": 21,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "44": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          50
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "45": [
+    {
+      "base": 300,
+      "upkeep": 2,
+      "items": [],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "46": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 150,
+      "role": 16,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "47": [
+    {
+      "base": 600,
+      "upkeep": 10,
+      "items": [],
+      "difficulty": 100,
+      "role": 21,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "48": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 200,
+      "role": 9,
+      "work": 2000,
+      "count": 5
+    }
+  ],
+  "49": [
+    {
+      "base": 100,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 80,
+      "role": 21,
+      "work": 1600,
+      "count": 5
+    }
+  ],
+  "50": [
+    {
+      "base": 500,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 160,
+      "role": 9,
+      "work": 2000,
+      "count": 5
+    }
+  ],
+  "51": [
+    {
+      "base": 1000,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 300,
+      "role": 9,
+      "work": 3000,
+      "count": 5
+    }
+  ],
+  "52": [
+    {
+      "base": 200,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 100,
+      "role": 9,
+      "work": 1600,
+      "count": 5
+    }
+  ],
+  "53": [
+    {
+      "base": 100,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 100,
+      "role": 9,
+      "work": 1600,
+      "count": 5
+    }
+  ],
+  "54": [
+    {
+      "base": 1000,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 200,
+      "role": 9,
+      "work": 3200,
+      "count": 5
+    }
+  ],
+  "55": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 100,
+      "role": 15,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "56": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 100,
+      "role": 15,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "57": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          10
+        ]
+      ],
+      "difficulty": 40,
+      "role": 6,
+      "work": 150,
+      "count": 5
+    }
+  ],
+  "58": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          121,
+          50
+        ],
+        [
+          8,
+          40
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "difficulty": 50,
+      "role": 5,
+      "work": 250,
+      "count": 5
+    }
+  ],
+  "59": [
+    {
+      "base": 40,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          25
+        ],
+        [
+          18,
+          15
+        ]
+      ],
+      "difficulty": 50,
+      "role": 18,
+      "work": 350,
+      "count": 5
+    }
+  ],
+  "60": [
+    {
+      "base": 300,
+      "upkeep": 10,
+      "items": [
+        [
+          18,
+          30
+        ],
+        [
+          19,
+          40
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "difficulty": 60,
+      "role": 6,
+      "work": 800,
+      "count": 5
+    }
+  ],
+  "61": [
+    {
+      "base": 200,
+      "upkeep": 10,
+      "items": [],
+      "difficulty": 75,
+      "role": 15,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "62": [
+    {
+      "base": 400,
+      "upkeep": 20,
+      "items": [
+        [
+          60,
+          30
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          24,
+          15
+        ]
+      ],
+      "difficulty": 100,
+      "role": 15,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "63": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          10
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "difficulty": 30,
+      "role": 5,
+      "work": 100,
+      "count": 5
+    }
+  ],
+  "64": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          10,
+          50
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "difficulty": 30,
+      "role": 5,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "65": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          9,
+          20
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "difficulty": 100,
+      "role": 5,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "66": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          16
+        ]
+      ],
+      "difficulty": 50,
+      "role": 6,
+      "work": 150,
+      "count": 5
+    }
+  ],
+  "67": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          24
+        ]
+      ],
+      "difficulty": 50,
+      "role": 15,
+      "work": 400,
+      "count": 5
+    }
+  ],
+  "68": [
+    {
+      "base": 100,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          20
+        ],
+        [
+          29,
+          5
+        ]
+      ],
+      "difficulty": 60,
+      "role": 15,
+      "work": 700,
+      "count": 5
+    }
+  ],
+  "69": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          10,
+          30
+        ],
+        [
+          18,
+          30
+        ]
+      ],
+      "difficulty": 60,
+      "role": 15,
+      "work": 600,
+      "count": 6
+    }
+  ],
+  "70": [
+    {
+      "base": 100,
+      "upkeep": 5,
+      "items": [],
+      "difficulty": 50,
+      "role": 13,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "71": [
+    {
+      "base": 300,
+      "upkeep": 10,
+      "items": [],
+      "difficulty": 50,
+      "role": 13,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "72": [
+    {
+      "base": 750,
+      "upkeep": 10,
+      "items": [],
+      "difficulty": 60,
+      "role": 13,
+      "work": 800,
+      "count": 5
+    }
+  ],
+  "73": [
+    {
+      "base": 500,
+      "upkeep": 10,
+      "items": [],
+      "difficulty": 50,
+      "role": 13,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "74": [
+    {
+      "base": 1000,
+      "upkeep": 15,
+      "items": [],
+      "difficulty": 75,
+      "role": 13,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "75": [
+    {
+      "base": 3000,
+      "upkeep": 30,
+      "items": [],
+      "difficulty": 100,
+      "role": 13,
+      "work": 2000,
+      "count": 5
+    }
+  ],
+  "76": [
+    {
+      "base": 1500,
+      "upkeep": 20,
+      "items": [],
+      "difficulty": 80,
+      "role": 13,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "77": [
+    {
+      "base": 300,
+      "upkeep": 5,
+      "items": [
+        [
+          8,
+          10
+        ],
+        [
+          28,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 13,
+      "work": 400,
+      "count": 5
+    }
+  ],
+  "78": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          8,
+          30
+        ],
+        [
+          28,
+          10
+        ]
+      ],
+      "difficulty": 100,
+      "role": 13,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "79": [
+    {
+      "base": 0,
+      "upkeep": 1,
+      "items": [
+        [
+          1,
+          30
+        ],
+        [
+          8,
+          15
+        ]
+      ],
+      "difficulty": 38,
+      "role": 5,
+      "work": 1500,
+      "count": 30
+    }
+  ],
+  "80": [
+    {
+      "base": 45,
+      "upkeep": 2,
+      "items": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          8,
+          16
+        ]
+      ],
+      "difficulty": 40,
+      "role": 20,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "81": [
+    {
+      "base": 350,
+      "upkeep": 5,
+      "items": [
+        [
+          62,
+          20
+        ],
+        [
+          63,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 20,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "82": [
+    {
+      "base": 350,
+      "upkeep": 5,
+      "items": [
+        [
+          60,
+          40
+        ]
+      ],
+      "difficulty": 55,
+      "role": 20,
+      "work": 1100,
+      "count": 5
+    }
+  ],
+  "83": [
+    {
+      "base": 450,
+      "upkeep": 7,
+      "items": [
+        [
+          60,
+          40
+        ],
+        [
+          56,
+          40
+        ]
+      ],
+      "difficulty": 60,
+      "role": 20,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "84": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 60,
+      "role": 20,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "85": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 70,
+      "role": 20,
+      "work": 1800,
+      "count": 5
+    }
+  ],
+  "86": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 70,
+      "role": 20,
+      "work": 2200,
+      "count": 5
+    }
+  ],
+  "87": [
+    {
+      "base": 600,
+      "upkeep": 10,
+      "items": [
+        [
+          60,
+          50
+        ],
+        [
+          65,
+          30
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "difficulty": 60,
+      "role": 19,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "88": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 70,
+      "role": 20,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "89": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 80,
+      "role": 20,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "90": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 80,
+      "role": 20,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "91": [
+    {
+      "base": 300,
+      "upkeep": 0,
+      "items": [
+        [
+          5,
+          15
+        ],
+        [
+          9,
+          30
+        ]
+      ],
+      "difficulty": 40,
+      "role": 19,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "92": [
+    {
+      "base": 2000,
+      "upkeep": 0,
+      "items": [
+        [
+          3,
+          10
+        ],
+        [
+          120,
+          15
+        ]
+      ],
+      "difficulty": 50,
+      "role": 19,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "93": [
+    {
+      "base": 500,
+      "upkeep": 0,
+      "items": [
+        [
+          5,
+          10
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "difficulty": 70,
+      "role": 5,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "94": [
+    {
+      "base": 500,
+      "upkeep": 0,
+      "items": [
+        [
+          5,
+          30
+        ],
+        [
+          9,
+          40
+        ]
+      ],
+      "difficulty": 50,
+      "role": 5,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "95": [
+    {
+      "base": 1000,
+      "upkeep": 0,
+      "items": [
+        [
+          3,
+          30
+        ],
+        [
+          9,
+          60
+        ]
+      ],
+      "difficulty": 70,
+      "role": 5,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "96": [
+    {
+      "base": 500,
+      "upkeep": 0,
+      "items": [
+        [
+          59,
+          60
+        ],
+        [
+          20,
+          60
+        ],
+        [
+          5,
+          15
+        ]
+      ],
+      "difficulty": 60,
+      "role": 20,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "97": [
+    {
+      "base": 200,
+      "upkeep": 10,
+      "items": [
+        [
+          65,
+          15
+        ]
+      ],
+      "difficulty": 100,
+      "role": 9,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "98": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          65,
+          15
+        ]
+      ],
+      "difficulty": 100,
+      "role": 9,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "99": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          65,
+          15
+        ]
+      ],
+      "difficulty": 100,
+      "role": 9,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "100": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          120,
+          20
+        ]
+      ],
+      "difficulty": 100,
+      "role": 9,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "101": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 50,
+      "role": 6,
+      "work": 100,
+      "count": 5
+    }
+  ],
+  "102": [
+    {
+      "base": 50,
+      "upkeep": 2,
+      "items": [
+        [
+          8,
+          20
+        ],
+        [
+          62,
+          5
+        ],
+        [
+          28,
+          20
+        ]
+      ],
+      "difficulty": 70,
+      "role": 6,
+      "work": 300,
+      "count": 5
+    }
+  ],
+  "103": [
+    {
+      "base": 200,
+      "upkeep": 4,
+      "items": [
+        [
+          9,
+          20
+        ],
+        [
+          64,
+          5
+        ],
+        [
+          28,
+          40
+        ]
+      ],
+      "difficulty": 90,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "104": [
+    {
+      "base": 500,
+      "upkeep": 6,
+      "items": [
+        [
+          9,
+          50
+        ],
+        [
+          65,
+          8
+        ],
+        [
+          28,
+          60
+        ]
+      ],
+      "difficulty": 110,
+      "role": 6,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "105": [
+    {
+      "base": 1000,
+      "upkeep": 8,
+      "items": [],
+      "difficulty": 100,
+      "role": 6,
+      "work": 3000,
+      "count": 5
+    }
+  ],
+  "106": [
+    {
+      "base": 2000,
+      "upkeep": 15,
+      "items": [],
+      "difficulty": 100,
+      "role": 6,
+      "work": 3000,
+      "count": 5
+    }
+  ],
+  "107": [
+    {
+      "base": 600,
+      "upkeep": 10,
+      "items": [
+        [
+          8,
+          15
+        ],
+        [
+          28,
+          8
+        ]
+      ],
+      "difficulty": 60,
+      "role": 13,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "108": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 20,
+      "role": 3,
+      "work": 200,
+      "count": 5
+    }
+  ],
+  "109": [
+    {
+      "base": 500,
+      "upkeep": 10,
+      "items": [],
+      "difficulty": 50,
+      "role": 3,
+      "work": 800,
+      "count": 5
+    }
+  ],
+  "110": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          78,
+          4
+        ]
+      ],
+      "difficulty": 50,
+      "role": 3,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "111": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          9,
+          30
+        ],
+        [
+          3,
+          15
+        ]
+      ],
+      "difficulty": 100,
+      "role": 5,
+      "work": 2400,
+      "count": 5
+    }
+  ],
+  "112": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          29,
+          15
+        ]
+      ],
+      "difficulty": 20,
+      "role": 6,
+      "work": 70,
+      "count": 5
+    }
+  ],
+  "113": [
+    {
+      "base": 100,
+      "upkeep": 5,
+      "items": [
+        [
+          29,
+          30
+        ]
+      ],
+      "difficulty": 50,
+      "role": 6,
+      "work": 200,
+      "count": 5
+    }
+  ],
+  "114": [
+    {
+      "base": 500,
+      "upkeep": 10,
+      "items": [
+        [
+          29,
+          30
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 700,
+      "count": 5
+    }
+  ],
+  "115": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          29,
+          30
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "difficulty": 120,
+      "role": 18,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "116": [
+    {
+      "base": 50,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          50
+        ],
+        [
+          62,
+          4
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          27,
+          20
+        ]
+      ],
+      "difficulty": 80,
+      "role": 6,
+      "work": 400,
+      "count": 5
+    }
+  ],
+  "117": [
+    {
+      "base": 100,
+      "upkeep": 3,
+      "items": [
+        [
+          62,
+          15
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "difficulty": 40,
+      "role": 19,
+      "work": 700,
+      "count": 5
+    }
+  ],
+  "118": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [],
+      "difficulty": 60,
+      "role": 19,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "119": [
+    {
+      "base": 300,
+      "upkeep": 0,
+      "items": [
+        [
+          60,
+          50
+        ],
+        [
+          65,
+          30
+        ]
+      ],
+      "difficulty": 60,
+      "role": 19,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "120": [
+    {
+      "base": 20,
+      "upkeep": 0,
+      "items": [
+        [
+          1,
+          10
+        ]
+      ],
+      "difficulty": 30,
+      "role": 6,
+      "work": 60,
+      "count": 5
+    }
+  ],
+  "121": [
+    {
+      "base": 100,
+      "upkeep": 0,
+      "items": [
+        [
+          62,
+          6
+        ]
+      ],
+      "difficulty": 50,
+      "role": 19,
+      "work": 60,
+      "count": 5
+    }
+  ],
+  "122": [
+    {
+      "base": 200,
+      "upkeep": 0,
+      "items": [
+        [
+          31,
+          40
+        ]
+      ],
+      "difficulty": 60,
+      "role": 6,
+      "work": 60,
+      "count": 5
+    }
+  ],
+  "123": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          15
+        ]
+      ],
+      "difficulty": 30,
+      "role": 2,
+      "work": 60,
+      "count": 5
+    }
+  ],
+  "124": [
+    {
+      "base": 20,
+      "upkeep": 2,
+      "items": [
+        [
+          8,
+          15
+        ],
+        [
+          29,
+          5
+        ]
+      ],
+      "difficulty": 40,
+      "role": 4,
+      "work": 200,
+      "count": 5
+    }
+  ],
+  "125": [
+    {
+      "base": 200,
+      "upkeep": 5,
+      "items": [
+        [
+          9,
+          15
+        ],
+        [
+          64,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 4,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "126": [
+    {
+      "base": 250,
+      "upkeep": 10,
+      "items": [
+        [
+          28,
+          30
+        ],
+        [
+          65,
+          5
+        ]
+      ],
+      "difficulty": 55,
+      "role": 4,
+      "work": 800,
+      "count": 5
+    }
+  ],
+  "127": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          33,
+          10
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "128": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          62,
+          10
+        ],
+        [
+          18,
+          10
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "129": [
+    {
+      "base": 100,
+      "upkeep": 0,
+      "items": [
+        [
+          33,
+          50
+        ],
+        [
+          6,
+          25
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "130": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          32,
+          50
+        ],
+        [
+          8,
+          25
+        ]
+      ],
+      "difficulty": 70,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "131": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          42,
+          50
+        ]
+      ],
+      "difficulty": 80,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "132": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          39,
+          10
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "133": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          39,
+          10
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "134": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          35,
+          10
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "135": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          9,
+          20
+        ],
+        [
+          64,
+          5
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "136": [
+    {
+      "base": 1500,
+      "upkeep": 0,
+      "items": [
+        [
+          9,
+          30
+        ],
+        [
+          120,
+          5
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "137": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          37,
+          10
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "138": [
+    {
+      "base": 50,
+      "upkeep": 0,
+      "items": [
+        [
+          122,
+          10
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "difficulty": 30,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "139": [
+    {
+      "base": 500,
+      "upkeep": 10,
+      "items": [
+        [
+          122,
+          50
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          65,
+          5
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "140": [
+    {
+      "base": 300,
+      "upkeep": 0,
+      "items": [
+        [
+          9,
+          10
+        ],
+        [
+          64,
+          5
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "difficulty": 50,
+      "role": 18,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "141": [
+    {
+      "base": 800,
+      "upkeep": 0,
+      "items": [
+        [
+          89,
+          10
+        ],
+        [
+          31,
+          50
+        ]
+      ],
+      "difficulty": 70,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "142": [
+    {
+      "base": 1200,
+      "upkeep": 0,
+      "items": [
+        [
+          89,
+          40
+        ]
+      ],
+      "difficulty": 100,
+      "role": 6,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "143": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          6
+        ]
+      ],
+      "difficulty": 10,
+      "role": 2,
+      "work": 50,
+      "count": 5
+    }
+  ],
+  "144": [
+    {
+      "base": 50,
+      "upkeep": 1,
+      "items": [
+        [
+          8,
+          5
+        ],
+        [
+          62,
+          4
+        ]
+      ],
+      "difficulty": 15,
+      "role": 19,
+      "work": 150,
+      "count": 5
+    }
+  ],
+  "145": [
+    {
+      "base": 100,
+      "upkeep": 1,
+      "items": [
+        [
+          8,
+          5
+        ],
+        [
+          62,
+          8
+        ]
+      ],
+      "difficulty": 30,
+      "role": 19,
+      "work": 250,
+      "count": 5
+    }
+  ],
+  "146": [
+    {
+      "base": 300,
+      "upkeep": 5,
+      "items": [
+        [
+          64,
+          5
+        ],
+        [
+          29,
+          5
+        ]
+      ],
+      "difficulty": 40,
+      "role": 19,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "147": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          120,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 19,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "148": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          65,
+          8
+        ],
+        [
+          29,
+          5
+        ]
+      ],
+      "difficulty": 50,
+      "role": 19,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "149": [
+    {
+      "base": 1500,
+      "upkeep": 20,
+      "items": [
+        [
+          120,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "difficulty": 60,
+      "role": 19,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "150": [
+    {
+      "base": 50,
+      "upkeep": 1,
+      "items": [
+        [
+          8,
+          15
+        ],
+        [
+          29,
+          10
+        ]
+      ],
+      "difficulty": 20,
+      "role": 2,
+      "work": 200,
+      "count": 5
+    }
+  ],
+  "151": [
+    {
+      "base": 200,
+      "upkeep": 10,
+      "items": [
+        [
+          8,
+          20
+        ],
+        [
+          29,
+          10
+        ]
+      ],
+      "difficulty": 80,
+      "role": 6,
+      "work": 800,
+      "count": 5
+    }
+  ],
+  "152": [
+    {
+      "base": 600,
+      "upkeep": 20,
+      "items": [
+        [
+          8,
+          20
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          65,
+          6
+        ]
+      ],
+      "difficulty": 150,
+      "role": 6,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "153": [
+    {
+      "base": 200,
+      "upkeep": 10,
+      "items": [
+        [
+          8,
+          20
+        ],
+        [
+          29,
+          10
+        ]
+      ],
+      "difficulty": 60,
+      "role": 6,
+      "work": 800,
+      "count": 5
+    }
+  ],
+  "154": [
+    {
+      "base": 50,
+      "upkeep": 0,
+      "items": [
+        [
+          8,
+          10
+        ]
+      ],
+      "difficulty": 20,
+      "role": 6,
+      "work": 80,
+      "count": 5
+    }
+  ],
+  "155": [
+    {
+      "base": 300,
+      "upkeep": 5,
+      "items": [
+        [
+          8,
+          10
+        ],
+        [
+          64,
+          4
+        ]
+      ],
+      "difficulty": 60,
+      "role": 19,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "156": [
+    {
+      "base": 1000,
+      "upkeep": 10,
+      "items": [
+        [
+          3,
+          5
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          65,
+          5
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 1000,
+      "count": 5
+    }
+  ],
+  "157": [
+    {
+      "base": 2000,
+      "upkeep": 20,
+      "items": [
+        [
+          4,
+          3
+        ],
+        [
+          120,
+          4
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "158": [
+    {
+      "base": 200,
+      "upkeep": 0,
+      "items": [
+        [
+          2,
+          5
+        ],
+        [
+          28,
+          10
+        ],
+        [
+          29,
+          5
+        ]
+      ],
+      "difficulty": 80,
+      "role": 6,
+      "work": 800,
+      "count": 4
+    }
+  ],
+  "159": [
+    {
+      "base": 600,
+      "upkeep": 6,
+      "items": [
+        [
+          2,
+          5
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          62,
+          8
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 1500,
+      "count": 5
+    }
+  ],
+  "160": [
+    {
+      "base": 700,
+      "upkeep": 10,
+      "items": [
+        [
+          2,
+          5
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          64,
+          6
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 2000,
+      "count": 5
+    }
+  ],
+  "161": [
+    {
+      "base": 2000,
+      "upkeep": 15,
+      "items": [
+        [
+          5,
+          5
+        ],
+        [
+          60,
+          10
+        ],
+        [
+          65,
+          6
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 2500,
+      "count": 5
+    }
+  ],
+  "162": [
+    {
+      "base": 1000,
+      "upkeep": 10,
+      "items": [
+        [
+          5,
+          5
+        ],
+        [
+          60,
+          8
+        ],
+        [
+          64,
+          8
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 2000,
+      "count": 5
+    }
+  ],
+  "163": [
+    {
+      "base": 1500,
+      "upkeep": 20,
+      "items": [
+        [
+          3,
+          5
+        ],
+        [
+          60,
+          8
+        ],
+        [
+          65,
+          8
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 2500,
+      "count": 7
+    }
+  ],
+  "164": [
+    {
+      "base": 4000,
+      "upkeep": 35,
+      "items": [
+        [
+          4,
+          8
+        ],
+        [
+          60,
+          30
+        ],
+        [
+          120,
+          15
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 4000,
+      "count": 7
+    }
+  ],
+  "165": [
+    {
+      "base": 200,
+      "upkeep": 0,
+      "items": [
+        [
+          2,
+          1
+        ],
+        [
+          62,
+          3
+        ],
+        [
+          8,
+          15
+        ]
+      ],
+      "difficulty": 60,
+      "role": 19,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "166": [
+    {
+      "base": 600,
+      "upkeep": 0,
+      "items": [
+        [
+          5,
+          4
+        ],
+        [
+          60,
+          15
+        ],
+        [
+          64,
+          6
+        ]
+      ],
+      "difficulty": 100,
+      "role": 19,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "167": [
+    {
+      "base": 20,
+      "upkeep": 0,
+      "items": [
+        [
+          24,
+          25
+        ]
+      ],
+      "difficulty": 40,
+      "role": 3,
+      "work": 600,
+      "count": 5
+    }
+  ],
+  "168": [
+    {
+      "base": 0,
+      "upkeep": 5,
+      "items": [
+        [
+          31,
+          10
+        ]
+      ],
+      "difficulty": 10,
+      "role": 3,
+      "work": 500,
+      "count": 5
+    }
+  ],
+  "169": [
+    {
+      "base": 100,
+      "upkeep": 2,
+      "items": [
+        [
+          18,
+          50
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "difficulty": 20,
+      "role": 6,
+      "work": 300,
+      "count": 5
+    }
+  ],
+  "170": [
+    {
+      "base": 1000,
+      "upkeep": 20,
+      "items": [
+        [
+          18,
+          50
+        ],
+        [
+          63,
+          20
+        ]
+      ],
+      "difficulty": 120,
+      "role": 6,
+      "work": 1200,
+      "count": 5
+    }
+  ],
+  "171": [
+    {
+      "base": 400,
+      "upkeep": 20,
+      "items": [],
+      "difficulty": 50,
+      "role": 13,
+      "work": 150,
+      "count": 5
+    }
+  ],
+  "172": [
+    {
+      "base": 600,
+      "upkeep": 8,
+      "items": [],
+      "difficulty": 100,
+      "role": 3,
+      "work": 1500,
+      "count": 8
+    }
+  ],
+  "173": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          142,
+          10
+        ]
+      ],
+      "difficulty": 30,
+      "role": 6,
+      "work": 70,
+      "count": 5
+    }
+  ],
+  "174": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          31,
+          50
+        ]
+      ],
+      "difficulty": 50,
+      "role": 2,
+      "work": 70,
+      "count": 5
+    }
+  ],
+  "175": [],
+  "176": [],
+  "177": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          86,
+          10
+        ],
+        [
+          17,
+          15
+        ]
+      ],
+      "difficulty": 38,
+      "role": 6,
+      "work": 70,
+      "count": 5
+    }
+  ],
+  "178": [
+    {
+      "base": 300,
+      "upkeep": 5,
+      "items": [
+        [
+          67,
+          3
+        ],
+        [
+          87,
+          3
+        ]
+      ],
+      "difficulty": 60,
+      "role": 6,
+      "work": 200,
+      "count": 5
+    }
+  ],
+  "179": [
+    {
+      "base": 0,
+      "upkeep": 1,
+      "items": [
+        [
+          31,
+          50
+        ],
+        [
+          148,
+          10
+        ]
+      ],
+      "difficulty": 40,
+      "role": 11,
+      "work": 125,
+      "count": 4
+    }
+  ],
+  "180": [
+    {
+      "base": 0,
+      "upkeep": 1,
+      "items": [
+        [
+          31,
+          50
+        ]
+      ],
+      "difficulty": 40,
+      "role": 11,
+      "work": 125,
+      "count": 3
+    }
+  ],
+  "181": [
+    {
+      "base": 0,
+      "upkeep": 0,
+      "items": [
+        [
+          31,
+          30
+        ],
+        [
+          24,
+          10
+        ]
+      ],
+      "difficulty": 30,
+      "role": 3,
+      "work": 80,
+      "count": 5
+    }
+  ],
+  "182": [
+    {
+      "base": 50,
+      "upkeep": 2,
+      "items": [
+        [
+          18,
+          50
+        ]
+      ],
+      "difficulty": 50,
+      "role": 11,
+      "work": 250,
+      "count": 5
+    }
+  ],
+  "183": [
+    {
+      "base": 4000,
+      "upkeep": 50,
+      "items": [],
+      "difficulty": 110,
+      "role": 11,
+      "work": 4000,
+      "count": 15
+    }
+  ],
+  "184": [
+    {
+      "base": 350,
+      "upkeep": 5,
+      "items": [
+        [
+          18,
+          40
+        ]
+      ],
+      "difficulty": 60,
+      "role": 11,
+      "work": 700,
+      "count": 8
+    }
+  ],
+  "185": [
+    {
+      "base": 800,
+      "upkeep": 15,
+      "items": [
+        [
+          18,
+          40
+        ],
+        [
+          148,
+          10
+        ]
+      ],
+      "difficulty": 70,
+      "role": 11,
+      "work": 2000,
+      "count": 8
+    }
+  ],
+  "186": [
+    {
+      "base": 750,
+      "upkeep": 20,
+      "items": [
+        [
+          148,
+          10
+        ]
+      ],
+      "difficulty": 80,
+      "role": 11,
+      "work": 1200,
+      "count": 12
+    }
+  ],
+  "187": [
+    {
+      "base": 400,
+      "upkeep": 15,
+      "items": [],
+      "difficulty": 75,
+      "role": 11,
+      "work": 1500,
+      "count": 10
+    }
+  ],
+  "188": [
+    {
+      "base": 4000,
+      "upkeep": 75,
+      "items": [],
+      "difficulty": 125,
+      "role": 11,
+      "work": 4000,
+      "count": 15
+    }
+  ],
+  "189": [
+    {
+      "base": 600,
+      "upkeep": 15,
+      "items": [
+        [
+          18,
+          40
+        ],
+        [
+          148,
+          10
+        ]
+      ],
+      "difficulty": 70,
+      "role": 11,
+      "work": 1800,
+      "count": 10
+    }
+  ],
+  "190": [
+    {
+      "base": 1000,
+      "upkeep": 40,
+      "items": [],
+      "difficulty": 100,
+      "role": 11,
+      "work": 2000,
+      "count": 10
+    }
+  ],
+  "191": [
+    {
+      "base": 3000,
+      "upkeep": 60,
+      "items": [],
+      "difficulty": 110,
+      "role": 11,
+      "work": 3000,
+      "count": 15
+    }
+  ],
+  "192": [
+    {
+      "base": 1000,
+      "upkeep": 60,
+      "items": [],
+      "difficulty": 130,
+      "role": 9,
+      "work": 7500,
+      "count": 20
+    }
+  ],
+  "193": [
+    {
+      "base": 2500,
+      "upkeep": 60,
+      "items": [
+        [
+          148,
+          25
+        ]
+      ],
+      "difficulty": 130,
+      "role": 9,
+      "work": 5000,
+      "count": 20
+    }
+  ],
+  "194": [
+    {
+      "base": 1000,
+      "upkeep": 75,
+      "items": [],
+      "difficulty": 150,
+      "role": 9,
+      "work": 15000,
+      "count": 20
+    }
+  ],
+  "195": [
+    {
+      "base": 6000,
+      "upkeep": 60,
+      "items": [],
+      "difficulty": 120,
+      "role": 11,
+      "work": 5000,
+      "count": 20
+    }
+  ],
+  "196": [
+    {
+      "base": 4000,
+      "upkeep": 30,
+      "items": [],
+      "difficulty": 100,
+      "role": 11,
+      "work": 12000,
+      "count": 20
+    }
+  ],
+  "197": [
+    {
+      "base": 8000,
+      "upkeep": 80,
+      "items": [],
+      "difficulty": 140,
+      "role": 11,
+      "work": 7000,
+      "count": 20
+    }
+  ],
+  "198": [
+    {
+      "base": 800,
+      "upkeep": 10,
+      "items": [
+        [
+          148,
+          10
+        ]
+      ],
+      "difficulty": 70,
+      "role": 11,
+      "work": 1000,
+      "count": 10
+    }
+  ]
+}

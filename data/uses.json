@@ -1,0 +1,794 @@
+{
+  "tech_ptry": {
+    "en": "Make pottery for the first farming project and collect clay at a clay pit.",
+    "ru": "Делайте посуду для исследования земледелия и добывайте глину в карьере."
+  },
+  "tech_sedent": {
+    "en": "Settle permanently, build houses and enclose the settlement with fences.",
+    "ru": "Основывайте постоянное поселение, стройте дома и огораживайте их заборами."
+  },
+  "tech_herb": {
+    "en": "Combine with stone building to open your first doctor’s practice.",
+    "ru": "Изучите также каменное строительство, чтобы открыть первый врачебный кабинет."
+  },
+  "tech_eldcncl": {
+    "en": "Convene a tribal council and decide how to handle feuds and banishment.",
+    "ru": "Создайте совет старейшин и определите, как решать кровные распри и применять изгнание."
+  },
+  "tech_privl": {
+    "en": "Grant privileges to the leadership and progress toward barter and tributes.",
+    "ru": "Дайте привилегии руководству племени и переходите к бартеру и сбору дани."
+  },
+  "tech_lead": {
+    "en": "Concentrate power in one ruler and choose how to enforce their authority.",
+    "ru": "Передайте власть одному вождю и выберите способы укрепления его власти."
+  },
+  "tech_gov": {
+    "en": "Organize ministries and use subsidies to support production.",
+    "ru": "Создавайте министерства и поддерживайте производство субсидиями."
+  },
+  "tech_guard": {
+    "en": "Staff defensive towers and organize patrols to keep order.",
+    "ru": "Размещайте стражу в башнях и организуйте патрули для поддержания порядка."
+  },
+  "tech_tribut": {
+    "en": "Collect agricultural levies and establish a source of government income.",
+    "ru": "Собирайте часть урожая в пользу власти, чтобы пополнять казну."
+  },
+  "tech_prprt": {
+    "en": "Build larger homes for families. Later upgrades also require better construction techniques.",
+    "ru": "Стройте большие дома для семей. Для старших тиров понадобятся более развитые строительные технологии."
+  },
+  "tech_barter": {
+    "en": "Trade goods of comparable value and use the barter policy to accumulate money.",
+    "ru": "Обменивайте товары сопоставимой ценности и накапливайте деньги с помощью политики бартера."
+  },
+  "tech_currcy": {
+    "en": "Use a common unit of value to simplify exchanges between traders.",
+    "ru": "Введите общую меру стоимости, чтобы упростить обмен между торговцами."
+  },
+  "tech_coing": {
+    "en": "Mint coins for trade and upgrade merchants to tier IV.",
+    "ru": "Чеканьте монеты для торговли и улучшайте торговцев до IV тира."
+  },
+  "tech_market": {
+    "en": "Give traders a dedicated place to exchange goods.",
+    "ru": "Создайте для торговцев отдельное место обмена товарами."
+  },
+  "tech_transac": {
+    "en": "Record exchanges and stocks. Bronze working lets you employ scribes for this work.",
+    "ru": "Ведите учёт сделок и запасов. После освоения бронзы эту работу можно поручить писарям."
+  },
+  "tech_tax": {
+    "en": "Organize tax collection and upgrade the tax collector with plaster and iron working.",
+    "ru": "Организуйте сбор налогов. Штукатурка и обработка железа позволят улучшить сборщика налогов."
+  },
+  "tech_laws": {
+    "en": "Establish a common set of laws and put magistrates in charge of justice.",
+    "ru": "Введите единые законы и поручите магистратам отправление правосудия."
+  },
+  "tech_portage": {
+    "en": "Assign carriers to move goods regularly between territories.",
+    "ru": "Поручите носильщикам регулярную перевозку грузов между территориями."
+  },
+  "tech_packanim": {
+    "en": "Load cargo onto animals for overland transport without wagons.",
+    "ru": "Перевозите грузы на спинах животных без повозок."
+  },
+  "tech_tradewg": {
+    "en": "Use animal-drawn carts to move larger loads by land.",
+    "ru": "Перевозите крупные партии товаров по суше на повозках с упряжкой."
+  },
+  "tech_agrcultr": {
+    "en": "Attach fields to farms and make hoes to cultivate crops.",
+    "ru": "Разбивайте поля при фермах и изготавливайте мотыги для их обработки."
+  },
+  "tech_plantselect": {
+    "en": "Select plants for cultivation and upgrade the farm with metallurgy.",
+    "ru": "Отбирайте растения для посева и улучшайте ферму после освоения металлургии."
+  },
+  "tech_ard": {
+    "en": "Till soil with a scratch plough and upgrade the farm to tier III with bronze working.",
+    "ru": "Обрабатывайте землю сохой и улучшайте ферму до III тира после освоения бронзы."
+  },
+  "tech_plough": {
+    "en": "Produce ploughs for tier IV farms. The project itself requires steel.",
+    "ru": "Изготавливайте плуги для ферм IV тира. Для самого исследования нужна сталь."
+  },
+  "tech_domdog": {
+    "en": "Use dogs on hunts and combine them with javelins to upgrade hunters.",
+    "ru": "Используйте собак на охоте. Вместе с дротиками они позволяют улучшить охотников."
+  },
+  "tech_animcaptr": {
+    "en": "Capture live animals with a formation and keep them in a paddock.",
+    "ru": "Ловите животных силами отряда и содержите их в загоне."
+  },
+  "tech_animhusb": {
+    "en": "Expand paddocks and keep livestock on upgraded cattle farms.",
+    "ru": "Расширяйте загоны и содержите скот на улучшенных животноводческих фермах."
+  },
+  "tech_manure": {
+    "en": "Spread manure on fields to increase their efficiency.",
+    "ru": "Удобряйте поля навозом, чтобы повысить их эффективность."
+  },
+  "tech_horsebckrid": {
+    "en": "Train mounted troops using horses or camels and develop mounted archery.",
+    "ru": "Обучайте конницу на лошадях или верблюдах и развивайте конную стрельбу."
+  },
+  "tech_soilcol": {
+    "en": "Collect waste from the settlement for use as fertilizer.",
+    "ru": "Собирайте отходы поселения для удобрения полей."
+  },
+  "tech_well": {
+    "en": "Dig wells to supply water away from surface sources.",
+    "ru": "Копайте колодцы, чтобы получать воду вдали от рек и озёр."
+  },
+  "tech_irrig": {
+    "en": "Bring water to dry fields through canals and increase field efficiency.",
+    "ru": "Подводите воду к сухим участкам по каналам и повышайте эффективность полей."
+  },
+  "tech_watres": {
+    "en": "Store fresh water and combine with stonecutting to build a washhouse.",
+    "ru": "Создавайте запасы пресной воды. Вместе с обработкой камня позволяет построить прачечную."
+  },
+  "tech_sewers": {
+    "en": "Carry waste out of the settlement and prepare for running water.",
+    "ru": "Отводите стоки за пределы поселения и готовьте сеть для водопровода."
+  },
+  "tech_wheel": {
+    "en": "Use rotating mechanisms in pottery, haulage and trade wagons.",
+    "ru": "Применяйте вращение в гончарном деле, грузовых механизмах и торговых повозках."
+  },
+  "tech_foodstor": {
+    "en": "Protect the food supply from spoilage by storing it in a granary.",
+    "ru": "Храните продовольствие в амбаре, чтобы защитить запасы от порчи."
+  },
+  "tech_warehous": {
+    "en": "Move basic materials into a staffed warehouse for organized storage.",
+    "ru": "Переносите основные материалы в склад с обслуживающим персоналом."
+  },
+  "tech_storhaul": {
+    "en": "Improve cargo handling in both warehouses and granaries to reach tier III.",
+    "ru": "Улучшайте погрузку на складах и в амбарах, чтобы перейти к III тиру."
+  },
+  "tech_storheav": {
+    "en": "Move heavy loads inside a tier IV warehouse.",
+    "ru": "Перемещайте тяжёлые грузы на складе IV тира."
+  },
+  "tech_granary": {
+    "en": "Expand dedicated food storage by upgrading the granary to tier IV.",
+    "ru": "Расширяйте запасы продовольствия в амбаре IV тира."
+  },
+  "tech_pictgrm": {
+    "en": "Record knowledge with pictograms and store it in a library.",
+    "ru": "Записывайте знания пиктограммами и храните записи в библиотеке."
+  },
+  "tech_phonetic": {
+    "en": "Record spoken language and develop libraries and theaters.",
+    "ru": "Записывайте устную речь и развивайте библиотеки и театры."
+  },
+  "tech_educ": {
+    "en": "Teach the next generation in schools and prepare for advanced studies.",
+    "ru": "Обучайте новое поколение в школах и готовьте переход к обучению в академии."
+  },
+  "tech_paper": {
+    "en": "Grow papyrus and process it into paper at a paper mill.",
+    "ru": "Выращивайте папирус и перерабатывайте его в бумагу в бумажной мастерской."
+  },
+  "tech_paparmor": {
+    "en": "Use layers of paper as a protective material for armor.",
+    "ru": "Используйте несколько слоёв бумаги как защитный материал для доспехов."
+  },
+  "tech_diagnos": {
+    "en": "Identify illnesses from symptoms. Plaster and stonecutting also let you upgrade the doctor.",
+    "ru": "Определяйте болезни по симптомам. Штукатурка и обработка камня также нужны для улучшения доктора."
+  },
+  "tech_academ": {
+    "en": "Establish an academy where philosophers can work on advanced research.",
+    "ru": "Откройте академию, где философы смогут вести дальнейшие исследования."
+  },
+  "tech_philo": {
+    "en": "Study questions of society and ethics on the path to democracy and lawmaking.",
+    "ru": "Изучайте устройство общества и вопросы этики на пути к демократии и законотворчеству."
+  },
+  "tech_aritmet": {
+    "en": "Use numerical operations to track quantities and develop measurement standards.",
+    "ru": "Ведите количественный учёт и переходите к разработке единиц измерения."
+  },
+  "tech_algebr": {
+    "en": "Represent calculations with symbols and combine algebra with geometry for calculus.",
+    "ru": "Записывайте вычисления символами и объединяйте алгебру с геометрией для изучения анализа."
+  },
+  "tech_calculus": {
+    "en": "Apply algebra and geometry to the study of continuous change.",
+    "ru": "Применяйте алгебру и геометрию для изучения непрерывных изменений."
+  },
+  "tech_geometry": {
+    "en": "Survey sites and calculate lengths, angles and areas before construction.",
+    "ru": "Измеряйте участки и рассчитывайте длины, углы и площади перед строительством."
+  },
+  "tech_metrolog": {
+    "en": "Standardize units so builders can follow the same measurements on different sites.",
+    "ru": "Установите общие единицы измерения для планирования строительных работ."
+  },
+  "tech_engineer": {
+    "en": "Develop lifting machinery, bellows and more complex weaving mechanisms.",
+    "ru": "Разрабатывайте подъёмные механизмы, кузнечные мехи и более сложные ткацкие станки."
+  },
+  "tech_runwat": {
+    "en": "Channel fresh water into the settlement and prepare to build public baths.",
+    "ru": "Проводите пресную воду в поселение для устройства общественных бань."
+  },
+  "tech_baths": {
+    "en": "Provide public bathing facilities once water supply and plaster are available.",
+    "ru": "Обустройте общественные бани, когда появятся водопровод и штукатурка."
+  },
+  "tech_mudbdg": {
+    "en": "Use earth in early walls and combine it with stone for housing.",
+    "ru": "Используйте землю для ранних стен и сочетайте её с камнем при строительстве жилья."
+  },
+  "tech_mudbrick": {
+    "en": "Make sun-dried bricks for walls and larger homes.",
+    "ru": "Делайте саманные кирпичи для стен и больших домов."
+  },
+  "tech_charcoal": {
+    "en": "Turn wood into charcoal to fuel metallurgy.",
+    "ru": "Перерабатывайте древесину в уголь для металлургии."
+  },
+  "tech_kiln": {
+    "en": "Fire pottery and bricks in kilns to develop ceramic production.",
+    "ru": "Обжигайте посуду и кирпичи в печах для развития производства керамики."
+  },
+  "tech_plaster": {
+    "en": "Produce plaster in a kiln for upgraded homes and public buildings.",
+    "ru": "Производите штукатурку в печи для улучшения домов и общественных зданий."
+  },
+  "tech_concrete": {
+    "en": "Use ash and kiln production to prepare cement for construction.",
+    "ru": "Используйте золу и обжиг для получения строительного цемента."
+  },
+  "tech_stonebdg": {
+    "en": "Use rough stone for durable walls and housing.",
+    "ru": "Возводите прочные стены и дома из необработанного камня."
+  },
+  "tech_stonecut": {
+    "en": "Cut stone into blocks for bridges, washhouses and other structures.",
+    "ru": "Вытёсывайте блоки из камня для мостов, прачечных и других построек."
+  },
+  "tech_quarr": {
+    "en": "Extend stonecutters’ operations with quarries to extract stone blocks.",
+    "ru": "Расширяйте лагеря камнетёсов карьерами для добычи каменных блоков."
+  },
+  "tech_builders": {
+    "en": "Organize dedicated construction crews and expand clay extraction.",
+    "ru": "Организуйте строительные бригады и расширяйте добычу глины."
+  },
+  "tech_constrct": {
+    "en": "Put architects in charge of drafting plans for construction crews.",
+    "ru": "Поручите архитекторам подготовку планов для строителей."
+  },
+  "tech_sledge": {
+    "en": "Move heavy building materials on sledges and equip tier II builders.",
+    "ru": "Перевозите тяжёлые стройматериалы на санях и оснащайте строителей II тира."
+  },
+  "tech_masonry": {
+    "en": "Build brick walls, stone stairs and stronger houses.",
+    "ru": "Возводите кирпичные стены, каменные лестницы и более прочные дома."
+  },
+  "tech_constrplan": {
+    "en": "Lay out paved roads, platforms and fortifications as part of a planned settlement.",
+    "ru": "Планируйте мощёные дороги, платформы и укрепления поселения."
+  },
+  "tech_archtct": {
+    "en": "Upgrade the architect’s office and design improved wells and fences.",
+    "ru": "Улучшайте мастерскую архитектора и проектируйте колодцы и ограды."
+  },
+  "tech_corbarch": {
+    "en": "Span openings by stepping successive courses of stone inward.",
+    "ru": "Перекрывайте проёмы, постепенно сдвигая каждый следующий ряд камней к центру."
+  },
+  "tech_column": {
+    "en": "Support beams on upright posts to create wider openings in buildings.",
+    "ru": "Устанавливайте балки на вертикальные опоры, чтобы перекрывать широкие проёмы."
+  },
+  "tech_archbdg": {
+    "en": "Build arched structures, including bridges and the upper tier of large houses.",
+    "ru": "Используйте арки при строительстве мостов и больших домов IV тира."
+  },
+  "tech_domebdg": {
+    "en": "Use arch construction and cranes to cover large spaces with domes.",
+    "ru": "Сочетайте арочные конструкции и краны, чтобы перекрывать большие пространства куполами."
+  },
+  "tech_multistor": {
+    "en": "Build apartments to house families on multiple floors.",
+    "ru": "Стройте многоквартирные дома и размещайте семьи на нескольких этажах."
+  },
+  "tech_lever": {
+    "en": "Use leverage to raise heavy loads on construction sites.",
+    "ru": "Поднимайте тяжёлые грузы на стройке с помощью рычагов."
+  },
+  "tech_trdwheelcr": {
+    "en": "Equip builders with a crane for lifting materials to greater heights.",
+    "ru": "Оснащайте строителей краном для подъёма материалов на высоту."
+  },
+  "tech_metalrgy": {
+    "en": "Work copper into tools such as axes and begin exploiting metal deposits.",
+    "ru": "Осваивайте месторождения металлов и делайте из меди инструменты, в том числе топоры."
+  },
+  "tech_smelt": {
+    "en": "Improve ore processing at the foundry and gain access to tin for bronze.",
+    "ru": "Улучшайте плавку руды в литейной и добывайте олово для бронзы."
+  },
+  "tech_bronze": {
+    "en": "Produce bronze tools, including shovels, and cut wood into planks.",
+    "ru": "Изготавливайте бронзовые инструменты, в том числе лопаты, и распиливайте древесину на доски."
+  },
+  "tech_bloomry": {
+    "en": "Increase the heat available for processing ore and upgrade the foundry to tier III.",
+    "ru": "Повышайте температуру обработки руды и улучшайте литейную до III тира."
+  },
+  "tech_iron": {
+    "en": "Make iron tools such as saws for advanced construction and production.",
+    "ru": "Делайте железные инструменты, включая пилы для строительства и производства."
+  },
+  "tech_blastfurn": {
+    "en": "Supply more air to a larger furnace and upgrade the foundry to tier IV.",
+    "ru": "Усильте подачу воздуха в печь и улучшите литейную до IV тира."
+  },
+  "tech_fineryforg": {
+    "en": "Refine carbon-rich cast iron into workable wrought iron.",
+    "ru": "Перерабатывайте богатый углеродом чугун в ковкое железо."
+  },
+  "tech_puddlngforg": {
+    "en": "Separate iron from the fuel during heating to refine it without direct contact.",
+    "ru": "Нагревайте железо отдельно от топлива, чтобы избежать их прямого контакта при очистке."
+  },
+  "tech_steel": {
+    "en": "Produce steel for pickaxes, heavy weapons and advanced sawmills.",
+    "ru": "Выплавляйте сталь для кирок, тяжёлого оружия и улучшенных лесопилок."
+  },
+  "tech_decarb": {
+    "en": "Upgrade the steel mill to tier IV and refine cast iron into steel.",
+    "ru": "Улучшайте сталеплавильную мастерскую до IV тира для переработки чугуна в сталь."
+  },
+  "tech_cementation": {
+    "en": "Heat iron with charcoal to add carbon and make steel.",
+    "ru": "Нагревайте железо с древесным углём для насыщения углеродом и получения стали."
+  },
+  "tech_airblstl": {
+    "en": "Blow air through molten cast iron to reduce its carbon content.",
+    "ru": "Продувайте расплавленный чугун воздухом, чтобы снизить содержание углерода."
+  },
+  "tech_miningtl": {
+    "en": "Equip mining camps and clay pits with purpose-built extraction tools.",
+    "ru": "Оснащайте шахтёрские лагеря и глиняные карьеры специальными инструментами для добычи."
+  },
+  "tech_pickaxe": {
+    "en": "Make pickaxes at the tool workshop to equip tier III mining camps.",
+    "ru": "Изготавливайте кирки в инструментальной мастерской для шахтёрских лагерей III тира."
+  },
+  "tech_orecrush": {
+    "en": "Mechanize ore crushing at tier IV mining camps.",
+    "ru": "Механизируйте дробление руды в шахтёрских лагерях IV тира."
+  },
+  "tech_grndmining": {
+    "en": "Sink shafts and extend extraction below the surface.",
+    "ru": "Стройте шахтные стволы для разработки подземных залежей."
+  },
+  "tech_ventshaft": {
+    "en": "Ventilate underground workings to develop deeper mines.",
+    "ru": "Обеспечивайте приток воздуха к подземным выработкам для углубления шахт."
+  },
+  "tech_coke": {
+    "en": "Mine coal and process it into coke at a kiln for use as fuel.",
+    "ru": "Добывайте каменный уголь и перерабатывайте его в печи в топливный кокс."
+  },
+  "tech_gear": {
+    "en": "Use gears to drive machinery at a tier IV paper mill.",
+    "ru": "Применяйте шестерни для привода механизмов бумажной мастерской IV тира."
+  },
+  "tech_windpow": {
+    "en": "Add a windwheel to a mill to harness wind power.",
+    "ru": "Пристройте к мельнице ветряное колесо, чтобы использовать силу ветра."
+  },
+  "tech_hydropow": {
+    "en": "Fit a waterwheel to a paper mill to harness flowing water.",
+    "ru": "Установите водяное колесо при бумажной мастерской, чтобы использовать течение воды."
+  },
+  "tech_mchinry": {
+    "en": "Continue from water power to the flying shuttle loom.",
+    "ru": "Переходите от энергии воды к ткацкому станку с летающим челноком."
+  },
+  "tech_weaving": {
+    "en": "Grow flax or cotton with agriculture, weave textiles and make clothing.",
+    "ru": "Выращивайте лён или хлопок, тките полотно и шейте одежду."
+  },
+  "tech_loom2": {
+    "en": "Upgrade weaving and clothing workshops to tier II with a weighted loom.",
+    "ru": "Улучшайте ткацкие и швейные мастерские до II тира с помощью станка с грузилами."
+  },
+  "tech_loom3": {
+    "en": "Equip tier III weaving, clothing and carpet workshops with handlooms.",
+    "ru": "Оснащайте ручными станками ткацкие, швейные и ковровые мастерские III тира."
+  },
+  "tech_loom4": {
+    "en": "Move weaving, tailoring and carpet production to tier IV with foot-operated looms.",
+    "ru": "Переводите производство тканей, одежды и ковров на IV тир с помощью педальных станков."
+  },
+  "tech_loom5": {
+    "en": "Pass the shuttle across wider fabric without handing it from side to side.",
+    "ru": "Перебрасывайте челнок поперёк широкого полотна без ручной передачи."
+  },
+  "tech_loom6": {
+    "en": "Mechanize weaving after developing the flying shuttle.",
+    "ru": "Механизируйте ткачество после освоения летающего челнока."
+  },
+  "tech_pulley": {
+    "en": "Use ropes and wheels to lift loads vertically and develop cranes.",
+    "ru": "Поднимайте грузы вертикально с помощью колёс и канатов, затем переходите к кранам."
+  },
+  "tech_animdom": {
+    "en": "Raise livestock for meat and hides, and combine with weaving to obtain wool.",
+    "ru": "Разводите скот для получения мяса и шкур. Вместе с ткачеством позволяет получать шерсть."
+  },
+  "tech_rotgraz": {
+    "en": "Rotate grazing areas to support tier III paddocks and cattle farms.",
+    "ru": "Чередуйте пастбища для загонов и животноводческих ферм III тира."
+  },
+  "tech_cattleliers": {
+    "en": "Expand animal keeping to tier IV paddocks and cattle farms.",
+    "ru": "Развивайте содержание скота в загонах и на животноводческих фермах IV тира."
+  },
+  "tech_quarrhv": {
+    "en": "Use cranes for large-scale stone and clay extraction at tier IV sites.",
+    "ru": "Используйте краны для добычи камня и глины на предприятиях IV тира."
+  },
+  "tech_cloth": {
+    "en": "Process hides into leather clothing at a tannery.",
+    "ru": "Перерабатывайте шкуры в кожаную одежду в дубильне."
+  },
+  "tech_tanning": {
+    "en": "Preserve hides by tanning them and upgrade the tannery to tier II.",
+    "ru": "Обрабатывайте шкуры для защиты от порчи и улучшайте дубильню до II тира."
+  },
+  "tech_urunhair": {
+    "en": "Remove hair from hides before tanning at a tier III tannery.",
+    "ru": "Удаляйте шерсть со шкур перед дублением в дубильне III тира."
+  },
+  "tech_vegettan": {
+    "en": "Use plant tannins to process hides at a tier IV tannery.",
+    "ru": "Обрабатывайте шкуры растительными дубильными веществами в дубильне IV тира."
+  },
+  "tech_carpet": {
+    "en": "Set up a carpet workshop to turn textiles into rugs.",
+    "ru": "Откройте ковровую мастерскую для производства ковров из тканей."
+  },
+  "tech_metcast": {
+    "en": "Cast metal parts for weapons and combine with salt making to upgrade butchers.",
+    "ru": "Отливайте металлические детали для оружия. Вместе с добычей соли позволяет улучшить мясника."
+  },
+  "tech_bllws": {
+    "en": "Increase the airflow at forges used to make tools and weapons.",
+    "ru": "Усиливайте подачу воздуха в горны инструментальных и оружейных мастерских."
+  },
+  "tech_forg": {
+    "en": "Shape hot iron into weapons at a tier III weapons workshop.",
+    "ru": "Куйте оружие из раскалённого железа в оружейной мастерской III тира."
+  },
+  "tech_salt": {
+    "en": "Preserve meat with salt and combine with metal casting to upgrade butchers.",
+    "ru": "Засаливайте мясо. Вместе с литьём металла позволяет улучшить мясника."
+  },
+  "tech_knives": {
+    "en": "Equip butchers with specialized cutting tools to reach tier III.",
+    "ru": "Снабжайте мясников специальными ножами для разделки туш на III тире."
+  },
+  "tech_sausg": {
+    "en": "Process fresh meat into sausages to preserve it longer.",
+    "ru": "Перерабатывайте свежее мясо в колбасы для более долгого хранения."
+  },
+  "tech_sprfish": {
+    "en": "Establish a fishing site to add fish to the food supply.",
+    "ru": "Откройте рыболовный промысел, чтобы снабжать поселение рыбой."
+  },
+  "tech_castnet": {
+    "en": "Equip fishers with casting nets and upgrade the fishery with metallurgy.",
+    "ru": "Снабдите рыбаков закидными сетями и улучшите промысел после освоения металлургии."
+  },
+  "tech_fishboat": {
+    "en": "Send fishers out in boats from a tier III fishing site.",
+    "ru": "Отправляйте рыбаков на лодках с промысла III тира."
+  },
+  "tech_gillnet": {
+    "en": "Use gillnets for fishing at tier IV sites.",
+    "ru": "Применяйте жаберные сети для рыбной ловли на промыслах IV тира."
+  },
+  "tech_beer": {
+    "en": "Brew beer from barley at a brewery.",
+    "ru": "Варите пиво из ячменя на пивоварне."
+  },
+  "tech_cuves": {
+    "en": "Install larger brewing vats to upgrade the brewery to tier III.",
+    "ru": "Установите большие чаны для перехода пивоварни на III тир."
+  },
+  "tech_hops": {
+    "en": "Use hops in brewing at a tier IV brewery.",
+    "ru": "Добавляйте хмель в пиво на пивоварне IV тира."
+  },
+  "tech_bread": {
+    "en": "Mill wheat into flour and bake leavened bread.",
+    "ru": "Перемалывайте пшеницу в муку и выпекайте хлеб на закваске."
+  },
+  "tech_yeast": {
+    "en": "Upgrade the bakery and mill for yeast-based bread production.",
+    "ru": "Улучшайте пекарню и мельницу для производства хлеба из дрожжевого теста."
+  },
+  "tech_rum": {
+    "en": "Process sugarcane into rum at a distillery.",
+    "ru": "Перерабатывайте сахарный тростник в ром на винокурне."
+  },
+  "tech_alambic": {
+    "en": "Distill rum with an alembic in a tier IV distillery.",
+    "ru": "Перегоняйте ром в перегонном кубе на винокурне IV тира."
+  },
+  "tech_wine": {
+    "en": "Ferment grapes into wine in a wine cellar.",
+    "ru": "Сбраживайте виноград для производства вина в винном погребе."
+  },
+  "tech_barrel": {
+    "en": "Use wooden barrels to upgrade both cider and wine production.",
+    "ru": "Используйте деревянные бочки для развития производства сидра и вина."
+  },
+  "tech_baskpress": {
+    "en": "Press olives, apples and grapes at tier IV processing sites.",
+    "ru": "Отжимайте оливки, яблоки и виноград на предприятиях IV тира."
+  },
+  "tech_cider": {
+    "en": "Process apples into cider at a cider mill.",
+    "ru": "Перерабатывайте яблоки в сидр в сидроварне."
+  },
+  "tech_oliveoil": {
+    "en": "Extract oil from olives at an olive press.",
+    "ru": "Отжимайте масло из оливок на маслобойне."
+  },
+  "tech_beamprss": {
+    "en": "Apply leverage to press olives at a tier III oil mill.",
+    "ru": "Используйте рычажный пресс для отжима оливок на маслобойне III тира."
+  },
+  "tech_furnitr": {
+    "en": "Make furniture for homes and furnish upgraded taverns.",
+    "ru": "Изготавливайте мебель для домов и обставляйте улучшенные таверны."
+  },
+  "tech_glue": {
+    "en": "Join wooden pieces with glue in a tier III furniture workshop.",
+    "ru": "Склеивайте деревянные детали в мебельной мастерской III тира."
+  },
+  "tech_verneer": {
+    "en": "Cover furniture with thin sheets of wood at a tier IV workshop.",
+    "ru": "Облицовывайте мебель тонкими листами древесины в мастерской IV тира."
+  },
+  "tech_javelin": {
+    "en": "Make throwing weapons for javelineers and equip hunters working with dogs.",
+    "ru": "Изготавливайте дротики для метателей и снабжайте ими охотников с собаками."
+  },
+  "tech_spear": {
+    "en": "Produce spears for Spearpigs and for hunting parties.",
+    "ru": "Делайте копья для копьесвинов и охотников."
+  },
+  "tech_battleaxe": {
+    "en": "Supply Axepigs and Fimyrs with battleaxes from the weapons workshop.",
+    "ru": "Снабжайте топоросвинов и фимиров боевыми топорами из оружейной мастерской."
+  },
+  "tech_sword": {
+    "en": "Make shortswords for Swordpigs and Swordboars.",
+    "ru": "Куйте короткие мечи для мечесвинов и мечевепрей."
+  },
+  "tech_warham": {
+    "en": "Forge warhammers to equip Martelsnouts.",
+    "ru": "Куйте боевые молоты для молоторылов."
+  },
+  "tech_longsword": {
+    "en": "Supply Battleswine and Baconeers with longswords.",
+    "ru": "Вооружайте боевых свиней и бекониров длинными мечами."
+  },
+  "tech_helbard": {
+    "en": "Produce halberds for Voulgers and Warhogs.",
+    "ru": "Изготавливайте алебарды для вульж’эров и хряков войны."
+  },
+  "tech_archery": {
+    "en": "Make bows for Bowpigs and equip tier III hunters.",
+    "ru": "Делайте луки для лукосвинов и оснащайте охотников III тира."
+  },
+  "tech_longbow": {
+    "en": "Supply Longbowpigs and advanced defensive towers with longbows.",
+    "ru": "Снабжайте длиннолукосвинов и улучшенные оборонительные башни большими луками."
+  },
+  "tech_crossbow": {
+    "en": "Produce crossbows to recruit Crossbowpigs.",
+    "ru": "Изготавливайте арбалеты для найма арбалетосвинов."
+  },
+  "tech_compbow": {
+    "en": "Train mounted archers to fight from horseback or camelback.",
+    "ru": "Обучайте лучников стрельбе верхом на лошадях или верблюдах."
+  },
+  "tech_shield": {
+    "en": "Make wooden shields for Spearpigs and Horsepigs.",
+    "ru": "Делайте деревянные щиты для копьесвинов и конесвинов."
+  },
+  "tech_metshield": {
+    "en": "Equip Hoglites and armored camel riders with metal shields.",
+    "ru": "Оснащайте гоплитов и катафрактариев на верблюдах бронзовыми щитами."
+  },
+  "tech_hvshield": {
+    "en": "Use the weapons workshop to produce heavy shields for Porcus troops.",
+    "ru": "Производите в оружейной мастерской тяжёлые щиты для поркусов."
+  },
+  "tech_stlshld": {
+    "en": "Supply steel shields to Pig-at-arms and Martelsnout units.",
+    "ru": "Куйте стальные щиты для свинов д’армэ и молоторылов."
+  },
+  "tech_paddarm": {
+    "en": "Make padded protection for Spearpigs and other infantry.",
+    "ru": "Шейте мягкие доспехи для копьесвинов и другой пехоты."
+  },
+  "tech_scalearm": {
+    "en": "Produce scale armor for Immortals and armored camel riders.",
+    "ru": "Изготавливайте чешуйчатые доспехи для бессмертных и катафрактариев на верблюдах."
+  },
+  "tech_brigdn": {
+    "en": "Make brigandines for Crossbowpigs and Battleswine.",
+    "ru": "Изготавливайте бригандины для арбалетосвинов и боевых свиней."
+  },
+  "tech_chnmail": {
+    "en": "Equip Swordboars with armor made of interlocking rings.",
+    "ru": "Снабжайте мечевепрей кольчугами из соединённых колец."
+  },
+  "tech_cuirass": {
+    "en": "Forge cuirasses to protect Hoglites and Fimyrs.",
+    "ru": "Куйте кирасы для защиты гоплитов и фимиров."
+  },
+  "tech_lamnrarm": {
+    "en": "Produce laminar armor for Porcus troops.",
+    "ru": "Изготавливайте ламеллярные доспехи для поркусов."
+  },
+  "tech_platearm": {
+    "en": "Make plate armor and enclosed helmets to equip heavy troops.",
+    "ru": "Производите латы и закрытые шлемы для тяжёлых войск."
+  },
+  "tech_lhelmet": {
+    "en": "Issue light helmets to infantry such as Spearpigs and Axepigs.",
+    "ru": "Снабжайте копьесвинов и топоросвинов лёгкими шлемами."
+  },
+  "tech_hvhelmet": {
+    "en": "Forge heavy helmets for Swordboars and Hoglites.",
+    "ru": "Куйте тяжёлые шлемы для мечевепрей и гоплитов."
+  },
+  "tech_ferment": {
+    "en": "Use controlled fermentation to develop brewing, winemaking and bread production.",
+    "ru": "Применяйте брожение в пивоварении, виноделии и хлебопечении."
+  },
+  "tech_domcat": {
+    "en": "Keep rodents away from stored food and upgrade the granary to tier II.",
+    "ru": "Защищайте запасы от грызунов и улучшайте амбар до II тира."
+  },
+  "tech_ptrwhl": {
+    "en": "Shape clay on a rotating wheel at a tier II pottery workshop.",
+    "ru": "Формуйте глину на вращающемся круге в гончарной мастерской II тира."
+  },
+  "tech_glaz": {
+    "en": "Coat pottery with glaze in a tier IV workshop.",
+    "ru": "Покрывайте посуду глазурью в гончарной мастерской IV тира."
+  },
+  "tech_garden": {
+    "en": "Landscape the settlement with tree gardens, lawns and flowerbeds.",
+    "ru": "Украшайте поселение садами, газонами и клумбами."
+  },
+  "tech_elephrid": {
+    "en": "Train troops to ride elephants and mammoths into battle.",
+    "ru": "Обучайте бойцов сражаться верхом на слонах и мамонтах."
+  },
+  "tech_obsidn": {
+    "en": "Craft macanas and topillis using sharp obsidian edges.",
+    "ru": "Изготавливайте маканы и топилли с режущими кромками из обсидиана."
+  },
+  "tech_beastwr": {
+    "en": "Recruit specialist troops such as Wolf Warriors.",
+    "ru": "Нанимайте особых бойцов, в том числе волковоинов."
+  },
+  "tech_godmono": {
+    "en": "Use the Palentir’s gift to erect monuments for nearby inhabitants.",
+    "ru": "Используйте дар Палентира для возведения монументов на благо окрестных жителей."
+  },
+  "tech_godmord": {
+    "en": "Use the Palentir’s gift to construct the Black Tower.",
+    "ru": "Используйте дар Палентира для строительства Тёмной башни."
+  },
+  "tech_jewelry": {
+    "en": "Turn shells and flint into adornments and prepare for goldsmithing.",
+    "ru": "Освойте изготовление украшений из ракушек и кремня, затем переходите к работе с золотом."
+  },
+  "tech_goldsmth": {
+    "en": "Craft jewelry in a tier III jeweler’s workshop.",
+    "ru": "Создавайте драгоценные украшения в мастерской ювелира III тира."
+  },
+  "tech_marriages": {
+    "en": "Use marriage alliances to gain an additional subordinate within a nation.",
+    "ru": "Заключайте династические браки, чтобы получить место для ещё одного подчинённого в нации."
+  },
+  "tech_tercntrl": {
+    "en": "Stake a claim on territory and establish an outpost.",
+    "ru": "Заявляйте права на территорию и основывайте аванпост."
+  },
+  "tech_village": {
+    "en": "Organize a village around a community hall for local administration.",
+    "ru": "Создавайте деревню с общественным залом для местного управления."
+  },
+  "tech_town": {
+    "en": "Establish a town and run it from a town hall.",
+    "ru": "Создавайте городское поселение и управляйте им из ратуши."
+  },
+  "tech_city": {
+    "en": "Develop a larger city with its own city hall.",
+    "ru": "Развивайте крупный город с собственной мэрией."
+  },
+  "tech_council": {
+    "en": "Establish a council at the palace and combine with currency to pay researchers.",
+    "ru": "Создайте совет при дворце. После освоения валюты можно оплачивать труд исследователей."
+  },
+  "tech_treaties": {
+    "en": "Expand a nation’s network of subordinate rulers through formal agreements.",
+    "ru": "Заключайте официальные договоры, чтобы увеличить число подчинённых правителей в нации."
+  },
+  "tech_regions": {
+    "en": "Delegate local affairs to regional administrations under a central government.",
+    "ru": "Передавайте местные дела региональным органам управления при центральной власти."
+  },
+  "tech_vassalage": {
+    "en": "Maintain your own subordinates even when another ruler leads the nation.",
+    "ru": "Получите возможность иметь подчинённых, даже если нацию возглавляет другой правитель."
+  },
+  "tech_court": {
+    "en": "Host the ruler’s court in a great hall.",
+    "ru": "Разместите двор правителя в большом зале."
+  },
+  "tech_tributaries": {
+    "en": "Use wars of subjugation to acquire tributaries.",
+    "ru": "Ведите войны за подчинение, чтобы приобретать данников."
+  },
+  "tech_seals": {
+    "en": "Authenticate official messages with seals and gain an expansion point.",
+    "ru": "Заверяйте официальные сообщения печатями и получите очко расширения."
+  },
+  "tech_postal": {
+    "en": "Set up a postal service and gain two expansion points.",
+    "ru": "Организуйте почтовую службу и получите два очка расширения."
+  },
+  "tech_democracy": {
+    "en": "Build an agora and introduce democratic government.",
+    "ru": "Постройте агору и введите демократическое правление."
+  },
+  "tech_lawmaking": {
+    "en": "Organize legislative work in the lawmaker’s house.",
+    "ru": "Организуйте подготовку законов в доме законодателя."
+  },
+  "tech_republic": {
+    "en": "Form a republic with a senate and representatives of the people.",
+    "ru": "Учредите республику с сенатом и представителями народа."
+  },
+  "tech_statedprt": {
+    "en": "Establish government departments and gain an expansion point.",
+    "ru": "Создайте государственные департаменты и получите очко расширения."
+  },
+  "tech_archives": {
+    "en": "Keep official records in a government archive and gain an expansion point.",
+    "ru": "Организуйте хранение документов в государственном архиве и получите очко расширения."
+  },
+  "tech_prefects": {
+    "en": "Appoint prefects to administer territories.",
+    "ru": "Назначайте префектов для управления территориями."
+  },
+  "tech_treasury": {
+    "en": "Separate public funds from the ruler’s money and manage taxation through the treasury.",
+    "ru": "Отделите государственные средства от денег правителя и управляйте налогами через казначейство."
+  }
+}

@@ -1,0 +1,1313 @@
+{
+  "1": {
+    "en": "Hammers",
+    "ru": "Молотки",
+    "need": [],
+    "img": "assets/resources/1-hammers.png",
+    "tile": true
+  },
+  "2": {
+    "en": "Axes",
+    "ru": "Топоры",
+    "need": [
+      79
+    ],
+    "img": "assets/resources/2-axes.png",
+    "tile": true
+  },
+  "3": {
+    "en": "Saws",
+    "ru": "Пилы",
+    "need": [
+      83
+    ],
+    "img": "assets/resources/3-saws.png",
+    "tile": true
+  },
+  "4": {
+    "en": "Pickaxes",
+    "ru": "Кирки",
+    "need": [
+      92
+    ],
+    "img": "assets/resources/4-pickaxes.png",
+    "tile": true
+  },
+  "5": {
+    "en": "Shovels",
+    "ru": "Лопаты",
+    "need": [
+      81
+    ],
+    "img": "assets/resources/5-shovels.png",
+    "tile": true
+  },
+  "6": {
+    "en": "Hoes",
+    "ru": "Мотыги",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/6-hoes.png",
+    "tile": true
+  },
+  "7": {
+    "en": "Ploughs",
+    "ru": "Плуги",
+    "need": [
+      24
+    ],
+    "img": "assets/resources/7-ploughs.png",
+    "tile": true
+  },
+  "8": {
+    "en": "Wood",
+    "ru": "Дерево",
+    "need": [],
+    "img": "assets/resources/8-wood.png",
+    "tile": true
+  },
+  "9": {
+    "en": "Planks",
+    "ru": "Доски",
+    "need": [
+      81
+    ],
+    "img": "assets/resources/9-planks.png",
+    "tile": true
+  },
+  "10": {
+    "en": "Stone",
+    "ru": "Камень",
+    "need": [],
+    "img": "assets/resources/10-stone.png",
+    "tile": true
+  },
+  "11": {
+    "en": "Stoneblocks",
+    "ru": "Каменные блоки",
+    "need": [
+      64
+    ],
+    "img": "assets/resources/11-stone-blocs.png",
+    "tile": true
+  },
+  "12": {
+    "en": "Slate",
+    "ru": "Сланец",
+    "need": [
+      64
+    ],
+    "img": "assets/resources/12-slate.png",
+    "tile": true
+  },
+  "13": {
+    "en": "Limestone",
+    "ru": "Известняк",
+    "need": [
+      64
+    ],
+    "img": "assets/resources/13-limestone.png",
+    "tile": true
+  },
+  "14": {
+    "en": "Marble",
+    "ru": "Мрамор",
+    "need": [
+      64
+    ],
+    "img": "assets/resources/14-marble.png",
+    "tile": true
+  },
+  "15": {
+    "en": "Granite",
+    "ru": "Гранит",
+    "need": [
+      64
+    ],
+    "img": "assets/resources/15-granit.png",
+    "tile": true
+  },
+  "16": {
+    "en": "Sandstone",
+    "ru": "Песчаник",
+    "need": [
+      64
+    ],
+    "img": "assets/resources/16-sandstone.png",
+    "tile": true
+  },
+  "17": {
+    "en": "Flint",
+    "ru": "Кремни",
+    "need": [],
+    "img": "assets/resources/17-flints.png",
+    "tile": true
+  },
+  "18": {
+    "en": "Clay",
+    "ru": "Глина",
+    "need": [
+      1
+    ],
+    "img": "assets/resources/18-clay.png",
+    "tile": true
+  },
+  "19": {
+    "en": "Mudbricks",
+    "ru": "Саманные кирпичи",
+    "need": [
+      58
+    ],
+    "img": "assets/resources/19-mudbricks.png",
+    "tile": true
+  },
+  "20": {
+    "en": "Bricks",
+    "ru": "Кирпичи",
+    "need": [
+      69
+    ],
+    "img": "assets/resources/20-bricks.png",
+    "tile": true
+  },
+  "21": {
+    "en": "Plaster",
+    "ru": "Штукатурка",
+    "need": [
+      61
+    ],
+    "img": "assets/resources/21-plaster.png",
+    "tile": true
+  },
+  "22": {
+    "en": "Cement",
+    "ru": "Цемент",
+    "need": [
+      62
+    ],
+    "img": "assets/resources/22-cement.png",
+    "tile": true
+  },
+  "23": {
+    "en": "Ash",
+    "ru": "Пепел",
+    "need": [
+      62
+    ],
+    "img": "assets/resources/23-ashes.png",
+    "tile": true
+  },
+  "24": {
+    "en": "Pottery",
+    "ru": "Глиняная посуда",
+    "need": [
+      1
+    ],
+    "img": "assets/resources/24-pottery.png",
+    "tile": true
+  },
+  "25": {
+    "en": "Cotton",
+    "ru": "Хлопок",
+    "need": [
+      21,
+      101
+    ],
+    "img": "assets/resources/25-cotton.png",
+    "tile": true
+  },
+  "26": {
+    "en": "Flax",
+    "ru": "Лен",
+    "need": [
+      21,
+      101
+    ],
+    "img": "assets/resources/26-flax.png",
+    "tile": true
+  },
+  "27": {
+    "en": "Wool",
+    "ru": "Шерсть",
+    "need": [
+      108,
+      101
+    ],
+    "img": "assets/resources/27-wool.png",
+    "tile": true
+  },
+  "28": {
+    "en": "Textiles",
+    "ru": "Текстиль",
+    "need": [
+      101
+    ],
+    "img": "assets/resources/28-textile.png",
+    "tile": true
+  },
+  "29": {
+    "en": "Hides",
+    "ru": "Hides",
+    "need": [],
+    "img": "assets/resources/29-hides.png",
+    "tile": true
+  },
+  "30": {
+    "en": "Fish",
+    "ru": "Рыба",
+    "need": [
+      123
+    ],
+    "img": "assets/resources/30-fish.png",
+    "tile": true
+  },
+  "31": {
+    "en": "Meat",
+    "ru": "Мясо",
+    "need": [
+      26
+    ],
+    "img": "assets/resources/31-meat.png",
+    "tile": true
+  },
+  "32": {
+    "en": "Wheat",
+    "ru": "Пшеница",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/32-wheat.png",
+    "tile": true
+  },
+  "33": {
+    "en": "Barley",
+    "ru": "Ячмень",
+    "need": [
+      167
+    ],
+    "img": "assets/resources/33-barley.png",
+    "tile": true
+  },
+  "34": {
+    "en": "Beer",
+    "ru": "Пиво",
+    "need": [
+      127
+    ],
+    "img": "assets/resources/34-beer.png",
+    "tile": true
+  },
+  "35": {
+    "en": "Grapes",
+    "ru": "Виноград",
+    "need": [
+      167
+    ],
+    "img": "assets/resources/35-grapes.png",
+    "tile": true
+  },
+  "36": {
+    "en": "Wine",
+    "ru": "Вино",
+    "need": [
+      134
+    ],
+    "img": "assets/resources/36-wine.png",
+    "tile": true
+  },
+  "37": {
+    "en": "Apples",
+    "ru": "Яблоки",
+    "need": [
+      167
+    ],
+    "img": "assets/resources/37-apples.png",
+    "tile": true
+  },
+  "38": {
+    "en": "Cider",
+    "ru": "Сидр",
+    "need": [
+      137
+    ],
+    "img": "assets/resources/38-cider.png",
+    "tile": true
+  },
+  "39": {
+    "en": "Sugarcane",
+    "ru": "Сахарный тростник",
+    "need": [
+      167
+    ],
+    "img": "assets/resources/39-sugarcane.png",
+    "tile": true
+  },
+  "40": {
+    "en": "Rum",
+    "ru": "Ром",
+    "need": [
+      132
+    ],
+    "img": "assets/resources/40-rum.png",
+    "tile": true
+  },
+  "41": {
+    "en": "Flour",
+    "ru": "Мука",
+    "need": [
+      130
+    ],
+    "img": "assets/resources/41-flour.png",
+    "tile": true
+  },
+  "42": {
+    "en": "Bread",
+    "ru": "Хлеб",
+    "need": [
+      130
+    ],
+    "img": "assets/resources/42-bread.png",
+    "tile": true
+  },
+  "43": {
+    "en": "Olive oil",
+    "ru": "Оливковое масло",
+    "need": [
+      138
+    ],
+    "img": "assets/resources/43-oil.png",
+    "tile": true
+  },
+  "44": {
+    "en": "Potatoes",
+    "ru": "Картофель",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/44-potatoes.png",
+    "tile": true
+  },
+  "45": {
+    "en": "Carrots",
+    "ru": "Морковь",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/45-carrots.png",
+    "tile": true
+  },
+  "46": {
+    "en": "Lettuce",
+    "ru": "Салат",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/46-salads.png",
+    "tile": true
+  },
+  "47": {
+    "en": "Tomatoes",
+    "ru": "Помидоры",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/47-tomatoes.png",
+    "tile": true
+  },
+  "48": {
+    "en": "Chickpeas",
+    "ru": "Нут",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/48-chickpeas.png",
+    "tile": true
+  },
+  "49": {
+    "en": "Dates",
+    "ru": "Финики",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/49-dates.png",
+    "tile": true
+  },
+  "50": {
+    "en": "Beans",
+    "ru": "Фасоль",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/50-beans.png",
+    "tile": true
+  },
+  "51": {
+    "en": "Figs",
+    "ru": "Инжир",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/51-figs.png",
+    "tile": true
+  },
+  "52": {
+    "en": "Bananas",
+    "ru": "Бананы",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/52-bananas.png",
+    "tile": true
+  },
+  "53": {
+    "en": "Rice",
+    "ru": "Рис",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/53-rice.png",
+    "tile": true
+  },
+  "54": {
+    "en": "Copper ore",
+    "ru": "Медная руда",
+    "need": [
+      79
+    ],
+    "img": "assets/resources/54-ore-copper.png",
+    "tile": true
+  },
+  "55": {
+    "en": "Tin ore",
+    "ru": "Оловянная руда",
+    "need": [
+      80
+    ],
+    "img": "assets/resources/55-ore-tin.png",
+    "tile": true
+  },
+  "56": {
+    "en": "Iron ore",
+    "ru": "Железная руда",
+    "need": [
+      83
+    ],
+    "img": "assets/resources/56-ore-iron.png",
+    "tile": true
+  },
+  "57": {
+    "en": "Gold ore",
+    "ru": "Золотая руда",
+    "need": [
+      79
+    ],
+    "img": "assets/resources/57-ore-gold.png",
+    "tile": true
+  },
+  "58": {
+    "en": "Silver ore",
+    "ru": "Серебряная руда",
+    "need": [
+      79
+    ],
+    "img": "assets/resources/58-ore-silver.png",
+    "tile": true
+  },
+  "59": {
+    "en": "Coal",
+    "ru": "Каменный уголь",
+    "need": [
+      96
+    ],
+    "img": "assets/resources/59-coal.png",
+    "tile": true
+  },
+  "60": {
+    "en": "Charcoal",
+    "ru": "Древесный уголь",
+    "need": [
+      59
+    ],
+    "img": "assets/resources/60-charcoal.png",
+    "tile": true
+  },
+  "61": {
+    "en": "Coke",
+    "ru": "Кокс",
+    "need": [
+      96
+    ],
+    "img": "assets/resources/61-coke.png",
+    "tile": true
+  },
+  "62": {
+    "en": "Copper",
+    "ru": "Медь",
+    "need": [
+      79
+    ],
+    "img": "assets/resources/62-copper.png",
+    "tile": true
+  },
+  "63": {
+    "en": "Tin",
+    "ru": "Олово",
+    "need": [
+      80
+    ],
+    "img": "assets/resources/63-tin.png",
+    "tile": true
+  },
+  "64": {
+    "en": "Bronze",
+    "ru": "Бронза",
+    "need": [
+      81
+    ],
+    "img": "assets/resources/64-bronze.png",
+    "tile": true
+  },
+  "65": {
+    "en": "Iron",
+    "ru": "Железо",
+    "need": [
+      83
+    ],
+    "img": "assets/resources/65-iron.png",
+    "tile": true
+  },
+  "66": {
+    "en": "Silver",
+    "ru": "Серебро",
+    "need": [
+      79
+    ],
+    "img": "assets/resources/66-silver.png",
+    "tile": true
+  },
+  "67": {
+    "en": "Gold",
+    "ru": "Золото",
+    "need": [
+      79
+    ],
+    "img": "assets/resources/67-gold.png",
+    "tile": true
+  },
+  "68": {
+    "en": "Rabbits",
+    "ru": "Кролики",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/68-rabbits.png"
+  },
+  "69": {
+    "en": "Sheep",
+    "ru": "Овцы",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/69-sheep.png"
+  },
+  "70": {
+    "en": "Cows",
+    "ru": "Коровы",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/70-cows.png"
+  },
+  "72": {
+    "en": "Goats",
+    "ru": "Козы",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/72-goats.png"
+  },
+  "73": {
+    "en": "Ostriches",
+    "ru": "Страусы",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/73-ostriches.png"
+  },
+  "74": {
+    "en": "Buffalos",
+    "ru": "Буйволы",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/74-buffalos.png"
+  },
+  "75": {
+    "en": "Chickens",
+    "ru": "Куры",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/75-chickens.png"
+  },
+  "77": {
+    "en": "Llamas",
+    "ru": "Ламы",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/77-llamas.png"
+  },
+  "78": {
+    "en": "Horses",
+    "ru": "Лошади",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/78-horses.png"
+  },
+  "79": {
+    "en": "Camels",
+    "ru": "Верблюды",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/79-camels.png"
+  },
+  "80": {
+    "en": "Elephants",
+    "ru": "Слоны",
+    "need": [
+      172
+    ],
+    "img": "assets/resources/80-elephants.png"
+  },
+  "81": {
+    "en": "Mammoths",
+    "ru": "Мамонты",
+    "need": [
+      172
+    ],
+    "img": "assets/resources/81-mammoths.png"
+  },
+  "82": {
+    "en": "Corn",
+    "ru": "Кукуруза",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/82-corn.png",
+    "tile": true
+  },
+  "84": {
+    "en": "Clothes",
+    "ru": "Одежда",
+    "need": [
+      101
+    ],
+    "img": "assets/resources/84-cloth.png",
+    "tile": true
+  },
+  "85": {
+    "en": "Leather clothes",
+    "ru": "Кожанная одежда",
+    "need": [
+      101
+    ],
+    "img": "assets/resources/85-cloth-leather.png",
+    "tile": true
+  },
+  "86": {
+    "en": "Shells",
+    "ru": "Ракушки",
+    "need": [
+      177
+    ],
+    "img": "assets/resources/86-shells.png",
+    "tile": true
+  },
+  "87": {
+    "en": "Pearls",
+    "ru": "Жемчуг",
+    "need": [
+      177
+    ],
+    "img": "assets/resources/87-pearls.png",
+    "tile": true
+  },
+  "89": {
+    "en": "Furniture",
+    "ru": "Мебель",
+    "need": [
+      140
+    ],
+    "img": "assets/resources/89-furniture.png",
+    "tile": true
+  },
+  "90": {
+    "en": "Rugs",
+    "ru": "Ковры",
+    "need": [
+      116
+    ],
+    "img": "assets/resources/90-rugs.png",
+    "tile": true
+  },
+  "91": {
+    "en": "Javelins",
+    "ru": "Дротики",
+    "need": [
+      143
+    ],
+    "img": "assets/resources/91-javelins.png",
+    "tile": true
+  },
+  "92": {
+    "en": "Bows",
+    "ru": "Луки",
+    "need": [
+      150
+    ],
+    "img": "assets/resources/92-bows.png",
+    "tile": true
+  },
+  "93": {
+    "en": "Longbows",
+    "ru": "Большие луки",
+    "need": [
+      151
+    ],
+    "img": "assets/resources/93-longbows.png",
+    "tile": true
+  },
+  "94": {
+    "en": "Crossbows",
+    "ru": "Арбалеты",
+    "need": [
+      152
+    ],
+    "img": "assets/resources/94-crossbows.png",
+    "tile": true
+  },
+  "97": {
+    "en": "Spears",
+    "ru": "Копья",
+    "need": [
+      144
+    ],
+    "img": "assets/resources/97-spears.png",
+    "tile": true
+  },
+  "98": {
+    "en": "Halberds",
+    "ru": "Алебарды",
+    "need": [
+      149
+    ],
+    "img": "assets/resources/98-halberds.png",
+    "tile": true
+  },
+  "99": {
+    "en": "Shortswords",
+    "ru": "Короткие мечи",
+    "need": [
+      146
+    ],
+    "img": "assets/resources/99-short-swords.png",
+    "tile": true
+  },
+  "100": {
+    "en": "Longswords",
+    "ru": "Длинные мечи",
+    "need": [
+      148
+    ],
+    "img": "assets/resources/100-longswords.png",
+    "tile": true
+  },
+  "101": {
+    "en": "Battleaxes",
+    "ru": "Боевые топоры",
+    "need": [
+      145
+    ],
+    "img": "assets/resources/101-battleaxes.png",
+    "tile": true
+  },
+  "102": {
+    "en": "Warhammers",
+    "ru": "Боевые молоты",
+    "need": [
+      147
+    ],
+    "img": "assets/resources/102-warhammers.png",
+    "tile": true
+  },
+  "103": {
+    "en": "Padded armors",
+    "ru": "Мягкие доспехи",
+    "need": [
+      158
+    ],
+    "img": "assets/resources/103-armors-padded.png",
+    "tile": true
+  },
+  "104": {
+    "en": "Brigandines",
+    "ru": "Бригандины",
+    "need": [
+      160
+    ],
+    "img": "assets/resources/104-armors-brigandine.png",
+    "tile": true
+  },
+  "105": {
+    "en": "Cuirasses",
+    "ru": "Кирасы",
+    "need": [
+      162
+    ],
+    "img": "assets/resources/105-armors-cuirass.png",
+    "tile": true
+  },
+  "106": {
+    "en": "Scale armors",
+    "ru": "Чешуйчатые доспехи",
+    "need": [
+      159
+    ],
+    "img": "assets/resources/106-armors-scale.png",
+    "tile": true
+  },
+  "107": {
+    "en": "Laminar armors",
+    "ru": "Ламеллярные доспехи",
+    "need": [
+      163
+    ],
+    "img": "assets/resources/107-armors-laminar.png",
+    "tile": true
+  },
+  "108": {
+    "en": "Chainmails",
+    "ru": "Кольчуги",
+    "need": [
+      161
+    ],
+    "img": "assets/resources/108-armors-chainmail.png",
+    "tile": true
+  },
+  "109": {
+    "en": "Plate armors",
+    "ru": "Латы",
+    "need": [
+      164
+    ],
+    "img": "assets/resources/109-armors-plate.png",
+    "tile": true
+  },
+  "110": {
+    "en": "Wooden shields",
+    "ru": "Деревянные щиты",
+    "need": [
+      154
+    ],
+    "img": "assets/resources/110-shields-wood.png",
+    "tile": true
+  },
+  "111": {
+    "en": "Metal shields",
+    "ru": "Бронзовые щиты",
+    "need": [
+      155
+    ],
+    "img": "assets/resources/111-shields-bronze.png",
+    "tile": true
+  },
+  "112": {
+    "en": "Steel shields",
+    "ru": "Стальные щиты",
+    "need": [
+      157
+    ],
+    "img": "assets/resources/112-shields-steel.png",
+    "tile": true
+  },
+  "113": {
+    "en": "Heavy shields",
+    "ru": "Тяжелые щиты",
+    "need": [
+      156
+    ],
+    "img": "assets/resources/113-shields-heavy.png",
+    "tile": true
+  },
+  "114": {
+    "en": "Light helmets",
+    "ru": "Легкие шлемы",
+    "need": [
+      165
+    ],
+    "img": "assets/resources/114-helmets-light.png",
+    "tile": true
+  },
+  "115": {
+    "en": "Heavy helmets",
+    "ru": "Тяжелые шлемы",
+    "need": [
+      166
+    ],
+    "img": "assets/resources/115-helmets-heavy.png",
+    "tile": true
+  },
+  "116": {
+    "en": "Heaumes",
+    "ru": "Шлемы",
+    "need": [
+      164
+    ],
+    "img": "assets/resources/116-heaumes.png",
+    "tile": true
+  },
+  "118": {
+    "en": "Papyrus",
+    "ru": "Папирус",
+    "need": [
+      44
+    ],
+    "img": "assets/resources/118-papyrus.png",
+    "tile": true
+  },
+  "119": {
+    "en": "Paper",
+    "ru": "Бумага",
+    "need": [
+      44
+    ],
+    "img": "assets/resources/119-paper.png",
+    "tile": true
+  },
+  "120": {
+    "en": "Steel",
+    "ru": "Сталь",
+    "need": [
+      87
+    ],
+    "img": "assets/resources/120-steel.png",
+    "tile": true
+  },
+  "121": {
+    "en": "Mud",
+    "ru": "Земля",
+    "need": [
+      57
+    ],
+    "img": "assets/resources/121-mud.png",
+    "tile": true
+  },
+  "122": {
+    "en": "Olives",
+    "ru": "Оливки",
+    "need": [
+      138
+    ],
+    "img": "assets/resources/122-olives.png",
+    "tile": true
+  },
+  "123": {
+    "en": "Building",
+    "ru": "Здание",
+    "need": [
+      66
+    ],
+    "img": "assets/resources/123-building.png"
+  },
+  "124": {
+    "en": "Plans",
+    "ru": "Чертежи",
+    "need": [
+      67
+    ],
+    "img": "assets/resources/124-plans.png"
+  },
+  "126": {
+    "en": "Tax collection",
+    "ru": "Сбор налогов",
+    "need": [
+      9
+    ],
+    "img": "assets/resources/126-taxcollect.png"
+  },
+  "127": {
+    "en": "Justice",
+    "ru": "Справедливость",
+    "need": [
+      17
+    ],
+    "img": "assets/resources/127-magistrature.png"
+  },
+  "128": {
+    "en": "Doctor",
+    "ru": "Врач",
+    "need": [
+      3
+    ],
+    "img": "assets/resources/128-doctor.png"
+  },
+  "129": {
+    "en": "Theater",
+    "ru": "Театр",
+    "need": [
+      42
+    ],
+    "img": "assets/resources/129-theater.png"
+  },
+  "130": {
+    "en": "Tavern",
+    "ru": "Таверна",
+    "need": [
+      167
+    ],
+    "img": "assets/resources/130-tavern.png"
+  },
+  "133": {
+    "en": "Trading",
+    "ru": "Торговля",
+    "need": [
+      14
+    ],
+    "img": "assets/resources/133-trading.png"
+  },
+  "134": {
+    "en": "School",
+    "ru": "Школа",
+    "need": [
+      43
+    ],
+    "img": "assets/resources/134-school.png"
+  },
+  "135": {
+    "en": "Laundry",
+    "ru": "Прачечная",
+    "need": [
+      33
+    ],
+    "img": "assets/resources/135-wash.png"
+  },
+  "136": {
+    "en": "Baths",
+    "ru": "Бани",
+    "need": [
+      56
+    ],
+    "img": "assets/resources/136-baths.png"
+  },
+  "137": {
+    "en": "Administration",
+    "ru": "Писарь",
+    "need": [
+      181
+    ],
+    "img": "assets/resources/137-administration.png"
+  },
+  "138": {
+    "en": "Academia",
+    "ru": "Академия",
+    "need": [
+      47
+    ],
+    "img": "assets/resources/138-academia.png"
+  },
+  "139": {
+    "en": "Guarding",
+    "ru": "Охрана",
+    "need": [
+      8
+    ],
+    "img": "assets/resources/139-guarding.png"
+  },
+  "142": {
+    "en": "Obsidian",
+    "ru": "Обсидиан",
+    "need": [],
+    "img": "assets/resources/142-obsidian.png",
+    "tile": true
+  },
+  "143": {
+    "en": "Macanas",
+    "ru": "Макана",
+    "need": [
+      173
+    ],
+    "img": "assets/resources/143-macana.png",
+    "tile": true
+  },
+  "144": {
+    "en": "Topillis",
+    "ru": "Топилис",
+    "need": [
+      173
+    ],
+    "img": "assets/resources/144-topilli.png",
+    "tile": true
+  },
+  "148": {
+    "en": "Adornments",
+    "ru": "Ювелирные украшения",
+    "need": [
+      177
+    ],
+    "img": "assets/resources/148-shell-jewelry.png",
+    "tile": true
+  },
+  "149": {
+    "en": "Jewelry",
+    "ru": "Украшения",
+    "need": [
+      178
+    ],
+    "img": "assets/resources/149-jewelry.png",
+    "tile": true
+  },
+  "150": {
+    "en": "Governance",
+    "ru": "Управление",
+    "need": [
+      6
+    ],
+    "img": "assets/resources/150-governance.png"
+  },
+  "151": {
+    "en": "Postage",
+    "ru": "Почта",
+    "need": [
+      191
+    ],
+    "img": "assets/resources/151-scribe.png"
+  },
+  "152": {
+    "en": "Tribal council",
+    "ru": "Племенной совет",
+    "need": [
+      4
+    ],
+    "img": "assets/resources/152-tribal-council.png"
+  },
+  "153": {
+    "en": "Intimidation",
+    "ru": "Запугивание",
+    "need": [
+      6
+    ],
+    "img": "assets/resources/153-brutes.png"
+  },
+  "154": {
+    "en": "Pumpkins",
+    "ru": "Тыквы",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/154-pumpkins.png",
+    "tile": true
+  },
+  "155": {
+    "en": "Turnips",
+    "ru": "Репа",
+    "need": [
+      21
+    ],
+    "img": "assets/resources/155-turnips.png",
+    "tile": true
+  },
+  "160": {
+    "en": "Bisons",
+    "ru": "Bisons",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/160-bisons.png"
+  },
+  "161": {
+    "en": "Yaks",
+    "ru": "Yaks",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/161-yaks.png"
+  },
+  "164": {
+    "en": "Salt",
+    "ru": "Salt",
+    "need": [
+      120,
+      1
+    ],
+    "img": "assets/resources/164-salt.png",
+    "tile": true
+  },
+  "165": {
+    "en": "Brimstone",
+    "ru": "Brimstone",
+    "need": [
+      1
+    ],
+    "img": "assets/resources/165-brimstone.png",
+    "tile": true
+  },
+  "166": {
+    "en": "Eggs",
+    "ru": "Eggs",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/166-eggs.png",
+    "tile": true
+  },
+  "167": {
+    "en": "Milk",
+    "ru": "Milk",
+    "need": [
+      108
+    ],
+    "img": "assets/resources/167-milk.png",
+    "tile": true
+  },
+  "168": {
+    "en": "Cakes",
+    "ru": "Cakes",
+    "need": [
+      130
+    ],
+    "img": "assets/resources/168-cakes.png",
+    "tile": true
+  },
+  "169": {
+    "en": "Lamps",
+    "ru": "Lamps",
+    "need": [
+      1,
+      138
+    ],
+    "img": "assets/resources/169-lamps.png",
+    "tile": true
+  },
+  "170": {
+    "en": "Silverware",
+    "ru": "Silverware",
+    "need": [
+      178
+    ],
+    "img": "assets/resources/170-silverware.png",
+    "tile": true
+  },
+  "171": {
+    "en": "Leather",
+    "ru": "Кожа",
+    "need": [
+      112
+    ],
+    "img": "assets/resources/171-leather.png",
+    "tile": true
+  }
+}

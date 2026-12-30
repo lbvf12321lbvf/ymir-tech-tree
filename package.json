@@ -1,0 +1,20 @@
+{
+  "name": "ymir-tech-tree",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/validate.mjs",
+    "offline": "node scripts/offline.mjs",
+    "test": "node scripts/validate.mjs && node scripts/offline.mjs && node --test tests/*.test.mjs",
+    "format": "prettier --write index.html src styles scripts tests"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.62.1",
+    "prettier": "3.10.3"
+  }
+}
