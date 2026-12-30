@@ -3,6 +3,10 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { data, by, nodes, marks } from '../src/catalog.js';
 import uses from '../data/uses.json' with { type: 'json' };
 import sources from '../data/sources.json' with { type: 'json' };
+for (const file of readdirSync('data').filter((name) => name.endsWith('.json'))) {
+  const text = readFileSync('data/' + file, 'utf8');
+  assert.doesNotMatch(JSON.stringify(JSON.parse(text)), /\uFFFD/, file + ' contains broken text');
+}
 const paths = new Set();
 function image(path) {
   assert.match(path, /^assets\/[a-z]+\/[a-z0-9_-]+\.png$/, String(path));

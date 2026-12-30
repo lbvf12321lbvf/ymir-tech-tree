@@ -4,7 +4,7 @@ An unofficial, bilingual technology tree for Ymir 1.0.0.77. English opens by def
 
 [Open the interactive tree](https://lbvf12321lbvf.github.io/ymir-tech-tree/). Scroll to **Uses** at the bottom of a technology panel for a short practical tip. The site loads its own static files and needs no game installation or player data.
 
-- Drag the tree to pan. Zoom with the wheel or pinch. Use the miniature map to jump across the tree. At low zoom, hover over a symbol to see its name and category.
+- Pan freely by dragging, using arrow keys or sliding two fingers. Shift + wheel pans vertically. Zoom with the mouse wheel or pinch. Use the miniature map to jump across the tree. At low zoom, hover over a symbol to see its name and category.
 - Search by English or Russian name or game key.
 - Hover over a line to see both endpoints. Select a technology to open its details on the full tree. Choose Direct links to show requirements on the left and follow-up technologies on the right. Switch to Full tree or Prerequisites above the diagram.
 - Solid arrows show individual prerequisites. Dashed arrows show alternatives within a group. The details panel spells out AND and OR.

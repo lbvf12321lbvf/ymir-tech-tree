@@ -11,7 +11,7 @@ test('Site and standalone file', async (t) => {
   const { server, url } = await serve();
   t.after(() => server.close());
   for (const address of [url, new URL('../dist/Ymir-Tech-Tree.html', import.meta.url).href]) {
-    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, hasTouch: true });
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('response', (r) => {
@@ -74,8 +74,39 @@ test('Site and standalone file', async (t) => {
       await page.click('#fit');
       assert.deepEqual(await position(), fitted);
     }
+    await drag(0, -360);
+    await drag(0, 360);
+    await page.keyboard.press('ArrowDown');
+    assert.deepEqual(await position(), [fitted[0], fitted[1] - 80]);
+    await page.keyboard.press('ArrowUp');
+    assert.deepEqual(await position(), fitted);
+    await page.mouse.move(515, 415);
+    await page.mouse.wheel(0, 26);
+    await page.waitForFunction(
+      (y) => new DOMMatrix(document.querySelector('#world').style.transform).m42 === y,
+      fitted[1] - 26,
+    );
+    await page.click('#fit');
+    const client = await page.context().newCDPSession(page);
+    const touch = (type, y, count) =>
+      client.send('Input.dispatchTouchEvent', {
+        type,
+        touchPoints: Array.from({ length: count }, (_, id) => ({ x: 510 + id * 95, y, id })),
+      });
+    for (const count of [1, 2]) {
+      await touch('touchStart', 310, count);
+      for (let y = 340; y <= 550; y += 30) await touch('touchMove', y, count);
+      await touch('touchEnd', 0, 0);
+      assert.deepEqual(await position(), [fitted[0], fitted[1] + 240]);
+      await page.click('#fit');
+    }
+    await client.detach();
     await page.click('#home');
     assert.deepEqual(await position(), start);
+    await page.fill('#q', 'Flying shuttle loom');
+    await page.keyboard.press('Enter');
+    assert.match(await page.locator('#outputs').innerText(), /arm’s length/);
+    await page.click('#close');
     await page.fill('#q', 'Diagnosis');
     await page.keyboard.press('Enter');
     assert.equal(await page.locator('#details h2').textContent(), 'Diagnosis');

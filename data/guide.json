@@ -6,7 +6,7 @@
     ],
     [
       "p",
-      "Drag to move. Zoom with the wheel or pinch. At low zoom, hover over a symbol for its full name. Hover over an arrow to trace a connection. Select a technology to see its unlocks on the full map. Choose Direct links to isolate adjacent technologies, or Prerequisites for all earlier steps. Press Esc to go back."
+      "Drag, use the arrow keys or slide two fingers to pan. Shift + wheel pans vertically. Zoom with the mouse wheel or pinch. At low zoom, hover over a symbol for its full name. Hover over an arrow to trace a connection. Select a technology to see its unlocks on the full map. Choose Direct links to isolate adjacent technologies, or Prerequisites for all earlier steps. Press Esc to go back."
     ],
     [
       "p",
@@ -48,7 +48,7 @@
     ],
     [
       "p",
-      "Перетаскивайте карту мышью, меняйте масштаб колёсиком или двумя пальцами. При сильном отдалении наведите курсор на значок, чтобы увидеть название. Наведите на стрелку, чтобы проследить связь. Нажмите на технологию, чтобы открыть карточку рядом с деревом. Кнопка «Связи» оставляет на экране только соседние технологии, а «Вся цепочка» показывает все предшествующие шаги. Esc возвращает к обзору."
+      "Перемещайте карту мышью, стрелками или движением двух пальцев. Shift + колёсико сдвигает карту по вертикали. Для изменения масштаба крутите колёсико или разводите и сводите пальцы. При сильном отдалении наведите курсор на значок, чтобы увидеть название. Наведите на стрелку, чтобы проследить связь. Нажмите на технологию, чтобы открыть карточку рядом с деревом. Кнопка «Связи» оставляет на экране только соседние технологии, а «Вся цепочка» показывает все предшествующие шаги. Esc возвращает к обзору."
     ],
     [
       "p",

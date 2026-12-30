@@ -271,8 +271,11 @@ function apply() {
   if (!branch && !near) positionAges();
   map();
 }
+function clampZoom(to) {
+  return Math.max(Math.min(0.09, vw() / W, (vh() - 12) / H), Math.min(2.1, to));
+}
 function zoom(to, cx = vw() / 2, cy = vh() / 2) {
-  const v = Math.max(Math.min(0.09, vw() / W, (vh() - 12) / H), Math.min(2.1, to));
+  const v = clampZoom(to);
   x = cx + ((x - cx) * v) / z;
   y = cy + ((y - cy) * v) / z;
   z = v;
@@ -525,6 +528,20 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   if (e.target.matches('input,select')) return;
+  if (!e.altKey && !e.ctrlKey && !e.metaKey && !e.target.closest('#side')) {
+    const step = e.shiftKey ? 240 : 80;
+    const arrow = {
+      ArrowUp: [0, step],
+      ArrowDown: [0, -step],
+      ArrowLeft: [step, 0],
+      ArrowRight: [-step, 0],
+    }[e.key];
+    if (arrow) {
+      e.preventDefault();
+      panBy(...arrow);
+      return;
+    }
+  }
   if (e.key === '/') {
     e.preventDefault();
     $('q').focus();
@@ -533,39 +550,72 @@ document.addEventListener('keydown', (e) => {
   if (e.key === '-') zoom(z / 1.2);
   moved = false;
 });
+function panBy(dx, dy) {
+  peek(null);
+  x += dx;
+  y += dy;
+  apply();
+}
 let drag = null,
   moved = false,
-  pinch = 0;
+  pinch = null;
 const touches = new Map();
+let lastWheel = -Infinity,
+  scrollGesture = false;
 view.onwheel = (e) => {
   e.preventDefault();
-  let r = view.getBoundingClientRect();
-  zoom(z * Math.exp(-Math.sign(e.deltaY) * 0.12), e.clientX - r.left, e.clientY - r.top);
+  // WheelEvent has no device field. Keep a continuous pixel scroll in pan
+  // mode even when a fast trackpad swipe starts sending larger deltas.
+  const pixels = e.deltaMode === WheelEvent.DOM_DELTA_PIXEL;
+  if (e.timeStamp - lastWheel > 180) scrollGesture = false;
+  lastWheel = e.timeStamp;
+  if (
+    pixels &&
+    !e.ctrlKey &&
+    !e.shiftKey &&
+    (e.deltaX || Math.abs(e.deltaY) < 50 || !Number.isInteger(e.deltaY))
+  )
+    scrollGesture = true;
+  if (!e.ctrlKey && e.shiftKey) {
+    const unit = pixels ? 1 : e.deltaMode === WheelEvent.DOM_DELTA_LINE ? 24 : vh();
+    return panBy(0, -(e.deltaY || e.deltaX) * unit);
+  }
+  if (!e.ctrlKey && pixels && scrollGesture) return panBy(-e.deltaX, -e.deltaY);
+  const r = view.getBoundingClientRect();
+  const amount = e.ctrlKey && pixels ? e.deltaY * 0.01 : Math.sign(e.deltaY) * 0.12;
+  zoom(z * Math.exp(-amount), e.clientX - r.left, e.clientY - r.top);
 };
+function fingerPair() {
+  const [a, b] = touches.values();
+  const r = view.getBoundingClientRect();
+  return {
+    cx: (a[0] + b[0]) / 2 - r.left,
+    cy: (a[1] + b[1]) / 2 - r.top,
+    distance: Math.max(1, Math.hypot(a[0] - b[0], a[1] - b[1])),
+  };
+}
 view.onpointerdown = (e) => {
-  if (e.button !== 0) return;
+  if (e.button !== 0 && e.button !== 1) return;
+  if (e.button === 1) e.preventDefault();
+  if (touches.size >= 2) return;
   peek(null);
-  moved = false;
   touches.set(e.pointerId, [e.clientX, e.clientY]);
+  moved = touches.size === 2;
   drag = { x: e.clientX, y: e.clientY, l: x, t: y };
-  pinch = 0;
+  if (touches.size === 2) pinch = { ...fingerPair(), x, y, z };
 };
 window.addEventListener('pointermove', (e) => {
   if (!drag || !touches.has(e.pointerId)) return;
   touches.set(e.pointerId, [e.clientX, e.clientY]);
-  let u = e.clientX - drag.x,
+  const u = e.clientX - drag.x,
     v = e.clientY - drag.y;
   if (touches.size === 2) {
-    const [a, b] = [...touches.values()],
-      p = Math.hypot(a[0] - b[0], a[1] - b[1]);
-    moved = true;
-    if (pinch)
-      zoom(
-        (z * p) / pinch,
-        (a[0] + b[0]) / 2,
-        (a[1] + b[1]) / 2 - view.getBoundingClientRect().top,
-      );
-    pinch = p;
+    // Keep the world point under the initial midpoint between the fingers.
+    const { cx, cy, distance } = fingerPair();
+    z = clampZoom((pinch.z * distance) / pinch.distance);
+    x = cx + ((pinch.x - pinch.cx) * z) / pinch.z;
+    y = cy + ((pinch.y - pinch.cy) * z) / pinch.z;
+    apply();
     return;
   }
   if (!moved && Math.abs(u) + Math.abs(v) < 5) return;
@@ -583,6 +633,7 @@ window.addEventListener('pointermove', (e) => {
 });
 function release(e) {
   if (!touches.delete(e.pointerId)) return;
+  pinch = null;
   if (touches.size) {
     const a = [...touches.values()][0];
     drag = { x: a[0], y: a[1], l: x, t: y };

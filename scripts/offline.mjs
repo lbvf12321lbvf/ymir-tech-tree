@@ -40,13 +40,13 @@ const bundle = await build({
 let html = await readFile('index.html', 'utf8');
 html = html.replace(/href="\.\/(assets\/[^"]+\.png)"/g, (_, url) => 'href="' + embed(url) + '"');
 for (const [tag, path] of html.matchAll(
-  /<link\s+rel="stylesheet"\s+href="\.\/(styles\/[\w-]+\.css)"\s*\/?>/g,
+  /<link\s+rel="stylesheet"\s+href="\.\/(styles\/[\w-]+\.css)(?:\?v=\d+)?"\s*\/?>/g,
 )) {
   const css = await readFile(path, 'utf8');
   html = html.replace(tag, () => '<style>' + css + '</style>');
 }
 html = html.replace(
-  /<script type="module" src="\.\/src\/main.js"><\/script>/,
+  /<script type="module" src="\.\/src\/main\.js(?:\?v=\d+)?"><\/script>/,
   () => '<script>' + bundle.outputFiles[0].text + '</script>',
 );
 // Offline SVG symbols share the document's ID space with toolbar buttons.
