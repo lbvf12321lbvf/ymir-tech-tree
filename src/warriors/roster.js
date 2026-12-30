@@ -1,7 +1,7 @@
 import { onIntent, warmImages, observeImages } from '../artwork.js';
 import { data, by, army } from '../catalog.js';
 import { $, esc, localName, norm, tr } from '../ui.js';
-import { duelRows } from './duel-view.js';
+import { battleRows, battleSummary, duelRows } from './duel-view.js';
 import { attributes, compareRows } from './stats.js';
 import {
   research,
@@ -119,6 +119,12 @@ export function createRoster({ onResearch, onLanguage }) {
     else showUnit(list.find((u) => u.id === activeUnit) || list[0]);
   }
   card.addEventListener('input', (e) => {
+    if (e.target.matches('.battleCount')) {
+      const { a, b, distance, amounts } = comparison;
+      amounts[Number(e.target.dataset.side)] = e.target.valueAsNumber;
+      $('battleSummary').innerHTML = battleSummary(a, b, distance, amounts);
+      return;
+    }
     const input = e.target.closest('[data-price]');
     if (!input) return;
     readPrice(input, itemPrices);
@@ -255,6 +261,7 @@ export function createRoster({ onResearch, onLanguage }) {
     }
     if (e.target.closest('#compareSwap')) {
       [comparison.a, comparison.b] = [comparison.b, comparison.a];
+      comparison.amounts.reverse();
       renderComparison();
       $('compareSwap').focus({ preventScroll: true });
       return;
@@ -265,7 +272,7 @@ export function createRoster({ onResearch, onLanguage }) {
     onResearch(+b.dataset.target);
   };
   function startCompare() {
-    comparison = { a: army.get(activeUnit), b: null, view: 'stats', distance: 0 };
+    comparison = { a: army.get(activeUnit), b: null, view: 'stats', distance: 0, amounts: [1, 1] };
     roster.classList.add('comparing');
     roster.classList.remove('reading');
     unitCat = 0;
@@ -328,7 +335,7 @@ export function createRoster({ onResearch, onLanguage }) {
       esc(localName(u)) +
       '</span></th>';
     const swap = tr('Swap warriors', 'Поменять местами');
-    const { view, distance } = comparison;
+    const { view, distance, amounts } = comparison;
     const duel = view === 'duel';
     const gear = view === 'gear';
     card.innerHTML =
@@ -350,16 +357,27 @@ export function createRoster({ onResearch, onLanguage }) {
       '" aria-label="' +
       swap +
       '"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="./assets/ui.svg#swap"></use></svg></button>' +
-      (duel ? tr('Duel estimate', 'Прогноз 1×1') : tr('Per unit', 'На бойца')) +
+      (duel
+        ? tr('Per fighter', 'На бойца')
+        : gear
+          ? tr('Per unit', 'На бойца')
+          : tr('Battle estimate', 'Прогноз боя')) +
       '</th>' +
       head(a) +
       head(b) +
       '</tr>' +
       (duel
         ? '</thead>' + duelRows(a, b, distance)
-        : pairCosts(a, b, costs.slice(0, 1)) +
-          '</thead><tbody class="costRows">' +
-          pairCosts(a, b, costs.slice(1)) +
+        : (gear
+            ? pairCosts(a, b, costs.slice(0, 1)) + '</thead>'
+            : '</thead>' + battleRows(a, b, distance, amounts)) +
+          '<tbody class="costRows">' +
+          (gear
+            ? ''
+            : '<tr class="duelTitle"><td colspan="3">' +
+              tr('Per unit', 'На бойца') +
+              '</td></tr>') +
+          pairCosts(a, b, gear ? costs.slice(1) : costs) +
           '</tbody>' +
           (gear
             ? requirementRows(a, b)

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { army, data } from '../src/catalog.js';
-import { duel, rangeOf, strike } from '../src/warriors/duel.js';
+import { battleOdds, duel, rangeOf, strike } from '../src/warriors/duel.js';
 
 const close = (x, y) => assert(Math.abs(x - y) < 1e-10, x + ' != ' + y);
 
@@ -77,5 +77,44 @@ test('Duel results and minimum counts agree across all roster pairings', () => {
         }
       }
     }
+  }
+});
+
+test('Two groups take simultaneous losses and may eliminate each other', () => {
+  const fair = { melee: [{ kill: 0.5 }, { kill: 0.5 }], volley: [null, null] };
+  const two = battleOdds(fair, 2, 2);
+  // Of 16 equally likely outcomes, one repeats this state, one is a
+  // double wipe, four lead to 1v1 and four lead to 2v1 or 1v2.
+  close(two.draw, (1 + 4 / 3 + 4 / 21) / 15);
+  close(two.win[0], two.win[1]);
+  close(two.win[0] + two.win[1] + two.draw, 1);
+  const shots = battleOdds({ ...fair, volley: [{ kill: 1 }, null] }, 2, 2);
+  assert.deepEqual(shots, { win: [1, 0], draw: 0 });
+  assert.throws(() => battleOdds(fair, 0, 1), RangeError);
+  assert.throws(() => battleOdds(fair, 2.5, 1), RangeError);
+  assert.throws(() => battleOdds(fair, 100000, 100000), RangeError);
+});
+
+test('Counts preserve single combat, one-versus-many thresholds and side symmetry', () => {
+  for (const [a, b, d] of [
+    [59, 70, 0],
+    [14, 16, 0],
+    [11, 47, 9],
+    [61, 73, 14],
+    [37, 62, 0],
+  ]) {
+    const combat = duel(army.get(a), army.get(b), d);
+    const swapped = duel(army.get(b), army.get(a), d);
+    assert.deepEqual(battleOdds(combat, 1, 1), { win: combat.win, draw: combat.draw });
+    for (const [i, min] of combat.counts[0].entries()) {
+      const threshold = i === 0 ? 0.5 : 0.9;
+      assert(battleOdds(combat, min, 1).win[0] >= threshold);
+      if (min > 1) assert(battleOdds(combat, min - 1, 1).win[0] < threshold);
+    }
+    const result = battleOdds(combat, 7, 12);
+    const reverse = battleOdds(swapped, 12, 7);
+    close(result.win[0] + result.win[1] + result.draw, 1);
+    close(result.win[0], reverse.win[1]);
+    close(result.draw, reverse.draw);
   }
 });

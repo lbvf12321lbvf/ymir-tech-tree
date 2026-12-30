@@ -86,3 +86,71 @@ function thresholds(p, q, x, y, duelWin) {
   }
   throw new RangeError('Unreachable group threshold');
 }
+
+// Each pair of surviving headcounts is a state. Bound the work for an
+// interactive calculation even when a very large number is pasted.
+export const maxStates = 25000;
+
+// Binomial kill counts for 0..n attackers, merging all overkill into cap.
+function killCounts(n, cap, p) {
+  const rows = [Float64Array.of(1)];
+  for (let i = 1; i <= n; i++) {
+    const prev = rows[i - 1],
+      row = new Float64Array(Math.min(i, cap) + 1);
+    for (let k = 0; k < prev.length; k++) {
+      row[k] += prev[k] * (1 - p);
+      row[Math.min(k + 1, cap)] += prev[k] * p;
+    }
+    rows.push(row);
+  }
+  return rows;
+}
+
+// Resolve both attacks from the same pre-cycle strengths. All transitions
+// except zero losses lead to a smaller pair already solved in the table.
+export function battleOdds(combat, left, right) {
+  if (![left, right].every((n) => Number.isInteger(n) && n > 0) || left * right > maxStates)
+    throw new RangeError('Invalid battle size');
+  if (left === 1 && right === 1) return { win: combat.win, draw: combat.draw };
+  const stride = right + 1;
+  const size = (left + 1) * stride;
+  const wins = new Float64Array(size),
+    losses = new Float64Array(size),
+    draws = new Float64Array(size);
+  draws[0] = 1;
+  for (let i = 1; i <= left; i++) wins[i * stride] = 1;
+  for (let j = 1; j <= right; j++) losses[j] = 1;
+  function resolve(i, j, attack, reply, opening) {
+    const state = i * stride + j;
+    let win = 0,
+      loss = 0,
+      draw = 0;
+    for (let y = 0; y < reply.length; y++) {
+      if (!reply[y]) continue;
+      const row = Math.max(0, i - y) * stride;
+      for (let x = !opening && y === 0 ? 1 : 0; x < attack.length; x++) {
+        const next = row + Math.max(0, j - x);
+        const weight = attack[x] * reply[y];
+        win += weight * wins[next];
+        loss += weight * losses[next];
+        draw += weight * draws[next];
+      }
+    }
+    // In melee, repeat an empty cycle. A missed volley still leads into melee.
+    const total = win + loss + draw;
+    wins[state] = win / total;
+    losses[state] = loss / total;
+    draws[state] = draw / total;
+  }
+  const a = killCounts(left, right, combat.melee[0].kill);
+  const b = killCounts(right, left, combat.melee[1].kill);
+  for (let i = 1; i <= left; i++) {
+    for (let j = 1; j <= right; j++) resolve(i, j, a[i], b[j], false);
+  }
+  if (combat.volley.some(Boolean)) {
+    const first = killCounts(left, right, combat.volley[0]?.kill ?? 0)[left];
+    const second = killCounts(right, left, combat.volley[1]?.kill ?? 0)[right];
+    resolve(left, right, first, second, true);
+  }
+  return { win: [wins[size - 1], losses[size - 1]], draw: draws[size - 1] };
+}
