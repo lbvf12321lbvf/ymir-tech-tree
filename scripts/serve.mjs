@@ -9,6 +9,7 @@ const types = {
   '.css': 'text/css',
   '.html': 'text/html',
   '.png': 'image/png',
+  '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
   '.json': 'application/json',
 };

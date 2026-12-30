@@ -1,5 +1,5 @@
 // GitHub Pages serves the original modules. Only the optional offline copy
-// bundles code and embeds PNGs so it also works from a file:// URL.
+// bundles code and embeds images so it also works from a file:// URL.
 import { build } from 'esbuild';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
@@ -15,17 +15,22 @@ const bundle = await build({
   format: 'iife',
   write: false,
   target: 'es2022',
+  charset: 'utf8',
+  minify: true,
   plugins: [
     {
       name: 'offline-images',
       setup(build) {
         build.onLoad({ filter: /\.json$/ }, async ({ path }) => {
           const raw = await readFile(path, 'utf8');
-          for (const [url] of raw.matchAll(/assets\/[\w/-]+\.png/g)) {
+          for (const [url] of raw.matchAll(/assets\/[\w/-]+\.(?:png|webp)/g)) {
             if (!images.has(url))
               images.set(
                 url,
-                'data:image/png;base64,' + (await readFile(resolve(url))).toString('base64'),
+                'data:image/' +
+                  url.split('.').pop() +
+                  ';base64,' +
+                  (await readFile(resolve(url))).toString('base64'),
               );
           }
           return {
@@ -37,8 +42,13 @@ const bundle = await build({
     },
   ],
 });
-let html = await readFile('index.html', 'utf8');
-html = html.replace(/href="\.\/(assets\/[^"]+\.png)"/g, (_, url) => 'href="' + embed(url) + '"');
+let html = (await readFile('index.html', 'utf8'))
+  .replace(/<script type="importmap">[\s\S]*?<\/script>/, '')
+  .replace(/<link rel="modulepreload" [^>]*>/g, '');
+html = html.replace(
+  /href="\.\/(assets\/[^"]+\.(?:png|webp))"/g,
+  (_, url) => 'href="' + embed(url) + '"',
+);
 for (const [tag, path] of html.matchAll(
   /<link\s+rel="stylesheet"\s+href="\.\/(styles\/[\w-]+\.css)(?:\?v=\d+)?"\s*\/?>/g,
 )) {

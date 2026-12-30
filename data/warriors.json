@@ -4,7 +4,7 @@
     "en": "Javelineer",
     "ru": "Метатель дротиков",
     "cat": 3,
-    "img": "assets/warriors/10-javelineer.png",
+    "img": "assets/warriors/10-javelineer.webp",
     "tech": 0,
     "stats": {
       "strength": 7,
@@ -44,7 +44,7 @@
     "en": "Bowpig",
     "ru": "Лукосвин",
     "cat": 3,
-    "img": "assets/warriors/11-bowpig.png",
+    "img": "assets/warriors/11-bowpig.webp",
     "tech": 0,
     "stats": {
       "strength": 6,
@@ -88,7 +88,7 @@
     "en": "Voulger",
     "ru": "Вульж'эр",
     "cat": 2,
-    "img": "assets/warriors/12-voulger.png",
+    "img": "assets/warriors/12-voulger.webp",
     "tech": 0,
     "stats": {
       "strength": 17,
@@ -136,7 +136,7 @@
     "en": "Snout",
     "ru": "Рыло",
     "cat": 2,
-    "img": "assets/warriors/13-snout.png",
+    "img": "assets/warriors/13-snout.webp",
     "tech": 0,
     "stats": {
       "strength": 11,
@@ -180,7 +180,7 @@
     "en": "Spearpig",
     "ru": "Копьесвин",
     "cat": 2,
-    "img": "assets/warriors/14-spearpig.png",
+    "img": "assets/warriors/14-spearpig.webp",
     "tech": 0,
     "stats": {
       "strength": 18,
@@ -232,7 +232,7 @@
     "en": "Horsepig",
     "ru": "Конесвин",
     "cat": 4,
-    "img": "assets/warriors/16-horsepig.png",
+    "img": "assets/warriors/16-horsepig.webp",
     "tech": 29,
     "stats": {
       "strength": 37,
@@ -288,7 +288,7 @@
     "en": "Stomper",
     "ru": "Топотун",
     "cat": 5,
-    "img": "assets/warriors/18-stomper.png",
+    "img": "assets/warriors/18-stomper.webp",
     "tech": 172,
     "stats": {
       "strength": 28,
@@ -344,7 +344,7 @@
     "en": "Crusher",
     "ru": "Крушитель",
     "cat": 5,
-    "img": "assets/warriors/20-crusher.png",
+    "img": "assets/warriors/20-crusher.webp",
     "tech": 172,
     "stats": {
       "strength": 31,
@@ -400,7 +400,7 @@
     "en": "Warrior",
     "ru": "Воин",
     "cat": 2,
-    "img": "assets/warriors/37-warrior.png",
+    "img": "assets/warriors/37-warrior.webp",
     "tech": 0,
     "stats": {
       "strength": 8,
@@ -440,7 +440,7 @@
     "en": "Axepig",
     "ru": "Топоросвин",
     "cat": 2,
-    "img": "assets/warriors/42-axepig.png",
+    "img": "assets/warriors/42-axepig.webp",
     "tech": 0,
     "stats": {
       "strength": 14,
@@ -488,7 +488,7 @@
     "en": "Swordpig",
     "ru": "Мечесвин",
     "cat": 2,
-    "img": "assets/warriors/43-swordpig.png",
+    "img": "assets/warriors/43-swordpig.webp",
     "tech": 0,
     "stats": {
       "strength": 16,
@@ -540,7 +540,7 @@
     "en": "Swordboar",
     "ru": "Мечевепрь",
     "cat": 2,
-    "img": "assets/warriors/44-swordboar.png",
+    "img": "assets/warriors/44-swordboar.webp",
     "tech": 0,
     "stats": {
       "strength": 24,
@@ -592,7 +592,7 @@
     "en": "Porcus",
     "ru": "Поркус",
     "cat": 2,
-    "img": "assets/warriors/45-porcus.png",
+    "img": "assets/warriors/45-porcus.webp",
     "tech": 0,
     "stats": {
       "strength": 26,
@@ -644,7 +644,7 @@
     "en": "Longbowpig",
     "ru": "Длиннолукосвин",
     "cat": 3,
-    "img": "assets/warriors/46-longbowpig.png",
+    "img": "assets/warriors/46-longbowpig.webp",
     "tech": 0,
     "stats": {
       "strength": 12,
@@ -692,7 +692,7 @@
     "en": "Crossbowpig",
     "ru": "Арбалетосвин",
     "cat": 3,
-    "img": "assets/warriors/47-crossbowpig.png",
+    "img": "assets/warriors/47-crossbowpig.webp",
     "tech": 0,
     "stats": {
       "strength": 21,
@@ -740,7 +740,7 @@
     "en": "Immortal",
     "ru": "Бессмертный",
     "cat": 2,
-    "img": "assets/warriors/48-immortal.png",
+    "img": "assets/warriors/48-immortal.webp",
     "tech": 0,
     "stats": {
       "strength": 21,
@@ -792,7 +792,7 @@
     "en": "Hoglite",
     "ru": "Гоплит",
     "cat": 2,
-    "img": "assets/warriors/49-hoglite.png",
+    "img": "assets/warriors/49-hoglite.webp",
     "tech": 0,
     "stats": {
       "strength": 26,
@@ -844,7 +844,7 @@
     "en": "Camelpig",
     "ru": "Верблюдосвин",
     "cat": 4,
-    "img": "assets/warriors/50-camelpig.png",
+    "img": "assets/warriors/50-camelpig.webp",
     "tech": 29,
     "stats": {
       "strength": 35,
@@ -900,7 +900,7 @@
     "en": "Camephract",
     "ru": "Катафрактарий на верблюде",
     "cat": 4,
-    "img": "assets/warriors/51-camephract.png",
+    "img": "assets/warriors/51-camephract.webp",
     "tech": 29,
     "stats": {
       "strength": 37,
@@ -956,7 +956,7 @@
     "en": "Saladin",
     "ru": "Саладин",
     "cat": 4,
-    "img": "assets/warriors/52-saladin.png",
+    "img": "assets/warriors/52-saladin.webp",
     "tech": 29,
     "stats": {
       "strength": 43,
@@ -1012,7 +1012,7 @@
     "en": "Camelbow",
     "ru": "Верблюдолук",
     "cat": 4,
-    "img": "assets/warriors/53-camelbow.png",
+    "img": "assets/warriors/53-camelbow.webp",
     "tech": 153,
     "stats": {
       "strength": 17,
@@ -1064,7 +1064,7 @@
     "en": "Cataphract",
     "ru": "Катафрактарий",
     "cat": 4,
-    "img": "assets/warriors/54-cataphract.png",
+    "img": "assets/warriors/54-cataphract.webp",
     "tech": 29,
     "stats": {
       "strength": 40,
@@ -1120,7 +1120,7 @@
     "en": "Pig-at-arms",
     "ru": "Свин д'армэ",
     "cat": 4,
-    "img": "assets/warriors/55-pig-at-arms.png",
+    "img": "assets/warriors/55-pig-at-arms.webp",
     "tech": 29,
     "stats": {
       "strength": 55,
@@ -1176,7 +1176,7 @@
     "en": "Horsebow",
     "ru": "Конный лучник",
     "cat": 4,
-    "img": "assets/warriors/56-horsebow.png",
+    "img": "assets/warriors/56-horsebow.webp",
     "tech": 153,
     "stats": {
       "strength": 18,
@@ -1228,7 +1228,7 @@
     "en": "Warhog",
     "ru": "Хряк войны",
     "cat": 2,
-    "img": "assets/warriors/57-warhog.png",
+    "img": "assets/warriors/57-warhog.webp",
     "tech": 0,
     "stats": {
       "strength": 34,
@@ -1276,7 +1276,7 @@
     "en": "Martelsnout",
     "ru": "Молоторыл",
     "cat": 2,
-    "img": "assets/warriors/58-martelsnout.png",
+    "img": "assets/warriors/58-martelsnout.webp",
     "tech": 0,
     "stats": {
       "strength": 42,
@@ -1328,7 +1328,7 @@
     "en": "Battleswine",
     "ru": "Боевая Свинья",
     "cat": 2,
-    "img": "assets/warriors/59-battleswine.png",
+    "img": "assets/warriors/59-battleswine.webp",
     "tech": 0,
     "stats": {
       "strength": 22,
@@ -1376,7 +1376,7 @@
     "en": "Baconeer",
     "ru": "Беконир",
     "cat": 2,
-    "img": "assets/warriors/60-baconeer.png",
+    "img": "assets/warriors/60-baconeer.webp",
     "tech": 0,
     "stats": {
       "strength": 34,
@@ -1424,7 +1424,7 @@
     "en": "Cubiphant",
     "ru": "Кубифант",
     "cat": 5,
-    "img": "assets/warriors/61-cubiphant.png",
+    "img": "assets/warriors/61-cubiphant.webp",
     "tech": 172,
     "stats": {
       "strength": 102,
@@ -1480,7 +1480,7 @@
     "en": "Megaphant",
     "ru": "Мегафант",
     "cat": 5,
-    "img": "assets/warriors/62-megaphant.png",
+    "img": "assets/warriors/62-megaphant.webp",
     "tech": 172,
     "stats": {
       "strength": 109,
@@ -1536,7 +1536,7 @@
     "en": "Porkoderthal",
     "ru": "Свинодертальцы",
     "cat": 2,
-    "img": "assets/warriors/64-porkoderthal.png",
+    "img": "assets/warriors/64-porkoderthal.webp",
     "tech": -1,
     "stats": {
       "strength": 10,
@@ -1571,7 +1571,7 @@
     "en": "Pitsotl",
     "ru": "Питсотль",
     "cat": 2,
-    "img": "assets/warriors/69-pitsotl.png",
+    "img": "assets/warriors/69-pitsotl.webp",
     "tech": 0,
     "stats": {
       "strength": 13,
@@ -1619,7 +1619,7 @@
     "en": "Eagle warrior",
     "ru": "Воин-орел",
     "cat": 2,
-    "img": "assets/warriors/70-eagle-warrior.png",
+    "img": "assets/warriors/70-eagle-warrior.webp",
     "tech": 0,
     "stats": {
       "strength": 10,
@@ -1663,7 +1663,7 @@
     "en": "Wolf warrior",
     "ru": "Волковоин",
     "cat": 2,
-    "img": "assets/warriors/71-wolf-warrior.png",
+    "img": "assets/warriors/71-wolf-warrior.webp",
     "tech": 174,
     "stats": {
       "strength": 14,
@@ -1711,7 +1711,7 @@
     "en": "Manbearpig",
     "ru": "Челмедведосвин",
     "cat": 2,
-    "img": "assets/warriors/72-manbearpig.png",
+    "img": "assets/warriors/72-manbearpig.webp",
     "tech": 174,
     "stats": {
       "strength": 11,
@@ -1759,7 +1759,7 @@
     "en": "Rock thrower",
     "ru": "Камнеметатель",
     "cat": 3,
-    "img": "assets/warriors/73-rock-thrower.png",
+    "img": "assets/warriors/73-rock-thrower.webp",
     "tech": 0,
     "stats": {
       "strength": 3,
@@ -1799,7 +1799,7 @@
     "en": "Elemental",
     "ru": "Элементаль",
     "cat": 5,
-    "img": "assets/warriors/76-elemental.png",
+    "img": "assets/warriors/76-elemental.webp",
     "tech": -1,
     "stats": {
       "strength": 61,
@@ -1838,7 +1838,7 @@
     "en": "Goblin",
     "ru": "Гоблин",
     "cat": 2,
-    "img": "assets/warriors/77-goblin.png",
+    "img": "assets/warriors/77-goblin.webp",
     "tech": 176,
     "stats": {
       "strength": 12,
@@ -1882,7 +1882,7 @@
     "en": "Orc",
     "ru": "Орк",
     "cat": 2,
-    "img": "assets/warriors/78-orc.png",
+    "img": "assets/warriors/78-orc.webp",
     "tech": 176,
     "stats": {
       "strength": 16,
@@ -1926,7 +1926,7 @@
     "en": "Fimyr",
     "ru": "Фимир",
     "cat": 2,
-    "img": "assets/warriors/79-fimyr.png",
+    "img": "assets/warriors/79-fimyr.webp",
     "tech": 176,
     "stats": {
       "strength": 21,
@@ -1970,7 +1970,7 @@
     "en": "Armor Golem",
     "ru": "Голем в броне",
     "cat": 2,
-    "img": "assets/warriors/80-armor-golem.png",
+    "img": "assets/warriors/80-armor-golem.webp",
     "tech": 176,
     "stats": {
       "strength": 37,
@@ -2014,7 +2014,7 @@
     "en": "Light Horsepig",
     "ru": "Легкий всадник",
     "cat": 4,
-    "img": "assets/warriors/83-light-horsepig.png",
+    "img": "assets/warriors/83-light-horsepig.webp",
     "tech": 29,
     "stats": {
       "strength": 35,
@@ -2062,7 +2062,7 @@
     "en": "Light Camelpig",
     "ru": "Легковой наездник на верблюде",
     "cat": 4,
-    "img": "assets/warriors/84-light-camelpig.png",
+    "img": "assets/warriors/84-light-camelpig.webp",
     "tech": 29,
     "stats": {
       "strength": 33,
@@ -2110,7 +2110,7 @@
     "en": "Shielded Snout",
     "ru": "Рыло с щитом",
     "cat": 2,
-    "img": "assets/warriors/85-shielded-snout.png",
+    "img": "assets/warriors/85-shielded-snout.webp",
     "tech": 0,
     "stats": {
       "strength": 14,
@@ -2158,7 +2158,7 @@
     "en": "Peon",
     "ru": "Peon",
     "cat": 2,
-    "img": "assets/warriors/86-peon.png",
+    "img": "assets/warriors/86-peon.webp",
     "tech": -1,
     "stats": {
       "strength": 6,

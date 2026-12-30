@@ -26,7 +26,7 @@
       "Rustic dwellings that provide low life quality and health bonuses.",
       "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_rustic.png"
+    "img": "assets/buildings/icon_bdg_rustic.webp"
   },
   {
     "id": 6,
@@ -65,7 +65,7 @@
       "Rustic dwellings that provide low life quality and health bonuses.",
       "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_rustic.png"
+    "img": "assets/buildings/icon_bdg_rustic.webp"
   },
   {
     "id": 7,
@@ -99,7 +99,7 @@
       "Rustic dwellings that provide low life quality and health bonuses.",
       "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_rustic.png"
+    "img": "assets/buildings/icon_bdg_rustic.webp"
   },
   {
     "id": 8,
@@ -139,7 +139,7 @@
       "Rustic dwellings that provide low life quality and health bonuses.",
       "Скромное жилище. Обеспечивает низкое качество жизни и слегка улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_rustic.png"
+    "img": "assets/buildings/icon_bdg_rustic.webp"
   },
   {
     "id": 9,
@@ -178,7 +178,7 @@
       "Comfortable dwellings that provide high life quality and health bonuses.",
       "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_comfort.png"
+    "img": "assets/buildings/icon_bdg_comfort.webp"
   },
   {
     "id": 10,
@@ -218,7 +218,7 @@
       "Comfortable dwellings that provide high life quality and health bonuses.",
       "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_comfort.png"
+    "img": "assets/buildings/icon_bdg_comfort.webp"
   },
   {
     "id": 11,
@@ -258,7 +258,7 @@
       "Comfortable dwellings that provide high life quality and health bonuses.",
       "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_comfort.png"
+    "img": "assets/buildings/icon_bdg_comfort.webp"
   },
   {
     "id": 12,
@@ -298,7 +298,7 @@
       "Comfortable dwellings that provide high life quality and health bonuses.",
       "Комфортабельное жилище. Обеспечивает высокий уровень жизни и сильно улучшает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_comfort.png"
+    "img": "assets/buildings/icon_bdg_comfort.webp"
   },
   {
     "id": 14,
@@ -334,7 +334,7 @@
       "Warehouses can store all types of basic materials. They are guarded and can store a larger number of resources than ground storages.",
       "Склады могут хранить все типы базовых материалов. Они охраняются и вмещают гораздо больше чем наземные хранилища."
     ],
-    "img": "assets/buildings/icon_bdg_storage.png"
+    "img": "assets/buildings/icon_bdg_storage.webp"
   },
   {
     "id": 15,
@@ -370,7 +370,7 @@
       "Warehouses can store all types of basic materials. They are guarded and can store a larger number of resources than ground storages.",
       "Склады могут хранить все типы базовых материалов. Они охраняются и вмещают гораздо больше чем наземные хранилища."
     ],
-    "img": "assets/buildings/icon_bdg_storage.png"
+    "img": "assets/buildings/icon_bdg_storage.webp"
   },
   {
     "id": 16,
@@ -406,7 +406,7 @@
       "Warehouses can store all types of basic materials. They are guarded and can store a larger number of resources than ground storages.",
       "Склады могут хранить все типы базовых материалов. Они охраняются и вмещают гораздо больше чем наземные хранилища."
     ],
-    "img": "assets/buildings/icon_bdg_storage.png"
+    "img": "assets/buildings/icon_bdg_storage.webp"
   },
   {
     "id": 17,
@@ -438,7 +438,7 @@
       "Paddocks allow the storage of livestock resources.",
       "Загон позволяет хранить скот."
     ],
-    "img": "assets/buildings/icon_bdg_paddock.png"
+    "img": "assets/buildings/icon_bdg_paddock.webp"
   },
   {
     "id": 18,
@@ -470,7 +470,7 @@
       "Paddocks allow the storage of livestock resources.",
       "Загон позволяет хранить скот."
     ],
-    "img": "assets/buildings/icon_bdg_paddock.png"
+    "img": "assets/buildings/icon_bdg_paddock.webp"
   },
   {
     "id": 19,
@@ -502,7 +502,7 @@
       "Paddocks allow the storage of livestock resources.",
       "Загон позволяет хранить скот."
     ],
-    "img": "assets/buildings/icon_bdg_paddock.png"
+    "img": "assets/buildings/icon_bdg_paddock.webp"
   },
   {
     "id": 20,
@@ -534,7 +534,7 @@
       "Paddocks allow the storage of livestock resources.",
       "Загон позволяет хранить скот."
     ],
-    "img": "assets/buildings/icon_bdg_paddock.png"
+    "img": "assets/buildings/icon_bdg_paddock.webp"
   },
   {
     "id": 21,
@@ -566,7 +566,7 @@
       "Can store food resources.",
       "Хранит продовольствие."
     ],
-    "img": "assets/buildings/icon_bdg_granary.png"
+    "img": "assets/buildings/icon_bdg_granary.webp"
   },
   {
     "id": 22,
@@ -602,7 +602,7 @@
       "Can store food resources.",
       "Хранит продовольствие."
     ],
-    "img": "assets/buildings/icon_bdg_granary.png"
+    "img": "assets/buildings/icon_bdg_granary.webp"
   },
   {
     "id": 23,
@@ -638,7 +638,7 @@
       "Can store food resources.",
       "Хранит продовольствие."
     ],
-    "img": "assets/buildings/icon_bdg_granary.png"
+    "img": "assets/buildings/icon_bdg_granary.webp"
   },
   {
     "id": 24,
@@ -674,7 +674,7 @@
       "Can store food resources.",
       "Хранит продовольствие."
     ],
-    "img": "assets/buildings/icon_bdg_granary.png"
+    "img": "assets/buildings/icon_bdg_granary.webp"
   },
   {
     "id": 26,
@@ -711,7 +711,7 @@
       "Can create fields to produce a variety of agricultural resources. Can also exploit naturally present ones in range.",
       "Может создавать поля и выращивать агрокультурные ресурсы. Также использует дикие растения в зоне досягаемости."
     ],
-    "img": "assets/buildings/icon_bdg_farm.png"
+    "img": "assets/buildings/icon_bdg_farm.webp"
   },
   {
     "id": 27,
@@ -748,7 +748,7 @@
       "Can create fields to produce a variety of agricultural resources. Can also exploit naturally present ones in range.",
       "Может создавать поля и выращивать агрокультурные ресурсы. Также использует дикие растения в зоне досягаемости."
     ],
-    "img": "assets/buildings/icon_bdg_farm.png"
+    "img": "assets/buildings/icon_bdg_farm.webp"
   },
   {
     "id": 28,
@@ -786,7 +786,7 @@
       "Can create fields to produce a variety of agricultural resources. Can also exploit naturally present ones in range.",
       "Может создавать поля и выращивать агрокультурные ресурсы. Также использует дикие растения в зоне досягаемости."
     ],
-    "img": "assets/buildings/icon_bdg_farm.png"
+    "img": "assets/buildings/icon_bdg_farm.webp"
   },
   {
     "id": 30,
@@ -819,7 +819,7 @@
       "Can exploit wild animals to produce fresh meat and hides. Needs to be placed in range of a wild animals spot.",
       "Охотится на диких животных,производя свежее мясо и кожу. Должен находится поблизости от мест обитания дичи."
     ],
-    "img": "assets/buildings/icon_bdg_hunter.png"
+    "img": "assets/buildings/icon_bdg_hunter.webp"
   },
   {
     "id": 31,
@@ -857,7 +857,7 @@
       "Can exploit wild animals to produce fresh meat and hides. Needs to be placed in range of a wild animals spot.",
       "Охотится на диких животных,производя свежее мясо и кожу. Должен находится поблизости от мест обитания дичи."
     ],
-    "img": "assets/buildings/icon_bdg_hunter.png"
+    "img": "assets/buildings/icon_bdg_hunter.webp"
   },
   {
     "id": 32,
@@ -896,7 +896,7 @@
       "Can exploit wild animals to produce fresh meat and hides. Needs to be placed in range of a wild animals spot.",
       "Охотится на диких животных,производя свежее мясо и кожу. Должен находится поблизости от мест обитания дичи."
     ],
-    "img": "assets/buildings/icon_bdg_hunter.png"
+    "img": "assets/buildings/icon_bdg_hunter.webp"
   },
   {
     "id": 33,
@@ -928,7 +928,7 @@
       "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
       "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
     ],
-    "img": "assets/buildings/icon_bdg_fish.png"
+    "img": "assets/buildings/icon_bdg_fish.webp"
   },
   {
     "id": 34,
@@ -961,7 +961,7 @@
       "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
       "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
     ],
-    "img": "assets/buildings/icon_bdg_fish.png"
+    "img": "assets/buildings/icon_bdg_fish.webp"
   },
   {
     "id": 35,
@@ -994,7 +994,7 @@
       "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
       "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
     ],
-    "img": "assets/buildings/icon_bdg_fish.png"
+    "img": "assets/buildings/icon_bdg_fish.webp"
   },
   {
     "id": 36,
@@ -1027,7 +1027,7 @@
       "Can exploit wild fishing spots to produce fresh fish. Needs to be placed on the shore in range of a wild fishing spot.",
       "Добывает свежую рыбу. Должен располагаться на побережье в досягаемости косяка рыбы."
     ],
-    "img": "assets/buildings/icon_bdg_fish.png"
+    "img": "assets/buildings/icon_bdg_fish.webp"
   },
   {
     "id": 38,
@@ -1055,7 +1055,7 @@
       "Woodcutters can exploit most of the available trees in range to produce wood.",
       "Лесорубы используют большинство из имеющихся в досягаемости деревьев для производства древесины."
     ],
-    "img": "assets/buildings/icon_bdg_lumber.png"
+    "img": "assets/buildings/icon_bdg_lumber.webp"
   },
   {
     "id": 39,
@@ -1083,7 +1083,7 @@
       "Woodcutters can exploit most of the available trees in range to produce wood.",
       "Лесорубы используют большинство из имеющихся в досягаемости деревьев для производства древесины."
     ],
-    "img": "assets/buildings/icon_bdg_lumber.png"
+    "img": "assets/buildings/icon_bdg_lumber.webp"
   },
   {
     "id": 40,
@@ -1115,7 +1115,7 @@
       "Woodcutters can exploit most of the available trees in range to produce wood.",
       "Лесорубы используют большинство из имеющихся в досягаемости деревьев для производства древесины."
     ],
-    "img": "assets/buildings/icon_bdg_lumber.png"
+    "img": "assets/buildings/icon_bdg_lumber.webp"
   },
   {
     "id": 42,
@@ -1147,7 +1147,7 @@
       "Can exploit rock tiles in range to produce crude stone. Quarry annexes produce stone blocks or specialized blocks over tiles of a valid rock type.",
       "Может использовать каменные тайлы в зоне досягаемости, производя грубый камень, или возводить пристройки-Карьеры, производящие каменные блоки или специальные блоки на тайлах соответствующего типа."
     ],
-    "img": "assets/buildings/icon_bdg_stonemason.png"
+    "img": "assets/buildings/icon_bdg_stonemason.webp"
   },
   {
     "id": 43,
@@ -1175,7 +1175,7 @@
       "Can exploit rock tiles in range to produce crude stone. Quarry annexes produce stone blocks or specialized blocks over tiles of a valid rock type.",
       "Может использовать каменные тайлы в зоне досягаемости, производя грубый камень, или возводить пристройки-Карьеры, производящие каменные блоки или специальные блоки на тайлах соответствующего типа."
     ],
-    "img": "assets/buildings/icon_bdg_stonemason.png"
+    "img": "assets/buildings/icon_bdg_stonemason.webp"
   },
   {
     "id": 44,
@@ -1203,7 +1203,7 @@
       "Can exploit rock tiles in range to produce crude stone. Quarry annexes produce stone blocks or specialized blocks over tiles of a valid rock type.",
       "Может использовать каменные тайлы в зоне досягаемости, производя грубый камень, или возводить пристройки-Карьеры, производящие каменные блоки или специальные блоки на тайлах соответствующего типа."
     ],
-    "img": "assets/buildings/icon_bdg_stonemason.png"
+    "img": "assets/buildings/icon_bdg_stonemason.webp"
   },
   {
     "id": 45,
@@ -1239,7 +1239,7 @@
       "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
       "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
     ],
-    "img": "assets/buildings/icon_bdg_mine.png"
+    "img": "assets/buildings/icon_bdg_mine.webp"
   },
   {
     "id": 46,
@@ -1275,7 +1275,7 @@
       "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
       "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
     ],
-    "img": "assets/buildings/icon_bdg_mine.png"
+    "img": "assets/buildings/icon_bdg_mine.webp"
   },
   {
     "id": 47,
@@ -1307,7 +1307,7 @@
       "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
       "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
     ],
-    "img": "assets/buildings/icon_bdg_mine.png"
+    "img": "assets/buildings/icon_bdg_mine.webp"
   },
   {
     "id": 48,
@@ -1339,7 +1339,7 @@
       "Can exploit terrain tiles with special deposits to produce a wide range of raw materials, especially through the exploitation of its annexes when available.",
       "Может использовать тайлы с особыми ископаемыми ресурсами для добычи различного сырья, особенно эффективен при наличии пристроек."
     ],
-    "img": "assets/buildings/icon_bdg_mine.png"
+    "img": "assets/buildings/icon_bdg_mine.webp"
   },
   {
     "id": 49,
@@ -1363,7 +1363,7 @@
       "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
       "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
     ],
-    "img": "assets/buildings/icon_bdg_clay.png"
+    "img": "assets/buildings/icon_bdg_clay.webp"
   },
   {
     "id": 50,
@@ -1391,7 +1391,7 @@
       "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
       "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
     ],
-    "img": "assets/buildings/icon_bdg_clay.png"
+    "img": "assets/buildings/icon_bdg_clay.webp"
   },
   {
     "id": 51,
@@ -1419,7 +1419,7 @@
       "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
       "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
     ],
-    "img": "assets/buildings/icon_bdg_clay.png"
+    "img": "assets/buildings/icon_bdg_clay.webp"
   },
   {
     "id": 52,
@@ -1447,7 +1447,7 @@
       "Can exploit clay terrain tiles to produce clay. Needs to be placed in range of clay deposits.",
       "Использует глиняные тайлы, производя глину. Должен располагаться вблизи залежей глины."
     ],
-    "img": "assets/buildings/icon_bdg_clay.png"
+    "img": "assets/buildings/icon_bdg_clay.webp"
   },
   {
     "id": 54,
@@ -1479,7 +1479,7 @@
       "Tool-makers produce different types of tools. Tools are used for many things, especially as a building material.",
       "Изготавливает разные орудия. Орудия используются много где, но в основном как строительный материал."
     ],
-    "img": "assets/buildings/icon_bdg_tools.png"
+    "img": "assets/buildings/icon_bdg_tools.webp"
   },
   {
     "id": 55,
@@ -1511,7 +1511,7 @@
       "Tool-makers produce different types of tools. Tools are used for many things, especially as a building material.",
       "Изготавливает разные орудия. Орудия используются много где, но в основном как строительный материал."
     ],
-    "img": "assets/buildings/icon_bdg_tools.png"
+    "img": "assets/buildings/icon_bdg_tools.webp"
   },
   {
     "id": 56,
@@ -1543,7 +1543,7 @@
       "Tool-makers produce different types of tools. Tools are used for many things, especially as a building material.",
       "Изготавливает разные орудия. Орудия используются много где, но в основном как строительный материал."
     ],
-    "img": "assets/buildings/icon_bdg_tools.png"
+    "img": "assets/buildings/icon_bdg_tools.webp"
   },
   {
     "id": 57,
@@ -1571,7 +1571,7 @@
       "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
       "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_pottery.png"
+    "img": "assets/buildings/icon_bdg_pottery.webp"
   },
   {
     "id": 58,
@@ -1603,7 +1603,7 @@
       "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
       "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_pottery.png"
+    "img": "assets/buildings/icon_bdg_pottery.webp"
   },
   {
     "id": 59,
@@ -1636,7 +1636,7 @@
       "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
       "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_pottery.png"
+    "img": "assets/buildings/icon_bdg_pottery.webp"
   },
   {
     "id": 60,
@@ -1669,7 +1669,7 @@
       "Potters refine clay into pottery. Pottery is a distributable resource filling the population's need for Furnishings.",
       "Делает посуду из глины. Посуда - это распределяемый ресурс. Удовлетворяет потребность населения в убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_pottery.png"
+    "img": "assets/buildings/icon_bdg_pottery.webp"
   },
   {
     "id": 62,
@@ -1705,7 +1705,7 @@
       "Produces beer from barley. Beer is a distributable resource that satisfies the population's need for alcohols.",
       "Делает из ячменя пиво. Пиво - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
     ],
-    "img": "assets/buildings/icon_bdg_brewery.png"
+    "img": "assets/buildings/icon_bdg_brewery.webp"
   },
   {
     "id": 63,
@@ -1738,7 +1738,7 @@
       "Produces beer from barley. Beer is a distributable resource that satisfies the population's need for alcohols.",
       "Делает из ячменя пиво. Пиво - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
     ],
-    "img": "assets/buildings/icon_bdg_brewery.png"
+    "img": "assets/buildings/icon_bdg_brewery.webp"
   },
   {
     "id": 64,
@@ -1770,7 +1770,7 @@
       "Produces beer from barley. Beer is a distributable resource that satisfies the population's need for alcohols.",
       "Делает из ячменя пиво. Пиво - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
     ],
-    "img": "assets/buildings/icon_bdg_brewery.png"
+    "img": "assets/buildings/icon_bdg_brewery.webp"
   },
   {
     "id": 65,
@@ -1802,7 +1802,7 @@
       "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
       "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
     ],
-    "img": "assets/buildings/icon_bdg_weapon.png"
+    "img": "assets/buildings/icon_bdg_weapon.webp"
   },
   {
     "id": 66,
@@ -1834,7 +1834,7 @@
       "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
       "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
     ],
-    "img": "assets/buildings/icon_bdg_weapon.png"
+    "img": "assets/buildings/icon_bdg_weapon.webp"
   },
   {
     "id": 67,
@@ -1866,7 +1866,7 @@
       "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
       "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
     ],
-    "img": "assets/buildings/icon_bdg_weapon.png"
+    "img": "assets/buildings/icon_bdg_weapon.webp"
   },
   {
     "id": 68,
@@ -1898,7 +1898,7 @@
       "Weapon-makers can produce a wide range of weapons and armors which are used to equip and recruit troops.",
       "Оружейник производит множество типов оружия и брони для оснащения и найма войск."
     ],
-    "img": "assets/buildings/icon_bdg_weapon.png"
+    "img": "assets/buildings/icon_bdg_weapon.webp"
   },
   {
     "id": 69,
@@ -1922,7 +1922,7 @@
       "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
       "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_tannery.png"
+    "img": "assets/buildings/icon_bdg_tannery.webp"
   },
   {
     "id": 70,
@@ -1950,7 +1950,7 @@
       "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
       "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_tannery.png"
+    "img": "assets/buildings/icon_bdg_tannery.webp"
   },
   {
     "id": 71,
@@ -1982,7 +1982,7 @@
       "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
       "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_tannery.png"
+    "img": "assets/buildings/icon_bdg_tannery.webp"
   },
   {
     "id": 72,
@@ -2014,7 +2014,7 @@
       "Tanneries process hides into leather, an intermediate material used by clothmakers to produce leather clothes.",
       "Производит одежду из кожи, распространяемый ресурс, удовлетворяющий потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_tannery.png"
+    "img": "assets/buildings/icon_bdg_tannery.webp"
   },
   {
     "id": 73,
@@ -2042,7 +2042,7 @@
       "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
       "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
     ],
-    "img": "assets/buildings/icon_bdg_weaver.png"
+    "img": "assets/buildings/icon_bdg_weaver.webp"
   },
   {
     "id": 74,
@@ -2070,7 +2070,7 @@
       "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
       "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
     ],
-    "img": "assets/buildings/icon_bdg_weaver.png"
+    "img": "assets/buildings/icon_bdg_weaver.webp"
   },
   {
     "id": 75,
@@ -2098,7 +2098,7 @@
       "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
       "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
     ],
-    "img": "assets/buildings/icon_bdg_weaver.png"
+    "img": "assets/buildings/icon_bdg_weaver.webp"
   },
   {
     "id": 76,
@@ -2130,7 +2130,7 @@
       "The weaver refines different raw materials (cotton, flax, wool...) into textiles. Textiles can then be used for various things like clothesmaking.",
       "Делает текстиль из различных материалов (хлопок, лен, шерсть...). Текстиль затем используется, например, для пошива одежды."
     ],
-    "img": "assets/buildings/icon_bdg_weaver.png"
+    "img": "assets/buildings/icon_bdg_weaver.webp"
   },
   {
     "id": 78,
@@ -2162,7 +2162,7 @@
       "Specialized distributors who make one selectable resource available to the population.",
       "Посредники, делающие один ресурс на выбор доступным для населения."
     ],
-    "img": "assets/buildings/icon_bdg_merchant.png"
+    "img": "assets/buildings/icon_bdg_merchant.webp"
   },
   {
     "id": 79,
@@ -2196,7 +2196,7 @@
       "Specialized distributors who make one selectable resource available to the population.",
       "Посредники, делающие один ресурс на выбор доступным для населения."
     ],
-    "img": "assets/buildings/icon_bdg_merchant.png"
+    "img": "assets/buildings/icon_bdg_merchant.webp"
   },
   {
     "id": 80,
@@ -2228,7 +2228,7 @@
       "Specialized distributors who make one selectable resource available to the population.",
       "Посредники, делающие один ресурс на выбор доступным для населения."
     ],
-    "img": "assets/buildings/icon_bdg_merchant.png"
+    "img": "assets/buildings/icon_bdg_merchant.webp"
   },
   {
     "id": 81,
@@ -2255,7 +2255,7 @@
       "Fields are workable only by the farm they belong to. They produce a wide range of agricultural products.",
       "Поля обрабатываются только фермой, которой они принадлежат. Производят широкий перечень агрокультур."
     ],
-    "img": "assets/buildings/icon_bdg_field.png"
+    "img": "assets/buildings/icon_bdg_field.webp"
   },
   {
     "id": 82,
@@ -2282,7 +2282,7 @@
       "A basic road that is free to build.",
       "Базовая и бесплатная дорога."
     ],
-    "img": "assets/buildings/icon_road_dirt.png"
+    "img": "assets/buildings/icon_road_dirt.webp"
   },
   {
     "id": 83,
@@ -2310,7 +2310,7 @@
       "A road paved with crude cobblestones.",
       "Дорога мощёная булыжником."
     ],
-    "img": "assets/buildings/icon_road_cobble.png"
+    "img": "assets/buildings/icon_road_cobble.webp"
   },
   {
     "id": 84,
@@ -2338,7 +2338,7 @@
       "An expensive road made of large stone blocks",
       "Дорогая дорога из больших каменных блоков."
     ],
-    "img": "assets/buildings/icon_road_stone.png"
+    "img": "assets/buildings/icon_road_stone.webp"
   },
   {
     "id": 85,
@@ -2362,7 +2362,7 @@
       "A road made of small stone blocks composed artistically.",
       "Дорога из маленьких каменных блоков, выложенных в прихотливый узор."
     ],
-    "img": "assets/buildings/icon_road_paved.png"
+    "img": "assets/buildings/icon_road_paved.webp"
   },
   {
     "id": 87,
@@ -2394,7 +2394,7 @@
       "Essential annex of the mining camp. Mining shafts increase the production of the mining camp they belong to. Must be built over tiles with valid deposits.",
       "Важная пристройка рудника. Шахты увеличивают добычу рудника, которому принадлежат. Располагаются только на тайлах с соответствующим ресурсом."
     ],
-    "img": "assets/buildings/icon_bdg_miningshaft.png"
+    "img": "assets/buildings/icon_bdg_miningshaft.webp"
   },
   {
     "id": 88,
@@ -2422,7 +2422,7 @@
       "Essential annex of the Stonecutter, quarries can produce stone blocks or specialized blocks over special rock types.",
       "Важная пристройка Камнетёса, карьеры производят каменные блоки или специальные блоки, в зависимости от подстилающих тайлов."
     ],
-    "img": "assets/buildings/icon_bdg_quarry.png"
+    "img": "assets/buildings/icon_bdg_quarry.webp"
   },
   {
     "id": 89,
@@ -2450,7 +2450,7 @@
       "Place directly over clay tiles. Increases clay production of these tiles.",
       "Ставится непосредственно на глиняные тайлы. Увеличивает выход глины с этих тайлов."
     ],
-    "img": "assets/buildings/icon_bdg_claypit.png"
+    "img": "assets/buildings/icon_bdg_claypit.webp"
   },
   {
     "id": 90,
@@ -2478,7 +2478,7 @@
       "The sawmill refines crude wood into wooden planks, a material required to build many buildings.",
       "Пилит бревна на доски, материал, требующийся для строительства многих зданий."
     ],
-    "img": "assets/buildings/icon_bdg_sawmill.png"
+    "img": "assets/buildings/icon_bdg_sawmill.webp"
   },
   {
     "id": 91,
@@ -2506,7 +2506,7 @@
       "The sawmill refines crude wood into wooden planks, a material required to build many buildings.",
       "Пилит бревна на доски, материал, требующийся для строительства многих зданий."
     ],
-    "img": "assets/buildings/icon_bdg_sawmill.png"
+    "img": "assets/buildings/icon_bdg_sawmill.webp"
   },
   {
     "id": 92,
@@ -2534,7 +2534,7 @@
       "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
       "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_cloth.png"
+    "img": "assets/buildings/icon_bdg_cloth.webp"
   },
   {
     "id": 93,
@@ -2562,7 +2562,7 @@
       "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
       "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_cloth.png"
+    "img": "assets/buildings/icon_bdg_cloth.webp"
   },
   {
     "id": 94,
@@ -2590,7 +2590,7 @@
       "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
       "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_cloth.png"
+    "img": "assets/buildings/icon_bdg_cloth.webp"
   },
   {
     "id": 95,
@@ -2622,7 +2622,7 @@
       "Produces clothes from textiles and leather clothes from leather. Clothes are a distributable resource that satisfies the population's need for clothing.",
       "Шьет одежду из ткани. Одежда - распространяемый ресурс. Удовлетворяет потребность населения в шмотках."
     ],
-    "img": "assets/buildings/icon_bdg_cloth.png"
+    "img": "assets/buildings/icon_bdg_cloth.webp"
   },
   {
     "id": 97,
@@ -2645,7 +2645,7 @@
       "Averages the heights within the selected area to create a unified flat area.",
       "Averages the heights within the selected area to create a unified flat area."
     ],
-    "img": "assets/buildings/icon_terrain_flatten.png"
+    "img": "assets/buildings/icon_terrain_flatten.webp"
   },
   {
     "id": 98,
@@ -2673,7 +2673,7 @@
       "A cheap low resistance platform. Used to make cheap defenses and bridges.",
       "Дешевая, непрочная платформа. Удобна при строительстве дешёвых укреплений и мостов"
     ],
-    "img": "assets/buildings/icon_platform_2.png"
+    "img": "assets/buildings/icon_platform_2.webp"
   },
   {
     "id": 99,
@@ -2701,7 +2701,7 @@
       "A solid platform built with cobblestones and filled with dirt.",
       "Крепкая каменная платформа. Подходит для создания надёжных стен."
     ],
-    "img": "assets/buildings/icon_platform_3.png"
+    "img": "assets/buildings/icon_platform_3.webp"
   },
   {
     "id": 100,
@@ -2740,7 +2740,7 @@
       "A cheap but weak defensive tower made of leather covered wood. Fires arrows.",
       "Дешёвая, но непрочная сторожевая башня из дерева, покрытого кожами. Пускает стрелы."
     ],
-    "img": "assets/buildings/icon_tower_1.png"
+    "img": "assets/buildings/icon_tower_1.webp"
   },
   {
     "id": 101,
@@ -2775,7 +2775,7 @@
       "A defensive tower made of thick wooden beams. Fires arrows.",
       "Крепостная башня сделанная из толстых брёвен. Пускает стрелы"
     ],
-    "img": "assets/buildings/icon_tower_2.png"
+    "img": "assets/buildings/icon_tower_2.webp"
   },
   {
     "id": 102,
@@ -2814,7 +2814,7 @@
       "Stone towers are much sturdier than their wooden counterparts. Fires arrows.",
       "Каменные башни гораздо прочнее деревянных аналогов. Пускает стрелы."
     ],
-    "img": "assets/buildings/icon_tower_3.png"
+    "img": "assets/buildings/icon_tower_3.webp"
   },
   {
     "id": 103,
@@ -2854,7 +2854,7 @@
       "This tower is built out of solid stone blocks to increase resistance to enemy artillery. Fires arrows.",
       "Эта башня построена из прочных каменных блоков, чтобы повысить устойчивость к огню вражеской артиллерии. Пускает стрелы"
     ],
-    "img": "assets/buildings/icon_tower_4.png"
+    "img": "assets/buildings/icon_tower_4.webp"
   },
   {
     "id": 104,
@@ -2878,7 +2878,7 @@
       "Crude wooden battlements providing basic cover from enemy fire to units standing on the platform during battles.",
       "Грубо сделанные деревянные зубцы. Обеспечивают юнитам, стоящим на платформе, базовую защиту от вражеского огня во время битв."
     ],
-    "img": "assets/buildings/icon_btlmts_1.png"
+    "img": "assets/buildings/icon_btlmts_1.webp"
   },
   {
     "id": 105,
@@ -2902,7 +2902,7 @@
       "Stone battlements providing cover from enemy fire to units on standing on the platform during battles.",
       "Каменные зубцы. Обеспечивают юнитам, стоящим на платформе, защиту от вражеского огня во время битв."
     ],
-    "img": "assets/buildings/icon_btlmts_2.png"
+    "img": "assets/buildings/icon_btlmts_2.webp"
   },
   {
     "id": 106,
@@ -2926,7 +2926,7 @@
       "Heavy battlements made of solid stone blocs with machicolations providing excellent cover from enemy fire to units standing on the platform during battles.",
       "Массивные зубцы из прочных каменных блоков с машикулями, обеспечивающие отличную защиту от вражеского огня всем стоящим на платформе во время битвы."
     ],
-    "img": "assets/buildings/icon_btlmts_3.png"
+    "img": "assets/buildings/icon_btlmts_3.webp"
   },
   {
     "id": 107,
@@ -2950,7 +2950,7 @@
       "Excellent cover but weaker than stone battlements.",
       "Отличное укрытие, но не такое крепкое, как каменные зубцы."
     ],
-    "img": "assets/buildings/icon_btlmts_4.png"
+    "img": "assets/buildings/icon_btlmts_4.webp"
   },
   {
     "id": 111,
@@ -2977,7 +2977,7 @@
       "A strong gate made of wood held together by bronze.",
       "Крепкие ворота из дерева, скреплённого бронзой."
     ],
-    "img": "assets/buildings/icon_gate_2.png"
+    "img": "assets/buildings/icon_gate_2.webp"
   },
   {
     "id": 112,
@@ -3005,7 +3005,7 @@
       "A solid gate reinforced with iron.",
       "Прочные ворота усиленные железом."
     ],
-    "img": "assets/buildings/icon_gate_3.png"
+    "img": "assets/buildings/icon_gate_3.webp"
   },
   {
     "id": 113,
@@ -3044,7 +3044,7 @@
       "Multistorey buildings that provide housing for multiple households.",
       "Многоэтажное здание, вмещающее несколько домохозяйств."
     ],
-    "img": "assets/buildings/icon_bdg_apt.png"
+    "img": "assets/buildings/icon_bdg_apt.webp"
   },
   {
     "id": 114,
@@ -3080,7 +3080,7 @@
       "Produces steel by carburization of wrought iron through smithing.",
       "Получает сталь, насыщая углеродом железо во время ковки."
     ],
-    "img": "assets/buildings/icon_bdg_steel.png"
+    "img": "assets/buildings/icon_bdg_steel.webp"
   },
   {
     "id": 115,
@@ -3116,7 +3116,7 @@
       "Produces steel by decarburization of cast iron by melting it.",
       "Получает сталь, плавя чугун и уменьшая содержание углерода в нем."
     ],
-    "img": "assets/buildings/icon_bdg_steel.png"
+    "img": "assets/buildings/icon_bdg_steel.webp"
   },
   {
     "id": 116,
@@ -3144,7 +3144,7 @@
       "Extracts water from the ground.",
       "Добывает воду из-под земли."
     ],
-    "img": "assets/buildings/icon_bdg_well.png"
+    "img": "assets/buildings/icon_bdg_well.webp"
   },
   {
     "id": 117,
@@ -3177,7 +3177,7 @@
       "Extracts water from the ground.",
       "Добывает воду из-под земли."
     ],
-    "img": "assets/buildings/icon_bdg_well.png"
+    "img": "assets/buildings/icon_bdg_well.webp"
   },
   {
     "id": 118,
@@ -3213,7 +3213,7 @@
       "Produces olive oil from olives.",
       "Отжимает масло из оливок."
     ],
-    "img": "assets/buildings/icon_bdg_oilpress.png"
+    "img": "assets/buildings/icon_bdg_oilpress.webp"
   },
   {
     "id": 119,
@@ -3245,7 +3245,7 @@
       "Produces olive oil from olives.",
       "Отжимает масло из оливок."
     ],
-    "img": "assets/buildings/icon_bdg_oilpress.png"
+    "img": "assets/buildings/icon_bdg_oilpress.webp"
   },
   {
     "id": 120,
@@ -3278,7 +3278,7 @@
       "Produces olive oil from olives.",
       "Отжимает масло из оливок."
     ],
-    "img": "assets/buildings/icon_bdg_oilpress.png"
+    "img": "assets/buildings/icon_bdg_oilpress.webp"
   },
   {
     "id": 121,
@@ -3310,7 +3310,7 @@
       "Produces the service Plans, required for important monuments.",
       "Производит услугу Чертежи, требующуюся для важных строений."
     ],
-    "img": "assets/buildings/icon_bdg_architect.png"
+    "img": "assets/buildings/icon_bdg_architect.webp"
   },
   {
     "id": 122,
@@ -3346,7 +3346,7 @@
       "Produces the service Plans, required for important monuments.",
       "Производит услугу Чертежи, требующуюся для важных строений."
     ],
-    "img": "assets/buildings/icon_bdg_architect.png"
+    "img": "assets/buildings/icon_bdg_architect.webp"
   },
   {
     "id": 123,
@@ -3382,7 +3382,7 @@
       "Refines metallic ores into ingots.",
       "Переплавляет металлическую руду в слитки."
     ],
-    "img": "assets/buildings/icon_bdg_fundry.png"
+    "img": "assets/buildings/icon_bdg_fundry.webp"
   },
   {
     "id": 124,
@@ -3418,7 +3418,7 @@
       "Refines metallic ores into ingots.",
       "Переплавляет металлическую руду в слитки."
     ],
-    "img": "assets/buildings/icon_bdg_fundry.png"
+    "img": "assets/buildings/icon_bdg_fundry.webp"
   },
   {
     "id": 125,
@@ -3454,7 +3454,7 @@
       "Refines metallic ores into ingots.",
       "Переплавляет металлическую руду в слитки."
     ],
-    "img": "assets/buildings/icon_bdg_fundry.png"
+    "img": "assets/buildings/icon_bdg_fundry.webp"
   },
   {
     "id": 126,
@@ -3490,7 +3490,7 @@
       "Refines metallic ores into ingots.",
       "Переплавляет металлическую руду в слитки."
     ],
-    "img": "assets/buildings/icon_bdg_fundry.png"
+    "img": "assets/buildings/icon_bdg_fundry.webp"
   },
   {
     "id": 127,
@@ -3518,7 +3518,7 @@
       "A simple camp where workers collect and gather exploitable soil types such as mud, peat or ashes.",
       "Простой лагерь, работники которого добывают такие типы почвы как грязь, торф и пепел."
     ],
-    "img": "assets/buildings/icon_bdg_mud.png"
+    "img": "assets/buildings/icon_bdg_mud.webp"
   },
   {
     "id": 128,
@@ -3546,7 +3546,7 @@
       "Produces bricks, a basic construction material.",
       "Производит кирпичи, основной строительный материал."
     ],
-    "img": "assets/buildings/icon_bdg_brickworks.png"
+    "img": "assets/buildings/icon_bdg_brickworks.webp"
   },
   {
     "id": 129,
@@ -3580,7 +3580,7 @@
       "Produces bricks, a basic construction material.",
       "Производит кирпичи, основной строительный материал."
     ],
-    "img": "assets/buildings/icon_bdg_brickworks.png"
+    "img": "assets/buildings/icon_bdg_brickworks.webp"
   },
   {
     "id": 130,
@@ -3608,7 +3608,7 @@
       "Slaughters live cattle to produce fresh meat.",
       "Забивает скотину и разделывает на мясо."
     ],
-    "img": "assets/buildings/icon_bdg_butcher.png"
+    "img": "assets/buildings/icon_bdg_butcher.webp"
   },
   {
     "id": 131,
@@ -3645,7 +3645,7 @@
       "Slaughters live cattle to produce fresh meat.",
       "Забивает скотину и разделывает на мясо."
     ],
-    "img": "assets/buildings/icon_bdg_butcher.png"
+    "img": "assets/buildings/icon_bdg_butcher.webp"
   },
   {
     "id": 132,
@@ -3677,7 +3677,7 @@
       "Slaughters live cattle to produce fresh meat.",
       "Забивает скотину и разделывает на мясо."
     ],
-    "img": "assets/buildings/icon_bdg_butcher.png"
+    "img": "assets/buildings/icon_bdg_butcher.webp"
   },
   {
     "id": 133,
@@ -3710,7 +3710,7 @@
       "Slaughters live cattle to produce fresh meat.",
       "Забивает скотину и разделывает на мясо."
     ],
-    "img": "assets/buildings/icon_bdg_butcher.png"
+    "img": "assets/buildings/icon_bdg_butcher.webp"
   },
   {
     "id": 134,
@@ -3746,7 +3746,7 @@
       "Produces rugs, a distributable resource filling the population's need for Furnishings.",
       "Делает ковры, распространяемый материал, утоляющий потребность в Убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_carpet.png"
+    "img": "assets/buildings/icon_bdg_carpet.webp"
   },
   {
     "id": 135,
@@ -3783,7 +3783,7 @@
       "Produces rugs, a distributable resource filling the population's need for Furnishings.",
       "Делает ковры, распространяемый материал, утоляющий потребность в Убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_carpet.png"
+    "img": "assets/buildings/icon_bdg_carpet.webp"
   },
   {
     "id": 136,
@@ -3820,7 +3820,7 @@
       "Produces rugs, a distributable resource filling the population's need for Furnishings.",
       "Делает ковры, распространяемый материал, утоляющий потребность в Убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_carpet.png"
+    "img": "assets/buildings/icon_bdg_carpet.webp"
   },
   {
     "id": 137,
@@ -3848,7 +3848,7 @@
       "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
       "Позволяет создавать пастбища для разведения скота."
     ],
-    "img": "assets/buildings/icon_bdg_cattle.png"
+    "img": "assets/buildings/icon_bdg_cattle.webp"
   },
   {
     "id": 138,
@@ -3881,7 +3881,7 @@
       "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
       "Позволяет создавать пастбища для разведения скота."
     ],
-    "img": "assets/buildings/icon_bdg_cattle.png"
+    "img": "assets/buildings/icon_bdg_cattle.webp"
   },
   {
     "id": 139,
@@ -3914,7 +3914,7 @@
       "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
       "Позволяет создавать пастбища для разведения скота."
     ],
-    "img": "assets/buildings/icon_bdg_cattle.png"
+    "img": "assets/buildings/icon_bdg_cattle.webp"
   },
   {
     "id": 140,
@@ -3948,7 +3948,7 @@
       "Cattle farms can create pastures that produce livestock based on local climate and cultural customs.",
       "Позволяет создавать пастбища для разведения скота."
     ],
-    "img": "assets/buildings/icon_bdg_cattle.png"
+    "img": "assets/buildings/icon_bdg_cattle.webp"
   },
   {
     "id": 141,
@@ -3980,7 +3980,7 @@
       "Carbonizes wood into charcoal.",
       "Делает древесный уголь."
     ],
-    "img": "assets/buildings/icon_bdg_charcoal.png"
+    "img": "assets/buildings/icon_bdg_charcoal.webp"
   },
   {
     "id": 142,
@@ -4016,7 +4016,7 @@
       "Produces cider from apples. Cider is a distributable resource than satisfies the population's need for alcohols.",
       "Делает из яблок сидр. Сидр - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
     ],
-    "img": "assets/buildings/icon_bdg_cider.png"
+    "img": "assets/buildings/icon_bdg_cider.webp"
   },
   {
     "id": 143,
@@ -4049,7 +4049,7 @@
       "Produces cider from apples. Cider is a distributable resource than satisfies the population's need for alcohols.",
       "Делает из яблок сидр. Сидр - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
     ],
-    "img": "assets/buildings/icon_bdg_cider.png"
+    "img": "assets/buildings/icon_bdg_cider.webp"
   },
   {
     "id": 144,
@@ -4082,7 +4082,7 @@
       "Produces cider from apples. Cider is a distributable resource than satisfies the population's need for alcohols.",
       "Делает из яблок сидр. Сидр - распространяемый ресурс. Удовлетворяет потребность населения в алкоголе."
     ],
-    "img": "assets/buildings/icon_bdg_cider.png"
+    "img": "assets/buildings/icon_bdg_cider.webp"
   },
   {
     "id": 151,
@@ -4114,7 +4114,7 @@
       "A place of social gathering to discuss matters concerning the community.",
       "Место для встреч и обсуждения общественных вопросов."
     ],
-    "img": "assets/buildings/icon_bdg_forum.png"
+    "img": "assets/buildings/icon_bdg_forum.webp"
   },
   {
     "id": 152,
@@ -4147,7 +4147,7 @@
       "A place of social gathering to discuss matters concerning the community.",
       "Место для встреч и обсуждения общественных вопросов."
     ],
-    "img": "assets/buildings/icon_bdg_forum.png"
+    "img": "assets/buildings/icon_bdg_forum.webp"
   },
   {
     "id": 153,
@@ -4183,7 +4183,7 @@
       "Produces furniture, a distributable resource filling the population's need for Furnishings.",
       "Производит мебель, распределяемый ресурс, утоляющий потребность населения в Убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_furniture.png"
+    "img": "assets/buildings/icon_bdg_furniture.webp"
   },
   {
     "id": 154,
@@ -4219,7 +4219,7 @@
       "Produces furniture, a distributable resource filling the population's need for Furnishings.",
       "Производит мебель, распределяемый ресурс, утоляющий потребность населения в Убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_furniture.png"
+    "img": "assets/buildings/icon_bdg_furniture.webp"
   },
   {
     "id": 155,
@@ -4255,7 +4255,7 @@
       "Produces furniture, a distributable resource filling the population's need for Furnishings.",
       "Производит мебель, распределяемый ресурс, утоляющий потребность населения в Убранстве."
     ],
-    "img": "assets/buildings/icon_bdg_furniture.png"
+    "img": "assets/buildings/icon_bdg_furniture.webp"
   },
   {
     "id": 156,
@@ -4287,7 +4287,7 @@
       "Produces fuels like charcoal and coke and building materials like plaster.",
       "Производит различные материалы."
     ],
-    "img": "assets/buildings/icon_bdg_kiln.png"
+    "img": "assets/buildings/icon_bdg_kiln.webp"
   },
   {
     "id": 157,
@@ -4323,7 +4323,7 @@
       "Stores knowledge.",
       "Хранилище знаний."
     ],
-    "img": "assets/buildings/icon_bdg_library.png"
+    "img": "assets/buildings/icon_bdg_library.webp"
   },
   {
     "id": 158,
@@ -4359,7 +4359,7 @@
       "Stores knowledge.",
       "Хранилище знаний."
     ],
-    "img": "assets/buildings/icon_bdg_library.png"
+    "img": "assets/buildings/icon_bdg_library.webp"
   },
   {
     "id": 159,
@@ -4395,7 +4395,7 @@
       "A council of family leaders that attempts to solve conflicts amongst the tribe members and provides an early form of law.",
       "Совет старейшин пытается решать конфликты внутри племени и представляет раннюю форму правосудия."
     ],
-    "img": "assets/buildings/icon_bdg_magistrate.png"
+    "img": "assets/buildings/icon_bdg_magistrate.webp"
   },
   {
     "id": 160,
@@ -4431,7 +4431,7 @@
       "A service building that provides the Justice service to the population, reducing conflict.",
       "Служебное здание, обеспечивающее население услугой Правосудия, уменьшает конфликт."
     ],
-    "img": "assets/buildings/icon_bdg_magistrate.png"
+    "img": "assets/buildings/icon_bdg_magistrate.webp"
   },
   {
     "id": 161,
@@ -4467,7 +4467,7 @@
       "Crushes cereals to produce flour which is easier to stock and is used to make bread.",
       "Мелет злаки в муку, которую легче хранить и использовать для производства хлеба."
     ],
-    "img": "assets/buildings/icon_bdg_mill.png"
+    "img": "assets/buildings/icon_bdg_mill.webp"
   },
   {
     "id": 162,
@@ -4503,7 +4503,7 @@
       "Crushes cereals to produce flour which is easier to stock and is used to make bread.",
       "Мелет злаки в муку, которую легче хранить и использовать для производства хлеба."
     ],
-    "img": "assets/buildings/icon_bdg_mill.png"
+    "img": "assets/buildings/icon_bdg_mill.webp"
   },
   {
     "id": 163,
@@ -4535,7 +4535,7 @@
       "Produces paper",
       "Производит бумагу"
     ],
-    "img": "assets/buildings/icon_bdg_paper.png"
+    "img": "assets/buildings/icon_bdg_paper.webp"
   },
   {
     "id": 164,
@@ -4568,7 +4568,7 @@
       "Produces paper",
       "Производит бумагу"
     ],
-    "img": "assets/buildings/icon_bdg_paper.png"
+    "img": "assets/buildings/icon_bdg_paper.webp"
   },
   {
     "id": 165,
@@ -4604,7 +4604,7 @@
       "A distillery that produces rum from sugarcane.",
       "Гонит ром из сахарного тростника."
     ],
-    "img": "assets/buildings/icon_bdg_rum.png"
+    "img": "assets/buildings/icon_bdg_rum.webp"
   },
   {
     "id": 166,
@@ -4637,7 +4637,7 @@
       "A distillery that produces rum from sugarcane.",
       "Гонит ром из сахарного тростника."
     ],
-    "img": "assets/buildings/icon_bdg_rum.png"
+    "img": "assets/buildings/icon_bdg_rum.webp"
   },
   {
     "id": 167,
@@ -4670,7 +4670,7 @@
       "A distillery that produces rum from sugarcane.",
       "Гонит ром из сахарного тростника."
     ],
-    "img": "assets/buildings/icon_bdg_rum.png"
+    "img": "assets/buildings/icon_bdg_rum.webp"
   },
   {
     "id": 168,
@@ -4706,7 +4706,7 @@
       "Schools increase the intelligence of the population.",
       "Увеличивает интеллект населения."
     ],
-    "img": "assets/buildings/icon_bdg_school.png"
+    "img": "assets/buildings/icon_bdg_school.webp"
   },
   {
     "id": 169,
@@ -4739,7 +4739,7 @@
       "Scribes in the service of the state help keep track of administrative matters.",
       "Писари на государевой службе занимаются бумажной работой, повышая администрацию."
     ],
-    "img": "assets/buildings/icon_bdg_scribe.png"
+    "img": "assets/buildings/icon_bdg_scribe.webp"
   },
   {
     "id": 170,
@@ -4777,7 +4777,7 @@
       "Scribes in the service of the state help keep track of administrative matters.",
       "Писари на государевой службе занимаются бумажной работой, повышая администрацию."
     ],
-    "img": "assets/buildings/icon_bdg_scribe.png"
+    "img": "assets/buildings/icon_bdg_scribe.webp"
   },
   {
     "id": 171,
@@ -4815,7 +4815,7 @@
       "A place of social gathering to drink and party.",
       "Место, где общаются, пьют и веселятся."
     ],
-    "img": "assets/buildings/icon_bdg_tavern.png"
+    "img": "assets/buildings/icon_bdg_tavern.webp"
   },
   {
     "id": 172,
@@ -4854,7 +4854,7 @@
       "A place of social gathering to drink and party.",
       "Место, где общаются, пьют и веселятся."
     ],
-    "img": "assets/buildings/icon_bdg_tavern.png"
+    "img": "assets/buildings/icon_bdg_tavern.webp"
   },
   {
     "id": 173,
@@ -4894,7 +4894,7 @@
       "A place of social gathering to drink and party.",
       "Место, где общаются, пьют и веселятся."
     ],
-    "img": "assets/buildings/icon_bdg_tavern.png"
+    "img": "assets/buildings/icon_bdg_tavern.webp"
   },
   {
     "id": 174,
@@ -4927,7 +4927,7 @@
       "Reduces waste by ensuring population pays their taxes correctly.",
       "Уменьшает траты, следя, чтобы все платили налоги и спали спокойно."
     ],
-    "img": "assets/buildings/icon_bdg_tax.png"
+    "img": "assets/buildings/icon_bdg_tax.webp"
   },
   {
     "id": 175,
@@ -4965,7 +4965,7 @@
       "Reduces waste by ensuring population pays their taxes correctly.",
       "Уменьшает траты, следя, чтобы все платили налоги и спали спокойно."
     ],
-    "img": "assets/buildings/icon_bdg_tax.png"
+    "img": "assets/buildings/icon_bdg_tax.webp"
   },
   {
     "id": 176,
@@ -5001,7 +5001,7 @@
       "Provides entertainment to the Porcos.",
       "Обеспечивает свинов развлечениями."
     ],
-    "img": "assets/buildings/icon_bdg_theater.png"
+    "img": "assets/buildings/icon_bdg_theater.webp"
   },
   {
     "id": 177,
@@ -5038,7 +5038,7 @@
       "A place where people can come wash their laundry.",
       "Место где свины могут постирать свои вещи."
     ],
-    "img": "assets/buildings/icon_bdg_wash.png"
+    "img": "assets/buildings/icon_bdg_wash.webp"
   },
   {
     "id": 179,
@@ -5070,7 +5070,7 @@
       "Provides mechanical power to the building, improving its efficiency.",
       "Обеспечивает механической энергией здание, повышая его эффективность."
     ],
-    "img": "assets/buildings/icon_bdg_waterwheel.png"
+    "img": "assets/buildings/icon_bdg_waterwheel.webp"
   },
   {
     "id": 180,
@@ -5106,7 +5106,7 @@
       "Provides mechanical power to the building, improving its efficiency.",
       "Обеспечивает механической энергией здание, повышая его эффективность."
     ],
-    "img": "assets/buildings/icon_bdg_windwheel.png"
+    "img": "assets/buildings/icon_bdg_windwheel.webp"
   },
   {
     "id": 181,
@@ -5142,7 +5142,7 @@
       "Produces wine from grapes.",
       "Делает из винограда вино."
     ],
-    "img": "assets/buildings/icon_bdg_winery.png"
+    "img": "assets/buildings/icon_bdg_winery.webp"
   },
   {
     "id": 182,
@@ -5175,7 +5175,7 @@
       "Produces wine from grapes.",
       "Делает из винограда вино."
     ],
-    "img": "assets/buildings/icon_bdg_winery.png"
+    "img": "assets/buildings/icon_bdg_winery.webp"
   },
   {
     "id": 183,
@@ -5208,7 +5208,7 @@
       "Produces wine from grapes.",
       "Делает из винограда вино."
     ],
-    "img": "assets/buildings/icon_bdg_winery.png"
+    "img": "assets/buildings/icon_bdg_winery.webp"
   },
   {
     "id": 184,
@@ -5235,7 +5235,7 @@
       "A road with pieces of wood embedded in dirt to limit mud during rainy weather.",
       "Дорога, посыпанная щепой, чтобы меньше развозить грязь в дождливую погоду."
     ],
-    "img": "assets/buildings/icon_road_wood.png"
+    "img": "assets/buildings/icon_road_wood.webp"
   },
   {
     "id": 185,
@@ -5259,7 +5259,7 @@
       "A fancy floor made of shiny marble blocks",
       "Прихотливый пол из блестящих мраморных блоков."
     ],
-    "img": "assets/buildings/icon_floor_marble.png"
+    "img": "assets/buildings/icon_floor_marble.webp"
   },
   {
     "id": 186,
@@ -5287,7 +5287,7 @@
       "A fancy floor made of small, colourful tiles of stone, glass and other materials.",
       "Затейливое покрытие из небольших разноцветных кусков камня, стекла и других материалов."
     ],
-    "img": "assets/buildings/icon_floor_mosaics.png"
+    "img": "assets/buildings/icon_floor_mosaics.webp"
   },
   {
     "id": 187,
@@ -5305,7 +5305,7 @@
       "Decorative gardens with flowers.",
       "Декоративные пространства с цветами."
     ],
-    "img": "assets/buildings/icon_gardens_flower.png"
+    "img": "assets/buildings/icon_gardens_flower.webp"
   },
   {
     "id": 188,
@@ -5323,7 +5323,7 @@
       "Decorative gardens with trees.",
       "Декоративные пространства с деревьями."
     ],
-    "img": "assets/buildings/icon_gardens_tree.png"
+    "img": "assets/buildings/icon_gardens_tree.webp"
   },
   {
     "id": 189,
@@ -5341,7 +5341,7 @@
       "An area of soil covered with carefully maintained grass for aesthetic and recreational purposes.",
       "Участок почвы со специально высаженной и оберегаемой травой для красоты и отдыха."
     ],
-    "img": "assets/buildings/icon_gardens_grass.png"
+    "img": "assets/buildings/icon_gardens_grass.webp"
   },
   {
     "id": 190,
@@ -5364,7 +5364,7 @@
       "Rustic fences made of wood.",
       "Непритязательный забор из дерева."
     ],
-    "img": "assets/buildings/icon_fences.png"
+    "img": "assets/buildings/icon_fences.webp"
   },
   {
     "id": 191,
@@ -5392,7 +5392,7 @@
       "Decorative fences worthy of gardens and avenues.",
       "Декоративный забор, подходящий для садов и бульваров."
     ],
-    "img": "assets/buildings/icon_nicefences.png"
+    "img": "assets/buildings/icon_nicefences.webp"
   },
   {
     "id": 192,
@@ -5410,7 +5410,7 @@
       "A plain patch of flowers for decoration.",
       "Обычный покров из цветов для украшения."
     ],
-    "img": "assets/buildings/icon_bdg_flowerbed.png"
+    "img": "assets/buildings/icon_bdg_flowerbed.webp"
   },
   {
     "id": 193,
@@ -5438,7 +5438,7 @@
       "An expensive road made of large, white limestone blocks",
       "Дорогая дорога из крупных блоков известняка."
     ],
-    "img": "assets/buildings/icon_road_limestone.png"
+    "img": "assets/buildings/icon_road_limestone.webp"
   },
   {
     "id": 194,
@@ -5466,7 +5466,7 @@
       "An expensive road made of large sandstone blocks",
       "Дорогая дорога из крупных блоков песчаника."
     ],
-    "img": "assets/buildings/icon_road_sandstone.png"
+    "img": "assets/buildings/icon_road_sandstone.webp"
   },
   {
     "id": 195,
@@ -5497,7 +5497,7 @@
       "An enclosed area of land where cattle can feed and breed.",
       "Огороженные участок, где скот плодится и кормится."
     ],
-    "img": "assets/buildings/icon_bdg_pasture.png"
+    "img": "assets/buildings/icon_bdg_pasture.webp"
   },
   {
     "id": 196,
@@ -5533,7 +5533,7 @@
       "Many buildings can only be constructed by professional teams of builders.",
       "Многие здания могут быть возведены только профессионалами."
     ],
-    "img": "assets/buildings/icon_bdg_builders.png"
+    "img": "assets/buildings/icon_bdg_builders.webp"
   },
   {
     "id": 197,
@@ -5567,7 +5567,7 @@
       "Many buildings can only be constructed by professional teams of builders.",
       "Многие здания могут быть возведены только профессионалами."
     ],
-    "img": "assets/buildings/icon_bdg_builders.png"
+    "img": "assets/buildings/icon_bdg_builders.webp"
   },
   {
     "id": 198,
@@ -5603,7 +5603,7 @@
       "Many buildings can only be constructed by professional teams of builders.",
       "Многие здания могут быть возведены только профессионалами."
     ],
-    "img": "assets/buildings/icon_bdg_builders.png"
+    "img": "assets/buildings/icon_bdg_builders.webp"
   },
   {
     "id": 199,
@@ -5639,7 +5639,7 @@
       "Many buildings can only be constructed by professional teams of builders.",
       "Многие здания могут быть возведены только профессионалами."
     ],
-    "img": "assets/buildings/icon_bdg_builders.png"
+    "img": "assets/buildings/icon_bdg_builders.webp"
   },
   {
     "id": 200,
@@ -5670,7 +5670,7 @@
       "Pastures of wool-producing animals, regularly sheared to collect their wool.",
       "Здесь пасутся животные, с которых регулярно стригут шерсть."
     ],
-    "img": "assets/buildings/icon_bdg_woolpasture.png"
+    "img": "assets/buildings/icon_bdg_woolpasture.webp"
   },
   {
     "id": 201,
@@ -5702,7 +5702,7 @@
       "Essential annex of the mining camp. Mining shafts increase the production of the mining camp they belong to. Must be built over tiles with valid deposits.",
       "Важная пристройка рудника. Шахты увеличивают добычу рудника, которому принадлежат. Располагаются только на тайлах с соответствующим ресурсом."
     ],
-    "img": "assets/buildings/icon_bdg_miningshaft.png"
+    "img": "assets/buildings/icon_bdg_miningshaft.webp"
   },
   {
     "id": 202,
@@ -5739,7 +5739,7 @@
       "Allows the creation of bulk trade offers to exchange goods with other territories.",
       "Позволяет создавать торговые предложения для обмена товарами с другими территориями"
     ],
-    "img": "assets/buildings/icon_bdg_market.png"
+    "img": "assets/buildings/icon_bdg_market.webp"
   },
   {
     "id": 203,
@@ -5775,7 +5775,7 @@
       "Makes bread from flour.",
       "Делает хлеб из муки."
     ],
-    "img": "assets/buildings/icon_bdg_bakery.png"
+    "img": "assets/buildings/icon_bdg_bakery.webp"
   },
   {
     "id": 204,
@@ -5811,7 +5811,7 @@
       "Makes bread from flour.",
       "Делает хлеб из муки."
     ],
-    "img": "assets/buildings/icon_bdg_bakery.png"
+    "img": "assets/buildings/icon_bdg_bakery.webp"
   },
   {
     "id": 205,
@@ -5847,7 +5847,7 @@
       "A place of social gathering and relaxation which also improves health.",
       "Место встреч и отдыха. Также повышает здоровье."
     ],
-    "img": "assets/buildings/icon_bdg_baths.png"
+    "img": "assets/buildings/icon_bdg_baths.webp"
   },
   {
     "id": 206,
@@ -5884,7 +5884,7 @@
       "Increases the health of the population.",
       "Повышает здоровье населения."
     ],
-    "img": "assets/buildings/icon_bdg_doctor.png"
+    "img": "assets/buildings/icon_bdg_doctor.webp"
   },
   {
     "id": 207,
@@ -5922,7 +5922,7 @@
       "Increases the health of the population.",
       "Повышает здоровье населения."
     ],
-    "img": "assets/buildings/icon_bdg_doctor.png"
+    "img": "assets/buildings/icon_bdg_doctor.webp"
   },
   {
     "id": 208,
@@ -5950,7 +5950,7 @@
       "Essential annex of the Stonecutter, quarries can produce stone blocks or specialized blocks over special rock types.",
       "Важная пристройка Камнетёса, карьеры производят каменные блоки или специальные блоки, в зависимости от подстилающих тайлов."
     ],
-    "img": "assets/buildings/icon_bdg_quarry.png"
+    "img": "assets/buildings/icon_bdg_quarry.webp"
   },
   {
     "id": 209,
@@ -5982,7 +5982,7 @@
       ]
     ],
     "tier": 4,
-    "img": "assets/buildings/icon_bdg_academia.png"
+    "img": "assets/buildings/icon_bdg_academia.webp"
   },
   {
     "id": 210,
@@ -6019,7 +6019,7 @@
       "A primitive defensive tower made of wood. Fires javelins.",
       "Примитивная сторожевая башня из дерева. Пускает дротики."
     ],
-    "img": "assets/buildings/icon_freetower_1.png"
+    "img": "assets/buildings/icon_freetower_1.webp"
   },
   {
     "id": 212,
@@ -6042,7 +6042,7 @@
       "A simple defensive wall made of mudbricks and is weaker but cheaper to maintain than a palissade.",
       "Простая стена из необожженного кирпича"
     ],
-    "img": "assets/buildings/icon_wall_2.png"
+    "img": "assets/buildings/icon_wall_2.webp"
   },
   {
     "id": 214,
@@ -6065,7 +6065,7 @@
       "Rustic fences made of stone.",
       "Обычный забор из камней."
     ],
-    "img": "assets/buildings/icon_stonefences.png"
+    "img": "assets/buildings/icon_stonefences.webp"
   },
   {
     "id": 215,
@@ -6106,7 +6106,7 @@
       "Elephant pens allow the storage of a single large animal such as Elephants.",
       "Позволяет хранить одно большое животное, такое как Слон."
     ],
-    "img": "assets/buildings/icon_bdg_elephantpen.png"
+    "img": "assets/buildings/icon_bdg_elephantpen.webp"
   },
   {
     "id": 216,
@@ -6135,7 +6135,7 @@
       "A simple defensive wall made of cobblestone held together with crude masonry.",
       "Простая стена из булыжников, грубо скреплённых между собой."
     ],
-    "img": "assets/buildings/icon_wall_3.png"
+    "img": "assets/buildings/icon_wall_3.webp"
   },
   {
     "id": 217,
@@ -6158,7 +6158,7 @@
       "A simple defensive wall made of fired bricks. Stronger than mudbricks.",
       "Простая стена из обожжённого кирпича."
     ],
-    "img": "assets/buildings/icon_wall_4.png"
+    "img": "assets/buildings/icon_wall_4.webp"
   },
   {
     "id": 218,
@@ -6181,7 +6181,7 @@
       "A solid defensive wall made of stone blocks.",
       "Крепкая стена из каменных блоков"
     ],
-    "img": "assets/buildings/icon_wall_5.png"
+    "img": "assets/buildings/icon_wall_5.webp"
   },
   {
     "id": 219,
@@ -6204,7 +6204,7 @@
       "Stairs that can be placed against cliffs or walls of any height to allow for passage.  Press Spacebar to change their direction.",
       "Располагается рядом с уступами и стенами любой высоты, обеспечивая проход."
     ],
-    "img": "assets/buildings/icon_stairs_2.png"
+    "img": "assets/buildings/icon_stairs_2.webp"
   },
   {
     "id": 220,
@@ -6232,7 +6232,7 @@
       "A primitive way to store knowledge based on oral tradition.",
       "Примитивный способ хранения знаний, основанный на устной традиции."
     ],
-    "img": "assets/buildings/icon_bdg_library.png"
+    "img": "assets/buildings/icon_bdg_library.webp"
   },
   {
     "id": 221,
@@ -6264,7 +6264,7 @@
       "A primitive defensive tower made of wood. Fires javelins.",
       "Примитивная сторожевая башня из дерева. Пускает дротики."
     ],
-    "img": "assets/buildings/icon_bdg_monolith.png"
+    "img": "assets/buildings/icon_bdg_monolith.webp"
   },
   {
     "id": 222,
@@ -6300,7 +6300,7 @@
       "Home of the Black King and source of its evil powers gifted by the Palentir.",
       "Обитель Темного Властелина и источник его силы, дарованный Палентиром."
     ],
-    "img": "assets/buildings/icon_darktower.png"
+    "img": "assets/buildings/icon_darktower.webp"
   },
   {
     "id": 223,
@@ -6336,7 +6336,7 @@
       "Allows the creation of bulk trade offers to exchange goods with other territories.",
       "Позволяет создавать торговые предложения для обмена товарами с другими территориями"
     ],
-    "img": "assets/buildings/icon_bdg_market.png"
+    "img": "assets/buildings/icon_bdg_market.webp"
   },
   {
     "id": 232,
@@ -6368,7 +6368,7 @@
       "Crafts Jewelry out of precious materials.",
       "Делает украшения из драгоценных материалов."
     ],
-    "img": "assets/buildings/icon_bdg_jewelry.png"
+    "img": "assets/buildings/icon_bdg_jewelry.webp"
   },
   {
     "id": 233,
@@ -6404,7 +6404,7 @@
       "Crafts Jewelry out of precious materials.",
       "Делает украшения из драгоценных материалов."
     ],
-    "img": "assets/buildings/icon_bdg_jewelry.png"
+    "img": "assets/buildings/icon_bdg_jewelry.webp"
   },
   {
     "id": 234,
@@ -6436,7 +6436,7 @@
       "The regional administration center building required for a Village. A large communal house where matters of the village can be discussed and managed.",
       "Для поселка необходимо здание областного административного центра.  Большой коммунальный дом, в котором обсуждается управление деревней."
     ],
-    "img": "assets/buildings/icon_bdg_comunhall.png"
+    "img": "assets/buildings/icon_bdg_comunhall.webp"
   },
   {
     "id": 235,
@@ -6472,7 +6472,7 @@
       "The regional administration center building required for a Town.",
       "Здание областного административного центра, необходимое для города."
     ],
-    "img": "assets/buildings/icon_bdg_townhall.png"
+    "img": "assets/buildings/icon_bdg_townhall.webp"
   },
   {
     "id": 236,
@@ -6508,7 +6508,7 @@
       "The regional administration center building required for a City.",
       "Здание областного административного центра, необходимое для города."
     ],
-    "img": "assets/buildings/icon_bdg_cityhall.png"
+    "img": "assets/buildings/icon_bdg_cityhall.webp"
   },
   {
     "id": 237,
@@ -6540,7 +6540,7 @@
       "A unique early capital building linked to the 'Leadership' policy that produces State Power. Lavish hut where the leader resides and exercises his power.",
       "Уникальное раннее капитальное здание, связанное с политикой «лидерства», которая порождает государственную власть.  Шикарная хижина, где лидер пребывает и осуществляет свою власть."
     ],
-    "img": "assets/buildings/icon_bdg_palace.png"
+    "img": "assets/buildings/icon_bdg_palace.webp"
   },
   {
     "id": 238,
@@ -6576,7 +6576,7 @@
       "A unique capital building linked to the 'Leadership' policy that produces State Power. Luxurious place of residence of the State's leader and his council exercice power.",
       "Уникальное капитальное здание, связанное с политикой «лидерства», порождающей государственную власть.  Роскошное место жительства главы государства и его совета осуществляют власть."
     ],
-    "img": "assets/buildings/icon_bdg_palace.png"
+    "img": "assets/buildings/icon_bdg_palace.webp"
   },
   {
     "id": 239,
@@ -6612,7 +6612,7 @@
       "An expensive unique capital building linked to the 'Court' policy and produces some State Power. A luxurious building used to host subordinates and vassals in splendor in order to better control them.",
       "Дорогостоящее уникальное капитальное здание, связанное с политикой «Суда» и производящее некоторую государственную власть.  Роскошное здание используется для размещения подчиненных и вассалов в великолепии, чтобы лучше контролировать их."
     ],
-    "img": "assets/buildings/icon_bdg_court.png"
+    "img": "assets/buildings/icon_bdg_court.webp"
   },
   {
     "id": 240,
@@ -6648,7 +6648,7 @@
       "A unique capital building linked to the 'Treasury' policy that produces State Power. Manages the State's treasury.",
       "Уникальное капитальное здание, связанное с политикой казначейства, которое производит государственную власть.  Управляет государственной казной."
     ],
-    "img": "assets/buildings/icon_bdg_treasury.png"
+    "img": "assets/buildings/icon_bdg_treasury.webp"
   },
   {
     "id": 241,
@@ -6684,7 +6684,7 @@
       "A unique capital building linked to the 'Ministry' policy that produces State Power.",
       "Уникальное капитальное здание, связанное с политикой «Министерства», которое производит государственную власть."
     ],
-    "img": "assets/buildings/icon_bdg_ministry.png"
+    "img": "assets/buildings/icon_bdg_ministry.webp"
   },
   {
     "id": 242,
@@ -6720,7 +6720,7 @@
       "A unique capital building linked to the 'Lawmaking' policy that produces State Power. An early legislative building where Civil servants specialized in Lawmaking gather to discuss and make new laws.",
       "Уникальное капитальное здание, связанное с политикой «законотворчества», порождающей государственную власть.  Раннее законодательное здание где государственные служащие, специализирующиеся в области законотворчества, собираются для обсуждения и принятия новых законов."
     ],
-    "img": "assets/buildings/icon_bdg_lawmkr.png"
+    "img": "assets/buildings/icon_bdg_lawmkr.webp"
   },
   {
     "id": 243,
@@ -6756,7 +6756,7 @@
       "A unique capital building linked to the 'Republic' policy that produces State Power. A legislative building where Senators gather to discuss and make new laws.",
       "Уникальное капитальное здание, связанное с политикой «республики», порождающей государственную власть.  Законодательное здание, где сенаторы собираются, чтобы обсудить и принять новые законы."
     ],
-    "img": "assets/buildings/icon_bdg_lawmkr.png"
+    "img": "assets/buildings/icon_bdg_lawmkr.webp"
   },
   {
     "id": 244,
@@ -6792,7 +6792,7 @@
       "A unique capital building that produces State Power. A building dedicated to keeping Government documents, improving its administration.",
       "Уникальное капитальное здание, производящее государственную власть.  Здание, предназначенное для хранения государственных документов, улучшения его администрирования."
     ],
-    "img": "assets/buildings/icon_bdg_state_rcrds.png"
+    "img": "assets/buildings/icon_bdg_state_rcrds.webp"
   },
   {
     "id": 245,
@@ -6828,7 +6828,7 @@
       "A costly capital building that produces some additional State Power. A governmental administrative building where Civil Servants specialize in managing specific domains of governance, improving its administration.",
       "Дорогостоящее капитальное здание, которое производит дополнительную государственную власть.  Государственное административное здание где государственные служащие специализируются на управлении конкретными сферами управления, улучшая его администрирование."
     ],
-    "img": "assets/buildings/icon_bdg_state_dptmnt.png"
+    "img": "assets/buildings/icon_bdg_state_dptmnt.webp"
   },
   {
     "id": 246,
@@ -6860,7 +6860,7 @@
       "A unique capital building linked to the 'Democracy' policy that produces State Power. A large plaza where the Citizens gather to vote and discuss matters of the City's governance directly.",
       "Уникальное капитальное здание, связанное с политикой «демократии», которая порождает государственную власть.  Большая площадь, где граждане собираются для голосования и непосредственного обсуждения вопросов управления городом."
     ],
-    "img": "assets/buildings/icon_bdg_agora.png"
+    "img": "assets/buildings/icon_bdg_agora.webp"
   },
   {
     "id": 247,
@@ -6892,7 +6892,7 @@
       "Produces a communication service reducing distance factors of the regional centers to the capital and of nation subordinates, thus improving administration.",
       "Предоставляет услуги связи, снижающие факторы удаленности областных центров от столицы и страны. подчиненные, тем самым улучшая администрирование."
     ],
-    "img": "assets/buildings/icon_bdg_postoffice.png"
+    "img": "assets/buildings/icon_bdg_postoffice.webp"
   },
   {
     "id": 248,
@@ -6928,7 +6928,7 @@
       "Powerful warriors of the tribe whose loyalty is bought in nature and who keep protestors in check.",
       "Могущественные воины племени, чья лояльность куплена природой и которые держат протестующих под контролем."
     ],
-    "img": "assets/buildings/icon_bdg_police.png"
+    "img": "assets/buildings/icon_bdg_police.webp"
   },
   {
     "id": 250,
@@ -6959,7 +6959,7 @@
       "A primitive platform made of mud and wood.",
       "A primitive platform made of mud and wood."
     ],
-    "img": "assets/buildings/icon_platform_1.png"
+    "img": "assets/buildings/icon_platform_1.webp"
   },
   {
     "id": 251,
@@ -6986,7 +6986,7 @@
       "A solid platform built with heavy stoneblocs.",
       "A solid platform built with heavy stoneblocs."
     ],
-    "img": "assets/buildings/icon_platform_4.png"
+    "img": "assets/buildings/icon_platform_4.webp"
   },
   {
     "id": 252,
@@ -7014,7 +7014,7 @@
       "A platform made of mudbricks.",
       "A platform made of mudbricks."
     ],
-    "img": "assets/buildings/icon_platform_mudbrick.png"
+    "img": "assets/buildings/icon_platform_mudbrick.webp"
   },
   {
     "id": 253,
@@ -7041,7 +7041,7 @@
       "A solid platform built with bricks.",
       "A solid platform built with bricks."
     ],
-    "img": "assets/buildings/icon_platform_brick.png"
+    "img": "assets/buildings/icon_platform_brick.webp"
   },
   {
     "id": 254,
@@ -7068,7 +7068,7 @@
       "A tall platform built with bricks.",
       "A tall platform built with bricks."
     ],
-    "img": "assets/buildings/icon_platform_brickh.png"
+    "img": "assets/buildings/icon_platform_brickh.webp"
   },
   {
     "id": 255,
@@ -7095,7 +7095,7 @@
       "A tall platform built with heavy stoneblocs.",
       "A tall platform built with heavy stoneblocs."
     ],
-    "img": "assets/buildings/icon_platform_stonebloch.png"
+    "img": "assets/buildings/icon_platform_stonebloch.webp"
   },
   {
     "id": 256,
@@ -7118,7 +7118,7 @@
       "Wooden bridges can be built over deeper water than pontoons, have higher traffic capacity, and allow navigation below.",
       "Wooden bridges can be built over deeper water than pontoons, have higher traffic capacity, and allow navigation below."
     ],
-    "img": "assets/buildings/icon_bridge_wood.png"
+    "img": "assets/buildings/icon_bridge_wood.webp"
   },
   {
     "id": 257,
@@ -7145,7 +7145,7 @@
       "Stone bridges are expensive but they can be built over deep water and have higher traffic capacity than wooden bridges.",
       "Stone bridges are expensive but they can be built over deep water and have higher traffic capacity than wooden bridges."
     ],
-    "img": "assets/buildings/icon_bridge_stone.png"
+    "img": "assets/buildings/icon_bridge_stone.webp"
   },
   {
     "id": 259,
@@ -7169,7 +7169,7 @@
       "Rises height of the selected area. Hold Shift to dig instead of rising.",
       "Rises height of the selected area. Hold Shift to dig instead of rising."
     ],
-    "img": "assets/buildings/icon_terrain_rise.png"
+    "img": "assets/buildings/icon_terrain_rise.webp"
   },
   {
     "id": 260,
@@ -7193,7 +7193,7 @@
       "Propagates height of the first selected tile onto the rest of the surface, creating a flat area.",
       "Propagates height of the first selected tile onto the rest of the surface, creating a flat area."
     ],
-    "img": "assets/buildings/icon_terrain_level.png"
+    "img": "assets/buildings/icon_terrain_level.webp"
   },
   {
     "id": 263,
@@ -7221,7 +7221,7 @@
       "Produces Salt from saline springs.",
       "Produces Salt from saline springs."
     ],
-    "img": "assets/buildings/icon_bdg_saltworks.png"
+    "img": "assets/buildings/icon_bdg_saltworks.webp"
   },
   {
     "id": 264,
@@ -7252,7 +7252,7 @@
       "Pastures of milk-producing animals, regularly milked to collect dairy.",
       "Pastures of milk-producing animals, regularly milked to collect dairy."
     ],
-    "img": "assets/buildings/icon_bdg_milkpasture.png"
+    "img": "assets/buildings/icon_bdg_milkpasture.webp"
   },
   {
     "id": 265,
@@ -7283,7 +7283,7 @@
       "Pastures of egg-laying fowl, regularly gathered to collect eggs.",
       "Pastures of egg-laying fowl, regularly gathered to collect eggs."
     ],
-    "img": "assets/buildings/icon_bdg_eggpasture.png"
+    "img": "assets/buildings/icon_bdg_eggpasture.webp"
   },
   {
     "id": 266,
@@ -7311,7 +7311,7 @@
       "Sustains steeper terrain slopes: place them first around the area you wish to rise or lower in order to prevent terrain propagation.",
       "Sustains steeper terrain slopes: place them first around the area you wish to rise or lower in order to prevent terrain propagation."
     ],
-    "img": "assets/buildings/icon_terrain_wall.png"
+    "img": "assets/buildings/icon_terrain_wall.webp"
   },
   {
     "id": 267,
@@ -7335,7 +7335,7 @@
         1
       ]
     ],
-    "img": "assets/buildings/icon_road_bricks.png"
+    "img": "assets/buildings/icon_road_bricks.webp"
   },
   {
     "id": 268,
@@ -7363,7 +7363,7 @@
       "Sidewalks made of simple stones stuck on the ground. Sidewalks slightly improve desirability around the road but have no effect on traffic.",
       "Sidewalks made of simple stones stuck on the ground. Sidewalks slightly improve desirability around the road but have no effect on traffic."
     ],
-    "img": "assets/buildings/icon_swlk_coblstn.png"
+    "img": "assets/buildings/icon_swlk_coblstn.webp"
   },
   {
     "id": 269,
@@ -7387,7 +7387,7 @@
       "Decorative fences made of bricks.",
       "Decorative fences made of bricks."
     ],
-    "img": "assets/buildings/icon_brickfences.png"
+    "img": "assets/buildings/icon_brickfences.webp"
   },
   {
     "id": 270,
@@ -7410,7 +7410,7 @@
       "Basic hedges to mark delimitations.",
       "Basic hedges to mark delimitations."
     ],
-    "img": "assets/buildings/icon_hedgefences.png"
+    "img": "assets/buildings/icon_hedgefences.webp"
   },
   {
     "id": 271,
@@ -7437,7 +7437,7 @@
       "Colonnades made of massive stones.",
       "Colonnades made of massive stones."
     ],
-    "img": "assets/buildings/icon_megalithicfences.png"
+    "img": "assets/buildings/icon_megalithicfences.webp"
   },
   {
     "id": 272,
@@ -7465,6 +7465,6 @@
       "A megalithic defensive wall made of massive stones and boulders.",
       "A megalithic defensive wall made of massive stones and boulders."
     ],
-    "img": "assets/buildings/icon_megalithwall.png"
+    "img": "assets/buildings/icon_megalithwall.webp"
   }
 ]

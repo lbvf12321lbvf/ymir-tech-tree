@@ -1,4 +1,4 @@
-import { by, nodes, marks } from './catalog.js';
+import { data, by, nodes, marks } from './catalog.js';
 import {
   $,
   colors,
@@ -18,7 +18,7 @@ import { renderDetails } from './tree/details.js';
 import { setupSearch } from './tree/search.js';
 import { createRoster } from './warriors/roster.js';
 
-import { retryArtwork } from './artwork.js';
+import { retryArtwork, warmImages, onIntent } from './artwork.js';
 
 retryArtwork();
 const view = $('view'),
@@ -57,6 +57,15 @@ function switchLanguage() {
   refreshSearch();
 }
 const refreshSearch = setupSearch(jumpToTech);
+let needsView;
+async function prepareNeeds() {
+  needsView ??= import('./needs.js').then(({ createNeeds }) =>
+    createNeeds({ onResearch: jumpToTech, onLanguage: switchLanguage }),
+  );
+  return needsView;
+}
+onIntent($('needs'), async () => (await prepareNeeds()).preload());
+$('needs').onclick = async () => (await prepareNeeds()).open();
 const openRoster = createRoster({ onResearch: jumpToTech, onLanguage: switchLanguage });
 function ancestry(id) {
   const set = new Set();
@@ -67,6 +76,21 @@ function ancestry(id) {
   }
   add(id);
   return set;
+}
+let prepareTimer;
+function prepareCard(t) {
+  clearTimeout(prepareTimer);
+  prepareTimer = setTimeout(() => {
+    if (drag || !t.el.isConnected || selected === t.id) return;
+    const project = data.projects[t.id]?.[0];
+    const worker = data.workers[project?.role];
+    warmImages([
+      data.icons[worker?.icon],
+      ...t.gives.slice(0, 4).map((item) => item.img),
+      ...(project?.items || []).map(([id]) => data.resources[id].img),
+      ...(t.gives[0]?.materials?.map(([id]) => data.resources[id].img) || []),
+    ]);
+  }, 140);
 }
 let lastScale = 0,
   preview = null;
@@ -84,6 +108,7 @@ function peek(t) {
     Math.max(4, top - box.offsetHeight < 12 ? top + h * z + 7 : top - box.offsetHeight - 7) + 'px';
 }
 function layout() {
+  miniBase.width = 0;
   lastScale = 0;
   peek(null);
   world.querySelectorAll('.node,.zone').forEach((b) => b.remove());
@@ -130,6 +155,7 @@ function layout() {
     el.onpointerenter = (e) => {
       if (e.pointerType === 'mouse' && !drag) {
         peek(t);
+        prepareCard(t);
         if (!selected) {
           hover = t.id;
           paint();
@@ -137,6 +163,7 @@ function layout() {
       }
     };
     el.onpointerleave = () => {
+      clearTimeout(prepareTimer);
       if (preview === t) peek(null);
       if (hover === t.id) {
         hover = null;
@@ -149,10 +176,12 @@ function layout() {
     el.onfocus = () => {
       if (el.matches(':focus-visible')) {
         reveal(t);
+        prepareCard(t);
         peek(t);
       }
     };
     el.onblur = () => {
+      clearTimeout(prepareTimer);
       if (preview === t) peek(null);
     };
     t.requires.forEach((group) =>
@@ -197,7 +226,7 @@ function paint() {
   for (const q of shown) {
     const pre = f ? f.s === q : t?.pre.includes(q.id),
       post = f ? f.t === q : t?.next.includes(q.id);
-    q.el.className =
+    const className =
       'node' +
       (q === t && !f
         ? ' chosen'
@@ -208,7 +237,9 @@ function paint() {
             : f || (selected && !branch) || (filter >= 0 && filter !== q.category)
               ? ' dim'
               : '');
-    q.el.setAttribute('aria-pressed', q.id === selected ? 'true' : 'false');
+    if (q.el.className !== className) q.el.className = className;
+    const pressed = String(q.id === selected);
+    if (q.el.getAttribute('aria-pressed') !== pressed) q.el.setAttribute('aria-pressed', pressed);
   }
   const hi = $('lit'),
     normal = $('normal');
@@ -262,7 +293,14 @@ function scaleTree() {
     else t.el.removeAttribute('title');
   }
 }
+// Coalesce high-frequency wheel and pointer events into one paint per frame.
+let pendingFrame = 0;
+function requestPaint() {
+  if (!pendingFrame) pendingFrame = requestAnimationFrame(apply);
+}
 function apply() {
+  if (pendingFrame) cancelAnimationFrame(pendingFrame);
+  pendingFrame = 0;
   // Only explicit navigation actions center the tree, even when it fits the viewport.
   scaleTree();
   world.style.transform = 'translate(' + Math.round(x) + 'px,' + Math.round(y) + 'px)';
@@ -279,7 +317,7 @@ function zoom(to, cx = vw() / 2, cy = vh() / 2) {
   x = cx + ((x - cx) * v) / z;
   y = cy + ((y - cy) * v) / z;
   z = v;
-  apply();
+  requestPaint();
 }
 function home() {
   side.hidden = true;
@@ -325,25 +363,34 @@ function fit() {
   y = (vh() - H * z) / 2;
   apply();
 }
+const miniBase = document.createElement('canvas');
+let miniSelection;
 function map() {
   let a = mini.clientWidth,
     b = mini.clientHeight;
   if (a < 1 || b < 1) return;
-  mini.width = a * 2;
-  mini.height = b * 2;
-  let c = mini.getContext('2d');
+  if (miniBase.width !== a * 2 || miniBase.height !== b * 2 || selected !== miniSelection) {
+    miniSelection = selected;
+    miniBase.width = mini.width = a * 2;
+    miniBase.height = mini.height = b * 2;
+    const c = miniBase.getContext('2d');
+    c.scale((2 * a) / W, (2 * b) / H);
+    c.fillStyle = '#0c1b21';
+    c.fillRect(0, 0, W, H);
+    if (!branch && !near) {
+      c.fillStyle = '#ebc781';
+      for (const id of marks.slice(1)) c.fillRect(by[id].x - 18, 0, (W / a) * 0.65, H);
+    }
+    for (const t of shown) {
+      c.fillStyle = t.id === selected ? '#fff6aa' : colors[t.category];
+      c.globalAlpha = t.id === selected ? 1 : 0.63;
+      c.fillRect(t.x, t.y, w - 14, h - 7);
+    }
+  }
+  const c = mini.getContext('2d');
+  c.setTransform(1, 0, 0, 1, 0, 0);
+  c.drawImage(miniBase, 0, 0);
   c.scale((2 * a) / W, (2 * b) / H);
-  c.fillStyle = '#0c1b21';
-  c.fillRect(0, 0, W, H);
-  if (!branch && !near) {
-    c.fillStyle = '#ebc781';
-    for (const id of marks.slice(1)) c.fillRect(by[id].x - 18, 0, (W / a) * 0.65, H);
-  }
-  for (const t of shown) {
-    c.fillStyle = t.id === selected ? '#fff6aa' : colors[t.category];
-    c.globalAlpha = t.id === selected ? 1 : 0.63;
-    c.fillRect(t.x, t.y, w - 14, h - 7);
-  }
   c.globalAlpha = 0.13;
   c.fillStyle = '#ffdb91';
   c.fillRect(-x / z, -y / z, vw() / z, vh() / z);
@@ -361,7 +408,7 @@ function mapMove(e) {
   const r = mini.getBoundingClientRect();
   x = vw() / 2 - ((e.clientX - r.left) * W * z) / r.width;
   y = vh() / 2 - ((e.clientY - r.top) * H * z) / r.height;
-  apply();
+  requestPaint();
 }
 mini.onpointerdown = (e) => {
   mini.setPointerCapture(e.pointerId);
@@ -377,7 +424,8 @@ function positionAges() {
   const overview = visibleWidth < 65 || (W * z <= width && W * z < 650);
   bar.classList.toggle('overview', overview);
   const starts = marks.map((id) => (by[id].x - 9) * z + x);
-  Array.from(bar.children).forEach((label, i) => {
+  const labels = Array.from(bar.children);
+  const spans = labels.map((label, i) => {
     const left = Math.max(0, starts[i]);
     const right = Math.min(width, starts[i + 1] ?? W * z + x);
     const span = overview ? width / marks.length : right - left;
@@ -386,7 +434,11 @@ function positionAges() {
     if (label.textContent !== name) label.textContent = name;
     label.classList.toggle('short', short);
     label.style.left = left + 'px';
-    label.style.visibility = overview || span >= label.offsetWidth + 2 ? 'visible' : 'hidden';
+    return span;
+  });
+  const visible = labels.map((label, i) => overview || spans[i] >= label.offsetWidth + 2);
+  labels.forEach((label, i) => {
+    label.style.visibility = visible[i] ? 'visible' : 'hidden';
   });
 }
 function drawMode() {
@@ -518,7 +570,7 @@ $('details').onclick = (e) => {
   if (b) pick(+b.dataset.target);
 };
 document.addEventListener('keydown', (e) => {
-  if ($('help').open || $('roster').open) return;
+  if ($('help').open || $('roster').open || $('consumption').open) return;
   if (e.key === 'Escape') {
     if (!$('results').hidden) {
       $('results').hidden = true;
@@ -554,7 +606,7 @@ function panBy(dx, dy) {
   peek(null);
   x += dx;
   y += dy;
-  apply();
+  requestPaint();
 }
 let drag = null,
   moved = false,
@@ -615,7 +667,7 @@ window.addEventListener('pointermove', (e) => {
     z = clampZoom((pinch.z * distance) / pinch.distance);
     x = cx + ((pinch.x - pinch.cx) * z) / pinch.z;
     y = cy + ((pinch.y - pinch.cy) * z) / pinch.z;
-    apply();
+    requestPaint();
     return;
   }
   if (!moved && Math.abs(u) + Math.abs(v) < 5) return;
@@ -629,7 +681,7 @@ window.addEventListener('pointermove', (e) => {
   view.classList.add('grabbing');
   x = drag.l + u;
   y = drag.t + v;
-  apply();
+  requestPaint();
 });
 function release(e) {
   if (!touches.delete(e.pointerId)) return;
@@ -659,3 +711,6 @@ window.addEventListener('resize', () => {
 translate(filter);
 layout();
 home();
+const warmCommon = () => warmImages([data.icons.rsrch, data.icons.price, data.icons.upkeep]);
+if ('requestIdleCallback' in window) requestIdleCallback(warmCommon);
+else setTimeout(warmCommon, 250);

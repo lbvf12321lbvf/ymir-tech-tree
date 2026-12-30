@@ -3,7 +3,7 @@
     "en": "Hammers",
     "ru": "Молотки",
     "need": [],
-    "img": "assets/resources/1-hammers.png",
+    "img": "assets/resources/1-hammers.webp",
     "tile": true
   },
   "2": {
@@ -12,7 +12,7 @@
     "need": [
       79
     ],
-    "img": "assets/resources/2-axes.png",
+    "img": "assets/resources/2-axes.webp",
     "tile": true
   },
   "3": {
@@ -21,7 +21,7 @@
     "need": [
       83
     ],
-    "img": "assets/resources/3-saws.png",
+    "img": "assets/resources/3-saws.webp",
     "tile": true
   },
   "4": {
@@ -30,7 +30,7 @@
     "need": [
       92
     ],
-    "img": "assets/resources/4-pickaxes.png",
+    "img": "assets/resources/4-pickaxes.webp",
     "tile": true
   },
   "5": {
@@ -39,7 +39,7 @@
     "need": [
       81
     ],
-    "img": "assets/resources/5-shovels.png",
+    "img": "assets/resources/5-shovels.webp",
     "tile": true
   },
   "6": {
@@ -48,7 +48,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/6-hoes.png",
+    "img": "assets/resources/6-hoes.webp",
     "tile": true
   },
   "7": {
@@ -57,14 +57,14 @@
     "need": [
       24
     ],
-    "img": "assets/resources/7-ploughs.png",
+    "img": "assets/resources/7-ploughs.webp",
     "tile": true
   },
   "8": {
     "en": "Wood",
     "ru": "Дерево",
     "need": [],
-    "img": "assets/resources/8-wood.png",
+    "img": "assets/resources/8-wood.webp",
     "tile": true
   },
   "9": {
@@ -73,14 +73,14 @@
     "need": [
       81
     ],
-    "img": "assets/resources/9-planks.png",
+    "img": "assets/resources/9-planks.webp",
     "tile": true
   },
   "10": {
     "en": "Stone",
     "ru": "Камень",
     "need": [],
-    "img": "assets/resources/10-stone.png",
+    "img": "assets/resources/10-stone.webp",
     "tile": true
   },
   "11": {
@@ -89,7 +89,7 @@
     "need": [
       64
     ],
-    "img": "assets/resources/11-stone-blocs.png",
+    "img": "assets/resources/11-stone-blocs.webp",
     "tile": true
   },
   "12": {
@@ -98,7 +98,7 @@
     "need": [
       64
     ],
-    "img": "assets/resources/12-slate.png",
+    "img": "assets/resources/12-slate.webp",
     "tile": true
   },
   "13": {
@@ -107,7 +107,7 @@
     "need": [
       64
     ],
-    "img": "assets/resources/13-limestone.png",
+    "img": "assets/resources/13-limestone.webp",
     "tile": true
   },
   "14": {
@@ -116,7 +116,7 @@
     "need": [
       64
     ],
-    "img": "assets/resources/14-marble.png",
+    "img": "assets/resources/14-marble.webp",
     "tile": true
   },
   "15": {
@@ -125,7 +125,7 @@
     "need": [
       64
     ],
-    "img": "assets/resources/15-granit.png",
+    "img": "assets/resources/15-granit.webp",
     "tile": true
   },
   "16": {
@@ -134,14 +134,14 @@
     "need": [
       64
     ],
-    "img": "assets/resources/16-sandstone.png",
+    "img": "assets/resources/16-sandstone.webp",
     "tile": true
   },
   "17": {
     "en": "Flint",
     "ru": "Кремни",
     "need": [],
-    "img": "assets/resources/17-flints.png",
+    "img": "assets/resources/17-flints.webp",
     "tile": true
   },
   "18": {
@@ -150,7 +150,7 @@
     "need": [
       1
     ],
-    "img": "assets/resources/18-clay.png",
+    "img": "assets/resources/18-clay.webp",
     "tile": true
   },
   "19": {
@@ -159,7 +159,7 @@
     "need": [
       58
     ],
-    "img": "assets/resources/19-mudbricks.png",
+    "img": "assets/resources/19-mudbricks.webp",
     "tile": true
   },
   "20": {
@@ -168,7 +168,7 @@
     "need": [
       69
     ],
-    "img": "assets/resources/20-bricks.png",
+    "img": "assets/resources/20-bricks.webp",
     "tile": true
   },
   "21": {
@@ -177,7 +177,7 @@
     "need": [
       61
     ],
-    "img": "assets/resources/21-plaster.png",
+    "img": "assets/resources/21-plaster.webp",
     "tile": true
   },
   "22": {
@@ -186,7 +186,7 @@
     "need": [
       62
     ],
-    "img": "assets/resources/22-cement.png",
+    "img": "assets/resources/22-cement.webp",
     "tile": true
   },
   "23": {
@@ -195,7 +195,7 @@
     "need": [
       62
     ],
-    "img": "assets/resources/23-ashes.png",
+    "img": "assets/resources/23-ashes.webp",
     "tile": true
   },
   "24": {
@@ -204,7 +204,7 @@
     "need": [
       1
     ],
-    "img": "assets/resources/24-pottery.png",
+    "img": "assets/resources/24-pottery.webp",
     "tile": true
   },
   "25": {
@@ -214,7 +214,7 @@
       21,
       101
     ],
-    "img": "assets/resources/25-cotton.png",
+    "img": "assets/resources/25-cotton.webp",
     "tile": true
   },
   "26": {
@@ -224,7 +224,7 @@
       21,
       101
     ],
-    "img": "assets/resources/26-flax.png",
+    "img": "assets/resources/26-flax.webp",
     "tile": true
   },
   "27": {
@@ -234,7 +234,7 @@
       108,
       101
     ],
-    "img": "assets/resources/27-wool.png",
+    "img": "assets/resources/27-wool.webp",
     "tile": true
   },
   "28": {
@@ -243,14 +243,14 @@
     "need": [
       101
     ],
-    "img": "assets/resources/28-textile.png",
+    "img": "assets/resources/28-textile.webp",
     "tile": true
   },
   "29": {
     "en": "Hides",
     "ru": "Hides",
     "need": [],
-    "img": "assets/resources/29-hides.png",
+    "img": "assets/resources/29-hides.webp",
     "tile": true
   },
   "30": {
@@ -259,7 +259,7 @@
     "need": [
       123
     ],
-    "img": "assets/resources/30-fish.png",
+    "img": "assets/resources/30-fish.webp",
     "tile": true
   },
   "31": {
@@ -268,7 +268,7 @@
     "need": [
       26
     ],
-    "img": "assets/resources/31-meat.png",
+    "img": "assets/resources/31-meat.webp",
     "tile": true
   },
   "32": {
@@ -277,7 +277,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/32-wheat.png",
+    "img": "assets/resources/32-wheat.webp",
     "tile": true
   },
   "33": {
@@ -286,7 +286,7 @@
     "need": [
       167
     ],
-    "img": "assets/resources/33-barley.png",
+    "img": "assets/resources/33-barley.webp",
     "tile": true
   },
   "34": {
@@ -295,7 +295,7 @@
     "need": [
       127
     ],
-    "img": "assets/resources/34-beer.png",
+    "img": "assets/resources/34-beer.webp",
     "tile": true
   },
   "35": {
@@ -304,7 +304,7 @@
     "need": [
       167
     ],
-    "img": "assets/resources/35-grapes.png",
+    "img": "assets/resources/35-grapes.webp",
     "tile": true
   },
   "36": {
@@ -313,7 +313,7 @@
     "need": [
       134
     ],
-    "img": "assets/resources/36-wine.png",
+    "img": "assets/resources/36-wine.webp",
     "tile": true
   },
   "37": {
@@ -322,7 +322,7 @@
     "need": [
       167
     ],
-    "img": "assets/resources/37-apples.png",
+    "img": "assets/resources/37-apples.webp",
     "tile": true
   },
   "38": {
@@ -331,7 +331,7 @@
     "need": [
       137
     ],
-    "img": "assets/resources/38-cider.png",
+    "img": "assets/resources/38-cider.webp",
     "tile": true
   },
   "39": {
@@ -340,7 +340,7 @@
     "need": [
       167
     ],
-    "img": "assets/resources/39-sugarcane.png",
+    "img": "assets/resources/39-sugarcane.webp",
     "tile": true
   },
   "40": {
@@ -349,7 +349,7 @@
     "need": [
       132
     ],
-    "img": "assets/resources/40-rum.png",
+    "img": "assets/resources/40-rum.webp",
     "tile": true
   },
   "41": {
@@ -358,7 +358,7 @@
     "need": [
       130
     ],
-    "img": "assets/resources/41-flour.png",
+    "img": "assets/resources/41-flour.webp",
     "tile": true
   },
   "42": {
@@ -367,7 +367,7 @@
     "need": [
       130
     ],
-    "img": "assets/resources/42-bread.png",
+    "img": "assets/resources/42-bread.webp",
     "tile": true
   },
   "43": {
@@ -376,7 +376,7 @@
     "need": [
       138
     ],
-    "img": "assets/resources/43-oil.png",
+    "img": "assets/resources/43-oil.webp",
     "tile": true
   },
   "44": {
@@ -385,7 +385,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/44-potatoes.png",
+    "img": "assets/resources/44-potatoes.webp",
     "tile": true
   },
   "45": {
@@ -394,7 +394,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/45-carrots.png",
+    "img": "assets/resources/45-carrots.webp",
     "tile": true
   },
   "46": {
@@ -403,7 +403,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/46-salads.png",
+    "img": "assets/resources/46-salads.webp",
     "tile": true
   },
   "47": {
@@ -412,7 +412,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/47-tomatoes.png",
+    "img": "assets/resources/47-tomatoes.webp",
     "tile": true
   },
   "48": {
@@ -421,7 +421,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/48-chickpeas.png",
+    "img": "assets/resources/48-chickpeas.webp",
     "tile": true
   },
   "49": {
@@ -430,7 +430,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/49-dates.png",
+    "img": "assets/resources/49-dates.webp",
     "tile": true
   },
   "50": {
@@ -439,7 +439,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/50-beans.png",
+    "img": "assets/resources/50-beans.webp",
     "tile": true
   },
   "51": {
@@ -448,7 +448,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/51-figs.png",
+    "img": "assets/resources/51-figs.webp",
     "tile": true
   },
   "52": {
@@ -457,7 +457,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/52-bananas.png",
+    "img": "assets/resources/52-bananas.webp",
     "tile": true
   },
   "53": {
@@ -466,7 +466,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/53-rice.png",
+    "img": "assets/resources/53-rice.webp",
     "tile": true
   },
   "54": {
@@ -475,7 +475,7 @@
     "need": [
       79
     ],
-    "img": "assets/resources/54-ore-copper.png",
+    "img": "assets/resources/54-ore-copper.webp",
     "tile": true
   },
   "55": {
@@ -484,7 +484,7 @@
     "need": [
       80
     ],
-    "img": "assets/resources/55-ore-tin.png",
+    "img": "assets/resources/55-ore-tin.webp",
     "tile": true
   },
   "56": {
@@ -493,7 +493,7 @@
     "need": [
       83
     ],
-    "img": "assets/resources/56-ore-iron.png",
+    "img": "assets/resources/56-ore-iron.webp",
     "tile": true
   },
   "57": {
@@ -502,7 +502,7 @@
     "need": [
       79
     ],
-    "img": "assets/resources/57-ore-gold.png",
+    "img": "assets/resources/57-ore-gold.webp",
     "tile": true
   },
   "58": {
@@ -511,7 +511,7 @@
     "need": [
       79
     ],
-    "img": "assets/resources/58-ore-silver.png",
+    "img": "assets/resources/58-ore-silver.webp",
     "tile": true
   },
   "59": {
@@ -520,7 +520,7 @@
     "need": [
       96
     ],
-    "img": "assets/resources/59-coal.png",
+    "img": "assets/resources/59-coal.webp",
     "tile": true
   },
   "60": {
@@ -529,7 +529,7 @@
     "need": [
       59
     ],
-    "img": "assets/resources/60-charcoal.png",
+    "img": "assets/resources/60-charcoal.webp",
     "tile": true
   },
   "61": {
@@ -538,7 +538,7 @@
     "need": [
       96
     ],
-    "img": "assets/resources/61-coke.png",
+    "img": "assets/resources/61-coke.webp",
     "tile": true
   },
   "62": {
@@ -547,7 +547,7 @@
     "need": [
       79
     ],
-    "img": "assets/resources/62-copper.png",
+    "img": "assets/resources/62-copper.webp",
     "tile": true
   },
   "63": {
@@ -556,7 +556,7 @@
     "need": [
       80
     ],
-    "img": "assets/resources/63-tin.png",
+    "img": "assets/resources/63-tin.webp",
     "tile": true
   },
   "64": {
@@ -565,7 +565,7 @@
     "need": [
       81
     ],
-    "img": "assets/resources/64-bronze.png",
+    "img": "assets/resources/64-bronze.webp",
     "tile": true
   },
   "65": {
@@ -574,7 +574,7 @@
     "need": [
       83
     ],
-    "img": "assets/resources/65-iron.png",
+    "img": "assets/resources/65-iron.webp",
     "tile": true
   },
   "66": {
@@ -583,7 +583,7 @@
     "need": [
       79
     ],
-    "img": "assets/resources/66-silver.png",
+    "img": "assets/resources/66-silver.webp",
     "tile": true
   },
   "67": {
@@ -592,7 +592,7 @@
     "need": [
       79
     ],
-    "img": "assets/resources/67-gold.png",
+    "img": "assets/resources/67-gold.webp",
     "tile": true
   },
   "68": {
@@ -601,7 +601,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/68-rabbits.png"
+    "img": "assets/resources/68-rabbits.webp"
   },
   "69": {
     "en": "Sheep",
@@ -609,7 +609,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/69-sheep.png"
+    "img": "assets/resources/69-sheep.webp"
   },
   "70": {
     "en": "Cows",
@@ -617,7 +617,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/70-cows.png"
+    "img": "assets/resources/70-cows.webp"
   },
   "72": {
     "en": "Goats",
@@ -625,7 +625,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/72-goats.png"
+    "img": "assets/resources/72-goats.webp"
   },
   "73": {
     "en": "Ostriches",
@@ -633,7 +633,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/73-ostriches.png"
+    "img": "assets/resources/73-ostriches.webp"
   },
   "74": {
     "en": "Buffalos",
@@ -641,7 +641,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/74-buffalos.png"
+    "img": "assets/resources/74-buffalos.webp"
   },
   "75": {
     "en": "Chickens",
@@ -649,7 +649,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/75-chickens.png"
+    "img": "assets/resources/75-chickens.webp"
   },
   "77": {
     "en": "Llamas",
@@ -657,7 +657,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/77-llamas.png"
+    "img": "assets/resources/77-llamas.webp"
   },
   "78": {
     "en": "Horses",
@@ -665,7 +665,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/78-horses.png"
+    "img": "assets/resources/78-horses.webp"
   },
   "79": {
     "en": "Camels",
@@ -673,7 +673,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/79-camels.png"
+    "img": "assets/resources/79-camels.webp"
   },
   "80": {
     "en": "Elephants",
@@ -681,7 +681,7 @@
     "need": [
       172
     ],
-    "img": "assets/resources/80-elephants.png"
+    "img": "assets/resources/80-elephants.webp"
   },
   "81": {
     "en": "Mammoths",
@@ -689,7 +689,7 @@
     "need": [
       172
     ],
-    "img": "assets/resources/81-mammoths.png"
+    "img": "assets/resources/81-mammoths.webp"
   },
   "82": {
     "en": "Corn",
@@ -697,7 +697,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/82-corn.png",
+    "img": "assets/resources/82-corn.webp",
     "tile": true
   },
   "84": {
@@ -706,16 +706,16 @@
     "need": [
       101
     ],
-    "img": "assets/resources/84-cloth.png",
+    "img": "assets/resources/84-cloth.webp",
     "tile": true
   },
   "85": {
     "en": "Leather clothes",
-    "ru": "Кожанная одежда",
+    "ru": "Кожаная одежда",
     "need": [
       101
     ],
-    "img": "assets/resources/85-cloth-leather.png",
+    "img": "assets/resources/85-cloth-leather.webp",
     "tile": true
   },
   "86": {
@@ -724,7 +724,7 @@
     "need": [
       177
     ],
-    "img": "assets/resources/86-shells.png",
+    "img": "assets/resources/86-shells.webp",
     "tile": true
   },
   "87": {
@@ -733,7 +733,7 @@
     "need": [
       177
     ],
-    "img": "assets/resources/87-pearls.png",
+    "img": "assets/resources/87-pearls.webp",
     "tile": true
   },
   "89": {
@@ -742,7 +742,7 @@
     "need": [
       140
     ],
-    "img": "assets/resources/89-furniture.png",
+    "img": "assets/resources/89-furniture.webp",
     "tile": true
   },
   "90": {
@@ -751,7 +751,7 @@
     "need": [
       116
     ],
-    "img": "assets/resources/90-rugs.png",
+    "img": "assets/resources/90-rugs.webp",
     "tile": true
   },
   "91": {
@@ -760,7 +760,7 @@
     "need": [
       143
     ],
-    "img": "assets/resources/91-javelins.png",
+    "img": "assets/resources/91-javelins.webp",
     "tile": true
   },
   "92": {
@@ -769,7 +769,7 @@
     "need": [
       150
     ],
-    "img": "assets/resources/92-bows.png",
+    "img": "assets/resources/92-bows.webp",
     "tile": true
   },
   "93": {
@@ -778,7 +778,7 @@
     "need": [
       151
     ],
-    "img": "assets/resources/93-longbows.png",
+    "img": "assets/resources/93-longbows.webp",
     "tile": true
   },
   "94": {
@@ -787,7 +787,7 @@
     "need": [
       152
     ],
-    "img": "assets/resources/94-crossbows.png",
+    "img": "assets/resources/94-crossbows.webp",
     "tile": true
   },
   "97": {
@@ -796,7 +796,7 @@
     "need": [
       144
     ],
-    "img": "assets/resources/97-spears.png",
+    "img": "assets/resources/97-spears.webp",
     "tile": true
   },
   "98": {
@@ -805,7 +805,7 @@
     "need": [
       149
     ],
-    "img": "assets/resources/98-halberds.png",
+    "img": "assets/resources/98-halberds.webp",
     "tile": true
   },
   "99": {
@@ -814,7 +814,7 @@
     "need": [
       146
     ],
-    "img": "assets/resources/99-short-swords.png",
+    "img": "assets/resources/99-short-swords.webp",
     "tile": true
   },
   "100": {
@@ -823,7 +823,7 @@
     "need": [
       148
     ],
-    "img": "assets/resources/100-longswords.png",
+    "img": "assets/resources/100-longswords.webp",
     "tile": true
   },
   "101": {
@@ -832,7 +832,7 @@
     "need": [
       145
     ],
-    "img": "assets/resources/101-battleaxes.png",
+    "img": "assets/resources/101-battleaxes.webp",
     "tile": true
   },
   "102": {
@@ -841,7 +841,7 @@
     "need": [
       147
     ],
-    "img": "assets/resources/102-warhammers.png",
+    "img": "assets/resources/102-warhammers.webp",
     "tile": true
   },
   "103": {
@@ -850,7 +850,7 @@
     "need": [
       158
     ],
-    "img": "assets/resources/103-armors-padded.png",
+    "img": "assets/resources/103-armors-padded.webp",
     "tile": true
   },
   "104": {
@@ -859,7 +859,7 @@
     "need": [
       160
     ],
-    "img": "assets/resources/104-armors-brigandine.png",
+    "img": "assets/resources/104-armors-brigandine.webp",
     "tile": true
   },
   "105": {
@@ -868,7 +868,7 @@
     "need": [
       162
     ],
-    "img": "assets/resources/105-armors-cuirass.png",
+    "img": "assets/resources/105-armors-cuirass.webp",
     "tile": true
   },
   "106": {
@@ -877,7 +877,7 @@
     "need": [
       159
     ],
-    "img": "assets/resources/106-armors-scale.png",
+    "img": "assets/resources/106-armors-scale.webp",
     "tile": true
   },
   "107": {
@@ -886,7 +886,7 @@
     "need": [
       163
     ],
-    "img": "assets/resources/107-armors-laminar.png",
+    "img": "assets/resources/107-armors-laminar.webp",
     "tile": true
   },
   "108": {
@@ -895,7 +895,7 @@
     "need": [
       161
     ],
-    "img": "assets/resources/108-armors-chainmail.png",
+    "img": "assets/resources/108-armors-chainmail.webp",
     "tile": true
   },
   "109": {
@@ -904,7 +904,7 @@
     "need": [
       164
     ],
-    "img": "assets/resources/109-armors-plate.png",
+    "img": "assets/resources/109-armors-plate.webp",
     "tile": true
   },
   "110": {
@@ -913,7 +913,7 @@
     "need": [
       154
     ],
-    "img": "assets/resources/110-shields-wood.png",
+    "img": "assets/resources/110-shields-wood.webp",
     "tile": true
   },
   "111": {
@@ -922,7 +922,7 @@
     "need": [
       155
     ],
-    "img": "assets/resources/111-shields-bronze.png",
+    "img": "assets/resources/111-shields-bronze.webp",
     "tile": true
   },
   "112": {
@@ -931,7 +931,7 @@
     "need": [
       157
     ],
-    "img": "assets/resources/112-shields-steel.png",
+    "img": "assets/resources/112-shields-steel.webp",
     "tile": true
   },
   "113": {
@@ -940,7 +940,7 @@
     "need": [
       156
     ],
-    "img": "assets/resources/113-shields-heavy.png",
+    "img": "assets/resources/113-shields-heavy.webp",
     "tile": true
   },
   "114": {
@@ -949,7 +949,7 @@
     "need": [
       165
     ],
-    "img": "assets/resources/114-helmets-light.png",
+    "img": "assets/resources/114-helmets-light.webp",
     "tile": true
   },
   "115": {
@@ -958,7 +958,7 @@
     "need": [
       166
     ],
-    "img": "assets/resources/115-helmets-heavy.png",
+    "img": "assets/resources/115-helmets-heavy.webp",
     "tile": true
   },
   "116": {
@@ -967,7 +967,14 @@
     "need": [
       164
     ],
-    "img": "assets/resources/116-heaumes.png",
+    "img": "assets/resources/116-heaumes.webp",
+    "tile": true
+  },
+  "117": {
+    "en": "Truffles",
+    "ru": "Трюфели",
+    "need": [],
+    "img": "assets/resources/117-truffles.webp",
     "tile": true
   },
   "118": {
@@ -976,7 +983,7 @@
     "need": [
       44
     ],
-    "img": "assets/resources/118-papyrus.png",
+    "img": "assets/resources/118-papyrus.webp",
     "tile": true
   },
   "119": {
@@ -985,7 +992,7 @@
     "need": [
       44
     ],
-    "img": "assets/resources/119-paper.png",
+    "img": "assets/resources/119-paper.webp",
     "tile": true
   },
   "120": {
@@ -994,7 +1001,7 @@
     "need": [
       87
     ],
-    "img": "assets/resources/120-steel.png",
+    "img": "assets/resources/120-steel.webp",
     "tile": true
   },
   "121": {
@@ -1003,7 +1010,7 @@
     "need": [
       57
     ],
-    "img": "assets/resources/121-mud.png",
+    "img": "assets/resources/121-mud.webp",
     "tile": true
   },
   "122": {
@@ -1012,7 +1019,7 @@
     "need": [
       138
     ],
-    "img": "assets/resources/122-olives.png",
+    "img": "assets/resources/122-olives.webp",
     "tile": true
   },
   "123": {
@@ -1021,7 +1028,7 @@
     "need": [
       66
     ],
-    "img": "assets/resources/123-building.png"
+    "img": "assets/resources/123-building.webp"
   },
   "124": {
     "en": "Plans",
@@ -1029,7 +1036,7 @@
     "need": [
       67
     ],
-    "img": "assets/resources/124-plans.png"
+    "img": "assets/resources/124-plans.webp"
   },
   "126": {
     "en": "Tax collection",
@@ -1037,7 +1044,7 @@
     "need": [
       9
     ],
-    "img": "assets/resources/126-taxcollect.png"
+    "img": "assets/resources/126-taxcollect.webp"
   },
   "127": {
     "en": "Justice",
@@ -1045,7 +1052,7 @@
     "need": [
       17
     ],
-    "img": "assets/resources/127-magistrature.png"
+    "img": "assets/resources/127-magistrature.webp"
   },
   "128": {
     "en": "Doctor",
@@ -1053,7 +1060,7 @@
     "need": [
       3
     ],
-    "img": "assets/resources/128-doctor.png"
+    "img": "assets/resources/128-doctor.webp"
   },
   "129": {
     "en": "Theater",
@@ -1061,7 +1068,7 @@
     "need": [
       42
     ],
-    "img": "assets/resources/129-theater.png"
+    "img": "assets/resources/129-theater.webp"
   },
   "130": {
     "en": "Tavern",
@@ -1069,7 +1076,21 @@
     "need": [
       167
     ],
-    "img": "assets/resources/130-tavern.png"
+    "img": "assets/resources/130-tavern.webp"
+  },
+  "131": {
+    "en": "Community",
+    "ru": "Общение",
+    "need": [],
+    "img": "assets/resources/131-community.webp",
+    "tile": false
+  },
+  "132": {
+    "en": "Water",
+    "ru": "Вода",
+    "need": [],
+    "img": "assets/resources/132-water.webp",
+    "tile": true
   },
   "133": {
     "en": "Trading",
@@ -1077,7 +1098,7 @@
     "need": [
       14
     ],
-    "img": "assets/resources/133-trading.png"
+    "img": "assets/resources/133-trading.webp"
   },
   "134": {
     "en": "School",
@@ -1085,7 +1106,7 @@
     "need": [
       43
     ],
-    "img": "assets/resources/134-school.png"
+    "img": "assets/resources/134-school.webp"
   },
   "135": {
     "en": "Laundry",
@@ -1093,7 +1114,7 @@
     "need": [
       33
     ],
-    "img": "assets/resources/135-wash.png"
+    "img": "assets/resources/135-wash.webp"
   },
   "136": {
     "en": "Baths",
@@ -1101,7 +1122,7 @@
     "need": [
       56
     ],
-    "img": "assets/resources/136-baths.png"
+    "img": "assets/resources/136-baths.webp"
   },
   "137": {
     "en": "Administration",
@@ -1109,7 +1130,7 @@
     "need": [
       181
     ],
-    "img": "assets/resources/137-administration.png"
+    "img": "assets/resources/137-administration.webp"
   },
   "138": {
     "en": "Academia",
@@ -1117,7 +1138,7 @@
     "need": [
       47
     ],
-    "img": "assets/resources/138-academia.png"
+    "img": "assets/resources/138-academia.webp"
   },
   "139": {
     "en": "Guarding",
@@ -1125,13 +1146,13 @@
     "need": [
       8
     ],
-    "img": "assets/resources/139-guarding.png"
+    "img": "assets/resources/139-guarding.webp"
   },
   "142": {
     "en": "Obsidian",
     "ru": "Обсидиан",
     "need": [],
-    "img": "assets/resources/142-obsidian.png",
+    "img": "assets/resources/142-obsidian.webp",
     "tile": true
   },
   "143": {
@@ -1140,7 +1161,7 @@
     "need": [
       173
     ],
-    "img": "assets/resources/143-macana.png",
+    "img": "assets/resources/143-macana.webp",
     "tile": true
   },
   "144": {
@@ -1149,7 +1170,21 @@
     "need": [
       173
     ],
-    "img": "assets/resources/144-topilli.png",
+    "img": "assets/resources/144-topilli.webp",
+    "tile": true
+  },
+  "146": {
+    "en": "Prisoners",
+    "ru": "Пленники",
+    "need": [],
+    "img": "assets/resources/146-prisoners.webp",
+    "tile": true
+  },
+  "147": {
+    "en": "Bacon",
+    "ru": "Бекон",
+    "need": [],
+    "img": "assets/resources/147-bacon.webp",
     "tile": true
   },
   "148": {
@@ -1158,7 +1193,7 @@
     "need": [
       177
     ],
-    "img": "assets/resources/148-shell-jewelry.png",
+    "img": "assets/resources/148-shell-jewelry.webp",
     "tile": true
   },
   "149": {
@@ -1167,7 +1202,7 @@
     "need": [
       178
     ],
-    "img": "assets/resources/149-jewelry.png",
+    "img": "assets/resources/149-jewelry.webp",
     "tile": true
   },
   "150": {
@@ -1176,7 +1211,7 @@
     "need": [
       6
     ],
-    "img": "assets/resources/150-governance.png"
+    "img": "assets/resources/150-governance.webp"
   },
   "151": {
     "en": "Postage",
@@ -1184,7 +1219,7 @@
     "need": [
       191
     ],
-    "img": "assets/resources/151-scribe.png"
+    "img": "assets/resources/151-scribe.webp"
   },
   "152": {
     "en": "Tribal council",
@@ -1192,7 +1227,7 @@
     "need": [
       4
     ],
-    "img": "assets/resources/152-tribal-council.png"
+    "img": "assets/resources/152-tribal-council.webp"
   },
   "153": {
     "en": "Intimidation",
@@ -1200,7 +1235,7 @@
     "need": [
       6
     ],
-    "img": "assets/resources/153-brutes.png"
+    "img": "assets/resources/153-brutes.webp"
   },
   "154": {
     "en": "Pumpkins",
@@ -1208,7 +1243,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/154-pumpkins.png",
+    "img": "assets/resources/154-pumpkins.webp",
     "tile": true
   },
   "155": {
@@ -1217,7 +1252,7 @@
     "need": [
       21
     ],
-    "img": "assets/resources/155-turnips.png",
+    "img": "assets/resources/155-turnips.webp",
     "tile": true
   },
   "160": {
@@ -1226,7 +1261,7 @@
     "need": [
       108
     ],
-    "img": "assets/resources/160-bisons.png"
+    "img": "assets/resources/160-bisons.webp"
   },
   "161": {
     "en": "Yaks",
@@ -1234,7 +1269,14 @@
     "need": [
       108
     ],
-    "img": "assets/resources/161-yaks.png"
+    "img": "assets/resources/161-yaks.webp"
+  },
+  "163": {
+    "en": "Berries",
+    "ru": "Ягоды",
+    "need": [],
+    "img": "assets/resources/163-berries.webp",
+    "tile": true
   },
   "164": {
     "en": "Salt",
@@ -1243,7 +1285,7 @@
       120,
       1
     ],
-    "img": "assets/resources/164-salt.png",
+    "img": "assets/resources/164-salt.webp",
     "tile": true
   },
   "165": {
@@ -1252,53 +1294,53 @@
     "need": [
       1
     ],
-    "img": "assets/resources/165-brimstone.png",
+    "img": "assets/resources/165-brimstone.webp",
     "tile": true
   },
   "166": {
     "en": "Eggs",
-    "ru": "Eggs",
+    "ru": "Яйца",
     "need": [
       108
     ],
-    "img": "assets/resources/166-eggs.png",
+    "img": "assets/resources/166-eggs.webp",
     "tile": true
   },
   "167": {
     "en": "Milk",
-    "ru": "Milk",
+    "ru": "Молоко",
     "need": [
       108
     ],
-    "img": "assets/resources/167-milk.png",
+    "img": "assets/resources/167-milk.webp",
     "tile": true
   },
   "168": {
     "en": "Cakes",
-    "ru": "Cakes",
+    "ru": "Пирожные",
     "need": [
       130
     ],
-    "img": "assets/resources/168-cakes.png",
+    "img": "assets/resources/168-cakes.webp",
     "tile": true
   },
   "169": {
     "en": "Lamps",
-    "ru": "Lamps",
+    "ru": "Лампы",
     "need": [
       1,
       138
     ],
-    "img": "assets/resources/169-lamps.png",
+    "img": "assets/resources/169-lamps.webp",
     "tile": true
   },
   "170": {
     "en": "Silverware",
-    "ru": "Silverware",
+    "ru": "Столовое серебро",
     "need": [
       178
     ],
-    "img": "assets/resources/170-silverware.png",
+    "img": "assets/resources/170-silverware.webp",
     "tile": true
   },
   "171": {
@@ -1307,7 +1349,7 @@
     "need": [
       112
     ],
-    "img": "assets/resources/171-leather.png",
+    "img": "assets/resources/171-leather.webp",
     "tile": true
   }
 }

@@ -43,6 +43,16 @@ Recruitment requirements are separate from the technologies needed to produce eq
 
 The bilingual usage notes summarize game data and contributions to Porcopedia (Ymir Wiki on Fandom, CC BY-NC-SA). The notes are paraphrased and translated. `data/sources.json` records the article title and revision for each wiki-based note, or the game version for notes based solely on game data. Gameplay values come from the game tables.
 
+## Population needs
+
+Open **Needs** to compare the 45 goods and services assigned to nine needs in the Ymir 1.0.0.77 resource table. Search either language, select a group, or sort by name, people served or satisfaction quality. Set a quantity to see how many people can receive one ration each. The calculation assumes full distribution. The quality score describes satisfaction of that need. The actual Life Quality bonus depends on the population and the rest of its consumption.
+
+The resource table supplies the rations, need and quality fields at zero-based indices 8, 75 and 76. Production uses fields 6 and 7 for workforce and output. Items sharing a material slot are alternatives. The producers include direct building outputs and water sources identified in the game's building descriptions. Special entries such as orc bacon are included. Services with no assigned need are excluded.
+
+## Loading artwork
+
+The tree starts with the common research icons. Hover over a technology or the Warriors button to preload relevant artwork. The roster loads visible portraits and about one extra row. Background preloading is disabled when the browser reports data saver or a 2G connection.
+
 ## Development and offline use
 
 With Node.js 22.13 or newer, run `npm run dev` from the repository root and open `http://127.0.0.1:8080/`. This works without installing packages. Use a recent browser with support for JavaScript modules and JSON imports. The source page requires an HTTP server.
@@ -52,6 +62,8 @@ For a standalone file, run `npm ci` followed by `npm run offline`. Open `dist/Ym
 See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves the root of the main branch directly. Keep the generated offline file out of Git.
 
 ## На русском
+
+В разделе «Потребности» собраны товары и услуги для девяти потребностей. Нажмите заголовок столбца, чтобы сравнить число порций или качество. Выберите товар и введите количество. Расчёт предполагает, что каждый получит одну порцию. Итоговая прибавка к качеству жизни зависит от обеспеченности населения и других потребностей.
 
 В конце карточки каждой технологии есть «Применение». В основе подсказок лежат данные игры и материалы участников Porcopedia (Ymir Wiki на Fandom, CC BY-NC-SA). Названия статей и номера версий сохранены в `data/sources.json`.
 

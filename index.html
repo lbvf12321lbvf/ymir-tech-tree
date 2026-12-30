@@ -7,12 +7,29 @@
       name="description"
       content="Explore Ymir’s technology tree and warriors in English or Russian. Search the tree and trace any research path."
     />
-    <link rel="icon" href="./assets/stats/rsrch.png" />
+    <link rel="icon" href="./assets/stats/rsrch.webp" />
     <title>Ymir · Tech Tree</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "./src/ui.js": "./src/ui.js?v=3",
+          "./src/artwork.js": "./src/artwork.js?v=3",
+          "./src/warriors/roster.js": "./src/warriors/roster.js?v=3",
+          "./data/warriors.json": "./data/warriors.json?v=3",
+          "./data/buildings.json": "./data/buildings.json?v=3",
+          "./data/icons.json": "./data/icons.json?v=3",
+          "./data/resources.json": "./data/resources.json?v=3"
+        }
+      }
+    </script>
+    <link rel="modulepreload" href="./src/catalog.js" />
+    <link rel="modulepreload" href="./src/ui.js?v=3" />
+    <link rel="modulepreload" href="./src/tree/details.js" />
     <link rel="stylesheet" href="./styles/base.css" />
     <link rel="stylesheet" href="./styles/tree.css?v=2" />
     <link rel="stylesheet" href="./styles/details.css" />
     <link rel="stylesheet" href="./styles/warriors.css" />
+    <link rel="stylesheet" href="./styles/needs.css" />
   </head>
   <body>
     <header>
@@ -22,6 +39,14 @@
       </div>
       <h1>Tech Tree</h1>
       <div class="space"></div>
+      <button class="box" id="needs" aria-haspopup="dialog">
+        <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M2 11h20c-.7 5.5-4.1 9-10 9S2.7 16.5 2 11ZM8 22h8M7 8c-3-3 2-3 0-6m5 6c-3-3 2-3 0-6m5 6c-3-3 2-3 0-6"
+          />
+        </svg>
+        <span>Needs</span>
+      </button>
       <button class="box" id="warriors" aria-haspopup="dialog">
         <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
           <use href="./assets/ui.svg#warriors"></use>
@@ -117,10 +142,28 @@
         <section id="unitCard"></section>
       </div>
     </dialog>
+    <dialog id="consumption" aria-labelledby="needsTitle">
+      <div class="rosterHead">
+        <button id="needsBack">←</button>
+        <h2 id="needsTitle"></h2>
+        <span class="space"></span>
+        <button id="needsLang" class="box"></button>
+        <button id="needsClose">×</button>
+      </div>
+      <div class="needsBody">
+        <section id="goodsShelf">
+          <input type="search" id="goodsSearch" autocomplete="off" />
+          <div id="needTypes"></div>
+          <div id="goodsHead"></div>
+          <div id="goodsList"></div>
+        </section>
+        <section id="goodsCard"></section>
+      </div>
+    </dialog>
     <dialog id="help">
       <button id="dismiss">×</button>
       <section id="guide"></section>
     </dialog>
-    <script type="module" src="./src/main.js?v=2"></script>
+    <script type="module" src="./src/main.js?v=3"></script>
   </body>
 </html>

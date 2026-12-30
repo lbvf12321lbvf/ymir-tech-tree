@@ -1,3 +1,4 @@
+import { onIntent, warmImages, observeImages } from '../artwork.js';
 import { data, by, army } from '../catalog.js';
 import { $, esc, localName, norm, tr } from '../ui.js';
 import { attributes, compareRows } from './stats.js';
@@ -79,6 +80,12 @@ export function createRoster({ onResearch, onLanguage }) {
           groupOf(a) - groupOf(b) || localName(a).localeCompare(localName(b), tr('en', 'ru')),
       );
   }
+  const loadPortraits = observeImages(grid);
+  onIntent($('warriors'), () => {
+    if (roster.open) return;
+    const first = visibleUnits().slice(0, 6);
+    warmImages([...first.map((u) => u.img), data.icons.strength, data.icons.toughness]);
+  });
   function drawUnits(reset = true) {
     const list = visibleUnits(),
       labels = classes();
@@ -91,7 +98,7 @@ export function createRoster({ onResearch, onLanguage }) {
             heading +
             '<button class="portrait" data-unit="' +
             u.id +
-            '"><img alt="" src="' +
+            '"><img alt="" decoding="async" data-src="' +
             u.img +
             '"><span>' +
             esc(localName(u)) +
@@ -106,6 +113,7 @@ export function createRoster({ onResearch, onLanguage }) {
         ) +
         '</p>';
     if (reset) grid.scrollTop = 0;
+    loadPortraits();
     if (comparison) renderComparison();
     else showUnit(list.find((u) => u.id === activeUnit) || list[0]);
   }

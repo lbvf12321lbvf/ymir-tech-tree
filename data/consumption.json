@@ -1,0 +1,869 @@
+{
+  "categories": {
+    "1": {
+      "en": "Food",
+      "ru": "Еда"
+    },
+    "2": {
+      "en": "Water",
+      "ru": "Вода"
+    },
+    "3": {
+      "en": "Pleasure foods",
+      "ru": "Лакомства"
+    },
+    "4": {
+      "en": "Alcohol",
+      "ru": "Алкоголь"
+    },
+    "5": {
+      "en": "Furnishings",
+      "ru": "Обстановка"
+    },
+    "6": {
+      "en": "Clothing",
+      "ru": "Одежда"
+    },
+    "7": {
+      "en": "Luxury",
+      "ru": "Роскошь"
+    },
+    "8": {
+      "en": "Entertainment",
+      "ru": "Развлечения"
+    },
+    "9": {
+      "en": "Social",
+      "ru": "Общение"
+    }
+  },
+  "items": {
+    "24": {
+      "need": 5,
+      "rations": 35,
+      "quality": 1,
+      "workforce": 1.2,
+      "output": 1,
+      "materials": [
+        [
+          [
+            61,
+            0.2
+          ],
+          [
+            60,
+            0.2
+          ],
+          [
+            8,
+            0.8
+          ]
+        ],
+        [
+          [
+            18,
+            0.3
+          ]
+        ],
+        [
+          [
+            132,
+            0.1
+          ]
+        ]
+      ],
+      "producers": [
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    "30": {
+      "need": 1,
+      "rations": 15,
+      "quality": 1.75,
+      "workforce": 1.5,
+      "output": 1,
+      "materials": [],
+      "producers": [
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    "31": {
+      "need": 1,
+      "rations": 15,
+      "quality": 1.75,
+      "workforce": 1,
+      "output": 1,
+      "materials": [],
+      "producers": [
+        130,
+        131,
+        132,
+        133
+      ]
+    },
+    "32": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "34": {
+      "need": 4,
+      "rations": 30,
+      "quality": 1,
+      "workforce": 2,
+      "output": 1,
+      "materials": [
+        [
+          [
+            33,
+            1.5
+          ]
+        ],
+        [
+          [
+            132,
+            0.3
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "producers": [
+        62,
+        63,
+        64
+      ]
+    },
+    "35": {
+      "need": 3,
+      "rations": 60,
+      "quality": 0.5,
+      "workforce": 1,
+      "output": 1,
+      "materials": [],
+      "producers": []
+    },
+    "36": {
+      "need": 4,
+      "rations": 35,
+      "quality": 1,
+      "workforce": 3,
+      "output": 1,
+      "materials": [
+        [
+          [
+            35,
+            1.5
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "producers": [
+        181,
+        182,
+        183
+      ]
+    },
+    "37": {
+      "need": 3,
+      "rations": 60,
+      "quality": 0.5,
+      "workforce": 1,
+      "output": 1,
+      "materials": [],
+      "producers": []
+    },
+    "38": {
+      "need": 4,
+      "rations": 30,
+      "quality": 1,
+      "workforce": 2,
+      "output": 1,
+      "materials": [
+        [
+          [
+            37,
+            1
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "producers": [
+        142,
+        143,
+        144
+      ]
+    },
+    "40": {
+      "need": 4,
+      "rations": 40,
+      "quality": 1,
+      "workforce": 3,
+      "output": 1,
+      "materials": [
+        [
+          [
+            39,
+            1.5
+          ]
+        ],
+        [
+          [
+            132,
+            0.3
+          ]
+        ],
+        [
+          [
+            24,
+            0.3
+          ]
+        ]
+      ],
+      "producers": [
+        165,
+        166,
+        167
+      ]
+    },
+    "42": {
+      "need": 1,
+      "rations": 15,
+      "quality": 2,
+      "workforce": 0.8,
+      "output": 1,
+      "materials": [
+        [
+          [
+            60,
+            0.05
+          ],
+          [
+            8,
+            0.3
+          ]
+        ],
+        [
+          [
+            41,
+            0.25
+          ]
+        ],
+        [
+          [
+            132,
+            0.1
+          ]
+        ]
+      ],
+      "producers": [
+        203,
+        204
+      ]
+    },
+    "43": {
+      "need": 7,
+      "rations": 40,
+      "quality": 1,
+      "workforce": 6,
+      "output": 1,
+      "materials": [
+        [
+          [
+            122,
+            2
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "producers": [
+        118,
+        119,
+        120
+      ]
+    },
+    "44": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "45": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "46": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "47": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "48": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "49": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "50": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "51": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "52": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "53": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "82": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "84": {
+      "need": 6,
+      "rations": 35,
+      "quality": 1,
+      "workforce": 1.5,
+      "output": 1,
+      "materials": [
+        [
+          [
+            28,
+            1
+          ]
+        ]
+      ],
+      "producers": [
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    "85": {
+      "need": 6,
+      "rations": 35,
+      "quality": 1,
+      "workforce": 3,
+      "output": 1,
+      "materials": [
+        [
+          [
+            171,
+            1
+          ]
+        ]
+      ],
+      "producers": [
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    "89": {
+      "need": 5,
+      "rations": 55,
+      "quality": 1,
+      "workforce": 5,
+      "output": 1,
+      "materials": [
+        [
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ],
+        [
+          [
+            64,
+            0.2
+          ],
+          [
+            65,
+            0.2
+          ]
+        ]
+      ],
+      "producers": [
+        153,
+        154,
+        155
+      ]
+    },
+    "90": {
+      "need": 5,
+      "rations": 45,
+      "quality": 1,
+      "workforce": 6,
+      "output": 1,
+      "materials": [
+        [
+          [
+            28,
+            1
+          ]
+        ],
+        [
+          [
+            27,
+            1
+          ],
+          [
+            25,
+            1
+          ]
+        ]
+      ],
+      "producers": [
+        134,
+        135,
+        136
+      ]
+    },
+    "117": {
+      "need": 3,
+      "rations": 10,
+      "quality": 3,
+      "workforce": 0.1,
+      "output": 0.1,
+      "materials": [],
+      "producers": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    "122": {
+      "need": 3,
+      "rations": 60,
+      "quality": 0.5,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "129": {
+      "need": 8,
+      "rations": 100,
+      "quality": 1,
+      "workforce": 1,
+      "output": 1,
+      "materials": [],
+      "producers": [
+        176
+      ]
+    },
+    "130": {
+      "need": 8,
+      "rations": 40,
+      "quality": 1,
+      "workforce": 1,
+      "output": 1,
+      "materials": [
+        [
+          [
+            34,
+            0.4
+          ],
+          [
+            36,
+            0.3
+          ],
+          [
+            40,
+            0.2
+          ],
+          [
+            38,
+            0.4
+          ]
+        ]
+      ],
+      "producers": [
+        171,
+        172,
+        173
+      ]
+    },
+    "131": {
+      "need": 9,
+      "rations": 100,
+      "quality": 1,
+      "workforce": 1,
+      "output": 1,
+      "materials": [],
+      "producers": [
+        151,
+        152,
+        221
+      ]
+    },
+    "132": {
+      "need": 2,
+      "rations": 60,
+      "quality": 1,
+      "workforce": 2,
+      "output": 8,
+      "materials": [],
+      "producers": [
+        116,
+        117,
+        178
+      ]
+    },
+    "136": {
+      "need": 9,
+      "rations": 100,
+      "quality": 1,
+      "workforce": 1,
+      "output": 1,
+      "materials": [
+        [
+          [
+            61,
+            0.6
+          ],
+          [
+            60,
+            0.6
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            132,
+            3
+          ]
+        ]
+      ],
+      "producers": [
+        205
+      ]
+    },
+    "147": {
+      "need": 1,
+      "rations": 30,
+      "quality": 1,
+      "workforce": 6,
+      "output": 6,
+      "materials": [
+        [
+          [
+            146,
+            1
+          ]
+        ]
+      ],
+      "producers": [
+        226
+      ]
+    },
+    "148": {
+      "need": 7,
+      "rations": 40,
+      "quality": 0.5,
+      "workforce": 8,
+      "output": 1,
+      "materials": [
+        [
+          [
+            142,
+            2
+          ],
+          [
+            86,
+            1.5
+          ],
+          [
+            87,
+            1
+          ]
+        ]
+      ],
+      "producers": [
+        232,
+        233
+      ]
+    },
+    "149": {
+      "need": 7,
+      "rations": 40,
+      "quality": 1.5,
+      "workforce": 10,
+      "output": 1,
+      "materials": [
+        [
+          [
+            67,
+            0.25
+          ],
+          [
+            66,
+            1
+          ]
+        ],
+        [
+          [
+            87,
+            1
+          ]
+        ]
+      ],
+      "producers": [
+        233
+      ]
+    },
+    "154": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "155": {
+      "need": 1,
+      "rations": 10,
+      "quality": 1,
+      "workforce": 1,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "163": {
+      "need": 1,
+      "rations": 8,
+      "quality": 0.6,
+      "workforce": 0.001,
+      "output": 0.0005,
+      "materials": [],
+      "producers": []
+    },
+    "166": {
+      "need": 1,
+      "rations": 15,
+      "quality": 1,
+      "workforce": 0.5,
+      "output": 1,
+      "materials": [],
+      "producers": []
+    },
+    "167": {
+      "need": 2,
+      "rations": 20,
+      "quality": 1,
+      "workforce": 0.5,
+      "output": 0.5,
+      "materials": [],
+      "producers": []
+    },
+    "168": {
+      "need": 3,
+      "rations": 30,
+      "quality": 2,
+      "workforce": 3,
+      "output": 1,
+      "materials": [
+        [
+          [
+            60,
+            0.05
+          ]
+        ],
+        [
+          [
+            41,
+            0.2
+          ]
+        ],
+        [
+          [
+            166,
+            0.2
+          ]
+        ],
+        [
+          [
+            167,
+            0.2
+          ]
+        ],
+        [
+          [
+            39,
+            0.2
+          ]
+        ]
+      ],
+      "producers": [
+        203,
+        204
+      ]
+    },
+    "169": {
+      "need": 5,
+      "rations": 35,
+      "quality": 1,
+      "workforce": 4,
+      "output": 1,
+      "materials": [
+        [
+          [
+            18,
+            1
+          ]
+        ],
+        [
+          [
+            43,
+            0.5
+          ]
+        ]
+      ],
+      "producers": [
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    "170": {
+      "need": 7,
+      "rations": 40,
+      "quality": 1,
+      "workforce": 10,
+      "output": 1,
+      "materials": [
+        [
+          [
+            66,
+            1
+          ]
+        ]
+      ],
+      "producers": [
+        233
+      ]
+    }
+  },
+  "otherProducers": {
+    "25": {
+      "en": "Gathering camp",
+      "ru": "Лагерь собирателей",
+      "tier": 1
+    },
+    "226": {
+      "en": "Orc butcher",
+      "ru": "Орочий мясник",
+      "tier": 4
+    },
+    "178": {
+      "en": "Water collector",
+      "ru": "Водокачка",
+      "tier": 1
+    }
+  }
+}

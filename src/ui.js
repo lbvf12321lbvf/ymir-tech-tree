@@ -32,10 +32,16 @@ export const medal = (c) =>
 export const localName = (u) => tr(u.en, u.ru);
 export const numberText = (n) =>
   Number(n.toFixed(2)).toLocaleString(tr('en', 'ru'), { maximumFractionDigits: 2 });
-export function resourceArt(id) {
+export function resourceArt(id, defer = false) {
   const r = data.resources[id];
   return (
-    '<i class="resArt"><img alt="" class="' + (r.tile ? 'tile' : '') + '" src="' + r.img + '"></i>'
+    '<i class="resArt"><img alt="" class="' +
+    (r.tile ? 'tile' : '') +
+    '" ' +
+    (defer ? 'data-src' : 'src') +
+    '="' +
+    r.img +
+    '"></i>'
   );
 }
 const statArt = {
@@ -65,6 +71,7 @@ const statArt = {
 export const iconFor = (key) =>
   '<img class="statArt" alt="" src="' + data.icons[statArt[key]] + '">';
 export function translate(filter) {
+  $('needs').lastElementChild.textContent = tr('Needs', 'Потребности');
   $('warriors').lastElementChild.textContent = tr('Warriors', 'Воины');
   document.documentElement.lang = tr('en', 'ru');
   document.title =

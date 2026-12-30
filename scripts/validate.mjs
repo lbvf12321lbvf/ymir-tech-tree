@@ -7,9 +7,10 @@ for (const file of readdirSync('data').filter((name) => name.endsWith('.json')))
   const text = readFileSync('data/' + file, 'utf8');
   assert.doesNotMatch(JSON.stringify(JSON.parse(text)), /\uFFFD/, file + ' contains broken text');
 }
+import consumption from '../data/consumption.json' with { type: 'json' };
 const paths = new Set();
 function image(path) {
-  assert.match(path, /^assets\/[a-z]+\/[a-z0-9_-]+\.png$/, String(path));
+  assert.match(path, /^assets\/[a-z]+\/[a-z0-9_-]+\.(?:png|webp)$/, String(path));
   paths.add(path);
 }
 function bilingual(record, label) {
@@ -102,13 +103,40 @@ for (const f of data.fighters) {
   supplies(f.gear, f.en);
   if (f.tech > 0) assert(by[f.tech], f.en + ' unknown research');
 }
+for (const entry of Object.values(consumption.categories)) bilingual(entry, 'need');
+for (const [id, row] of Object.entries(consumption.items)) {
+  assert(data.resources[id] && consumption.categories[row.need], 'Invalid consumption ' + id);
+  assert(
+    Number.isInteger(row.rations) &&
+      row.rations > 0 &&
+      row.quality > 0 &&
+      row.output > 0 &&
+      row.workforce > 0,
+    'Invalid values ' + id,
+  );
+  for (const slot of row.materials) supplies(slot, 'Recipe ' + id);
+  for (const b of row.producers)
+    assert(outputs.has('bd-' + b) || consumption.otherProducers[b], 'Unknown producer ' + b);
+}
+console.log(
+  Object.keys(consumption.items).length,
+  'consumables in',
+  Object.keys(consumption.categories).length,
+  'needs',
+);
 const actual = new Set(
   readdirSync('assets', { recursive: true })
-    .filter((p) => p.endsWith('.png'))
+    .filter((p) => /\.(png|webp)$/.test(p))
     .map((p) => 'assets/' + p.replaceAll('\\', '/')),
 );
-assert.deepEqual(paths, actual, 'Missing, miscapitalized or unused PNGs');
-for (const path of paths) assert.equal(readFileSync(path).subarray(1, 4).toString(), 'PNG', path);
+assert.deepEqual(paths, actual, 'Missing, miscapitalized or unused images');
+for (const path of paths) {
+  const header = readFileSync(path);
+  if (path.endsWith('.webp')) {
+    assert.equal(header.toString('ascii', 0, 4), 'RIFF', path);
+    assert.equal(header.toString('ascii', 8, 12), 'WEBP', path);
+  } else assert.equal(header.toString('ascii', 1, 4), 'PNG', path);
+}
 console.log(
   nodes.length,
   'technologies,',
@@ -117,5 +145,5 @@ console.log(
   outputs.size,
   'unlocks,',
   paths.size,
-  'PNGs.',
+  'images.',
 );

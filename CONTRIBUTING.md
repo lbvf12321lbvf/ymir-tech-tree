@@ -11,8 +11,9 @@ Create a branch in your fork and submit a pull request to `main`. Mention the ga
 | Uses in both languages and their origin | `data/uses.json`, `data/sources.json` |
 | Research cost, items, difficulty and team | `data/projects.json`, `data/workers.json` |
 | Building tiers, resources and other unlocks | `data/buildings.json`, `data/resources.json`, `data/unlocks.json` |
+| Consumption, recipes, rations and need categories | `data/consumption.json`, `src/needs.js` |
 | Units and equipment | `data/warriors.json` |
-| PNG files and shared symbols | `assets/`, `assets/ui.svg`, `data/icons.json` |
+| Artwork and shared symbols | `assets/`, `assets/ui.svg`, `data/icons.json` |
 | Help and interface labels | `data/guide.json`, `src/ui.js` and the relevant view |
 | Tree rules, arrows and panels | `src/tree/` |
 | Comparison, prices and stats | `src/warriors/` |
@@ -28,7 +29,9 @@ Keep numeric game IDs stable. Each group in `requires` contains alternatives. Al
 
 Give each new entry a unique `[column, row]` in `layout.json` and a research project in `projects.json` under its numeric ID. Coordinates start at zero. The model computes the earliest age from the requirements. Run the checks to catch misplaced cards. Add the bilingual tip and its source.
 
-Use `need` on the unlocked record to list its required technology IDs. Keep each building tier separate. Item lists use `[resource ID, quantity]` pairs. Artwork paths are relative to the repository root and case-sensitive. To replace an icon without editing JSON, replace the PNG at its existing path.
+Use `need` on the unlocked record to list its required technology IDs. Keep each building tier separate. Item lists use `[resource ID, quantity]` pairs. Artwork paths are relative to the repository root and case-sensitive. To replace an icon without editing JSON, replace the WebP file at its existing path. Both WebP and PNG are supported. Use lossless WebP for small icons and high-quality WebP for portraits.
+
+The import map in `index.html` versions modules and data that must change together. When switching image formats, update these versions together to avoid cached references to retired files.
 
 ## Checks
 
@@ -48,5 +51,5 @@ With Microsoft Edge installed, PowerShell users can set `$env:BROWSER_CHANNEL='m
 
 - Для правки «Применения» найдите ключ технологии в `data/technologies.json`. Измените тексты `en` и `ru` в `data/uses.json`. Запишите источник в `data/sources.json`. В карточке отображается только текст.
 - Требования задаются в `requires`. Запись `[[1], [2, 3]]` означает, что нужны 1 и одна из технологий 2 или 3. Стрелки строятся автоматически. Координаты в `data/layout.json` идут в порядке «столбец, строка» с нуля.
-- Для замены картинки достаточно заменить PNG в `assets/`, сохранив имя файла и регистр букв. Для нового изображения укажите в данных путь от корня сайта.
+- Для замены картинки достаточно заменить WebP в `assets/`, сохранив имя файла и регистр букв. Для нового изображения в формате WebP или PNG укажите в данных путь от корня сайта.
 - Запустите `npm run check` и проверьте результат через `npm run dev`. Команды для полной проверки приведены выше. Файлы из `dist/` создаются автоматически.

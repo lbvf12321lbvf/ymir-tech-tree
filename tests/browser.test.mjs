@@ -46,7 +46,8 @@ test('Site and standalone file', async (t) => {
     await page.click('#fit');
     await page.click('#home');
     const position = () =>
-      page.locator('#world').evaluate((world) => {
+      page.locator('#world').evaluate(async (world) => {
+        await new Promise(requestAnimationFrame);
         const { m41, m42 } = new DOMMatrix(world.style.transform);
         return [m41, m42];
       });
@@ -159,6 +160,33 @@ test('Site and standalone file', async (t) => {
       }
       await page.click('#lang');
     }
+    await page.click('#needs');
+    await page.waitForSelector('.good');
+    assert.equal(await page.locator('.good').count(), 45);
+    await page.click('[data-sort="quality"]');
+    assert.equal(await page.locator('.good').first().getAttribute('data-good'), '117');
+    await page.fill('#goodsSearch', 'Пирожные');
+    assert.equal(await page.locator('.good').count(), 1);
+    await page.click('[data-need="2"]');
+    assert.deepEqual(
+      await page.locator('.good').evaluateAll((els) => els.map((el) => el.dataset.good).sort()),
+      ['132', '167'],
+    );
+    await page.click('[data-need="3"]');
+    await page.click('[data-good="168"]');
+    assert.equal(await page.locator('.goodsTitle h2').innerText(), 'Cakes');
+    assert.equal(await page.locator('[data-rations]').innerText(), '30');
+    assert.equal(await page.locator('[data-quality]').innerText(), '2');
+    assert.equal(await page.locator('#goodsCard li').count(), 5);
+    assert.equal(await page.locator('.producers span').count(), 2);
+    await page.fill('#quantity', '3');
+    assert.equal(await page.locator('#served').innerText(), '90');
+    await page.click('#needsLang');
+    assert.equal(await page.locator('.goodsTitle h2').innerText(), 'Пирожные');
+    await page.click('#needsLang');
+    await page.click('#goodsCard [data-tech="130"]');
+    assert.equal(await page.locator('#details h2').innerText(), 'Bread leavening');
+    await page.click('#close');
     await page.click('#warriors');
     assert.equal(await page.locator('.portrait').count(), data.fighters.length);
     await page.click('[data-unit="14"].portrait');
@@ -188,6 +216,13 @@ test('Site and standalone file', async (t) => {
       data.settings.shortAges.ru,
     );
     assert(await page.locator('#side').evaluate((el) => el.scrollWidth <= el.clientWidth));
+    await page.click('#needs');
+    await page.click('[data-need="2"]');
+    await page.click('[data-good="132"]');
+    assert.equal(await page.locator('[data-rations]').innerText(), '60');
+    assert(await page.locator('#goodsCard').evaluate((el) => el.scrollWidth <= el.clientWidth));
+    await page.click('#needsBack');
+    await page.click('#needsClose');
     assert.deepEqual(errors, []);
     await page.close();
   }
@@ -207,10 +242,66 @@ test('Portrait recovers after an interrupted request', async (t) => {
   });
   await page.goto(url);
   await page.click('#warriors');
+  await page.locator('.portrait[data-unit="37"]').scrollIntoViewIfNeeded();
   await page.waitForFunction(
     () => document.querySelector('.portrait[data-unit="37"] img')?.naturalWidth > 0,
     null,
     { timeout: 5000 },
   );
   assert.equal(attempts, 2);
+});
+
+test('Preload likely artwork and fetch the roster a screen at a time', async (t) => {
+  const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
+  t.after(() => browser.close());
+  const { server, url } = await serve();
+  t.after(() => server.close());
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  page.setDefaultTimeout(6000);
+  const requested = new Set();
+  page.on('request', (r) => requested.add(r.url()));
+  await page.goto(url);
+  await page.waitForFunction(() =>
+    performance.getEntriesByType('resource').some((r) => r.name.includes('stats/price.')),
+  );
+  const portraits = () => data.fighters.filter((u) => requested.has(url + u.img)).length;
+  assert.equal(portraits(), 0);
+  await page.hover('#warriors');
+  await page.waitForFunction(() =>
+    performance.getEntriesByType('resource').some((r) => r.name.includes('assets/warriors/')),
+  );
+  assert(portraits() >= 1 && portraits() <= 6);
+  await page.click('#warriors');
+  await page.waitForFunction(() => document.querySelector('.portrait img')?.naturalWidth > 0);
+  assert(portraits() < data.fighters.length);
+  const grid = page.locator('#unitGrid');
+  const count = await grid.evaluate((el) => Math.ceil(el.scrollHeight / el.clientHeight));
+  for (let i = 0; i <= count; i++) {
+    await grid.evaluate((el, i) => (el.scrollTop = i * el.clientHeight), i);
+    await page.waitForFunction(() => {
+      const { top, bottom } = document.querySelector('#unitGrid').getBoundingClientRect();
+      return Array.from(document.querySelectorAll('.portrait img')).every((img) => {
+        const r = img.getBoundingClientRect();
+        return r.bottom <= top || r.top >= bottom || img.naturalWidth > 0;
+      });
+    });
+  }
+  assert.equal(portraits(), data.fighters.length);
+  assert.equal(await page.locator('.portrait img[data-src]').count(), 0);
+  await page.click('#unitClose');
+  assert(!requested.has(url + 'data/consumption.json'));
+  await page.hover('#needs');
+  await page.waitForFunction(() =>
+    performance.getEntriesByType('resource').some((r) => r.name.endsWith('data/consumption.json')),
+  );
+  await page.click('#needs');
+  await page.waitForSelector('.good');
+  assert((await page.locator('.good img[data-src]').count()) > 0);
+  for (const row of await page.locator('.good').all()) {
+    await row.click();
+    await page
+      .locator('#goodsCard img')
+      .evaluateAll((imgs) => Promise.all(imgs.map((img) => img.decode())));
+  }
+  assert.equal(await page.locator('.good img[data-src]').count(), 0);
 });
