@@ -4,7 +4,8 @@ export const $ = (id) => document.getElementById(id);
 export const norm = (s) => s.trim().toLowerCase().replaceAll('ё', 'е');
 export let english = true,
   cats,
-  eras;
+  eras,
+  shortAges;
 export function toggleLanguage() {
   english = !english;
 }
@@ -70,6 +71,7 @@ export function translate(filter) {
     'Ymir · ' + (document.querySelector('h1').textContent = tr('Tech Tree', 'Дерево технологий'));
   cats = tr(data.settings.categories.en, data.settings.categories.ru);
   eras = tr(data.settings.ages.en, data.settings.ages.ru);
+  shortAges = tr(data.settings.shortAges.en, data.settings.shortAges.ru);
   $('cat').replaceChildren(new Option(tr('All categories', 'Все категории'), -1));
   cats.forEach((c, i) => $('cat').add(new Option(c, i)));
   $('cat').value = filter;

@@ -197,28 +197,45 @@
 .node:focus-visible {
   outline-offset: 5px;
 }
-#eras.mode {
+#modes {
+  height: 34px;
   display: flex;
+  flex: 1;
   gap: 5px;
   align-items: center;
   justify-content: center;
   background: #192f37;
 }
-#eras.mode button {
+#modes button {
   padding: 6px 13px;
   border-radius: 5px;
   color: var(--muted);
   font-size: 13px;
   font-weight: 500;
 }
-#eras.mode button[aria-pressed='true'] {
+#modes button[aria-pressed='true'] {
   color: #f5d293;
   background: #3b4038;
 }
-#eras.mode button:hover {
+#modes button:hover {
   color: var(--gold);
 }
-#eras.mode button:disabled {
+#modes button:disabled {
   opacity: 0.35;
   cursor: default;
+}
+
+@media (min-width: 621px) {
+  #eras:not([hidden]) + #modes {
+    flex: 0 0 var(--bar);
+    gap: 2px;
+  }
+  #eras:not([hidden]) + #modes button {
+    padding-inline: 6px;
+  }
+}
+@media (max-width: 620px) {
+  #modes {
+    flex: none;
+  }
 }

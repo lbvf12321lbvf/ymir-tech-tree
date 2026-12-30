@@ -35,6 +35,8 @@ test('Site and standalone file', async (t) => {
       pairs,
     );
     await page.click('.node[data-id="21"]');
+    assert((await page.locator('#eras span:visible').count()) > 0);
+    assert(await page.locator('#direct').isVisible());
     await page.click('#direct');
     assert.equal(await page.locator('#direct').getAttribute('aria-pressed'), 'true');
     await page.click('#back');
@@ -63,6 +65,10 @@ test('Site and standalone file', async (t) => {
     await drag(410, 210);
     await page.click('#fit');
     const fitted = await position();
+    assert.deepEqual(
+      await page.locator('#eras span:visible').allTextContents(),
+      data.settings.ages.en,
+    );
     for (const direction of [1, -1]) {
       for (let i = 0; i < 3; i++) await drag(direction * 600, direction * 320);
       await page.click('#fit');
@@ -145,6 +151,11 @@ test('Site and standalone file', async (t) => {
     await page.click('[data-gear="109"] [data-target="164"]');
     assert.equal(await page.locator('#details h2').textContent(), 'Латные доспехи');
     await page.locator('.usage').scrollIntoViewIfNeeded();
+    await page.click('#fit');
+    assert.deepEqual(
+      await page.locator('#eras span:visible').allTextContents(),
+      data.settings.shortAges.ru,
+    );
     assert(await page.locator('#side').evaluate((el) => el.scrollWidth <= el.clientWidth));
     assert.deepEqual(errors, []);
     await page.close();

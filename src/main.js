@@ -5,6 +5,7 @@ import {
   esc,
   cats,
   eras,
+  shortAges,
   medal,
   tr,
   translate,
@@ -267,16 +268,7 @@ function apply() {
   world.style.transform = 'translate(' + Math.round(x) + 'px,' + Math.round(y) + 'px)';
   if (preview) peek(preview);
   $('scale').textContent = Math.round(z * 100) + '%';
-  if (!selected) {
-    const labels = Array.from($('eras').children);
-    labels.forEach((b, i) => {
-      const left = (by[marks[i]].x - 9) * z + x,
-        next = i + 1 < marks.length ? (by[marks[i + 1]].x - 9) * z + x : W * z + x;
-      b.style.left = Math.max(0, left) + 'px';
-      b.style.visibility =
-        Math.min(vw(), next) - Math.max(0, left) < b.offsetWidth + 3 ? 'hidden' : 'visible';
-    });
-  }
+  if (!branch && !near) positionAges();
   map();
 }
 function zoom(to, cx = vw() / 2, cy = vh() / 2) {
@@ -375,11 +367,36 @@ mini.onpointerdown = (e) => {
 mini.onpointermove = (e) => {
   if (mini.hasPointerCapture(e.pointerId)) mapMove(e);
 };
+function positionAges() {
+  const bar = $('eras');
+  const width = bar.clientWidth;
+  const visibleWidth = Math.min(width, x + W * z) - Math.max(0, x);
+  const overview = visibleWidth < 65 || (W * z <= width && W * z < 650);
+  bar.classList.toggle('overview', overview);
+  const starts = marks.map((id) => (by[id].x - 9) * z + x);
+  Array.from(bar.children).forEach((label, i) => {
+    const left = Math.max(0, starts[i]);
+    const right = Math.min(width, starts[i + 1] ?? W * z + x);
+    const span = overview ? width / marks.length : right - left;
+    const short = span < 120;
+    const name = short ? shortAges[i] : eras[i];
+    if (label.textContent !== name) label.textContent = name;
+    label.classList.toggle('short', short);
+    label.style.left = left + 'px';
+    label.style.visibility = overview || span >= label.offsetWidth + 2 ? 'visible' : 'hidden';
+  });
+}
 function drawMode() {
-  const el = $('eras');
-  el.classList.toggle('mode', !!selected);
+  const bar = $('eras');
+  bar.hidden = branch || near;
+  if (!bar.hidden)
+    bar.innerHTML = eras
+      .map((age) => '<span title="' + esc(age) + '">' + esc(age) + '</span>')
+      .join('');
+  const el = $('modes');
+  el.hidden = !selected;
   if (!selected) {
-    el.innerHTML = eras.map((a) => '<span>' + a + '</span>').join('');
+    el.replaceChildren();
     return;
   }
   const options = [

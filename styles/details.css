@@ -195,11 +195,11 @@ aside h2 {
   margin-left: auto;
 }
 @media (max-width: 620px) {
-  #eras.mode button {
+  #modes button {
     padding: 7px 6px;
     font-size: 12px;
   }
-  #eras.mode {
+  #modes {
     gap: 1px;
   }
   #outputs {

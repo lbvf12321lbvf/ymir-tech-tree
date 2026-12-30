@@ -198,15 +198,22 @@ small {
 #results small {
   display: block;
 }
+#treeBar {
+  display: flex;
+  flex: none;
+  background: #15282f;
+}
 #eras {
   height: 34px;
-  flex: none;
+  flex: 1;
+  min-width: 0;
   position: relative;
   overflow: hidden;
   border-bottom: 1px solid #36494e;
   background: #15282f;
 }
 #eras span {
+  top: 0;
   position: absolute;
   white-space: nowrap;
   line-height: 34px;
@@ -399,5 +406,27 @@ dialog::backdrop {
   }
   aside h2 {
     font-size: 21px;
+  }
+}
+
+#eras span.short {
+  padding-left: 4px;
+  font-size: 11px;
+  letter-spacing: normal;
+}
+#eras.overview {
+  display: flex;
+  justify-content: space-around;
+}
+#eras.overview span {
+  position: static;
+  border: 0;
+}
+@media (max-width: 620px) {
+  #treeBar {
+    flex-direction: column-reverse;
+  }
+  #eras {
+    flex: none;
   }
 }
