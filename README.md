@@ -1,0 +1,54 @@
+# Ymir Tech Tree
+
+An unofficial, bilingual technology tree for Ymir 1.0.0.77. English opens by default. Select **RU** to switch to Russian.
+
+[Open the interactive tree](https://lbvf12321lbvf.github.io/ymir-tech-tree/) or download [index.html](index.html) and open it in a browser. The page runs offline with no build step, network requests or player data.
+
+- Drag the tree to pan. Zoom with the wheel or pinch. Use the miniature map to jump across the tree. At low zoom, hover over a symbol to see its name and category.
+- Search by English or Russian name or game key.
+- Hover over a line to see both endpoints. Select a technology to open its details on the full tree. Choose Direct links to show requirements on the left and follow-up technologies on the right. Switch to Full tree or Prerequisites above the diagram.
+- Solid arrows show individual prerequisites. Dashed arrows show alternatives within a group. The details panel spells out AND and OR.
+
+## Warriors
+
+Select **Warriors** in the toolbar. Search by unit, item or technology in either language. Choose a portrait to inspect base stats, the direct research requirement and equipment quantities per fighter. Select the research under an item to open its technology in the tree. Technology panels link back to the warriors who use each item.
+
+Hover over a stat icon to see its name. The first icon shows Strength from the unit record. Choose **Compare** on a warrior and select another portrait. The first stays pinned while you browse the roster. Use the arrows to swap the two warriors. A dash means the stat does not apply.
+
+**Gear & tech** shows a single row per item with the quantity for each warrior. The direct recruitment technology is separate from the research for producing the equipment. The prices you enter are wholesale prices for one item, shared across both columns. They stay in memory only until the page reloads. Missing prices leave the hire price in the form “training + gear”. Zero is a valid price.
+
+The figures are per unit, based on the installed Ymir 1.0.0.77 unit table and the calculations in stat_unit_price and refresh_form_upkeep. The training component for one regular recruit is ten times the base equipment upkeep. The army adds 0.3 in pay per unit to militia upkeep. The estimates exclude troop overhead, policies, state-owned stock and final in-game rounding. Special entries have no ordinary recruitment quote.
+
+The roster includes 42 combat units and three special entries. The latter have a negative requirement in the game table and are listed separately. Stat names are mapped from the numeric columns of the unit records using the game’s UI terminology. They have not been individually verified in live combat. This unofficial reference embeds Ymir portraits, equipment and stat icons from the installed game. These assets belong to their respective owners.
+
+Building rows show dimensions, materials and, when present, storage slots or households. Quantities are the base values for the listed tier.
+
+## Sources
+
+The game’s database_techs table supplies the technologies and their prerequisite references. The game’s English and Russian txt_techs.txt and txt_ui.txt supply the localized text. Entries without names in either language retain their original keys. The two Palentir gifts have no positive prerequisite ID.
+
+The vertical guides mark the earliest age permitted by technology prerequisites. The four thresholds are Metallurgy (copper), Bronze working, Iron working and Steel. Each required group contributes its earliest alternative. The latest of these requirements and the technology’s own threshold determines placement. Technologies with no mandatory metal are in the Stone Age. The two Palentir gifts are unclassified. These age boundaries are calculated for this map.
+
+Mining tools requires Metallurgy and a choice of Bronze working or Iron working. It stays in the Bronze Age. Shield can use Obsidian weapons instead of Spear and stays in the Stone Age. The two later alternatives appear as dashed links pointing back to earlier entries.
+
+The unlock panel lists all 447 records with 573 direct technology requirements across seven game tables covering buildings and terrain, resources and services, policies, units, territory types, formation actions and war goals. Each matching record gets its own row with links to any other required technologies. Tier labels come directly from 182 building records. The panel also lists effects, expansion points and subsequent technologies. Heavy quarrying unlocks Tier IV of the Stonecutter camp and Clay exploitation. Property lists all four Large house tiers. Arch building is required only for Tier IV.
+
+Recruitment requirements are separate from the technologies needed to produce equipment. Materials, training equipment, idea triggers and other conditions can also affect availability. English is used when a Russian string is missing. If neither translation is available, the original key is retained.
+
+## GitHub Pages
+
+The site is a single self-contained index.html. Publish the root of the main branch with GitHub Pages.
+
+## На русском
+
+Неофициальное дерево технологий Ymir 1.0.0.77. Кнопка **RU** переключает интерфейс, названия и описания на русский язык. Поиск работает сразу на двух языках. При сильном отдалении наведите курсор на значок, чтобы увидеть название и категорию. При выборе блока сначала открывается раздел «Анлок». Дерево остаётся на экране. Кнопка «Связи» показывает требования слева и следующие технологии справа. Кнопка «Вся цепочка» показывает всю цепочку требований. В разделе «Анлок» каждая запись показана отдельно, вместе с тиром и ссылками на другие необходимые технологии. Проверены 447 записей из семи таблиц игры и 573 прямых требования к технологиям. Тир указан у 182 построек. «Имущество» требуется для всех четырёх тиров большого дома, а «Строительство арок» только для IV. Если прямое открытие не указано, показаны следующие технологии и описание из игры.
+
+Пунктирные стрелки обозначают альтернативы. Вертикальные линии отмечают самую раннюю эпоху, в которой выполнимы все требования к технологиям. Учитывается вся цепочка. Из альтернатив достаточно самой ранней. Границы задают металлургия, бронза, железо и сталь. Без обязательного металла технология остаётся в каменном веке. Два дара Палентира показаны без эпохи. Если названия нет на обоих языках, показан исходный ключ игры.
+
+В разделе **«Воины»** можно искать по имени, предмету или технологии на обоих языках. Выберите портрет, чтобы увидеть базовые характеристики, технологию найма и количество предметов на одного бойца. Ссылки под предметами ведут к технологиям производства. Первый значок показывает силу воина. Наведите курсор на значок характеристики, чтобы увидеть название. Нажмите **«Сравнить»** в карточке воина и выберите второй портрет. Первый воин остаётся закреплённым при поиске. Стрелки меняют бойцов местами. Прочерк означает, что характеристика неприменима. Для трёх особых записей с отрицательным значением требования обычный наём не указан. Названия характеристик сопоставлены с числовыми полями по терминологии интерфейса игры. Значения в бою отдельно не проверялись.
+
+В разделе «Анлок» у построек указаны размеры и материалы, а у хранилищ и домов также показаны ячейки хранения или число семей.
+
+Во вкладке **«Экипировка и техи»** показаны технология найма, количество каждого предмета и технологии для производства. Введите местные оптовые цены за штуку. Одна цена используется для обоих бойцов до перезагрузки страницы. Пока не заполнены все цены для бойца, показана стоимость обучения плюс снаряжение. Ноль считается введённой ценой.
+
+Расчёт приведён на одного бойца по данным Ymir 1.0.0.77. Стоимость обучения равна десятикратному базовому содержанию снаряжения. В регулярной армии добавляется 0,3 на жалованье. Отдельные расходы на отряд, государственные запасы, политики и окончательное округление в игре в оценку не входят. Для особых юнитов без обычного найма показаны прочерки.
