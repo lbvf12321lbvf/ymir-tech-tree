@@ -17,6 +17,9 @@ import { renderDetails } from './tree/details.js';
 import { setupSearch } from './tree/search.js';
 import { createRoster } from './warriors/roster.js';
 
+import { retryArtwork } from './artwork.js';
+
+retryArtwork();
 const view = $('view'),
   world = $('world'),
   edges = $('edges'),

@@ -123,3 +123,25 @@ test('Site and standalone file', async (t) => {
     await page.close();
   }
 });
+
+test('Portrait recovers after an interrupted request', async (t) => {
+  const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
+  t.after(() => browser.close());
+  const { server, url } = await serve();
+  t.after(() => server.close());
+  const page = await browser.newPage();
+  let attempts = 0;
+  const fighter = data.fighters.find((unit) => unit.id === 37);
+  await page.route(url + fighter.img, (route) => {
+    attempts++;
+    return attempts === 1 ? route.abort('connectionclosed') : route.continue();
+  });
+  await page.goto(url);
+  await page.click('#warriors');
+  await page.waitForFunction(
+    () => document.querySelector('.portrait[data-unit="37"] img')?.naturalWidth > 0,
+    null,
+    { timeout: 5000 },
+  );
+  assert.equal(attempts, 2);
+});
