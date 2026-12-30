@@ -41,6 +41,26 @@ test('Reference links resolve without changing the tree', () => {
   assert(uses[65].products.some(([r, n, alt]) => r.en === 'Crossbows' && n === 0.5 && !alt));
   assert(uses[56].projects.some(([t, n]) => t.id === 83 && n === 40));
   assert(uses[92].gear.length);
+  const animals = Object.values(resources).filter((r) => r.category === 10);
+  assert.equal(animals.length, 26);
+  for (const animal of animals) {
+    assert(animal.butchery.length);
+    for (const [id, qty] of animal.butchery) {
+      assert(qty > 0);
+      assert(uses[id].animals.some(([a, n]) => a === animal && n === qty));
+      assert(uses[id].sources.includes(buildings[130]));
+    }
+  }
+  assert.deepEqual(resources[158].butchery, [
+    [31, 2],
+    [29, 3],
+  ]);
+  assert.deepEqual(resources[75].butchery, [[31, 5]]);
+  assert.deepEqual(resources[69].butchery, [
+    [31, 3],
+    [29, 1.6],
+    [27, 0.6],
+  ]);
   for (const word of ['health', 'здоровье']) {
     const rows = search('effect', '', word, 'en');
     for (const name of ['Doctor', 'Large house', 'Public baths'])
@@ -66,6 +86,34 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     await p.goto(address);
     assert.equal(await p.locator('#library[open]').count(), 0);
     await p.click('#reference');
+    await p.fill('#refQuery', 'Merchant');
+    assert.deepEqual(
+      await p
+        .locator('.refCompare tr')
+        .filter({ hasText: 'Distribution limit' })
+        .locator('td')
+        .allTextContents(),
+      ['8', '15', '20'],
+    );
+    await p.click('[data-tab="resource"]');
+    await p.fill('#refQuery', 'Бобры');
+    assert.equal(await p.locator('.refName h2').innerText(), 'Beavers');
+    assert.deepEqual(await p.locator('#refCard .refLink b').allTextContents(), ['×2', '×3']);
+    await p.click('#refCard [data-go="building"][data-id="130"]');
+    assert.deepEqual(
+      await p
+        .locator('.refCompare tr')
+        .filter({ hasText: 'Base efficiency' })
+        .locator('td')
+        .allTextContents(),
+      ['80%', '150%', '200%', '300%'],
+    );
+    await p.click('#refCard [data-go="resource"][data-id="29"]');
+    assert.equal(
+      await p.locator('#refCard [data-id="158"][data-go="resource"] b').textContent(),
+      '×3',
+    );
+    await p.click('[data-tab="building"]');
     await p.fill('#refQuery', 'Большой дом');
     await p.click('[data-tier="12"]');
     assert.equal(await p.locator('.refCompare button').count(), 4);

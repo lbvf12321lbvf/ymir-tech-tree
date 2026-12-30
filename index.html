@@ -12,7 +12,11 @@
     <script type="importmap">
       {
         "imports": {
-          "./src/needs.js": "./src/needs.js?v=5",
+          "./src/reference.js": "./src/reference.js?v=6",
+          "./src/reference-model.js": "./src/reference-model.js?v=6",
+          "./data/reference.json": "./data/reference.json?v=6",
+          "./src/tree/edges.js": "./src/tree/edges.js?v=6",
+          "./src/needs.js": "./src/needs.js?v=6",
           "./src/ui.js": "./src/ui.js?v=3",
           "./src/artwork.js": "./src/artwork.js?v=3",
           "./src/warriors/roster.js": "./src/warriors/roster.js?v=3",
@@ -27,10 +31,10 @@
     <link rel="modulepreload" href="./src/ui.js?v=3" />
     <link rel="modulepreload" href="./src/tree/details.js" />
     <link rel="stylesheet" href="./styles/base.css" />
-    <link rel="stylesheet" href="./styles/tree.css?v=5" />
+    <link rel="stylesheet" href="./styles/tree.css?v=6" />
     <link rel="stylesheet" href="./styles/details.css" />
     <link rel="stylesheet" href="./styles/warriors.css" />
-    <link rel="stylesheet" href="./styles/needs.css?v=5" />
+    <link rel="stylesheet" href="./styles/needs.css?v=6" />
     <link rel="stylesheet" href="./styles/reference.css" />
   </head>
   <body>
@@ -104,7 +108,6 @@
     <div class="middle">
       <div id="view">
         <div id="world"><svg id="edges"></svg></div>
-        <div id="tip" hidden></div>
         <div id="peek" hidden></div>
       </div>
       <aside id="side" hidden><div id="details"></div></aside>
@@ -213,6 +216,6 @@
       <button id="dismiss">×</button>
       <section id="guide"></section>
     </dialog>
-    <script type="module" src="./src/main.js?v=5"></script>
+    <script type="module" src="./src/main.js?v=6"></script>
   </body>
 </html>

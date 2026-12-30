@@ -170,7 +170,11 @@
         "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
       ],
       "life": 1,
-      "health": -5
+      "health": -5,
+      "desirability": [
+        -3,
+        5
+      ]
     },
     "2": {
       "family": "txt_hslum_n",
@@ -191,7 +195,11 @@
         "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
       ],
       "life": 2,
-      "health": -5
+      "health": -5,
+      "desirability": [
+        -3,
+        5
+      ]
     },
     "3": {
       "family": "txt_hslum_n",
@@ -212,7 +220,11 @@
         "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
       ],
       "life": 3,
-      "health": -5
+      "health": -5,
+      "desirability": [
+        -3,
+        5
+      ]
     },
     "4": {
       "family": "txt_hslum_n",
@@ -233,37 +245,61 @@
         "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
       ],
       "life": 4,
-      "health": -5
+      "health": -5,
+      "desirability": [
+        -3,
+        5
+      ]
     },
     "5": {
       "family": "txt_hrustc_n",
       "category": 0,
       "life": 5,
-      "health": 6
+      "health": 6,
+      "desirability": [
+        -2,
+        5
+      ]
     },
     "6": {
       "family": "txt_hrustc_n",
       "category": 0,
       "life": 12,
-      "health": 10
+      "health": 10,
+      "desirability": [
+        -2,
+        5
+      ]
     },
     "7": {
       "family": "txt_hrustc_n",
       "category": 0,
       "life": 20,
-      "health": 15
+      "health": 15,
+      "desirability": [
+        -2,
+        5
+      ]
     },
     "8": {
       "family": "txt_hrustc_n",
       "category": 0,
       "life": 28,
-      "health": 20
+      "health": 20,
+      "desirability": [
+        -2,
+        5
+      ]
     },
     "9": {
       "family": "txt_hconf_n",
       "category": 0,
       "life": 8,
-      "health": 8
+      "health": 8,
+      "desirability": [
+        -1,
+        5
+      ]
     },
     "10": {
       "family": "txt_hconf_n",
@@ -275,13 +311,21 @@
       "family": "txt_hconf_n",
       "category": 0,
       "life": 26,
-      "health": 17
+      "health": 17,
+      "desirability": [
+        -1,
+        5
+      ]
     },
     "12": {
       "family": "txt_hconf_n",
       "category": 0,
       "life": 34,
-      "health": 22
+      "health": 22,
+      "desirability": [
+        -1,
+        5
+      ]
     },
     "13": {
       "family": "txt_storegrnd_n",
@@ -303,6 +347,10 @@
       "about": [
         "Ground marked as a storage area. It's free, but unguarded and doesn't have a high storage capacity per tile.",
         "Участок земли отведённый под хранилище. Незащищённое, но бесплатное, имеет малую вместимость."
+      ],
+      "desirability": [
+        -1,
+        4
       ]
     },
     "14": {
@@ -311,6 +359,10 @@
       "staff": [
         7,
         1
+      ],
+      "desirability": [
+        -1,
+        4
       ]
     },
     "15": {
@@ -319,6 +371,10 @@
       "staff": [
         7,
         1
+      ],
+      "desirability": [
+        -1,
+        4
       ]
     },
     "16": {
@@ -327,6 +383,10 @@
       "staff": [
         7,
         1
+      ],
+      "desirability": [
+        -1,
+        4
       ]
     },
     "17": {
@@ -667,6 +727,10 @@
       "rate": 0.5,
       "products": [
         10
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "42": {
@@ -679,6 +743,10 @@
       "rate": 1,
       "products": [
         10
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "43": {
@@ -691,6 +759,10 @@
       "rate": 1.5,
       "products": [
         10
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "44": {
@@ -703,6 +775,10 @@
       "rate": 2,
       "products": [
         10
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "45": {
@@ -712,7 +788,11 @@
         5,
         6
       ],
-      "rate": 1
+      "rate": 1,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "46": {
       "family": "txt_mine_n",
@@ -721,7 +801,11 @@
         5,
         6
       ],
-      "rate": 1.5
+      "rate": 1.5,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "47": {
       "family": "txt_mine_n",
@@ -730,7 +814,11 @@
         5,
         6
       ],
-      "rate": 3
+      "rate": 3,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "48": {
       "family": "txt_mine_n",
@@ -739,7 +827,11 @@
         5,
         6
       ],
-      "rate": 4.5
+      "rate": 4.5,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "49": {
       "family": "txt_claycamp_n",
@@ -751,6 +843,10 @@
       "rate": 0.5,
       "products": [
         18
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "50": {
@@ -763,6 +859,10 @@
       "rate": 0.75,
       "products": [
         18
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "51": {
@@ -775,6 +875,10 @@
       "rate": 1.25,
       "products": [
         18
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "52": {
@@ -787,6 +891,10 @@
       "rate": 1.75,
       "products": [
         18
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "53": {
@@ -815,6 +923,10 @@
         1,
         6,
         2
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "54": {
@@ -830,6 +942,10 @@
         6,
         2,
         5
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "55": {
@@ -839,7 +955,11 @@
         19,
         1
       ],
-      "rate": 2
+      "rate": 2,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "56": {
       "family": "txt_toolmk_n",
@@ -848,7 +968,11 @@
         19,
         1
       ],
-      "rate": 3
+      "rate": 3,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "57": {
       "family": "txt_potter_n",
@@ -861,6 +985,10 @@
       "products": [
         24,
         169
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "58": {
@@ -874,6 +1002,10 @@
       "products": [
         24,
         169
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "59": {
@@ -887,6 +1019,10 @@
       "products": [
         24,
         169
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "60": {
@@ -900,6 +1036,10 @@
       "products": [
         24,
         169
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "62": {
@@ -912,6 +1052,10 @@
       "rate": 1.5,
       "products": [
         34
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "63": {
@@ -924,6 +1068,10 @@
       "rate": 2.5,
       "products": [
         34
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "64": {
@@ -936,6 +1084,10 @@
       "rate": 4,
       "products": [
         34
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "65": {
@@ -945,7 +1097,11 @@
         6,
         2
       ],
-      "rate": 1
+      "rate": 1,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "66": {
       "family": "txt_weapmk_n",
@@ -954,7 +1110,11 @@
         19,
         2
       ],
-      "rate": 1.5
+      "rate": 1.5,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "67": {
       "family": "txt_weapmk_n",
@@ -963,7 +1123,11 @@
         19,
         2
       ],
-      "rate": 2
+      "rate": 2,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "68": {
       "family": "txt_weapmk_n",
@@ -972,7 +1136,11 @@
         19,
         2
       ],
-      "rate": 3
+      "rate": 3,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "69": {
       "family": "txt_tannery_n",
@@ -984,6 +1152,10 @@
       "rate": 1,
       "products": [
         171
+      ],
+      "desirability": [
+        -3,
+        10
       ]
     },
     "70": {
@@ -996,6 +1168,10 @@
       "rate": 2,
       "products": [
         171
+      ],
+      "desirability": [
+        -3,
+        10
       ]
     },
     "71": {
@@ -1008,6 +1184,10 @@
       "rate": 3,
       "products": [
         171
+      ],
+      "desirability": [
+        -3,
+        10
       ]
     },
     "72": {
@@ -1020,6 +1200,10 @@
       "rate": 3.5,
       "products": [
         171
+      ],
+      "desirability": [
+        -3,
+        10
       ]
     },
     "73": {
@@ -1032,6 +1216,10 @@
       "rate": 1,
       "products": [
         28
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "74": {
@@ -1044,6 +1232,10 @@
       "rate": 1.5,
       "products": [
         28
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "75": {
@@ -1056,6 +1248,10 @@
       "rate": 2,
       "products": [
         28
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "76": {
@@ -1068,6 +1264,10 @@
       "rate": 3,
       "products": [
         28
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "78": {
@@ -1076,6 +1276,11 @@
       "staff": [
         7,
         1
+      ],
+      "distribution": 8,
+      "desirability": [
+        1,
+        8
       ]
     },
     "79": {
@@ -1084,6 +1289,11 @@
       "staff": [
         7,
         1
+      ],
+      "distribution": 15,
+      "desirability": [
+        1,
+        8
       ]
     },
     "80": {
@@ -1092,6 +1302,11 @@
       "staff": [
         7,
         1
+      ],
+      "distribution": 20,
+      "desirability": [
+        1,
+        8
       ]
     },
     "81": {
@@ -1138,15 +1353,27 @@
     },
     "87": {
       "family": "txt_mineshaft_n",
-      "category": 11
+      "category": 11,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "88": {
       "family": "txt_quarry_n",
-      "category": 11
+      "category": 11,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "89": {
       "family": "txt_claypit_n",
-      "category": 11
+      "category": 11,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "90": {
       "family": "txt_sawmill_n",
@@ -1158,6 +1385,10 @@
       "rate": 3,
       "products": [
         9
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "91": {
@@ -1170,6 +1401,10 @@
       "rate": 4,
       "products": [
         9
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "92": {
@@ -1183,6 +1418,10 @@
       "products": [
         84,
         85
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "93": {
@@ -1196,6 +1435,10 @@
       "products": [
         84,
         85
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "94": {
@@ -1209,6 +1452,10 @@
       "products": [
         84,
         85
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "95": {
@@ -1222,6 +1469,10 @@
       "products": [
         84,
         85
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "96": {
@@ -1250,6 +1501,10 @@
         17,
         142,
         86
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "97": {
@@ -1385,7 +1640,11 @@
       "family": "txt_hapt_n",
       "category": 0,
       "life": 28,
-      "health": 18
+      "health": 18,
+      "desirability": [
+        -1,
+        5
+      ]
     },
     "114": {
       "family": "txt_steel_n",
@@ -1397,6 +1656,10 @@
       "rate": 0.5,
       "products": [
         120
+      ],
+      "desirability": [
+        -4,
+        10
       ]
     },
     "115": {
@@ -1409,6 +1672,10 @@
       "rate": 1,
       "products": [
         120
+      ],
+      "desirability": [
+        -4,
+        10
       ]
     },
     "116": {
@@ -1417,6 +1684,10 @@
       "rate": 0.75,
       "products": [
         132
+      ],
+      "desirability": [
+        2,
+        12
       ]
     },
     "117": {
@@ -1425,6 +1696,10 @@
       "rate": 1.5,
       "products": [
         132
+      ],
+      "desirability": [
+        2,
+        12
       ]
     },
     "118": {
@@ -1437,6 +1712,10 @@
       "rate": 2.5,
       "products": [
         43
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "119": {
@@ -1449,6 +1728,10 @@
       "rate": 3.5,
       "products": [
         43
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "120": {
@@ -1461,6 +1744,10 @@
       "rate": 4.5,
       "products": [
         43
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "121": {
@@ -1494,7 +1781,11 @@
         20,
         3
       ],
-      "rate": 0.6
+      "rate": 0.6,
+      "desirability": [
+        -2,
+        10
+      ]
     },
     "124": {
       "family": "txt_fundry_n",
@@ -1503,7 +1794,11 @@
         20,
         3
       ],
-      "rate": 1.5
+      "rate": 1.5,
+      "desirability": [
+        -3,
+        10
+      ]
     },
     "125": {
       "family": "txt_fundry_n",
@@ -1512,7 +1807,11 @@
         20,
         3
       ],
-      "rate": 3
+      "rate": 3,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "126": {
       "family": "txt_fundry_n",
@@ -1521,7 +1820,11 @@
         20,
         3
       ],
-      "rate": 4.5
+      "rate": 4.5,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "127": {
       "family": "txt_mudcamp_n",
@@ -1535,6 +1838,10 @@
         121,
         23,
         60
+      ],
+      "desirability": [
+        -3,
+        6
       ]
     },
     "128": {
@@ -1548,6 +1855,10 @@
       "products": [
         19,
         20
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "129": {
@@ -1561,6 +1872,10 @@
       "products": [
         20,
         19
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "130": {
@@ -1573,6 +1888,10 @@
       "rate": 0.8,
       "products": [
         31
+      ],
+      "desirability": [
+        -2,
+        7
       ]
     },
     "131": {
@@ -1585,6 +1904,10 @@
       "rate": 1.5,
       "products": [
         31
+      ],
+      "desirability": [
+        -2,
+        7
       ]
     },
     "132": {
@@ -1597,6 +1920,10 @@
       "rate": 2,
       "products": [
         31
+      ],
+      "desirability": [
+        -2,
+        7
       ]
     },
     "133": {
@@ -1609,6 +1936,10 @@
       "rate": 3,
       "products": [
         31
+      ],
+      "desirability": [
+        -2,
+        7
       ]
     },
     "134": {
@@ -1621,6 +1952,10 @@
       "rate": 2,
       "products": [
         90
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "135": {
@@ -1633,6 +1968,10 @@
       "rate": 3,
       "products": [
         90
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "136": {
@@ -1645,6 +1984,10 @@
       "rate": 4,
       "products": [
         90
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "137": {
@@ -1693,6 +2036,10 @@
       "rate": 1.5,
       "products": [
         60
+      ],
+      "desirability": [
+        -8,
+        10
       ]
     },
     "142": {
@@ -1705,6 +2052,10 @@
       "rate": 3,
       "products": [
         38
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "143": {
@@ -1717,6 +2068,10 @@
       "rate": 4,
       "products": [
         38
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "144": {
@@ -1729,6 +2084,10 @@
       "rate": 5,
       "products": [
         38
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "145": {
@@ -1769,7 +2128,11 @@
       "products": [
         125
       ],
-      "restricted": true
+      "restricted": true,
+      "desirability": [
+        -2,
+        8
+      ]
     },
     "146": {
       "family": "txt_dock_n",
@@ -1813,7 +2176,11 @@
       "products": [
         125
       ],
-      "restricted": true
+      "restricted": true,
+      "desirability": [
+        -2,
+        8
+      ]
     },
     "147": {
       "family": "txt_dock_n",
@@ -1857,7 +2224,11 @@
       "products": [
         125
       ],
-      "restricted": true
+      "restricted": true,
+      "desirability": [
+        -2,
+        8
+      ]
     },
     "148": {
       "family": "txt_landock_n",
@@ -1897,7 +2268,11 @@
       "products": [
         125
       ],
-      "restricted": true
+      "restricted": true,
+      "desirability": [
+        -1,
+        8
+      ]
     },
     "149": {
       "family": "txt_landock_n",
@@ -1941,7 +2316,11 @@
       "products": [
         125
       ],
-      "restricted": true
+      "restricted": true,
+      "desirability": [
+        -1,
+        8
+      ]
     },
     "150": {
       "family": "txt_landock_n",
@@ -1985,7 +2364,11 @@
       "products": [
         125
       ],
-      "restricted": true
+      "restricted": true,
+      "desirability": [
+        -1,
+        8
+      ]
     },
     "151": {
       "family": "txt_forum_n",
@@ -1993,6 +2376,10 @@
       "rate": 2,
       "products": [
         131
+      ],
+      "desirability": [
+        5,
+        20
       ]
     },
     "152": {
@@ -2001,6 +2388,10 @@
       "rate": 4,
       "products": [
         131
+      ],
+      "desirability": [
+        6,
+        20
       ]
     },
     "153": {
@@ -2013,6 +2404,10 @@
       "rate": 3,
       "products": [
         89
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "154": {
@@ -2025,6 +2420,10 @@
       "rate": 4,
       "products": [
         89
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "155": {
@@ -2037,6 +2436,10 @@
       "rate": 6,
       "products": [
         89
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "156": {
@@ -2052,6 +2455,10 @@
         21,
         22,
         61
+      ],
+      "desirability": [
+        -6,
+        10
       ]
     },
     "157": {
@@ -2064,6 +2471,10 @@
       "rate": 1,
       "products": [
         145
+      ],
+      "desirability": [
+        2,
+        20
       ]
     },
     "158": {
@@ -2076,6 +2487,10 @@
       "rate": 2,
       "products": [
         145
+      ],
+      "desirability": [
+        2,
+        20
       ]
     },
     "159": {
@@ -2112,6 +2527,10 @@
       "rate": 0.8,
       "products": [
         41
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "162": {
@@ -2124,6 +2543,10 @@
       "rate": 1,
       "products": [
         41
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "163": {
@@ -2136,6 +2559,10 @@
       "rate": 0.8,
       "products": [
         119
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "164": {
@@ -2148,6 +2575,10 @@
       "rate": 1,
       "products": [
         119
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "165": {
@@ -2160,6 +2591,10 @@
       "rate": 3,
       "products": [
         40
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "166": {
@@ -2172,6 +2607,10 @@
       "rate": 4,
       "products": [
         40
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "167": {
@@ -2184,6 +2623,10 @@
       "rate": 5,
       "products": [
         40
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "168": {
@@ -2196,6 +2639,10 @@
       "rate": 1,
       "products": [
         134
+      ],
+      "desirability": [
+        5,
+        14
       ]
     },
     "169": {
@@ -2208,6 +2655,10 @@
       "rate": 0.8,
       "products": [
         137
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "170": {
@@ -2220,6 +2671,10 @@
       "rate": 2,
       "products": [
         137
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "171": {
@@ -2232,6 +2687,10 @@
       "rate": 1,
       "products": [
         130
+      ],
+      "desirability": [
+        3,
+        12
       ]
     },
     "172": {
@@ -2244,6 +2703,10 @@
       "rate": 1.5,
       "products": [
         130
+      ],
+      "desirability": [
+        3,
+        12
       ]
     },
     "173": {
@@ -2256,6 +2719,10 @@
       "rate": 2,
       "products": [
         130
+      ],
+      "desirability": [
+        3,
+        12
       ]
     },
     "174": {
@@ -2292,6 +2759,10 @@
       "rate": 2,
       "products": [
         129
+      ],
+      "desirability": [
+        3,
+        20
       ]
     },
     "177": {
@@ -2300,6 +2771,10 @@
       "rate": 2,
       "products": [
         135
+      ],
+      "desirability": [
+        3,
+        14
       ]
     },
     "178": {
@@ -2322,15 +2797,29 @@
       "rate": 1,
       "products": [
         132
+      ],
+      "desirability": [
+        2,
+        12
       ]
     },
     "179": {
       "family": "txt_waterwheel_n",
-      "category": 11
+      "category": 11,
+      "bonus": 2,
+      "desirability": [
+        -2,
+        5
+      ]
     },
     "180": {
       "family": "txt_windwheel_n",
-      "category": 11
+      "category": 11,
+      "bonus": 1.5,
+      "desirability": [
+        -2,
+        5
+      ]
     },
     "181": {
       "family": "txt_winery_n",
@@ -2342,6 +2831,10 @@
       "rate": 3,
       "products": [
         36
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "182": {
@@ -2354,6 +2847,10 @@
       "rate": 4,
       "products": [
         36
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "183": {
@@ -2366,6 +2863,10 @@
       "rate": 5,
       "products": [
         36
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "184": {
@@ -2470,7 +2971,11 @@
     },
     "201": {
       "family": "txt_mineshaft_n",
-      "category": 11
+      "category": 11,
+      "desirability": [
+        -4,
+        10
+      ]
     },
     "202": {
       "family": "txt_trmarket_n",
@@ -2482,6 +2987,10 @@
       "rate": 1,
       "products": [
         133
+      ],
+      "desirability": [
+        1,
+        6
       ]
     },
     "203": {
@@ -2495,6 +3004,10 @@
       "products": [
         42,
         168
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "204": {
@@ -2508,6 +3021,10 @@
       "products": [
         42,
         168
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "205": {
@@ -2520,6 +3037,10 @@
       "rate": 2,
       "products": [
         136
+      ],
+      "desirability": [
+        3,
+        20
       ]
     },
     "206": {
@@ -2532,6 +3053,10 @@
       "rate": 0.8,
       "products": [
         128
+      ],
+      "desirability": [
+        2,
+        12
       ]
     },
     "207": {
@@ -2544,11 +3069,19 @@
       "rate": 2.5,
       "products": [
         128
+      ],
+      "desirability": [
+        4,
+        12
       ]
     },
     "208": {
       "family": "txt_quarry_n",
-      "category": 11
+      "category": 11,
+      "desirability": [
+        -3,
+        6
+      ]
     },
     "209": {
       "family": "txt_academ_n",
@@ -2560,6 +3093,10 @@
       "rate": 1,
       "products": [
         138
+      ],
+      "desirability": [
+        5,
+        20
       ]
     },
     "210": {
@@ -2620,6 +3157,10 @@
       "about": [
         "These resources are abandoned on the floor and will decay with time unless they're quickly stored in a proper storage!",
         "Эти ресурсы кто-то скинул на землю, и со временем они пропадут, если никто не найдёт для них подходящего хранилища."
+      ],
+      "desirability": [
+        -1,
+        4
       ]
     },
     "214": {
@@ -2660,6 +3201,10 @@
       "rate": 0.1,
       "products": [
         145
+      ],
+      "desirability": [
+        2,
+        20
       ]
     },
     "221": {
@@ -2692,6 +3237,10 @@
       "rate": 0.4,
       "products": [
         133
+      ],
+      "desirability": [
+        1,
+        6
       ]
     },
     "224": {
@@ -2798,6 +3347,10 @@
       "rate": 2,
       "products": [
         147
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "227": {
@@ -2838,6 +3391,10 @@
       "rate": 1,
       "products": [
         65
+      ],
+      "desirability": [
+        -4,
+        10
       ]
     },
     "228": {
@@ -2963,6 +3520,10 @@
       "rate": 2.5,
       "products": [
         148
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "233": {
@@ -2977,6 +3538,10 @@
         149,
         148,
         170
+      ],
+      "desirability": [
+        1,
+        5
       ]
     },
     "234": {
@@ -2989,6 +3554,10 @@
       "rate": 2,
       "products": [
         137
+      ],
+      "desirability": [
+        2,
+        20
       ]
     },
     "235": {
@@ -3001,6 +3570,10 @@
       "rate": 2.5,
       "products": [
         137
+      ],
+      "desirability": [
+        3,
+        20
       ]
     },
     "236": {
@@ -3013,6 +3586,10 @@
       "rate": 3,
       "products": [
         137
+      ],
+      "desirability": [
+        4,
+        20
       ]
     },
     "237": {
@@ -3025,6 +3602,10 @@
       "rate": 2,
       "products": [
         150
+      ],
+      "desirability": [
+        2,
+        24
       ]
     },
     "238": {
@@ -3037,6 +3618,10 @@
       "rate": 2,
       "products": [
         150
+      ],
+      "desirability": [
+        3,
+        24
       ]
     },
     "239": {
@@ -3049,6 +3634,10 @@
       "rate": 1,
       "products": [
         150
+      ],
+      "desirability": [
+        1,
+        14
       ]
     },
     "240": {
@@ -3061,6 +3650,10 @@
       "rate": 0.75,
       "products": [
         150
+      ],
+      "desirability": [
+        1,
+        14
       ]
     },
     "241": {
@@ -3073,6 +3666,10 @@
       "rate": 0.75,
       "products": [
         150
+      ],
+      "desirability": [
+        1,
+        14
       ]
     },
     "242": {
@@ -3085,6 +3682,10 @@
       "rate": 0.75,
       "products": [
         150
+      ],
+      "desirability": [
+        1,
+        14
       ]
     },
     "243": {
@@ -3097,6 +3698,10 @@
       "rate": 1,
       "products": [
         150
+      ],
+      "desirability": [
+        1,
+        14
       ]
     },
     "244": {
@@ -3109,6 +3714,10 @@
       "rate": 1,
       "products": [
         150
+      ],
+      "desirability": [
+        1,
+        14
       ]
     },
     "245": {
@@ -3121,6 +3730,10 @@
       "rate": 0.5,
       "products": [
         150
+      ],
+      "desirability": [
+        1,
+        14
       ]
     },
     "246": {
@@ -3133,6 +3746,10 @@
       "rate": 2,
       "products": [
         150
+      ],
+      "desirability": [
+        5,
+        24
       ]
     },
     "247": {
@@ -3145,6 +3762,10 @@
       "rate": 1,
       "products": [
         151
+      ],
+      "desirability": [
+        -2,
+        5
       ]
     },
     "248": {
@@ -3285,6 +3906,10 @@
       "about": [
         "Only roads that are connected to the Road Stele are considered valid.",
         "Only roads that are connected to the Road Stele are considered valid."
+      ],
+      "desirability": [
+        1,
+        10
       ]
     },
     "263": {
@@ -3298,7 +3923,11 @@
       "products": [
         164
       ],
-      "ru": "Солеварня"
+      "ru": "Солеварня",
+      "desirability": [
+        -2,
+        7
+      ]
     },
     "264": {
       "family": "txt_pastrmilk_n",
@@ -3731,7 +4360,8 @@
       "output": 1
     },
     "29": {
-      "category": 3
+      "category": 3,
+      "ru": "Шкуры"
     },
     "30": {
       "category": 5
@@ -4141,25 +4771,91 @@
       "output": 1
     },
     "68": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          3.75
+        ],
+        [
+          29,
+          1
+        ]
+      ]
     },
     "69": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          3
+        ],
+        [
+          29,
+          1.6
+        ],
+        [
+          27,
+          0.6
+        ]
+      ]
     },
     "70": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          3
+        ]
+      ]
     },
     "72": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          3
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "73": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          3.75
+        ]
+      ]
     },
     "74": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          3.5
+        ],
+        [
+          29,
+          3.5
+        ]
+      ]
     },
     "75": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          5
+        ]
+      ]
     },
     "76": {
       "category": 10,
@@ -4168,22 +4864,86 @@
       "need": [],
       "img": "assets/resources/76-capybaras.webp",
       "tile": false,
-      "restricted": true
+      "restricted": true,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "77": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          3.75
+        ],
+        [
+          29,
+          1.6
+        ],
+        [
+          27,
+          0.5
+        ]
+      ]
     },
     "78": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "79": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "80": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          5
+        ],
+        [
+          29,
+          3
+        ]
+      ]
     },
     "81": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          4
+        ]
+      ]
     },
     "82": {
       "category": 5
@@ -4195,7 +4955,17 @@
       "need": [],
       "img": "assets/resources/83-deer.webp",
       "tile": false,
-      "restricted": true
+      "restricted": true,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "84": {
       "category": 6,
@@ -5099,7 +5869,17 @@
       "ru": "Волки",
       "need": [],
       "img": "assets/resources/140-wolves.webp",
-      "tile": false
+      "tile": false,
+      "butchery": [
+        [
+          31,
+          1
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "141": {
       "category": 10,
@@ -5107,7 +5887,17 @@
       "ru": "Медведи",
       "need": [],
       "img": "assets/resources/141-bears.webp",
-      "tile": false
+      "tile": false,
+      "butchery": [
+        [
+          31,
+          1
+        ],
+        [
+          29,
+          4
+        ]
+      ]
     },
     "142": {
       "category": 3
@@ -5303,52 +6093,124 @@
     "156": {
       "category": 10,
       "en": "Alligators",
-      "ru": "Alligators",
+      "ru": "Аллигаторы",
       "need": [],
       "img": "assets/resources/156-alligators.webp",
-      "tile": false
+      "tile": false,
+      "butchery": [
+        [
+          31,
+          1
+        ],
+        [
+          29,
+          4
+        ]
+      ]
     },
     "157": {
       "category": 10,
       "en": "Gazelles",
-      "ru": "Gazelles",
+      "ru": "Газели",
       "need": [],
       "img": "assets/resources/157-gazelles.webp",
       "tile": false,
-      "restricted": true
+      "restricted": true,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "158": {
       "category": 10,
       "en": "Beavers",
-      "ru": "Beavers",
+      "ru": "Бобры",
       "need": [],
       "img": "assets/resources/158-beavers.webp",
       "tile": false,
-      "restricted": true
+      "restricted": true,
+      "butchery": [
+        [
+          31,
+          2
+        ],
+        [
+          29,
+          3
+        ]
+      ]
     },
     "159": {
       "category": 10,
       "en": "Seals",
-      "ru": "Seals",
+      "ru": "Тюлени",
       "need": [],
       "img": "assets/resources/159-seals.webp",
       "tile": false,
-      "restricted": true
+      "restricted": true,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "160": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          4
+        ]
+      ],
+      "ru": "Бизоны"
     },
     "161": {
-      "category": 10
+      "category": 10,
+      "butchery": [
+        [
+          31,
+          3.5
+        ],
+        [
+          29,
+          3
+        ]
+      ],
+      "ru": "Яки"
     },
     "162": {
       "category": 10,
       "en": "Penguins",
-      "ru": "Penguins",
+      "ru": "Пингвины",
       "need": [],
       "img": "assets/resources/162-penguins.webp",
       "tile": false,
-      "restricted": true
+      "restricted": true,
+      "butchery": [
+        [
+          31,
+          4
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "163": {
       "category": 5
@@ -5475,27 +6337,57 @@
     "172": {
       "category": 10,
       "en": "Giraffes",
-      "ru": "Giraffes",
+      "ru": "Жирафы",
       "need": [],
       "img": "assets/resources/172-giraffes.webp",
       "tile": false,
-      "restricted": true
+      "restricted": true,
+      "butchery": [
+        [
+          31,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ]
     },
     "173": {
       "category": 10,
       "en": "Hippos",
-      "ru": "Hippos",
+      "ru": "Бегемоты",
       "need": [],
       "img": "assets/resources/173-hippos.webp",
-      "tile": false
+      "tile": false,
+      "butchery": [
+        [
+          31,
+          1
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     },
     "174": {
       "category": 10,
       "en": "Tigers",
-      "ru": "Tigers",
+      "ru": "Тигры",
       "need": [],
       "img": "assets/resources/174-tigers.webp",
-      "tile": false
+      "tile": false,
+      "butchery": [
+        [
+          31,
+          1
+        ],
+        [
+          29,
+          2
+        ]
+      ]
     }
   },
   "policies": {

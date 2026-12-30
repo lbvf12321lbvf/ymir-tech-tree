@@ -186,7 +186,6 @@
   margin: 22px 0 10px;
 }
 .goodsStats,
-.servings,
 .batch {
   display: flex;
   align-items: center;
@@ -216,37 +215,8 @@
   font-weight: 600;
   margin-top: 4px;
 }
-.goodsStats > div:first-child strong,
-.servings output {
+.goodsStats > div:first-child strong {
   color: var(--gold);
-}
-.servings {
-  margin: 14px 0;
-}
-.servings input {
-  display: block;
-  width: 100px;
-  margin-top: 5px;
-  border: 1px solid #476668;
-  background: #112229;
-  border-radius: 6px;
-  padding: 6px 9px;
-  color: var(--paper);
-  font: inherit;
-  font-size: 16px;
-}
-.servings div {
-  text-align: right;
-}
-.servings output {
-  display: block;
-  font-size: 20px;
-  font-weight: 600;
-  margin-top: 6px;
-}
-.servings > span {
-  font-size: 19px;
-  color: #75a09b;
 }
 .goodsTech button {
   color: var(--gold);

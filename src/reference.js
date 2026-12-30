@@ -4,6 +4,8 @@ import { observeImages } from './artwork.js';
 import {
   clean,
   buildings,
+  butcher,
+  butcherProducts,
   resources,
   policies,
   categories,
@@ -81,10 +83,23 @@ function buildingCard(b) {
   metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
   metric(tr('Workers', 'Работники'), (r) => r.staff?.[1]);
   metric(
-    tr('Productivity', 'Производительность'),
+    tr('Base efficiency', 'Базовая эффективность'),
     (r) => r.rate,
-    (v) => '×' + fmt(v),
+    (v) => fmt(v * 100) + '%',
   );
+  metric(
+    tr('Workforce at full staff', 'Труд при полном штате'),
+    (r) => (r.rate && r.staff ? r.staff[1] * r.rate : null),
+    fmt,
+  );
+  metric(
+    tr('Efficiency bonus', 'Бонус эффективности'),
+    (r) => r.bonus,
+    (v) => signed(v * 100) + '%',
+  );
+  metric(tr('Distribution limit per cycle', 'Лимит продаж за цикл'), (r) => r.distribution);
+  metric(tr('Desirability', 'Привлекательность'), (r) => r.desirability?.[0], signed);
+  metric(tr('Desirability radius', 'Радиус влияния'), (r) => r.desirability?.[1]);
   metric(tr('Households', 'Семьи'), (r) => r.households);
   metric(tr('Health', 'Здоровье'), (r) => r.health, signed);
   metric(tr('Life quality', 'Качество жизни'), (r) => r.life, signed);
@@ -120,7 +135,12 @@ function buildingCard(b) {
     staff +
     heading(
       tr('Produces', 'Производит'),
-      (b.products || []).map((id) => link(resources[id], 'resource')).join(''),
+      (b.family === butcher.family
+        ? butcherProducts
+        : (b.products || []).map((id) => resources[id])
+      )
+        .map((r) => link(r, 'resource'))
+        .join(''),
     ) +
     heading(
       tr('Construction', 'Строительство'),
@@ -133,7 +153,16 @@ function resourceCard(r) {
   const u = uses[r.id];
   const section = (title, list, kind) =>
     heading(title, list.map(([item, qty, alt]) => link(item, kind, qty, alt)).join(''));
+  const slaughter = r.butchery
+    ? heading(tr('Butchering', 'Разделка'), link({ ...butcher, tier: null }, 'building')) +
+      section(
+        tr('Yield per unit', 'Выход с единицы'),
+        r.butchery.map(([id, n]) => [resources[id], n]),
+        'resource',
+      )
+    : '';
   const reverse =
+    slaughter +
     section(tr('Production', 'Производство'), u.products, 'resource') +
     section(tr('Construction', 'Строительство'), u.construction, 'building') +
     section(tr('Research', 'Исследования'), u.projects, 'tech') +
@@ -162,6 +191,11 @@ function resourceCard(r) {
         (r.output ? ' · ' + tr('output', 'выход') + ' ' + fmt(r.output) : ''),
       recipe,
     ) +
+    section(
+      tr('Butchering · yield per unit', 'Разделка · выход с единицы'),
+      u.animals,
+      'resource',
+    ) +
     technologies(r)
   );
 }
@@ -177,10 +211,23 @@ function effectPreview(r, query) {
   if (r.kind === 'building') {
     for (const [key, field] of [
       ['health', ['Health', 'Здоровье']],
+      ['desirability', ['Desirability', 'Привлекательность']],
+      ['distribution', ['Distribution limit per cycle', 'Лимит продаж за цикл']],
+      ['rate', ['Base efficiency', 'Базовая эффективность']],
       ['life', ['Life quality', 'Качество жизни']],
     ]) {
       if (r[key] != null && match(field)) {
-        const scores = [...new Set(families.get(r.family).map((b) => signed(b[key])))];
+        const scores = [
+          ...new Set(
+            families.get(r.family).map((b) => {
+              const v = b[key];
+              if (v == null) return '—';
+              if (key === 'rate') return fmt(v * 100) + '%';
+              if (key === 'distribution') return fmt(v);
+              return signed(key === 'desirability' ? v[0] : v);
+            }),
+          ),
+        ];
         return txt(field) + ' ' + scores.join(' / ');
       }
     }
@@ -313,7 +360,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
       '</small><h2>' +
       title(row) +
       '</h2></div></div>' +
-      (row.restricted
+      (row.restricted && !row.butchery
         ? '<p>' +
           tr('No standard research path listed.', 'Обычный путь исследования не указан.') +
           '</p>'

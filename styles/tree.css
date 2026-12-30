@@ -1,4 +1,3 @@
-#tip,
 #peek {
   position: absolute;
   z-index: 4;
@@ -45,7 +44,6 @@
 #world {
   position: absolute;
   transform-origin: 0 0;
-  will-change: transform;
 }
 #edges {
   position: absolute;

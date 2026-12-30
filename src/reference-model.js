@@ -43,6 +43,7 @@ export const uses = Object.fromEntries(
       projects: [],
       gear: [],
       sources: [],
+      animals: [],
     },
   ]),
 );
@@ -53,6 +54,17 @@ for (const b of Object.values(buildings)) {
 for (const r of catalog.resource)
   for (const slot of r.recipe || [])
     for (const [id, n] of slot) uses[id].products.push([r, n, slot.length > 1]);
+// Butchering yields several products from a single input. Keep these
+// separate from normal recipes, whose quantities describe inputs.
+export const butcher = families.get('txt_butcher_n')[0];
+for (const animal of catalog.resource)
+  for (const [id, qty] of animal.butchery || []) uses[id].animals.push([animal, qty]);
+export const butcherProducts = catalog.resource.filter((r) => uses[r.id].animals.length);
+for (const b of families.get(butcher.family))
+  for (const product of butcherProducts) {
+    const sources = uses[product.id].sources;
+    if (!sources.includes(b)) sources.push(b);
+  }
 for (const t of nodes) {
   const variants = data.projects[t.id] || [];
   for (const p of variants)
@@ -84,7 +96,10 @@ for (const row of catalog.building) {
       b.health && 'health здоровье life quality качество жизни',
       b.slots && 'storage capacity хранение вместимость',
       b.households && 'households семьи жилье',
-      b.rate && 'productivity производительность',
+      (b.rate || b.bonus) &&
+        'efficiency эффективность productivity производительность workforce трудозатраты',
+      b.distribution && 'distribution capacity объём продаж распределение',
+      b.desirability && 'desirability привлекательность радиус',
       b.orc && 'orc орки',
     ]),
   );

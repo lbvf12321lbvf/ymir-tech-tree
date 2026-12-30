@@ -34,7 +34,15 @@ test('Site and standalone file', async (t) => {
       ),
       pairs,
     );
+    // Crossing an arrow must not dim other links or paint a hover overlay.
+    await page
+      .locator('#edges .hit')
+      .first()
+      .dispatchEvent('pointermove', { pointerType: 'mouse' });
+    assert.equal(await page.locator('#lit > *').count(), 0);
+    assert.equal(await page.locator('#normal g[opacity]').count(), 0);
     await page.click('.node[data-id="21"]');
+    assert((await page.locator('#lit > *').count()) > 0);
     assert((await page.locator('#eras span:visible').count()) > 0);
     assert(await page.locator('#direct').isVisible());
     await page.click('#direct');
@@ -220,8 +228,7 @@ test('Site and standalone file', async (t) => {
     assert.equal(await page.locator('[data-quality]').innerText(), '2');
     assert.equal(await page.locator('#goodsCard li').count(), 5);
     assert.equal(await page.locator('.producers span').count(), 2);
-    await page.fill('#quantity', '3');
-    assert.equal(await page.locator('#served').innerText(), '90');
+    assert.equal(await page.locator('#quantity, #served').count(), 0);
     await page.click('#needsLang');
     assert.equal(await page.locator('.goodsTitle h2').innerText(), 'Пирожные');
     await page.click('#needsLang');

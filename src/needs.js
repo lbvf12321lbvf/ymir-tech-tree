@@ -75,8 +75,7 @@ export function createNeeds({ onResearch, onLanguage }) {
   let category = 0,
     selected = '42',
     sort = 'need',
-    descending = false,
-    units = 1;
+    descending = false;
   const checked = new Set();
   const population = $('population');
   function updatePlan() {
@@ -159,23 +158,7 @@ export function createNeeds({ onResearch, onLanguage }) {
       '<strong data-quality>' +
       numberText(row.quality) +
       '</strong></div></div>' +
-      '<div class="servings"><label>' +
-      tr('Units', 'Количество, ед.') +
-      '<input id="quantity" type="number" min="0" max="1000000" step="1" value="' +
-      units +
-      '"></label>' +
-      '<span>→</span><div>' +
-      tr('People served', 'Человек') +
-      '<output for="quantity" id="served"></output></div></div>' +
       production(row);
-    const update = () => {
-      const q = $('quantity');
-      const valid = q.value !== '' && q.validity.valid;
-      if (valid) units = q.valueAsNumber;
-      $('served').textContent = valid ? numberText(units * row.rations) : '—';
-    };
-    $('quantity').oninput = update;
-    update();
     card.scrollTop = 0;
   }
   function draw(reset = true) {

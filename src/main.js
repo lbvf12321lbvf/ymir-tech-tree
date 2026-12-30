@@ -37,8 +37,7 @@ let selected = null,
   H = 0,
   x = 0,
   y = 0,
-  z = 1,
-  edgeFocus = null;
+  z = 1;
 
 let savedView = null;
 function detail() {
@@ -137,8 +136,6 @@ function layout() {
   W = 0;
   H = 0;
   links = [];
-  edgeFocus = null;
-  $('tip').hidden = true;
 
   ({ W, H } = placeNodes({ near, branch, shown, by, target, nodes }));
   drawMode();
@@ -209,62 +206,36 @@ function layout() {
   paint();
 }
 
-edges.onpointermove = (e) => {
-  if (drag || moving || e.pointerType !== 'mouse') return;
-  const l = links[e.target.dataset.line];
-  if (!l) return;
-  const tip = $('tip');
-  if (edgeFocus !== l) {
-    edgeFocus = l;
-    hover = null;
-    paint();
-    tip.textContent = localName(l.s) + ' → ' + localName(l.t);
-    tip.hidden = false;
-  }
-  const r = view.getBoundingClientRect();
-  tip.style.left =
-    Math.max(4, Math.min(vw() - tip.offsetWidth - 8, e.clientX - r.left + 14)) + 'px';
-  tip.style.top = Math.max(4, e.clientY - r.top - tip.offsetHeight - 13) + 'px';
-};
-edges.onpointerout = () => {
-  if (edgeFocus) {
-    edgeFocus = null;
-    $('tip').hidden = true;
-    paint();
-  }
-};
 function paint() {
   const focus = hover || selected,
-    t = by[focus],
-    f = edgeFocus;
+    t = by[focus];
   for (const q of shown) {
-    const pre = f ? f.s === q : t?.pre.includes(q.id),
-      post = f ? f.t === q : t?.next.includes(q.id);
+    const pre = t?.pre.includes(q.id),
+      post = t?.next.includes(q.id);
     const className =
       'node' +
-      (q === t && !f
+      (q === t
         ? ' chosen'
         : pre
           ? ' before'
           : post
             ? ' after'
-            : f || (selected && !branch) || (filter >= 0 && filter !== q.category)
+            : (selected && !branch) || (filter >= 0 && filter !== q.category)
               ? ' dim'
               : '');
     if (q.el.className !== className) q.el.className = className;
     const pressed = String(q.id === selected);
     if (q.el.getAttribute('aria-pressed') !== pressed) q.el.setAttribute('aria-pressed', pressed);
   }
-  const hi = $('lit'),
-    normal = $('normal');
+  const hi = $('lit');
   hi.replaceChildren();
-  normal.style.opacity = f ? 0.14 : selected && !branch ? 0.2 : hover ? 0.33 : 0.84;
+  edges.style.setProperty('--fade', selected && !branch ? 0.2 : hover ? 0.33 : 0.84);
   for (const l of links) {
-    const on = f ? (l === f ? 2 : 0) : l.t === t ? 1 : l.s === t ? 2 : 0;
+    const on = l.t === t ? 1 : l.s === t ? 2 : 0;
     if (on) {
       const group = l.el.cloneNode(true),
         p = group.lastElementChild;
-      group.setAttribute('opacity', 1);
+      group.removeAttribute('stroke-opacity');
       p.setAttribute('stroke', on === 1 ? '#77e3ca' : '#f7cb7d');
       p.setAttribute('stroke-width', '2.9');
       p.setAttribute('marker-end', 'url(#tip' + on + ')');
@@ -316,9 +287,8 @@ function requestPaint() {
     moving = true;
     clearTimeout(prepareTimer);
     peek(null);
-    if (hover || edgeFocus) {
-      edgeFocus = hover = null;
-      $('tip').hidden = true;
+    if (hover) {
+      hover = null;
       paint();
     }
   }
@@ -331,8 +301,10 @@ function requestPaint() {
   if (!pendingFrame)
     pendingFrame = requestAnimationFrame(() => {
       pendingFrame = 0;
-      // Rebase extreme gestures so tiny overview markers don't grow into large blank cards.
-      if (z > 3 * lastScale || (z < 0.15 && lastScale >= 0.39)) scaleTree();
+      // Swap text and icons during a long gesture, with a small buffer
+      // so a pinch near the boundary doesn't keep toggling the labels.
+      if (z > 3 * lastScale || (z < 0.34 && lastScale >= 0.39) || (z > 0.43 && lastScale < 0.39))
+        scaleTree();
       renderView();
     });
 }
@@ -347,11 +319,11 @@ function apply() {
 function renderView() {
   const factor = z / lastScale;
   world.style.transform =
-    'translate3d(' +
+    'translate(' +
     Math.round(x) +
     'px,' +
     Math.round(y) +
-    'px,0)' +
+    'px)' +
     (factor === 1 ? '' : ' scale(' + factor + ')');
   if (preview) peek(preview);
   const scale = $('scale'),
@@ -562,9 +534,8 @@ function pick(id, toggle = true) {
     clear();
     return;
   }
-  hover = edgeFocus = null;
+  hover = null;
   peek(null);
-  $('tip').hidden = true;
   selected = id;
   side.hidden = false;
   filter = -1;
