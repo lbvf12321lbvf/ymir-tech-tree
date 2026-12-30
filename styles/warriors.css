@@ -936,19 +936,6 @@
   color: var(--teal);
   font-weight: 600;
 }
-.versus .duelNote td {
-  border: 0;
-  font-size: 12px;
-  text-align: left;
-  color: var(--muted);
-}
-.duelNote summary {
-  cursor: pointer;
-  padding: 6px 0;
-}
-.duelNote p {
-  margin: 2px 0 8px;
-}
 @media (max-width: 390px) {
   .compareTools {
     gap: 3px;

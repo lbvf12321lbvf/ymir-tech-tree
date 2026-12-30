@@ -59,10 +59,6 @@ export function duelRows(a, b, distance) {
         'duelStart',
       )
     : '';
-  const note = tr(
-    'Estimate using Battle Calculator 0.6 formulas and roster stats. Both sides attack simultaneously on level ground. Each fighter can kill one opponent per cycle. After an optional opening volley, survivors fight in melee. All fighters can attack at once, even across multiple troops.',
-    'Оценка по формулам Battle Calculator 0.6 и параметрам справочника. На ровной местности все атакуют одновременно. За цикл каждый может убить одного противника. Если выбран залп, после него выжившие идут в ближний бой. В расчёте могут участвовать несколько отрядов без ограничения фронта.',
-  );
   const odds = band(
     '<strong>' +
       result +
@@ -101,14 +97,6 @@ export function duelRows(a, b, distance) {
     detail(tr('Pierce armor', 'Пробитие'), 'pierce') +
     detail(tr('Fatal wound', 'Смертельная рана'), 'wound') +
     detail(tr('Kill per cycle', 'Убить за цикл'), 'kill') +
-    band(
-      '<details><summary>' +
-        tr('How this estimate works', 'Как устроен расчёт') +
-        '</summary><p>' +
-        note +
-        '</p></details>',
-      'duelNote',
-    ) +
     '</tbody>'
   );
 }
