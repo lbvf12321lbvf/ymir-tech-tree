@@ -130,14 +130,6 @@ export function createNeeds({ onResearch, onLanguage }) {
       '<span>→</span><div>' +
       tr('People served', 'Человек') +
       '<output for="quantity" id="served"></output></div></div>' +
-      '<p class="lifeNote"><b>' +
-      tr('Life quality', 'Качество жизни') +
-      '</b> · ' +
-      tr(
-        'The bonus depends on access, variety and how well higher-priority needs are met.',
-        'Бонус зависит от доступности и разнообразия товаров и от того, насколько удовлетворены более важные потребности.',
-      ) +
-      '</p>' +
       production(row);
     const update = () => {
       const q = $('quantity');
