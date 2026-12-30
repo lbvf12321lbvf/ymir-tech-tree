@@ -9,6 +9,12 @@ An unofficial, bilingual technology tree for Ymir 1.0.0.77. English opens by def
 - Hover over a line to see both endpoints. Select a technology to open its details on the full tree. Choose Direct links to show requirements on the left and follow-up technologies on the right. Switch to Full tree or Prerequisites above the diagram.
 - Solid arrows show individual prerequisites. Dashed arrows show alternatives within a group. The details panel spells out AND and OR.
 
+## Research costs
+
+Each project shows the researcher class, optimal headcount, base difficulty and required research points. Extra researchers have diminishing returns. Select a technology to see its base price in coins, required items and any base upkeep. Open **Calculate with material prices** and enter a price per item to estimate the starting total. The estimate adds the base price and the quantities multiplied by your prices. Upkeep and researchers’ salaries are separate expenses. A dash means a price is missing. The calculator accepts zero and keeps prices until the page reloads.
+
+The Ymir 1.0.0.77 database_projects table supplies 197 project records for 196 technologies. Horseback riding has two alternative projects, using horses or camels. Leadership is matched by its project key because the record has no direct technology ID. The two Palentir gifts have no research price.
+
 ## Warriors
 
 Select **Warriors** in the toolbar. Search by unit, item or technology in either language. Choose a portrait to inspect base stats, the direct research requirement and equipment quantities per fighter. Select the research under an item to open its technology in the tree. Technology panels link back to the warriors who use each item.
@@ -27,7 +33,7 @@ Building rows show dimensions, materials and, when present, storage slots or hou
 
 The game’s database_techs table supplies the technologies and their prerequisite references. The game’s English and Russian txt_techs.txt and txt_ui.txt supply the localized text. Entries without names in either language retain their original keys. The two Palentir gifts have no positive prerequisite ID.
 
-The vertical guides mark the earliest age permitted by technology prerequisites. The four thresholds are Metallurgy (copper), Bronze working, Iron working and Steel. Each required group contributes its earliest alternative. The latest of these requirements and the technology’s own threshold determines placement. Technologies with no mandatory metal are in the Stone Age. The two Palentir gifts are unclassified. These age boundaries are calculated for this map.
+The vertical guides estimate the earliest metal tier for local production. They account for technology prerequisites, project materials and the earliest workplace for the researcher class, including construction materials. The threshold propagates through the full chain, taking the earliest of alternative routes. The thresholds are Metallurgy, Bronze working, Iron working and Steel. The two Palentir gifts are unclassified. Arrows still show direct technology requirements. These estimates do not simulate trade, resource discoveries or idea triggers.
 
 Mining tools requires Metallurgy and a choice of Bronze working or Iron working. It stays in the Bronze Age. Shield can use Obsidian weapons instead of Spear and stays in the Stone Age. The two later alternatives appear as dashed links pointing back to earlier entries.
 
@@ -41,9 +47,13 @@ The site is a single self-contained index.html. Publish the root of the main bra
 
 ## На русском
 
+Для проекта показаны профессия, оптимальное число исследователей, базовая сложность и объём работы в очках исследования. Вклад дополнительных работников сверх оптимума снижается. В карточке технологии указаны базовая цена в монетах, необходимые предметы и базовое содержание проекта, если оно есть. Откройте **«Рассчитать с ценами материалов»** и введите цену за штуку. Сумма на старте складывается из базовой цены и стоимости материалов. Содержание и зарплата исследователей в неё не входят. Прочерк означает, что указаны не все цены. Можно вводить ноль. Цены хранятся до перезагрузки страницы.
+
+В таблице database_projects версии Ymir 1.0.0.77 найдено 197 проектов для 196 технологий. Для верховой езды доступны два варианта, с лошадьми или верблюдами. Проект лидерства сопоставлен по ключу, поскольку в нём нет прямой ссылки на технологию. У двух даров Палентира нет цены исследования.
+
 Неофициальное дерево технологий Ymir 1.0.0.77. Кнопка **RU** переключает интерфейс, названия и описания на русский язык. Поиск работает сразу на двух языках. При сильном отдалении наведите курсор на значок, чтобы увидеть название и категорию. При выборе блока сначала открывается раздел «Анлок». Дерево остаётся на экране. Кнопка «Связи» показывает требования слева и следующие технологии справа. Кнопка «Вся цепочка» показывает всю цепочку требований. В разделе «Анлок» каждая запись показана отдельно, вместе с тиром и ссылками на другие необходимые технологии. Проверены 447 записей из семи таблиц игры и 573 прямых требования к технологиям. Тир указан у 182 построек. «Имущество» требуется для всех четырёх тиров большого дома, а «Строительство арок» только для IV. Если прямое открытие не указано, показаны следующие технологии и описание из игры.
 
-Пунктирные стрелки обозначают альтернативы. Вертикальные линии отмечают самую раннюю эпоху, в которой выполнимы все требования к технологиям. Учитывается вся цепочка. Из альтернатив достаточно самой ранней. Границы задают металлургия, бронза, железо и сталь. Без обязательного металла технология остаётся в каменном веке. Два дара Палентира показаны без эпохи. Если названия нет на обоих языках, показан исходный ключ игры.
+Пунктирные стрелки обозначают альтернативы. Вертикальные линии отмечают расчётную эпоху при собственном производстве. Учитываются вся цепочка технологий, материалы проекта и первое доступное рабочее место исследователей вместе с затратами на его постройку. Для альтернатив берётся самый ранний вариант. Торговля, находки и условия появления идей не моделируются. Например, для образования нужны писари, а их первое здание требует обработки бронзы. Поэтому диагностика, зависящая от образования, тоже попадает в бронзовый век. Границы задают металлургия, бронза, железо и сталь. Без обязательного металла технология остаётся в каменном веке. Два дара Палентира показаны без эпохи. Если названия нет на обоих языках, показан исходный ключ игры.
 
 В разделе **«Воины»** можно искать по имени, предмету или технологии на обоих языках. Выберите портрет, чтобы увидеть базовые характеристики, технологию найма и количество предметов на одного бойца. Ссылки под предметами ведут к технологиям производства. Первый значок показывает силу воина. Наведите курсор на значок характеристики, чтобы увидеть название. Нажмите **«Сравнить»** в карточке воина и выберите второй портрет. Первый воин остаётся закреплённым при поиске. Стрелки меняют бойцов местами. Прочерк означает, что характеристика неприменима. Для трёх особых записей с отрицательным значением требования обычный наём не указан. Названия характеристик сопоставлены с числовыми полями по терминологии интерфейса игры. Значения в бою отдельно не проверялись.
 
