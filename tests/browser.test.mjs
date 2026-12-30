@@ -43,6 +43,33 @@ test('Site and standalone file', async (t) => {
     await page.click('#close');
     await page.click('#fit');
     await page.click('#home');
+    const position = () =>
+      page.locator('#world').evaluate((world) => {
+        const { m41, m42 } = new DOMMatrix(world.style.transform);
+        return [m41, m42];
+      });
+    const start = await position();
+    const bounds = await page.locator('#view').boundingBox();
+    const drag = async (dx, dy) => {
+      const [x, y] = await position();
+      const cx = bounds.x + bounds.width / 2;
+      const cy = bounds.y + bounds.height / 2;
+      await page.mouse.move(cx - dx / 2, cy - dy / 2);
+      await page.mouse.down();
+      await page.mouse.move(cx + dx / 2, cy + dy / 2, { steps: 4 });
+      await page.mouse.up();
+      assert.deepEqual(await position(), [x + dx, y + dy]);
+    };
+    await drag(410, 210);
+    await page.click('#fit');
+    const fitted = await position();
+    for (const direction of [1, -1]) {
+      for (let i = 0; i < 3; i++) await drag(direction * 600, direction * 320);
+      await page.click('#fit');
+      assert.deepEqual(await position(), fitted);
+    }
+    await page.click('#home');
+    assert.deepEqual(await position(), start);
     await page.fill('#q', 'Diagnosis');
     await page.keyboard.press('Enter');
     assert.equal(await page.locator('#details h2').textContent(), 'Diagnosis');

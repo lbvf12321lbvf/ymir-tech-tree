@@ -262,10 +262,7 @@ function scaleTree() {
   }
 }
 function apply() {
-  const A = vw(),
-    B = vh();
-  x = W * z < A ? (A - W * z) / 2 : Math.max(A - W * z - 65, Math.min(65, x));
-  y = H * z < B ? (B - H * z) / 2 : Math.max(B - H * z - 60, Math.min(60, y));
+  // Only explicit navigation actions center the tree, even when it fits the viewport.
   scaleTree();
   world.style.transform = 'translate(' + Math.round(x) + 'px,' + Math.round(y) + 'px)';
   if (preview) peek(preview);
@@ -274,9 +271,10 @@ function apply() {
     const labels = Array.from($('eras').children);
     labels.forEach((b, i) => {
       const left = (by[marks[i]].x - 9) * z + x,
-        next = i + 1 < marks.length ? (by[marks[i + 1]].x - 9) * z + x : vw();
+        next = i + 1 < marks.length ? (by[marks[i + 1]].x - 9) * z + x : W * z + x;
       b.style.left = Math.max(0, left) + 'px';
-      b.style.visibility = next - Math.max(0, left) < b.offsetWidth + 3 ? 'hidden' : 'visible';
+      b.style.visibility =
+        Math.min(vw(), next) - Math.max(0, left) < b.offsetWidth + 3 ? 'hidden' : 'visible';
     });
   }
   map();
@@ -362,7 +360,7 @@ function map() {
     r = Math.min(a - 1, ((vw() - x) / z / W) * a),
     u = Math.max(1, (-y / z / H) * b),
     v = Math.min(b - 1, ((vh() - y) / z / H) * b);
-  c.strokeRect(l, u, r - l, v - u);
+  if (r > l && v > u) c.strokeRect(l, u, r - l, v - u);
 }
 function mapMove(e) {
   const r = mini.getBoundingClientRect();
