@@ -1,0 +1,435 @@
+import { by } from './catalog.js';
+import { $, english, esc, tr, localName, numberText } from './ui.js';
+import { observeImages } from './artwork.js';
+import {
+  clean,
+  buildings,
+  resources,
+  policies,
+  categories,
+  effects,
+  families,
+  uses,
+  workers,
+  search,
+} from './reference-model.js';
+
+const names = {
+  building: ['Buildings', 'Здания'],
+  resource: ['Resources', 'Ресурсы'],
+  policy: ['Laws & policies', 'Законы и политики'],
+  effect: ['Effects', 'Эффекты'],
+  tech: ['Technologies', 'Технологии'],
+};
+const txt = (pair) => esc(tr(...pair));
+const roman = ['', 'I', 'II', 'III', 'IV'];
+const fmt = (n) => n.toLocaleString(english ? 'en' : 'ru', { maximumFractionDigits: 4 });
+const signed = (n) => (n > 0 ? '+' : '') + fmt(n);
+const heading = (title, content) => (content ? '<h3>' + title + '</h3>' + content : '');
+const description = (r) => (r.about ? '<p>' + txt(r.about) + '</p>' : '');
+const title = (r) =>
+  esc(localName(r)) + (r.orc && !/orc|ороч/i.test(localName(r)) ? tr(' · Orcs', ' · Орки') : '');
+const line = (label, value) =>
+  '<div class="refLine"><span>' + label + '</span><strong>' + value + '</strong></div>';
+function art(r, lazy = false) {
+  if (!r.img) return '';
+  return '<img alt="" decoding="async" ' + (lazy ? 'data-src' : 'src') + '="' + r.img + '">';
+}
+function link(r, kind, qty, alt = false) {
+  const suffix = r.tier ? ' ' + roman[r.tier] : '';
+  return (
+    '<button class="refLink" data-go="' +
+    kind +
+    '" data-id="' +
+    r.id +
+    '">' +
+    art(r, true) +
+    '<span>' +
+    title(r) +
+    suffix +
+    '</span>' +
+    (alt ? '<small>' + tr('Alternative', 'Вариант') + '</small>' : '') +
+    (qty != null ? '<b>×' + fmt(qty) + '</b>' : '') +
+    '<span aria-hidden="true">→</span></button>'
+  );
+}
+const technologies = (r) =>
+  heading(txt(names.tech), r.need.map((id) => link(by[id], 'tech')).join(''));
+const category = (r) => (r.kind === 'tech' ? txt(names.tech) : txt(categories[r.kind][r.category]));
+function buildingCard(b) {
+  const group = families.get(b.family);
+  let table = '';
+  function metric(label, read, show = String) {
+    const values = group.map(read);
+    if (!values.some((x) => x != null)) return;
+    table +=
+      '<tr><th scope="row">' +
+      label +
+      '</th>' +
+      values
+        .map(
+          (v, i) =>
+            '<td' +
+            (group[i] === b ? ' class="active"' : '') +
+            '>' +
+            (v == null ? '—' : show(v)) +
+            '</td>',
+        )
+        .join('') +
+      '</tr>';
+  }
+  metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
+  metric(tr('Workers', 'Работники'), (r) => r.staff?.[1]);
+  metric(
+    tr('Productivity', 'Производительность'),
+    (r) => r.rate,
+    (v) => '×' + fmt(v),
+  );
+  metric(tr('Households', 'Семьи'), (r) => r.households);
+  metric(tr('Health', 'Здоровье'), (r) => r.health, signed);
+  metric(tr('Life quality', 'Качество жизни'), (r) => r.life, signed);
+  metric(tr('Storage', 'Хранилище'), (r) => r.slots?.join(' × '));
+  const tiers = group.some((r) => r.tier)
+    ? '<thead><tr><th>' +
+      tr('Tier', 'Тир') +
+      '</th>' +
+      group
+        .map(
+          (r) =>
+            '<th><button data-tier="' +
+            r.id +
+            '" aria-pressed="' +
+            (b === r) +
+            '">' +
+            roman[r.tier] +
+            '</button></th>',
+        )
+        .join('') +
+      '</tr></thead>'
+    : '';
+  const staff = b.staff
+    ? line(tr('Profession', 'Профессия'), esc(localName(workers[b.staff[0]])))
+    : '';
+  return (
+    description(b) +
+    '<table class="refCompare">' +
+    tiers +
+    '<tbody>' +
+    table +
+    '</tbody></table>' +
+    staff +
+    heading(
+      tr('Produces', 'Производит'),
+      (b.products || []).map((id) => link(resources[id], 'resource')).join(''),
+    ) +
+    heading(
+      tr('Construction', 'Строительство'),
+      b.materials.map(([id, n]) => link(resources[id], 'resource', n)).join(''),
+    ) +
+    technologies(b)
+  );
+}
+function resourceCard(r) {
+  const u = uses[r.id];
+  const section = (title, list, kind) =>
+    heading(title, list.map(([item, qty, alt]) => link(item, kind, qty, alt)).join(''));
+  const reverse =
+    section(tr('Production', 'Производство'), u.products, 'resource') +
+    section(tr('Construction', 'Строительство'), u.construction, 'building') +
+    section(tr('Research', 'Исследования'), u.projects, 'tech') +
+    section(tr('Warriors', 'Воины'), u.gear, 'warrior');
+  const recipe = (r.recipe || [])
+    .map((slot) =>
+      slot
+        .map(([id, n]) => link(resources[id], 'resource', n))
+        .join('<small class="refOr">' + tr('or', 'или') + '</small>'),
+    )
+    .join('');
+  return (
+    '<div class="refSub">' +
+    tr('Used for', 'Применение') +
+    '</div>' +
+    (reverse ||
+      '<p>' +
+        tr(
+          'No direct uses in the listed recipes, construction, research or equipment.',
+          'В рецептах, строительстве, исследованиях и экипировке прямых применений нет.',
+        ) +
+        '</p>') +
+    heading(tr('Produced by', 'Производят'), u.sources.map((b) => link(b, 'building')).join('')) +
+    heading(
+      tr('Recipe', 'Рецепт') +
+        (r.output ? ' · ' + tr('output', 'выход') + ' ' + fmt(r.output) : ''),
+      recipe,
+    ) +
+    technologies(r)
+  );
+}
+function effectValue(id, v) {
+  return typeof v === 'boolean'
+    ? ''
+    : (effects[id].type ? signed(v) : fmt(v)) + (effects[id].type === 2 ? '%' : '');
+}
+function effectPreview(r, query) {
+  const q = clean(query);
+  if (!q) return txt(names[r.kind]);
+  const match = (pair) => pair?.some((text) => clean(text).includes(q));
+  if (r.kind === 'building') {
+    for (const [key, field] of [
+      ['health', ['Health', 'Здоровье']],
+      ['life', ['Life quality', 'Качество жизни']],
+    ]) {
+      if (r[key] != null && match(field)) {
+        const scores = [...new Set(families.get(r.family).map((b) => signed(b[key])))];
+        return txt(field) + ' ' + scores.join(' / ');
+      }
+    }
+  }
+  if (r.kind === 'policy') {
+    const fx = r.effects.find(
+      ([id]) => match([effects[id].en, effects[id].ru]) || match(effects[id].about),
+    );
+    if (fx) return esc(localName(effects[fx[0]])) + ' ' + effectValue(...fx);
+  }
+  if (r.kind === 'tech') {
+    const line = r.effects.find(match);
+    if (line) return txt(line);
+  }
+  if (r.about) return txt(r.about);
+  return txt(names[r.kind]);
+}
+function policyCard(p) {
+  const fx = p.effects
+    .map(([id, v]) => {
+      const effect = effects[id];
+      const score = effectValue(id, v);
+      return (
+        '<details><summary>' +
+        esc(localName(effect)) +
+        '<b>' +
+        score +
+        '</b></summary>' +
+        description(effect) +
+        '</details>'
+      );
+    })
+    .join('');
+  const costs =
+    (p.power ? line(tr('State power', 'Власть государства'), fmt(p.power)) : '') +
+    (p.coins ? line(tr('Coins', 'Монеты'), fmt(p.coins)) : '');
+  return (
+    description(p) +
+    heading(txt(names.effect), fx) +
+    heading(tr('Base upkeep', 'Базовое содержание'), costs) +
+    technologies(p) +
+    heading(
+      tr('Requires active policies', 'Действующие политики'),
+      (p.policies || []).map((id) => link(policies[id], 'policy')).join(''),
+    ) +
+    heading(
+      tr('Building in the capital', 'Здание в столице'),
+      p.capital ? link(buildings[p.capital], 'building') : '',
+    ) +
+    heading(tr('Replaces', 'Заменяет'), p.replaces ? link(policies[p.replaces], 'policy') : '')
+  );
+}
+function techCard(t) {
+  return (
+    (t.expand ? line(tr('Expansion points', 'Очки расширения'), signed(t.expand)) : '') +
+    t.effects.map((pair) => '<p>' + txt(pair) + '</p>').join('') +
+    link(t, 'tech')
+  );
+}
+export function createReference({ onResearch, onWarrior, onLanguage }) {
+  const modal = $('library'),
+    query = $('refQuery'),
+    filter = $('refCategory'),
+    list = $('refList'),
+    card = $('refCard');
+  const watchList = observeImages(list),
+    watchCard = observeImages(card);
+  const mobile = matchMedia('(max-width:760px)');
+  const history = [];
+  let tab = 'building',
+    selected = null,
+    rows = [];
+  function controls() {
+    $('refTitle').textContent = tr('Reference', 'Справочник');
+    $('refClose').setAttribute('aria-label', tr('Close', 'Закрыть'));
+    $('refBack').setAttribute('aria-label', tr('Back', 'Назад'));
+    $('refLang').textContent = tr('RU', 'EN');
+    $('refTabs').innerHTML = ['building', 'resource', 'policy', 'effect']
+      .map(
+        (k) =>
+          '<button data-tab="' +
+          k +
+          '" aria-pressed="' +
+          (tab === k) +
+          '">' +
+          txt(names[k]) +
+          '</button>',
+      )
+      .join('');
+    query.placeholder =
+      tab === 'effect'
+        ? tr('Find an effect, e.g. health', 'Найти эффект, например здоровье')
+        : tr('Search', 'Поиск');
+    query.setAttribute('aria-label', query.placeholder);
+    filter.setAttribute('aria-label', tr('Category', 'Категория'));
+    const options =
+      tab === 'effect'
+        ? { building: names.building, policy: names.policy, tech: names.tech }
+        : categories[tab];
+    filter.replaceChildren(new Option(tr('All categories', 'Все категории'), ''));
+    for (const [value, text] of Object.entries(options))
+      if (text) filter.add(new Option(tr(...text), value));
+  }
+  function show(row, scroll = 0) {
+    selected = row;
+    const reading = modal.classList.contains('reading');
+    $('refBack').hidden = !history.length && !(mobile.matches && reading);
+    for (const [idx, button] of Array.from(list.children).entries()) {
+      const r = rows[idx];
+      button.setAttribute(
+        'aria-pressed',
+        String(r === row || !!(row?.family && r?.family === row.family)),
+      );
+    }
+    if (!row) {
+      card.replaceChildren();
+      return;
+    }
+    const body = {
+      building: buildingCard,
+      resource: resourceCard,
+      policy: policyCard,
+      tech: techCard,
+    };
+    card.innerHTML =
+      '<div class="refName">' +
+      art(row) +
+      '<div><small>' +
+      category(row) +
+      '</small><h2>' +
+      title(row) +
+      '</h2></div></div>' +
+      (row.restricted
+        ? '<p>' +
+          tr('No standard research path listed.', 'Обычный путь исследования не указан.') +
+          '</p>'
+        : '') +
+      body[row.kind](row);
+    card.scrollTop = scroll;
+    watchCard();
+  }
+  function draw(prefer = null) {
+    rows = search(tab, filter.value, query.value, english ? 'en' : 'ru');
+    list.innerHTML =
+      rows
+        .map((r, i) => {
+          const tiers = r.family ? families.get(r.family) : [];
+          const info = tab === 'effect' ? effectPreview(r, query.value) : category(r);
+          const tier =
+            tiers.length > 1
+              ? '<small>' + tiers.map((b) => roman[b.tier]).join(' · ') + '</small>'
+              : '';
+          return (
+            '<button class="refRow" data-row="' +
+            i +
+            '">' +
+            art(r, true) +
+            '<span>' +
+            title(r) +
+            '<small>' +
+            info +
+            '</small></span>' +
+            tier +
+            '</button>'
+          );
+        })
+        .join('') || '<p>' + tr('No matches', 'Ничего не найдено') + '</p>';
+    list.scrollTop = 0;
+    watchList();
+    show(prefer || rows[0]);
+  }
+  function reset() {
+    modal.classList.remove('reading');
+    history.length = 0;
+    draw();
+  }
+  function back() {
+    const last = history.pop();
+    if (last) show(last.row, last.scroll);
+    else {
+      modal.classList.remove('reading');
+      $('refBack').hidden = true;
+      list.querySelector('[aria-pressed=true]')?.focus({ preventScroll: true });
+    }
+  }
+  $('refTabs').onclick = (e) => {
+    if (!e.target.dataset.tab) return;
+    tab = e.target.dataset.tab;
+    query.value = '';
+    controls();
+    reset();
+    if (!mobile.matches) query.focus();
+  };
+  query.oninput = reset;
+  filter.onchange = reset;
+  list.onclick = (e) => {
+    const button = e.target.closest('[data-row]');
+    if (!button) return;
+    history.length = 0;
+    modal.classList.add('reading');
+    show(rows[button.dataset.row]);
+    if (mobile.matches) $('refBack').focus();
+  };
+  card.onclick = (e) => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    modal.classList.add('reading');
+    if (btn.dataset.tier) {
+      show(buildings[btn.dataset.tier], card.scrollTop);
+      return;
+    }
+    const kind = btn.dataset.go,
+      id = Number(btn.dataset.id);
+    if (kind === 'tech' || kind === 'warrior') {
+      modal.close();
+      if (kind === 'tech') onResearch(id);
+      else onWarrior(id);
+      return;
+    }
+    const next = { building: buildings, resource: resources, policy: policies }[kind][id];
+    history.push({ row: selected, scroll: card.scrollTop });
+    show(next);
+  };
+  $('refBack').onclick = back;
+  $('refClose').onclick = () => modal.close();
+  modal.oncancel = (e) => {
+    if (!$('refBack').hidden) {
+      e.preventDefault();
+      back();
+    }
+  };
+  $('refLang').onclick = () => {
+    const category = filter.value;
+    onLanguage();
+    controls();
+    filter.value = category;
+    draw(selected);
+  };
+  mobile.addEventListener('change', () => {
+    if (modal.open) show(selected, card.scrollTop);
+  });
+  return () => {
+    if (modal.open) return;
+    $('results').hidden = true;
+    query.value = '';
+    controls();
+    modal.showModal();
+    reset();
+    if (!mobile.matches) query.focus();
+    else $('refClose').focus();
+  };
+}

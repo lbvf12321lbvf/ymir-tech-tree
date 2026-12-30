@@ -12,7 +12,7 @@
     <script type="importmap">
       {
         "imports": {
-          "./src/needs.js": "./src/needs.js?v=4",
+          "./src/needs.js": "./src/needs.js?v=5",
           "./src/ui.js": "./src/ui.js?v=3",
           "./src/artwork.js": "./src/artwork.js?v=3",
           "./src/warriors/roster.js": "./src/warriors/roster.js?v=3",
@@ -27,10 +27,11 @@
     <link rel="modulepreload" href="./src/ui.js?v=3" />
     <link rel="modulepreload" href="./src/tree/details.js" />
     <link rel="stylesheet" href="./styles/base.css" />
-    <link rel="stylesheet" href="./styles/tree.css?v=2" />
+    <link rel="stylesheet" href="./styles/tree.css?v=5" />
     <link rel="stylesheet" href="./styles/details.css" />
     <link rel="stylesheet" href="./styles/warriors.css" />
-    <link rel="stylesheet" href="./styles/needs.css" />
+    <link rel="stylesheet" href="./styles/needs.css?v=5" />
+    <link rel="stylesheet" href="./styles/reference.css" />
   </head>
   <body>
     <header>
@@ -40,6 +41,20 @@
       </div>
       <h1>Tech Tree</h1>
       <div class="space"></div>
+      <button
+        class="box"
+        id="reference"
+        aria-haspopup="dialog"
+        title="Reference"
+        aria-label="Reference"
+      >
+        <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1"
+          />
+        </svg>
+        <span>Reference</span>
+      </button>
       <button class="box" id="needs" aria-haspopup="dialog">
         <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
           <path
@@ -153,7 +168,20 @@
       </div>
       <div class="needsBody">
         <section id="goodsShelf">
-          <input type="search" id="goodsSearch" autocomplete="off" />
+          <div class="goodsTools">
+            <input type="search" id="goodsSearch" autocomplete="off" />
+            <label for="population">
+              <span id="popLabel"></span>
+              <input
+                id="population"
+                type="number"
+                inputmode="numeric"
+                placeholder="0"
+                min="1"
+                step="1"
+              />
+            </label>
+          </div>
           <div id="needTypes"></div>
           <div id="goodsHead"></div>
           <div id="goodsList"></div>
@@ -161,10 +189,30 @@
         <section id="goodsCard"></section>
       </div>
     </dialog>
+    <dialog id="library" aria-labelledby="refTitle">
+      <div class="rosterHead">
+        <button id="refBack" hidden>←</button>
+        <h2 id="refTitle"></h2>
+        <span class="space"></span>
+        <button class="box" id="refLang"></button>
+        <button id="refClose">×</button>
+      </div>
+      <div class="refBody">
+        <section id="refShelf">
+          <div id="refTabs"></div>
+          <div class="refTools">
+            <input type="search" id="refQuery" autocomplete="off" />
+            <select id="refCategory"></select>
+          </div>
+          <div id="refList"></div>
+        </section>
+        <section id="refCard"></section>
+      </div>
+    </dialog>
     <dialog id="help">
       <button id="dismiss">×</button>
       <section id="guide"></section>
     </dialog>
-    <script type="module" src="./src/main.js?v=3"></script>
+    <script type="module" src="./src/main.js?v=5"></script>
   </body>
 </html>

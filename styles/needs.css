@@ -99,7 +99,7 @@
 #goodsHead,
 .good {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 23% 21%;
+  grid-template-columns: minmax(0, 1fr) 19% 16% 15%;
   align-items: center;
   width: 100%;
   padding: 8px 12px;
@@ -154,7 +154,7 @@
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
-.good b:last-child,
+.good b:nth-child(3),
 .goodsStats strong {
   color: var(--teal);
 }
@@ -466,5 +466,139 @@
   #needs,
   #warriors {
     padding: 0 4px;
+  }
+}
+
+.goodsTools,
+.goodsTools label,
+.goodsRow,
+.markGood {
+  display: flex;
+  align-items: center;
+}
+.goodsTools {
+  gap: 12px;
+}
+.goodsTools #goodsSearch {
+  min-width: 0;
+  flex: 1;
+}
+.goodsTools label {
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+#population {
+  width: 112px;
+  min-width: 0;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  color: var(--paper);
+  border: 1px solid #497475;
+  background: #0c1a20;
+  height: 39px;
+  padding: 0 8px;
+  border-radius: 7px;
+}
+#goodsHead {
+  position: relative;
+  font-size: 12px;
+}
+.needed {
+  color: var(--gold);
+  overflow-wrap: anywhere;
+}
+#goodsHead #clearPlan {
+  text-align: center;
+  position: absolute;
+  right: 100%;
+  width: 32px;
+  font-size: 21px;
+  color: var(--teal);
+}
+.markGood {
+  align-self: stretch;
+  flex: none;
+  justify-content: center;
+  width: 32px;
+  cursor: pointer;
+}
+.markGood input {
+  accent-color: var(--teal);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+.goodsRow {
+  border-bottom: 1px solid #253c42;
+}
+.goodsRow .good {
+  min-width: 0;
+  flex: 1;
+  border-bottom: none;
+}
+#goodsHead {
+  margin-left: 32px;
+  width: calc(100% - 32px);
+}
+@media (max-width: 760px) {
+  .goodsTools {
+    gap: 6px;
+  }
+  .goodsTools label {
+    font-size: 12px;
+    gap: 5px;
+  }
+  #population {
+    width: 76px;
+  }
+  .goodsTools #goodsSearch {
+    padding: 9px 6px;
+  }
+  #goodsHead button {
+    font-size: 11px;
+  }
+  .markGood {
+    width: 26px;
+  }
+  #goodsHead {
+    margin-left: 26px;
+    width: calc(100% - 26px);
+  }
+  #goodsHead #clearPlan {
+    width: 26px;
+  }
+  #goodsHead {
+    font-size: 11px;
+  }
+  #goodsHead,
+  .good {
+    grid-template-columns: minmax(0, 1fr) 17% 20% 17%;
+  }
+}
+@media (max-width: 385px) {
+  .good .resArt {
+    width: 27px;
+    height: 27px;
+  }
+  .good > span {
+    gap: 4px;
+  }
+  .good,
+  .good b {
+    font-size: 13px;
+  }
+}
+@media (max-height: 610px) {
+  #needTypes {
+    max-height: 65px;
+    overflow: auto;
+    flex-shrink: 0;
+  }
+  #goodsShelf {
+    overflow-y: auto;
+  }
+  #goodsList {
+    min-height: 96px;
   }
 }

@@ -52,6 +52,47 @@ test('Site and standalone file', async (t) => {
         return [m41, m42];
       });
     const start = await position();
+    const motion = await page.locator('#world').evaluate(async (world) => {
+      const node = world.querySelector('.node');
+      const before = node.style.width;
+      const frame = () => new Promise(requestAnimationFrame);
+      const start = new DOMMatrix(world.style.transform);
+      const rect = world.parentElement.getBoundingClientRect();
+      for (let i = 0; i < 4; i++) {
+        world.parentElement.dispatchEvent(
+          new WheelEvent('wheel', {
+            ctrlKey: true,
+            deltaY: 8,
+            clientX: rect.left + 510,
+            clientY: rect.top + 300,
+            cancelable: true,
+          }),
+        );
+        await frame();
+      }
+      const now = new DOMMatrix(world.style.transform);
+      return {
+        before,
+        during: node.style.width,
+        scale: now.a,
+        dx: now.m41 - (510 + (start.m41 - 510) * now.a),
+        dy: now.m42 - (300 + (start.m42 - 300) * now.a),
+      };
+    });
+    assert.equal(motion.before, motion.during);
+    assert(Math.abs(motion.scale - Math.exp(-0.32)) < 0.00001);
+    assert(Math.abs(motion.dx) <= 1 && Math.abs(motion.dy) <= 1);
+    await page.waitForFunction(
+      () => new DOMMatrix(document.querySelector('#world').style.transform).a === 1,
+    );
+    assert.notEqual(
+      await page
+        .locator('.node')
+        .first()
+        .evaluate((el) => el.style.width),
+      motion.before,
+    );
+    await page.click('#home');
     const bounds = await page.locator('#view').boundingBox();
     const drag = async (dx, dy) => {
       const [x, y] = await position();

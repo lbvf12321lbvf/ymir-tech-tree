@@ -1,0 +1,7229 @@
+{
+  "categories": {
+    "building": [
+      [
+        "Housing",
+        "Жильё"
+      ],
+      [
+        "Gathering & farming",
+        "Добыча и хозяйство"
+      ],
+      [
+        "Production",
+        "Производство"
+      ],
+      [
+        "Public buildings",
+        "Общественные здания"
+      ],
+      [
+        "Storage",
+        "Хранение"
+      ],
+      [
+        "Trade",
+        "Торговля"
+      ],
+      [
+        "Roads & crossings",
+        "Дороги и переправы"
+      ],
+      [
+        "Walls",
+        "Стены"
+      ],
+      [
+        "Decoration",
+        "Украшения"
+      ],
+      [
+        "Towers",
+        "Башни"
+      ],
+      [
+        "Battlements",
+        "Укрепления"
+      ],
+      [
+        "Extensions",
+        "Пристройки"
+      ],
+      [
+        "Platforms",
+        "Платформы"
+      ],
+      [
+        "Stairs",
+        "Лестницы"
+      ],
+      [
+        "Gates",
+        "Ворота"
+      ],
+      [
+        "Terrain",
+        "Рельеф"
+      ]
+    ],
+    "resource": [
+      [
+        "Water",
+        "Вода"
+      ],
+      [
+        "Construction materials",
+        "Стройматериалы"
+      ],
+      [
+        "Tools",
+        "Инструменты"
+      ],
+      [
+        "Industrial materials",
+        "Сырьё"
+      ],
+      [
+        "Metals & ores",
+        "Металлы и руды"
+      ],
+      [
+        "Food",
+        "Еда"
+      ],
+      [
+        "Consumer goods",
+        "Товары"
+      ],
+      [
+        "Luxury goods",
+        "Роскошь"
+      ],
+      [
+        "Services",
+        "Услуги"
+      ],
+      [
+        "Equipment",
+        "Экипировка"
+      ],
+      [
+        "Animals",
+        "Животные"
+      ],
+      [
+        "Prisoners",
+        "Пленники"
+      ]
+    ],
+    "policy": [
+      null,
+      [
+        "Power",
+        "Власть"
+      ],
+      [
+        "Economy",
+        "Экономика"
+      ],
+      [
+        "Legitimacy",
+        "Легитимность"
+      ],
+      [
+        "Society",
+        "Общество"
+      ]
+    ]
+  },
+  "workers": {
+    "8": {
+      "en": "Artists",
+      "ru": "Артисты"
+    },
+    "10": {
+      "en": "Guards",
+      "ru": "Стражники"
+    },
+    "17": {
+      "en": "Wisepigs",
+      "ru": "Учителя"
+    }
+  },
+  "buildings": {
+    "1": {
+      "family": "txt_hslum_n",
+      "category": 0,
+      "en": "Slum",
+      "ru": "Трущобы",
+      "img": "assets/buildings/icon_bdg_slum.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 1,
+      "households": 1,
+      "about": [
+        "Slums cost nothing and will spawn automatically when porcos can't find any available dwelling. They provide low Life Quality and no health.",
+        "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
+      ],
+      "life": 1,
+      "health": -5
+    },
+    "2": {
+      "family": "txt_hslum_n",
+      "category": 0,
+      "en": "Slum",
+      "ru": "Трущобы",
+      "img": "assets/buildings/icon_bdg_slum.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 2,
+      "households": 1,
+      "about": [
+        "Slums cost nothing and will spawn automatically when porcos can't find any available dwelling. They provide low Life Quality and no health.",
+        "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
+      ],
+      "life": 2,
+      "health": -5
+    },
+    "3": {
+      "family": "txt_hslum_n",
+      "category": 0,
+      "en": "Slum",
+      "ru": "Трущобы",
+      "img": "assets/buildings/icon_bdg_slum.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 3,
+      "households": 1,
+      "about": [
+        "Slums cost nothing and will spawn automatically when porcos can't find any available dwelling. They provide low Life Quality and no health.",
+        "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
+      ],
+      "life": 3,
+      "health": -5
+    },
+    "4": {
+      "family": "txt_hslum_n",
+      "category": 0,
+      "en": "Slum",
+      "ru": "Трущобы",
+      "img": "assets/buildings/icon_bdg_slum.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 4,
+      "households": 1,
+      "about": [
+        "Slums cost nothing and will spawn automatically when porcos can't find any available dwelling. They provide low Life Quality and no health.",
+        "Трущобы бесплатны и появятся сами если свинам больше негде поселиться. Обеспечивают низкое качество жизни."
+      ],
+      "life": 4,
+      "health": -5
+    },
+    "5": {
+      "family": "txt_hrustc_n",
+      "category": 0,
+      "life": 5,
+      "health": 6
+    },
+    "6": {
+      "family": "txt_hrustc_n",
+      "category": 0,
+      "life": 12,
+      "health": 10
+    },
+    "7": {
+      "family": "txt_hrustc_n",
+      "category": 0,
+      "life": 20,
+      "health": 15
+    },
+    "8": {
+      "family": "txt_hrustc_n",
+      "category": 0,
+      "life": 28,
+      "health": 20
+    },
+    "9": {
+      "family": "txt_hconf_n",
+      "category": 0,
+      "life": 8,
+      "health": 8
+    },
+    "10": {
+      "family": "txt_hconf_n",
+      "category": 0,
+      "life": 17,
+      "health": 12
+    },
+    "11": {
+      "family": "txt_hconf_n",
+      "category": 0,
+      "life": 26,
+      "health": 17
+    },
+    "12": {
+      "family": "txt_hconf_n",
+      "category": 0,
+      "life": 34,
+      "health": 22
+    },
+    "13": {
+      "family": "txt_storegrnd_n",
+      "category": 4,
+      "en": "Ground storage",
+      "ru": "Наземное хранилище",
+      "img": "assets/buildings/icon_bdg_stor_ground.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 1,
+      "slots": [
+        4,
+        20
+      ],
+      "about": [
+        "Ground marked as a storage area. It's free, but unguarded and doesn't have a high storage capacity per tile.",
+        "Участок земли отведённый под хранилище. Незащищённое, но бесплатное, имеет малую вместимость."
+      ]
+    },
+    "14": {
+      "family": "txt_warehouse_n",
+      "category": 4,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "15": {
+      "family": "txt_warehouse_n",
+      "category": 4,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "16": {
+      "family": "txt_warehouse_n",
+      "category": 4,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "17": {
+      "family": "txt_paddock_n",
+      "category": 4,
+      "staff": [
+        3,
+        1
+      ]
+    },
+    "18": {
+      "family": "txt_paddock_n",
+      "category": 4,
+      "staff": [
+        3,
+        1
+      ]
+    },
+    "19": {
+      "family": "txt_paddock_n",
+      "category": 4,
+      "staff": [
+        3,
+        1
+      ]
+    },
+    "20": {
+      "family": "txt_paddock_n",
+      "category": 4,
+      "staff": [
+        3,
+        1
+      ]
+    },
+    "21": {
+      "family": "txt_grnry_n",
+      "category": 4,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "22": {
+      "family": "txt_grnry_n",
+      "category": 4,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "23": {
+      "family": "txt_grnry_n",
+      "category": 4,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "24": {
+      "family": "txt_grnry_n",
+      "category": 4,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "25": {
+      "family": "txt_gather_n",
+      "category": 1,
+      "en": "Gathering camp",
+      "ru": "Лагерь собирателей",
+      "img": "assets/buildings/icon_bdg_farm.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tier": 1,
+      "about": [
+        "Can exploit wild agricultural resources. Needs to be placed in range of the resources.",
+        "Использует дикорастущие растения. Должен располагаться поблизости от объектов сбора."
+      ],
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        117
+      ]
+    },
+    "26": {
+      "family": "txt_farm_n",
+      "category": 1,
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 1.3,
+      "products": [
+        117
+      ]
+    },
+    "27": {
+      "family": "txt_farm_n",
+      "category": 1,
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 1.6,
+      "products": [
+        117
+      ]
+    },
+    "28": {
+      "family": "txt_farm_n",
+      "category": 1,
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 1.6,
+      "products": [
+        117
+      ]
+    },
+    "29": {
+      "family": "txt_hunter_n",
+      "category": 1,
+      "en": "Hunter",
+      "ru": "Охотник",
+      "img": "assets/buildings/icon_bdg_hunter.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [
+        [
+          1,
+          2
+        ]
+      ],
+      "tier": 1,
+      "about": [
+        "Can exploit wild animals to produce fresh meat and hides. Needs to be placed in range of a wild animals spot.",
+        "Охотится на диких животных,производя свежее мясо и кожу. Должен находится поблизости от мест обитания дичи."
+      ],
+      "staff": [
+        2,
+        4
+      ],
+      "rate": 1
+    },
+    "30": {
+      "family": "txt_hunter_n",
+      "category": 1,
+      "staff": [
+        2,
+        3
+      ],
+      "rate": 1.4
+    },
+    "31": {
+      "family": "txt_hunter_n",
+      "category": 1,
+      "staff": [
+        2,
+        2
+      ],
+      "rate": 2.2
+    },
+    "32": {
+      "family": "txt_hunter_n",
+      "category": 1,
+      "staff": [
+        2,
+        2
+      ],
+      "rate": 2.6
+    },
+    "33": {
+      "family": "txt_fisher_n",
+      "category": 1,
+      "staff": [
+        4,
+        4
+      ],
+      "rate": 0.6,
+      "products": [
+        30,
+        87
+      ]
+    },
+    "34": {
+      "family": "txt_fisher_n",
+      "category": 1,
+      "staff": [
+        4,
+        3
+      ],
+      "rate": 1.2,
+      "products": [
+        30,
+        87
+      ]
+    },
+    "35": {
+      "family": "txt_fisher_n",
+      "category": 1,
+      "staff": [
+        4,
+        3
+      ],
+      "rate": 1.75,
+      "products": [
+        30,
+        87
+      ]
+    },
+    "36": {
+      "family": "txt_fisher_n",
+      "category": 1,
+      "staff": [
+        4,
+        3
+      ],
+      "rate": 2.5,
+      "products": [
+        30,
+        87
+      ]
+    },
+    "37": {
+      "family": "txt_woodc_n",
+      "category": 1,
+      "en": "Woodcutter",
+      "ru": "Лесоруб",
+      "img": "assets/buildings/icon_bdg_lumber.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [
+        [
+          1,
+          2
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "tier": 1,
+      "about": [
+        "Woodcutters can exploit most of the available trees in range to produce wood.",
+        "Лесорубы используют большинство из имеющихся в досягаемости деревьев для производства древесины."
+      ],
+      "staff": [
+        18,
+        3
+      ],
+      "rate": 0.7,
+      "products": [
+        8
+      ]
+    },
+    "38": {
+      "family": "txt_woodc_n",
+      "category": 1,
+      "staff": [
+        18,
+        3
+      ],
+      "rate": 0.9,
+      "products": [
+        8
+      ]
+    },
+    "39": {
+      "family": "txt_woodc_n",
+      "category": 1,
+      "staff": [
+        18,
+        3
+      ],
+      "rate": 1.3,
+      "products": [
+        8
+      ]
+    },
+    "40": {
+      "family": "txt_woodc_n",
+      "category": 1,
+      "staff": [
+        18,
+        3
+      ],
+      "rate": 2,
+      "products": [
+        8
+      ]
+    },
+    "41": {
+      "family": "txt_stonecut_n",
+      "category": 1,
+      "en": "Stonecutter camp",
+      "ru": "Лагерь камнетёсов",
+      "img": "assets/buildings/icon_bdg_stonemason.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          1,
+          1
+        ]
+      ],
+      "tier": 1,
+      "about": [
+        "Can exploit rock tiles in range to produce crude stone. Quarry annexes produce stone blocks or specialized blocks over tiles of a valid rock type.",
+        "Может использовать каменные тайлы в зоне досягаемости, производя грубый камень, или возводить пристройки-Карьеры, производящие каменные блоки или специальные блоки на тайлах соответствующего типа."
+      ],
+      "staff": [
+        5,
+        3
+      ],
+      "rate": 0.5,
+      "products": [
+        10
+      ]
+    },
+    "42": {
+      "family": "txt_stonecut_n",
+      "category": 1,
+      "staff": [
+        5,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        10
+      ]
+    },
+    "43": {
+      "family": "txt_stonecut_n",
+      "category": 1,
+      "staff": [
+        5,
+        3
+      ],
+      "rate": 1.5,
+      "products": [
+        10
+      ]
+    },
+    "44": {
+      "family": "txt_stonecut_n",
+      "category": 1,
+      "staff": [
+        5,
+        3
+      ],
+      "rate": 2,
+      "products": [
+        10
+      ]
+    },
+    "45": {
+      "family": "txt_mine_n",
+      "category": 1,
+      "staff": [
+        5,
+        6
+      ],
+      "rate": 1
+    },
+    "46": {
+      "family": "txt_mine_n",
+      "category": 1,
+      "staff": [
+        5,
+        6
+      ],
+      "rate": 1.5
+    },
+    "47": {
+      "family": "txt_mine_n",
+      "category": 1,
+      "staff": [
+        5,
+        6
+      ],
+      "rate": 3
+    },
+    "48": {
+      "family": "txt_mine_n",
+      "category": 1,
+      "staff": [
+        5,
+        6
+      ],
+      "rate": 4.5
+    },
+    "49": {
+      "family": "txt_claycamp_n",
+      "category": 1,
+      "staff": [
+        5,
+        4
+      ],
+      "rate": 0.5,
+      "products": [
+        18
+      ]
+    },
+    "50": {
+      "family": "txt_claycamp_n",
+      "category": 1,
+      "staff": [
+        5,
+        4
+      ],
+      "rate": 0.75,
+      "products": [
+        18
+      ]
+    },
+    "51": {
+      "family": "txt_claycamp_n",
+      "category": 1,
+      "staff": [
+        5,
+        4
+      ],
+      "rate": 1.25,
+      "products": [
+        18
+      ]
+    },
+    "52": {
+      "family": "txt_claycamp_n",
+      "category": 1,
+      "staff": [
+        5,
+        4
+      ],
+      "rate": 1.75,
+      "products": [
+        18
+      ]
+    },
+    "53": {
+      "family": "txt_toolmk_n",
+      "category": 2,
+      "en": "Tool-maker",
+      "ru": "Мастерская",
+      "img": "assets/buildings/icon_bdg_tools.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 1,
+      "about": [
+        "Tool-makers produce different types of tools. Tools are used for many things, especially as a building material.",
+        "Изготавливает разные орудия. Орудия используются много где, но в основном как строительный материал."
+      ],
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        1,
+        6,
+        2
+      ]
+    },
+    "54": {
+      "family": "txt_toolmk_n",
+      "category": 2,
+      "staff": [
+        19,
+        1
+      ],
+      "rate": 1.5,
+      "products": [
+        1,
+        6,
+        2,
+        5
+      ]
+    },
+    "55": {
+      "family": "txt_toolmk_n",
+      "category": 2,
+      "staff": [
+        19,
+        1
+      ],
+      "rate": 2
+    },
+    "56": {
+      "family": "txt_toolmk_n",
+      "category": 2,
+      "staff": [
+        19,
+        1
+      ],
+      "rate": 3
+    },
+    "57": {
+      "family": "txt_potter_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1.2,
+      "products": [
+        24,
+        169
+      ]
+    },
+    "58": {
+      "family": "txt_potter_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1.5,
+      "products": [
+        24,
+        169
+      ]
+    },
+    "59": {
+      "family": "txt_potter_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        24,
+        169
+      ]
+    },
+    "60": {
+      "family": "txt_potter_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        24,
+        169
+      ]
+    },
+    "62": {
+      "family": "txt_brewery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1.5,
+      "products": [
+        34
+      ]
+    },
+    "63": {
+      "family": "txt_brewery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2.5,
+      "products": [
+        34
+      ]
+    },
+    "64": {
+      "family": "txt_brewery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4,
+      "products": [
+        34
+      ]
+    },
+    "65": {
+      "family": "txt_weapmk_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1
+    },
+    "66": {
+      "family": "txt_weapmk_n",
+      "category": 2,
+      "staff": [
+        19,
+        2
+      ],
+      "rate": 1.5
+    },
+    "67": {
+      "family": "txt_weapmk_n",
+      "category": 2,
+      "staff": [
+        19,
+        2
+      ],
+      "rate": 2
+    },
+    "68": {
+      "family": "txt_weapmk_n",
+      "category": 2,
+      "staff": [
+        19,
+        2
+      ],
+      "rate": 3
+    },
+    "69": {
+      "family": "txt_tannery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        171
+      ]
+    },
+    "70": {
+      "family": "txt_tannery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        171
+      ]
+    },
+    "71": {
+      "family": "txt_tannery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        171
+      ]
+    },
+    "72": {
+      "family": "txt_tannery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3.5,
+      "products": [
+        171
+      ]
+    },
+    "73": {
+      "family": "txt_weaver_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        28
+      ]
+    },
+    "74": {
+      "family": "txt_weaver_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1.5,
+      "products": [
+        28
+      ]
+    },
+    "75": {
+      "family": "txt_weaver_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        28
+      ]
+    },
+    "76": {
+      "family": "txt_weaver_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        28
+      ]
+    },
+    "78": {
+      "family": "txt_merchant_n",
+      "category": 5,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "79": {
+      "family": "txt_merchant_n",
+      "category": 5,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "80": {
+      "family": "txt_merchant_n",
+      "category": 5,
+      "staff": [
+        7,
+        1
+      ]
+    },
+    "81": {
+      "family": "txt_field_n",
+      "category": 11
+    },
+    "82": {
+      "family": "txt_road1_n",
+      "category": 6
+    },
+    "83": {
+      "family": "txt_road3_n",
+      "category": 6
+    },
+    "84": {
+      "family": "txt_road4_n",
+      "category": 6
+    },
+    "85": {
+      "family": "txt_road5_n",
+      "category": 6
+    },
+    "86": {
+      "family": "txt_ropeferry_n",
+      "category": 6,
+      "en": "Rope ferry",
+      "ru": "Rope ferry",
+      "img": "assets/buildings/icon_ropeferry.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          8,
+          2
+        ]
+      ],
+      "about": [
+        "The crudest form of water crossing: a raft going back and forth, attached to a rope. Slow, but able to cross water of any depth cheaply and does not block navigation.",
+        "The crudest form of water crossing: a raft going back and forth, attached to a rope. Slow, but able to cross water of any depth cheaply and does not block navigation."
+      ]
+    },
+    "87": {
+      "family": "txt_mineshaft_n",
+      "category": 11
+    },
+    "88": {
+      "family": "txt_quarry_n",
+      "category": 11
+    },
+    "89": {
+      "family": "txt_claypit_n",
+      "category": 11
+    },
+    "90": {
+      "family": "txt_sawmill_n",
+      "category": 2,
+      "staff": [
+        18,
+        3
+      ],
+      "rate": 3,
+      "products": [
+        9
+      ]
+    },
+    "91": {
+      "family": "txt_sawmill_n",
+      "category": 2,
+      "staff": [
+        18,
+        3
+      ],
+      "rate": 4,
+      "products": [
+        9
+      ]
+    },
+    "92": {
+      "family": "txt_clothmk_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        84,
+        85
+      ]
+    },
+    "93": {
+      "family": "txt_clothmk_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1.5,
+      "products": [
+        84,
+        85
+      ]
+    },
+    "94": {
+      "family": "txt_clothmk_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        84,
+        85
+      ]
+    },
+    "95": {
+      "family": "txt_clothmk_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        84,
+        85
+      ]
+    },
+    "96": {
+      "family": "txt_flint_n",
+      "category": 1,
+      "en": "Flint collector",
+      "ru": "Сборщик кремней",
+      "img": "assets/buildings/icon_bdg_flint.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 1,
+      "about": [
+        "Produces flint out of gravel terrain tiles. Flint can then be used by tool-makers to craft stone tools.",
+        "Добывает из гравийных тайлов кремни. Ремесленники используют кремни для производства каменных орудий."
+      ],
+      "staff": [
+        5,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        17,
+        142,
+        86
+      ]
+    },
+    "97": {
+      "family": "txt_ter_flatten",
+      "category": 15,
+      "ru": "Выровнять"
+    },
+    "98": {
+      "family": "txt_platf1_n",
+      "category": 7
+    },
+    "99": {
+      "family": "txt_platf2_n",
+      "category": 12
+    },
+    "100": {
+      "family": "txt_tow1_n",
+      "category": 9,
+      "staff": [
+        10,
+        1
+      ],
+      "rate": 1,
+      "products": [
+        139
+      ]
+    },
+    "101": {
+      "family": "txt_tow2_n",
+      "category": 9,
+      "staff": [
+        10,
+        1
+      ],
+      "rate": 1,
+      "products": [
+        139
+      ]
+    },
+    "102": {
+      "family": "txt_tow3_n",
+      "category": 9,
+      "staff": [
+        10,
+        1
+      ],
+      "rate": 1,
+      "products": [
+        139
+      ]
+    },
+    "103": {
+      "family": "txt_tow4_n",
+      "category": 9,
+      "staff": [
+        10,
+        1
+      ],
+      "rate": 1,
+      "products": [
+        139
+      ]
+    },
+    "104": {
+      "family": "txt_batlm1_n",
+      "category": 10
+    },
+    "105": {
+      "family": "txt_batlm2_n",
+      "category": 10
+    },
+    "106": {
+      "family": "txt_batlm3_n",
+      "category": 10
+    },
+    "107": {
+      "family": "txt_batlm4_n",
+      "category": 10
+    },
+    "109": {
+      "family": "txt_stairs1_n",
+      "category": 13,
+      "en": "Wooden stairs",
+      "ru": "Лестница",
+      "img": "assets/buildings/icon_stairs_1.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          8,
+          3
+        ]
+      ],
+      "about": [
+        "Stairs that can be placed against cliffs or walls of any height to allow for passage. Press Spacebar to change their direction.",
+        "Универсальная лестница. Может располагаться у обрывов и стен любой высоты"
+      ]
+    },
+    "110": {
+      "family": "txt_gate1_n",
+      "category": 14,
+      "en": "Wooden gate",
+      "ru": "Деревянные ворота",
+      "img": "assets/buildings/icon_gate_1.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          8,
+          2
+        ]
+      ],
+      "about": [
+        "A cheap, wooden gate.",
+        "Дешёвые деревянные ворота"
+      ]
+    },
+    "111": {
+      "family": "txt_gate2_n",
+      "category": 14
+    },
+    "112": {
+      "family": "txt_gate3_n",
+      "category": 14
+    },
+    "113": {
+      "family": "txt_hapt_n",
+      "category": 0,
+      "life": 28,
+      "health": 18
+    },
+    "114": {
+      "family": "txt_steel_n",
+      "category": 2,
+      "staff": [
+        20,
+        3
+      ],
+      "rate": 0.5,
+      "products": [
+        120
+      ]
+    },
+    "115": {
+      "family": "txt_steel_n",
+      "category": 2,
+      "staff": [
+        20,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        120
+      ]
+    },
+    "116": {
+      "family": "txt_well_n",
+      "category": 1,
+      "rate": 0.75,
+      "products": [
+        132
+      ]
+    },
+    "117": {
+      "family": "txt_well_n",
+      "category": 1,
+      "rate": 1.5,
+      "products": [
+        132
+      ]
+    },
+    "118": {
+      "family": "txt_oilpress_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2.5,
+      "products": [
+        43
+      ]
+    },
+    "119": {
+      "family": "txt_oilpress_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3.5,
+      "products": [
+        43
+      ]
+    },
+    "120": {
+      "family": "txt_oilpress_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4.5,
+      "products": [
+        43
+      ]
+    },
+    "121": {
+      "family": "txt_archtct_n",
+      "category": 3,
+      "staff": [
+        13,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        124
+      ]
+    },
+    "122": {
+      "family": "txt_archtct_n",
+      "category": 3,
+      "staff": [
+        13,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        124
+      ]
+    },
+    "123": {
+      "family": "txt_fundry_n",
+      "category": 2,
+      "staff": [
+        20,
+        3
+      ],
+      "rate": 0.6
+    },
+    "124": {
+      "family": "txt_fundry_n",
+      "category": 2,
+      "staff": [
+        20,
+        3
+      ],
+      "rate": 1.5
+    },
+    "125": {
+      "family": "txt_fundry_n",
+      "category": 2,
+      "staff": [
+        20,
+        3
+      ],
+      "rate": 3
+    },
+    "126": {
+      "family": "txt_fundry_n",
+      "category": 2,
+      "staff": [
+        20,
+        3
+      ],
+      "rate": 4.5
+    },
+    "127": {
+      "family": "txt_mudcamp_n",
+      "category": 1,
+      "staff": [
+        5,
+        3
+      ],
+      "rate": 0.5,
+      "products": [
+        121,
+        23,
+        60
+      ]
+    },
+    "128": {
+      "family": "txt_brickwk_n",
+      "category": 2,
+      "staff": [
+        5,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        19,
+        20
+      ]
+    },
+    "129": {
+      "family": "txt_brickwk_n",
+      "category": 2,
+      "staff": [
+        5,
+        3
+      ],
+      "rate": 3,
+      "products": [
+        20,
+        19
+      ]
+    },
+    "130": {
+      "family": "txt_butcher_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 0.8,
+      "products": [
+        31
+      ]
+    },
+    "131": {
+      "family": "txt_butcher_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1.5,
+      "products": [
+        31
+      ]
+    },
+    "132": {
+      "family": "txt_butcher_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        31
+      ]
+    },
+    "133": {
+      "family": "txt_butcher_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        31
+      ]
+    },
+    "134": {
+      "family": "txt_carpetmkr_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        90
+      ]
+    },
+    "135": {
+      "family": "txt_carpetmkr_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        90
+      ]
+    },
+    "136": {
+      "family": "txt_carpetmkr_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4,
+      "products": [
+        90
+      ]
+    },
+    "137": {
+      "family": "txt_cattle_n",
+      "category": 1,
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 0.8
+    },
+    "138": {
+      "family": "txt_cattle_n",
+      "category": 1,
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 1.3
+    },
+    "139": {
+      "family": "txt_cattle_n",
+      "category": 1,
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 1.6
+    },
+    "140": {
+      "family": "txt_cattle_n",
+      "category": 1,
+      "staff": [
+        3,
+        3
+      ],
+      "rate": 1.6
+    },
+    "141": {
+      "family": "txt_charcl_n",
+      "category": 2,
+      "staff": [
+        18,
+        1
+      ],
+      "rate": 1.5,
+      "products": [
+        60
+      ]
+    },
+    "142": {
+      "family": "txt_cider_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        38
+      ]
+    },
+    "143": {
+      "family": "txt_cider_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4,
+      "products": [
+        38
+      ]
+    },
+    "144": {
+      "family": "txt_cider_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 5,
+      "products": [
+        38
+      ]
+    },
+    "145": {
+      "family": "txt_dock_n",
+      "category": 3,
+      "en": "Docks",
+      "ru": "Пристань",
+      "img": "assets/buildings/icon_bdg_seadocks.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          2,
+          3
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          121,
+          6
+        ]
+      ],
+      "tier": 2,
+      "about": [
+        "Docks for trade ships carrying goods across territories. Produces a large amount of Cargo which is required to operate trade routes.",
+        "Пристань куда приходят торговые суда с товарами. Требуется для работы торговых путей."
+      ],
+      "staff": [
+        7,
+        4
+      ],
+      "rate": 1.3,
+      "products": [
+        125
+      ],
+      "restricted": true
+    },
+    "146": {
+      "family": "txt_dock_n",
+      "category": 3,
+      "en": "Docks",
+      "ru": "Пристань",
+      "img": "assets/buildings/icon_bdg_seadocks.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          121,
+          6
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "tier": 3,
+      "about": [
+        "Docks for trade ships carrying goods across territories. Produces a large amount of Cargo which is required to operate trade routes.",
+        "Пристань куда приходят торговые суда с товарами. Требуется для работы торговых путей."
+      ],
+      "staff": [
+        7,
+        4
+      ],
+      "rate": 2.3,
+      "products": [
+        125
+      ],
+      "restricted": true
+    },
+    "147": {
+      "family": "txt_dock_n",
+      "category": 3,
+      "en": "Docks",
+      "ru": "Пристань",
+      "img": "assets/buildings/icon_bdg_seadocks.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          3,
+          3
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "tier": 4,
+      "about": [
+        "Docks for trade ships carrying goods across territories. Produces a large amount of Cargo which is required to operate trade routes.",
+        "Пристань куда приходят торговые суда с товарами. Требуется для работы торговых путей."
+      ],
+      "staff": [
+        7,
+        4
+      ],
+      "rate": 3,
+      "products": [
+        125
+      ],
+      "restricted": true
+    },
+    "148": {
+      "family": "txt_landock_n",
+      "category": 3,
+      "en": "Caravanserai",
+      "ru": "Караван-сарай",
+      "img": "assets/buildings/icon_bdg_landdocks.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          2,
+          3
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          121,
+          6
+        ]
+      ],
+      "tier": 2,
+      "about": [
+        "A resting place for land caravans carrying goods across territories. Produces a small amount of Cargo which is required to operate trade routes.",
+        "Сюда приходят караваны с товарами. Требуется для работы торговых путей."
+      ],
+      "staff": [
+        7,
+        4
+      ],
+      "rate": 0.5,
+      "products": [
+        125
+      ],
+      "restricted": true
+    },
+    "149": {
+      "family": "txt_landock_n",
+      "category": 3,
+      "en": "Caravanserai",
+      "ru": "Караван-сарай",
+      "img": "assets/buildings/icon_bdg_landdocks.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          121,
+          6
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "tier": 3,
+      "about": [
+        "A resting place for land caravans carrying goods across territories. Produces a small amount of Cargo which is required to operate trade routes.",
+        "Сюда приходят караваны с товарами. Требуется для работы торговых путей."
+      ],
+      "staff": [
+        7,
+        4
+      ],
+      "rate": 1,
+      "products": [
+        125
+      ],
+      "restricted": true
+    },
+    "150": {
+      "family": "txt_landock_n",
+      "category": 3,
+      "en": "Caravanserai",
+      "ru": "Караван-сарай",
+      "img": "assets/buildings/icon_bdg_landdocks.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          3,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          21,
+          5
+        ],
+        [
+          10,
+          6
+        ]
+      ],
+      "tier": 4,
+      "about": [
+        "A resting place for land caravans carrying goods across territories. Produces a small amount of Cargo which is required to operate trade routes.",
+        "Сюда приходят караваны с товарами. Требуется для работы торговых путей."
+      ],
+      "staff": [
+        7,
+        4
+      ],
+      "rate": 1.5,
+      "products": [
+        125
+      ],
+      "restricted": true
+    },
+    "151": {
+      "family": "txt_forum_n",
+      "category": 3,
+      "rate": 2,
+      "products": [
+        131
+      ]
+    },
+    "152": {
+      "family": "txt_forum_n",
+      "category": 3,
+      "rate": 4,
+      "products": [
+        131
+      ]
+    },
+    "153": {
+      "family": "txt_furnmkr_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        89
+      ]
+    },
+    "154": {
+      "family": "txt_furnmkr_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4,
+      "products": [
+        89
+      ]
+    },
+    "155": {
+      "family": "txt_furnmkr_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 6,
+      "products": [
+        89
+      ]
+    },
+    "156": {
+      "family": "txt_kiln_n",
+      "category": 2,
+      "staff": [
+        5,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        60,
+        21,
+        22,
+        61
+      ]
+    },
+    "157": {
+      "family": "txt_libr_n",
+      "category": 3,
+      "staff": [
+        17,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        145
+      ]
+    },
+    "158": {
+      "family": "txt_libr_n",
+      "category": 3,
+      "staff": [
+        17,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        145
+      ]
+    },
+    "159": {
+      "family": "txt_eldrcncl_n",
+      "category": 3,
+      "staff": [
+        11,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        152
+      ]
+    },
+    "160": {
+      "family": "txt_magistr_n",
+      "category": 3,
+      "staff": [
+        11,
+        4
+      ],
+      "rate": 1.3,
+      "products": [
+        127
+      ]
+    },
+    "161": {
+      "family": "txt_mill_n",
+      "category": 2,
+      "staff": [
+        3,
+        1
+      ],
+      "rate": 0.8,
+      "products": [
+        41
+      ]
+    },
+    "162": {
+      "family": "txt_mill_n",
+      "category": 2,
+      "staff": [
+        3,
+        1
+      ],
+      "rate": 1,
+      "products": [
+        41
+      ]
+    },
+    "163": {
+      "family": "txt_paper_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 0.8,
+      "products": [
+        119
+      ]
+    },
+    "164": {
+      "family": "txt_paper_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        119
+      ]
+    },
+    "165": {
+      "family": "txt_rum_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        40
+      ]
+    },
+    "166": {
+      "family": "txt_rum_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4,
+      "products": [
+        40
+      ]
+    },
+    "167": {
+      "family": "txt_rum_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 5,
+      "products": [
+        40
+      ]
+    },
+    "168": {
+      "family": "txt_school_n",
+      "category": 3,
+      "staff": [
+        17,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        134
+      ]
+    },
+    "169": {
+      "family": "txt_scrib_n",
+      "category": 3,
+      "staff": [
+        21,
+        3
+      ],
+      "rate": 0.8,
+      "products": [
+        137
+      ]
+    },
+    "170": {
+      "family": "txt_scrib_n",
+      "category": 3,
+      "staff": [
+        21,
+        3
+      ],
+      "rate": 2,
+      "products": [
+        137
+      ]
+    },
+    "171": {
+      "family": "txt_tavern_n",
+      "category": 3,
+      "staff": [
+        7,
+        2
+      ],
+      "rate": 1,
+      "products": [
+        130
+      ]
+    },
+    "172": {
+      "family": "txt_tavern_n",
+      "category": 3,
+      "staff": [
+        7,
+        2
+      ],
+      "rate": 1.5,
+      "products": [
+        130
+      ]
+    },
+    "173": {
+      "family": "txt_tavern_n",
+      "category": 3,
+      "staff": [
+        7,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        130
+      ]
+    },
+    "174": {
+      "family": "txt_taxcol_n",
+      "category": 3,
+      "staff": [
+        11,
+        3
+      ],
+      "rate": 1.5,
+      "products": [
+        126
+      ]
+    },
+    "175": {
+      "family": "txt_taxcol_n",
+      "category": 3,
+      "staff": [
+        11,
+        3
+      ],
+      "rate": 3,
+      "products": [
+        126
+      ]
+    },
+    "176": {
+      "family": "txt_theater_n",
+      "category": 3,
+      "staff": [
+        8,
+        4
+      ],
+      "rate": 2,
+      "products": [
+        129
+      ]
+    },
+    "177": {
+      "family": "txt_wash_n",
+      "category": 3,
+      "rate": 2,
+      "products": [
+        135
+      ]
+    },
+    "178": {
+      "family": "txt_watercol_n",
+      "category": 1,
+      "en": "Water collector",
+      "ru": "Водокачка",
+      "img": "assets/buildings/icon_bdg_watercollect.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 1,
+      "about": [
+        "A place where people can collect fresh water from rivers or lakes.",
+        "Место где свины могут набрать свежей воды из рек и озер."
+      ],
+      "rate": 1,
+      "products": [
+        132
+      ]
+    },
+    "179": {
+      "family": "txt_waterwheel_n",
+      "category": 11
+    },
+    "180": {
+      "family": "txt_windwheel_n",
+      "category": 11
+    },
+    "181": {
+      "family": "txt_winery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        36
+      ]
+    },
+    "182": {
+      "family": "txt_winery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4,
+      "products": [
+        36
+      ]
+    },
+    "183": {
+      "family": "txt_winery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 5,
+      "products": [
+        36
+      ]
+    },
+    "184": {
+      "family": "txt_road2_n",
+      "category": 6
+    },
+    "185": {
+      "family": "txt_road7_n",
+      "category": 6
+    },
+    "186": {
+      "family": "txt_road6_n",
+      "category": 6
+    },
+    "187": {
+      "family": "txt_garden1_n",
+      "category": 8
+    },
+    "188": {
+      "family": "txt_garden2_n",
+      "category": 8
+    },
+    "189": {
+      "family": "txt_grass_n",
+      "category": 8
+    },
+    "190": {
+      "family": "txt_fence1_n",
+      "category": 8
+    },
+    "191": {
+      "family": "txt_fence2_n",
+      "category": 8
+    },
+    "192": {
+      "family": "txt_flowerbed_n",
+      "category": 8
+    },
+    "193": {
+      "family": "txt_road8_n",
+      "category": 6
+    },
+    "194": {
+      "family": "txt_road9_n",
+      "category": 6
+    },
+    "195": {
+      "family": "txt_pastr_n",
+      "category": 11
+    },
+    "196": {
+      "family": "txt_builder_n",
+      "category": 3,
+      "staff": [
+        15,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        123
+      ]
+    },
+    "197": {
+      "family": "txt_builder_n",
+      "category": 3,
+      "staff": [
+        15,
+        3
+      ],
+      "rate": 1.5,
+      "products": [
+        123
+      ]
+    },
+    "198": {
+      "family": "txt_builder_n",
+      "category": 3,
+      "staff": [
+        15,
+        3
+      ],
+      "rate": 2,
+      "products": [
+        123
+      ]
+    },
+    "199": {
+      "family": "txt_builder_n",
+      "category": 3,
+      "staff": [
+        15,
+        3
+      ],
+      "rate": 4,
+      "products": [
+        123
+      ]
+    },
+    "200": {
+      "family": "txt_pastrw_n",
+      "category": 11
+    },
+    "201": {
+      "family": "txt_mineshaft_n",
+      "category": 11
+    },
+    "202": {
+      "family": "txt_trmarket_n",
+      "category": 3,
+      "staff": [
+        7,
+        3
+      ],
+      "rate": 1,
+      "products": [
+        133
+      ]
+    },
+    "203": {
+      "family": "txt_bakery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        42,
+        168
+      ]
+    },
+    "204": {
+      "family": "txt_bakery_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 3,
+      "products": [
+        42,
+        168
+      ]
+    },
+    "205": {
+      "family": "txt_baths_n",
+      "category": 3,
+      "staff": [
+        7,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        136
+      ]
+    },
+    "206": {
+      "family": "txt_doctor_n",
+      "category": 3,
+      "staff": [
+        16,
+        1
+      ],
+      "rate": 0.8,
+      "products": [
+        128
+      ]
+    },
+    "207": {
+      "family": "txt_doctor_n",
+      "category": 3,
+      "staff": [
+        16,
+        1
+      ],
+      "rate": 2.5,
+      "products": [
+        128
+      ]
+    },
+    "208": {
+      "family": "txt_quarry_n",
+      "category": 11
+    },
+    "209": {
+      "family": "txt_academ_n",
+      "category": 3,
+      "staff": [
+        9,
+        10
+      ],
+      "rate": 1,
+      "products": [
+        138
+      ]
+    },
+    "210": {
+      "family": "txt_ftower1",
+      "category": 9,
+      "staff": [
+        10,
+        1
+      ],
+      "rate": 1,
+      "products": [
+        139
+      ]
+    },
+    "211": {
+      "family": "txt_wall1_n",
+      "category": 7,
+      "en": "Palisade",
+      "ru": "Частокол",
+      "img": "assets/buildings/icon_wall_1.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          8,
+          2
+        ]
+      ],
+      "about": [
+        "A simple defensive wall made of sturdy timber.",
+        "Простая стена из брёвен"
+      ]
+    },
+    "212": {
+      "family": "txt_wall2_n",
+      "category": 7
+    },
+    "213": {
+      "family": "txt_items_n",
+      "category": 4,
+      "en": "Items",
+      "ru": "Предметы",
+      "img": "assets/buildings/icon_bdg_stor_ground.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [],
+      "tier": 1,
+      "slots": [
+        4,
+        20
+      ],
+      "about": [
+        "These resources are abandoned on the floor and will decay with time unless they're quickly stored in a proper storage!",
+        "Эти ресурсы кто-то скинул на землю, и со временем они пропадут, если никто не найдёт для них подходящего хранилища."
+      ]
+    },
+    "214": {
+      "family": "txt_fence3_n",
+      "category": 8
+    },
+    "215": {
+      "family": "txt_elephantpen_n",
+      "category": 4,
+      "staff": [
+        3,
+        1
+      ]
+    },
+    "216": {
+      "family": "txt_wall3_n",
+      "category": 7
+    },
+    "217": {
+      "family": "txt_wall4_n",
+      "category": 7
+    },
+    "218": {
+      "family": "txt_wall5_n",
+      "category": 7
+    },
+    "219": {
+      "family": "txt_stairs2_n",
+      "category": 13
+    },
+    "220": {
+      "family": "txt_oldpcrcl_n",
+      "category": 3,
+      "staff": [
+        17,
+        3
+      ],
+      "rate": 0.1,
+      "products": [
+        145
+      ]
+    },
+    "221": {
+      "family": "txt_ftower1",
+      "category": 3,
+      "rate": 1,
+      "products": [
+        131
+      ]
+    },
+    "222": {
+      "family": "txt_drktwr_n",
+      "category": 9,
+      "staff": [
+        10,
+        20
+      ],
+      "rate": 10,
+      "products": [
+        139
+      ]
+    },
+    "223": {
+      "family": "txt_trmarket_n",
+      "category": 3,
+      "staff": [
+        7,
+        3
+      ],
+      "rate": 0.4,
+      "products": [
+        133
+      ]
+    },
+    "224": {
+      "family": "txt_prisoncamp_n",
+      "category": 4,
+      "en": "Prison camp",
+      "ru": "Лагерь военнопленных",
+      "img": "assets/buildings/icon_prisoncamp.webp",
+      "size": [
+        3,
+        3
+      ],
+      "need": [],
+      "materials": [
+        [
+          3,
+          2
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "tier": 3,
+      "slots": [
+        4,
+        80
+      ],
+      "about": [
+        "Stores live prisoners.",
+        "Содержит живых пленников."
+      ],
+      "staff": [
+        10,
+        1
+      ]
+    },
+    "225": {
+      "family": "txt_orchuts_n_orc",
+      "category": 0,
+      "en": "Orcish dwellings",
+      "ru": "Орочьи жилища",
+      "img": "assets/buildings/icon_bdg_orc_house.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [
+        [
+          121,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "tier": 1,
+      "households": 5,
+      "about": [
+        "Shoddy huts built by Orcs and piled on top of each other for their dwelling.",
+        "Нагромождение дрянных лачуг, построенных Орками для жилья."
+      ],
+      "orc": true,
+      "life": 5,
+      "health": 6
+    },
+    "226": {
+      "family": "txt_orcbutcher_n_orc",
+      "category": 2,
+      "en": "Orc butcher",
+      "ru": "Орочий мясник",
+      "img": "assets/buildings/icon_bdg_butcher.webp",
+      "size": [
+        2,
+        2
+      ],
+      "need": [],
+      "materials": [
+        [
+          121,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "tier": 4,
+      "about": [
+        "Slaughters prisoners to produce bacon, the only food Orcs can consume.",
+        "Забивает пленников и производит бекон, единственную пищу, потребляемую Орками."
+      ],
+      "orc": true,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2,
+      "products": [
+        147
+      ]
+    },
+    "227": {
+      "family": "txt_orcmine_n_orc",
+      "category": 2,
+      "en": "Orcish mine",
+      "ru": "Орочья шахта",
+      "img": "assets/buildings/icon_bdg_orcmine.webp",
+      "size": [
+        4,
+        4
+      ],
+      "need": [],
+      "materials": [
+        [
+          121,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "tier": 4,
+      "about": [
+        "Deep underground mines exploited by Orcs to mine and refine Iron directly from the depths of the earth.",
+        "Глубокие шахты, разрабатываемые Орками, чтобы добывать и выплавлять Железо прямо из глубин земли."
+      ],
+      "orc": true,
+      "staff": [
+        5,
+        10
+      ],
+      "rate": 1,
+      "products": [
+        65
+      ]
+    },
+    "228": {
+      "family": "txt_platf2_n_orc",
+      "category": 12,
+      "en": "Cobblestones platform",
+      "ru": "Каменная платформа",
+      "img": "assets/buildings/icon_platform_2.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          11,
+          6
+        ]
+      ],
+      "about": [
+        "A solid platform built with cobblestones and filled with dirt.",
+        "Крепкая каменная платформа. Подходит для создания надёжных стен."
+      ],
+      "orc": true
+    },
+    "229": {
+      "family": "txt_tow3_n_orc",
+      "category": 9,
+      "en": "Stone tower",
+      "ru": "Каменная башня",
+      "img": "assets/buildings/icon_tower_orc.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          3,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          93,
+          2
+        ],
+        [
+          18,
+          3
+        ]
+      ],
+      "tier": 3,
+      "about": [
+        "Stone towers are much sturdier than their wooden counterparts. Fires arrows.",
+        "Каменные башни гораздо прочнее деревянных аналогов. Пускает стрелы."
+      ],
+      "orc": true,
+      "staff": [
+        10,
+        1
+      ],
+      "rate": 1,
+      "products": [
+        139
+      ]
+    },
+    "230": {
+      "family": "txt_wall5_n_orc",
+      "category": 7,
+      "en": "Stoneblocks wall",
+      "ru": "Стена из каменных блоков",
+      "img": "assets/buildings/icon_wall_orc.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          11,
+          2
+        ]
+      ],
+      "about": [
+        "A solid defensive wall made of stone blocks.",
+        "Крепкая стена из каменных блоков"
+      ],
+      "orc": true
+    },
+    "231": {
+      "family": "txt_batlm3_n_orc",
+      "category": 10,
+      "en": "Machicolated stone battlements",
+      "ru": "Каменные зубцы с машикулями",
+      "img": "assets/buildings/icon_btlmts_orc.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          11,
+          1
+        ]
+      ],
+      "about": [
+        "Heavy battlements made of solid stone blocs with machicolations providing excellent cover from enemy fire to units standing on the platform during battles.",
+        "Массивные зубцы из прочных каменных блоков с машикулями, обеспечивающие отличную защиту от вражеского огня всем стоящим на платформе во время битвы."
+      ],
+      "orc": true
+    },
+    "232": {
+      "family": "txt_jewelry_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 2.5,
+      "products": [
+        148
+      ]
+    },
+    "233": {
+      "family": "txt_jewelry_n",
+      "category": 2,
+      "staff": [
+        6,
+        2
+      ],
+      "rate": 4,
+      "products": [
+        149,
+        148,
+        170
+      ]
+    },
+    "234": {
+      "family": "txt_comunhall_n",
+      "category": 3,
+      "staff": [
+        11,
+        5
+      ],
+      "rate": 2,
+      "products": [
+        137
+      ]
+    },
+    "235": {
+      "family": "txt_townhall_n",
+      "category": 3,
+      "staff": [
+        11,
+        10
+      ],
+      "rate": 2.5,
+      "products": [
+        137
+      ]
+    },
+    "236": {
+      "family": "txt_cityhall_n",
+      "category": 3,
+      "staff": [
+        11,
+        20
+      ],
+      "rate": 3,
+      "products": [
+        137
+      ]
+    },
+    "237": {
+      "family": "txt_palace1_n",
+      "category": 3,
+      "staff": [
+        11,
+        8
+      ],
+      "rate": 2,
+      "products": [
+        150
+      ]
+    },
+    "238": {
+      "family": "txt_palace2_n",
+      "category": 3,
+      "staff": [
+        11,
+        12
+      ],
+      "rate": 2,
+      "products": [
+        150
+      ]
+    },
+    "239": {
+      "family": "txt_state_court_n",
+      "category": 3,
+      "staff": [
+        11,
+        20
+      ],
+      "rate": 1,
+      "products": [
+        150
+      ]
+    },
+    "240": {
+      "family": "txt_treasury_n",
+      "category": 3,
+      "staff": [
+        11,
+        8
+      ],
+      "rate": 0.75,
+      "products": [
+        150
+      ]
+    },
+    "241": {
+      "family": "txt_ministry_n",
+      "category": 3,
+      "staff": [
+        11,
+        10
+      ],
+      "rate": 0.75,
+      "products": [
+        150
+      ]
+    },
+    "242": {
+      "family": "txt_lawmkr_n",
+      "category": 3,
+      "staff": [
+        11,
+        15
+      ],
+      "rate": 0.75,
+      "products": [
+        150
+      ]
+    },
+    "243": {
+      "family": "txt_senate_n",
+      "category": 3,
+      "staff": [
+        11,
+        30
+      ],
+      "rate": 1,
+      "products": [
+        150
+      ]
+    },
+    "244": {
+      "family": "txt_state_rcrds_n",
+      "category": 3,
+      "staff": [
+        11,
+        8
+      ],
+      "rate": 1,
+      "products": [
+        150
+      ]
+    },
+    "245": {
+      "family": "txt_state_dptmnt_n",
+      "category": 3,
+      "staff": [
+        11,
+        10
+      ],
+      "rate": 0.5,
+      "products": [
+        150
+      ]
+    },
+    "246": {
+      "family": "txt_agora_n",
+      "category": 3,
+      "staff": [
+        11,
+        8
+      ],
+      "rate": 2,
+      "products": [
+        150
+      ]
+    },
+    "247": {
+      "family": "txt_postoffice_n",
+      "category": 3,
+      "staff": [
+        11,
+        6
+      ],
+      "rate": 1,
+      "products": [
+        151
+      ]
+    },
+    "248": {
+      "family": "txt_brutes_n",
+      "category": 3,
+      "staff": [
+        10,
+        6
+      ],
+      "rate": 1,
+      "products": [
+        153
+      ]
+    },
+    "249": {
+      "family": "txt_roadpath_n",
+      "category": 6,
+      "en": "Path",
+      "ru": "Тропа",
+      "img": "assets/buildings/icon_road_path.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [],
+      "about": [
+        "An area marked for passage with no particular infrastructures. Low traffic capcacity but no maintenance costs.",
+        "An area marked for passage with no particular infrastructures. Low traffic capcacity but no maintenance costs."
+      ]
+    },
+    "250": {
+      "family": "txt_platf_prim_n",
+      "category": 7,
+      "ru": "Примитивная платформа"
+    },
+    "251": {
+      "family": "txt_pltfrm_stoneblocs_n",
+      "category": 12,
+      "ru": "Платформа из каменных блоков"
+    },
+    "252": {
+      "family": "txt_pltfrm_mud_n",
+      "category": 7,
+      "ru": "Саманная платформа"
+    },
+    "253": {
+      "family": "txt_pltfrm_brick_n",
+      "category": 7,
+      "ru": "Кирпичная платформа"
+    },
+    "254": {
+      "family": "txt_pltfrm_hbrick_n",
+      "category": 7,
+      "ru": "Высокая кирпичная платформа"
+    },
+    "255": {
+      "family": "txt_pltfrm_hstoneblocs_n",
+      "category": 12,
+      "ru": "Высокая платформа из каменных блоков"
+    },
+    "256": {
+      "family": "txt_bridgewood_n",
+      "category": 6,
+      "ru": "Деревянный мост"
+    },
+    "257": {
+      "family": "txt_bridgestone_n",
+      "category": 6,
+      "ru": "Каменный мост"
+    },
+    "258": {
+      "family": "txt_pontoon_n",
+      "category": 6,
+      "en": "Pontoon",
+      "ru": "Понтон",
+      "img": "assets/buildings/icon_bridge_pontoon.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          8,
+          3
+        ]
+      ],
+      "about": [
+        "Small wooden pontoons are cheap and facilitate traffic over water but can only be built on shallow water and do not allow navigation below.",
+        "Small wooden pontoons are cheap and facilitate traffic over water but can only be built on shallow water and do not allow navigation below."
+      ]
+    },
+    "259": {
+      "family": "txt_ter_rise",
+      "category": 15,
+      "ru": "Поднять"
+    },
+    "260": {
+      "family": "txt_ter_level",
+      "category": 15,
+      "ru": "Сровнять"
+    },
+    "261": {
+      "family": "txt_ter_smooth",
+      "category": 15,
+      "en": "Smooth",
+      "ru": "Сгладить",
+      "img": "assets/buildings/icon_terrain_smooth.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          1,
+          0.5
+        ]
+      ],
+      "about": [
+        "Smoothes the heights within the selected area to create softer slopes.",
+        "Smoothes the heights within the selected area to create softer slopes."
+      ]
+    },
+    "262": {
+      "family": "txt_roadstele_n",
+      "category": 6,
+      "en": "Road Stele",
+      "ru": "Дорожная стела",
+      "img": "assets/buildings/icon_bdg_roadstele.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [],
+      "about": [
+        "Only roads that are connected to the Road Stele are considered valid.",
+        "Only roads that are connected to the Road Stele are considered valid."
+      ]
+    },
+    "263": {
+      "family": "txt_saltworks_n",
+      "category": 2,
+      "staff": [
+        6,
+        4
+      ],
+      "rate": 0.8,
+      "products": [
+        164
+      ],
+      "ru": "Солеварня"
+    },
+    "264": {
+      "family": "txt_pastrmilk_n",
+      "category": 11,
+      "ru": "Молочное пастбище"
+    },
+    "265": {
+      "family": "txt_pastregg_n",
+      "category": 11,
+      "ru": "Пастбище для получения яиц"
+    },
+    "266": {
+      "family": "txt_ter_sustain",
+      "category": 15,
+      "ru": "Подпорные стены"
+    },
+    "267": {
+      "family": "txt_roadbrck_n",
+      "category": 6,
+      "ru": "Кирпичная дорога",
+      "en": "Brick road"
+    },
+    "268": {
+      "family": "txt_swlk_cobstn_n",
+      "category": 6,
+      "ru": "Мощёные тротуары"
+    },
+    "269": {
+      "family": "txt_fencebrick_n",
+      "category": 8,
+      "ru": "Кирпичный забор"
+    },
+    "270": {
+      "family": "txt_hfence_n",
+      "category": 8,
+      "ru": "Живая изгородь"
+    },
+    "271": {
+      "family": "txt_mglthicfence_n",
+      "category": 8,
+      "ru": "Мегалитическая колоннада"
+    },
+    "272": {
+      "family": "txt_mglthicwall_n",
+      "category": 7,
+      "ru": "Мегалитическая стена"
+    },
+    "273": {
+      "family": "txt_prmtvwall_n",
+      "category": 7,
+      "en": "Primitive wall",
+      "ru": "Примитивная стена",
+      "img": "assets/buildings/icon_prmtvwall.webp",
+      "size": [
+        1,
+        1
+      ],
+      "need": [],
+      "materials": [
+        [
+          8,
+          1
+        ]
+      ],
+      "about": [
+        "A crude barrier of branches staked into the mud. Keeps animals out, little else. Cheap to raise, cheap to keep standing.",
+        "A crude barrier of branches staked into the mud. Keeps animals out, little else. Cheap to raise, cheap to keep standing."
+      ]
+    }
+  },
+  "resources": {
+    "1": {
+      "category": 2,
+      "recipe": [
+        [
+          [
+            17,
+            2
+          ],
+          [
+            62,
+            0.8
+          ],
+          [
+            64,
+            0.3
+          ],
+          [
+            65,
+            0.3
+          ],
+          [
+            120,
+            0.1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "2": {
+      "category": 2,
+      "recipe": [
+        [
+          [
+            62,
+            1
+          ],
+          [
+            64,
+            0.7
+          ],
+          [
+            65,
+            0.6
+          ],
+          [
+            120,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "3": {
+      "category": 2,
+      "recipe": [
+        [
+          [
+            65,
+            1.2
+          ],
+          [
+            120,
+            0.4
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "4": {
+      "category": 2,
+      "recipe": [
+        [
+          [
+            120,
+            0.8
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "5": {
+      "category": 2,
+      "recipe": [
+        [
+          [
+            64,
+            1.2
+          ],
+          [
+            65,
+            1
+          ],
+          [
+            120,
+            0.3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "6": {
+      "category": 2,
+      "recipe": [
+        [
+          [
+            17,
+            2
+          ],
+          [
+            62,
+            0.8
+          ],
+          [
+            64,
+            0.3
+          ],
+          [
+            65,
+            0.3
+          ],
+          [
+            120,
+            0.1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "7": {
+      "category": 2,
+      "recipe": [
+        [
+          [
+            65,
+            3
+          ],
+          [
+            120,
+            1.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "8": {
+      "category": 1
+    },
+    "9": {
+      "category": 1,
+      "recipe": [
+        [
+          [
+            8,
+            2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "10": {
+      "category": 1
+    },
+    "11": {
+      "category": 1
+    },
+    "12": {
+      "category": 1
+    },
+    "13": {
+      "category": 1
+    },
+    "14": {
+      "category": 1
+    },
+    "15": {
+      "category": 1
+    },
+    "16": {
+      "category": 1
+    },
+    "17": {
+      "category": 3
+    },
+    "18": {
+      "category": 1
+    },
+    "19": {
+      "category": 1,
+      "recipe": [
+        [
+          [
+            121,
+            2
+          ],
+          [
+            18,
+            1.5
+          ]
+        ],
+        [
+          [
+            132,
+            0.4
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "20": {
+      "category": 1,
+      "recipe": [
+        [
+          [
+            61,
+            0.75
+          ],
+          [
+            60,
+            0.75
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        [
+          [
+            18,
+            1.5
+          ]
+        ],
+        [
+          [
+            132,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "21": {
+      "category": 1,
+      "recipe": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            60,
+            1
+          ]
+        ],
+        [
+          [
+            13,
+            1.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "22": {
+      "category": 1,
+      "recipe": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            60,
+            1
+          ]
+        ],
+        [
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          [
+            20,
+            0.5
+          ]
+        ],
+        [
+          [
+            23,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "23": {
+      "category": 1
+    },
+    "24": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            61,
+            0.2
+          ],
+          [
+            60,
+            0.2
+          ],
+          [
+            8,
+            0.8
+          ]
+        ],
+        [
+          [
+            18,
+            0.3
+          ]
+        ],
+        [
+          [
+            132,
+            0.1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "25": {
+      "category": 3
+    },
+    "26": {
+      "category": 3
+    },
+    "27": {
+      "category": 3
+    },
+    "28": {
+      "category": 3,
+      "recipe": [
+        [
+          [
+            26,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            27,
+            2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "29": {
+      "category": 3
+    },
+    "30": {
+      "category": 5
+    },
+    "31": {
+      "category": 5
+    },
+    "32": {
+      "category": 5
+    },
+    "33": {
+      "category": 3
+    },
+    "34": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            33,
+            1.5
+          ]
+        ],
+        [
+          [
+            132,
+            0.3
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "35": {
+      "category": 6
+    },
+    "36": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            35,
+            1.5
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "37": {
+      "category": 6
+    },
+    "38": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            37,
+            1
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "39": {
+      "category": 3
+    },
+    "40": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            39,
+            1.5
+          ]
+        ],
+        [
+          [
+            132,
+            0.3
+          ]
+        ],
+        [
+          [
+            24,
+            0.3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "41": {
+      "category": 5,
+      "recipe": [
+        [
+          [
+            32,
+            3
+          ],
+          [
+            82,
+            3
+          ],
+          [
+            53,
+            3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "42": {
+      "category": 5,
+      "recipe": [
+        [
+          [
+            60,
+            0.05
+          ],
+          [
+            8,
+            0.3
+          ]
+        ],
+        [
+          [
+            41,
+            0.25
+          ]
+        ],
+        [
+          [
+            132,
+            0.1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "43": {
+      "category": 7,
+      "recipe": [
+        [
+          [
+            122,
+            2
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "44": {
+      "category": 5
+    },
+    "45": {
+      "category": 5
+    },
+    "46": {
+      "category": 5
+    },
+    "47": {
+      "category": 5
+    },
+    "48": {
+      "category": 5
+    },
+    "49": {
+      "category": 5
+    },
+    "50": {
+      "category": 5
+    },
+    "51": {
+      "category": 5
+    },
+    "52": {
+      "category": 5
+    },
+    "53": {
+      "category": 5
+    },
+    "54": {
+      "category": 4
+    },
+    "55": {
+      "category": 4
+    },
+    "56": {
+      "category": 4
+    },
+    "57": {
+      "category": 4
+    },
+    "58": {
+      "category": 4
+    },
+    "59": {
+      "category": 3
+    },
+    "60": {
+      "category": 1,
+      "recipe": [
+        [
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            18,
+            0.5
+          ],
+          [
+            121,
+            1
+          ]
+        ]
+      ],
+      "output": 1.5
+    },
+    "61": {
+      "category": 1,
+      "recipe": [
+        [
+          [
+            59,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "62": {
+      "category": 4,
+      "recipe": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            60,
+            1
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        [
+          [
+            54,
+            1.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "63": {
+      "category": 4,
+      "recipe": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            60,
+            1
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        [
+          [
+            55,
+            1.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "64": {
+      "category": 4,
+      "recipe": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            60,
+            1
+          ]
+        ],
+        [
+          [
+            62,
+            0.75
+          ]
+        ],
+        [
+          [
+            63,
+            0.25
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "65": {
+      "category": 4,
+      "recipe": [
+        [
+          [
+            61,
+            2
+          ],
+          [
+            60,
+            2
+          ]
+        ],
+        [
+          [
+            56,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "66": {
+      "category": 4,
+      "recipe": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            60,
+            1
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        [
+          [
+            58,
+            3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "67": {
+      "category": 4,
+      "recipe": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            60,
+            1
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        [
+          [
+            57,
+            8
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "68": {
+      "category": 10
+    },
+    "69": {
+      "category": 10
+    },
+    "70": {
+      "category": 10
+    },
+    "72": {
+      "category": 10
+    },
+    "73": {
+      "category": 10
+    },
+    "74": {
+      "category": 10
+    },
+    "75": {
+      "category": 10
+    },
+    "76": {
+      "category": 10,
+      "en": "Capybaras",
+      "ru": "Капибары",
+      "need": [],
+      "img": "assets/resources/76-capybaras.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "77": {
+      "category": 10
+    },
+    "78": {
+      "category": 10
+    },
+    "79": {
+      "category": 10
+    },
+    "80": {
+      "category": 10
+    },
+    "81": {
+      "category": 10
+    },
+    "82": {
+      "category": 5
+    },
+    "83": {
+      "category": 10,
+      "en": "Deer",
+      "ru": "Олени",
+      "need": [],
+      "img": "assets/resources/83-deer.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "84": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            28,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "85": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            171,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "86": {
+      "category": 3
+    },
+    "87": {
+      "category": 3
+    },
+    "89": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ],
+        [
+          [
+            64,
+            0.2
+          ],
+          [
+            65,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "90": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            28,
+            1
+          ]
+        ],
+        [
+          [
+            27,
+            1
+          ],
+          [
+            25,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "91": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.6
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "92": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.6
+          ]
+        ],
+        [
+          [
+            171,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "93": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.8
+          ]
+        ],
+        [
+          [
+            171,
+            0.3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "94": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ],
+        [
+          [
+            65,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "95": {
+      "category": 9,
+      "en": "Arquebuses",
+      "ru": "Аркебузы",
+      "need": [],
+      "img": "assets/resources/95-arquebuses.webp",
+      "tile": true,
+      "restricted": true,
+      "recipe": [
+        [
+          [
+            120,
+            3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "96": {
+      "category": 9,
+      "en": "Muskets",
+      "ru": "Мушкеты",
+      "need": [],
+      "img": "assets/resources/96-muskets.webp",
+      "tile": true,
+      "restricted": true,
+      "recipe": [
+        [
+          [
+            120,
+            3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "97": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.5
+          ]
+        ],
+        [
+          [
+            62,
+            0.5
+          ],
+          [
+            64,
+            0.2
+          ],
+          [
+            65,
+            0.2
+          ],
+          [
+            120,
+            0.1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "98": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            120,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "99": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            64,
+            0.8
+          ],
+          [
+            65,
+            0.8
+          ],
+          [
+            120,
+            0.3
+          ]
+        ],
+        [
+          [
+            171,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "100": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            65,
+            1.6
+          ],
+          [
+            120,
+            1
+          ]
+        ],
+        [
+          [
+            171,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "101": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.5
+          ]
+        ],
+        [
+          [
+            62,
+            0.7
+          ],
+          [
+            64,
+            0.4
+          ],
+          [
+            65,
+            0.4
+          ],
+          [
+            120,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "102": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            120,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "103": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            171,
+            1
+          ]
+        ],
+        [
+          [
+            28,
+            1.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "104": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            171,
+            1
+          ]
+        ],
+        [
+          [
+            64,
+            1.2
+          ],
+          [
+            65,
+            1.2
+          ],
+          [
+            120,
+            0.6
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "105": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            64,
+            1.6
+          ],
+          [
+            65,
+            1.6
+          ],
+          [
+            120,
+            0.6
+          ]
+        ],
+        [
+          [
+            171,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "106": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            64,
+            2
+          ],
+          [
+            65,
+            2
+          ],
+          [
+            120,
+            0.8
+          ]
+        ],
+        [
+          [
+            171,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "107": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            65,
+            2
+          ],
+          [
+            120,
+            1
+          ]
+        ],
+        [
+          [
+            171,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "108": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            120,
+            2.5
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "109": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            120,
+            4
+          ]
+        ],
+        [
+          [
+            171,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "110": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.5
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "111": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.6
+          ]
+        ],
+        [
+          [
+            171,
+            1
+          ]
+        ],
+        [
+          [
+            64,
+            0.8
+          ],
+          [
+            65,
+            0.8
+          ],
+          [
+            120,
+            0.4
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "112": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ],
+        [
+          [
+            120,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "113": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            1.5
+          ]
+        ],
+        [
+          [
+            171,
+            1.5
+          ]
+        ],
+        [
+          [
+            65,
+            1
+          ],
+          [
+            120,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "114": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            62,
+            1.5
+          ],
+          [
+            64,
+            0.3
+          ],
+          [
+            65,
+            0.3
+          ],
+          [
+            120,
+            0.1
+          ]
+        ],
+        [
+          [
+            171,
+            0.3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "115": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            64,
+            1.2
+          ],
+          [
+            65,
+            1.2
+          ],
+          [
+            120,
+            0.4
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "116": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            120,
+            1
+          ]
+        ],
+        [
+          [
+            171,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "117": {
+      "category": 7
+    },
+    "118": {
+      "category": 3
+    },
+    "119": {
+      "category": 3,
+      "recipe": [
+        [
+          [
+            118,
+            0.4
+          ],
+          [
+            8,
+            0.4
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "120": {
+      "category": 4,
+      "recipe": [
+        [
+          [
+            61,
+            4
+          ],
+          [
+            60,
+            4
+          ]
+        ],
+        [
+          [
+            65,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "121": {
+      "category": 1
+    },
+    "122": {
+      "category": 6
+    },
+    "123": {
+      "category": 8
+    },
+    "124": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.05
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "125": {
+      "category": 8,
+      "en": "Cargo",
+      "ru": "Груз",
+      "need": [],
+      "img": "assets/resources/125-cargo.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "126": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.1
+          ],
+          [
+            18,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "127": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.02
+          ],
+          [
+            18,
+            0.04
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "128": {
+      "category": 8
+    },
+    "129": {
+      "category": 8
+    },
+    "130": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            34,
+            0.4
+          ],
+          [
+            36,
+            0.3
+          ],
+          [
+            40,
+            0.2
+          ],
+          [
+            38,
+            0.4
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "131": {
+      "category": 8
+    },
+    "132": {
+      "category": 0
+    },
+    "133": {
+      "category": 8
+    },
+    "134": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.02
+          ],
+          [
+            18,
+            0.05
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "135": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            132,
+            1.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "136": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            61,
+            0.6
+          ],
+          [
+            60,
+            0.6
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            132,
+            3
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "137": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.01
+          ],
+          [
+            18,
+            0.02
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "138": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.05
+          ],
+          [
+            18,
+            0.1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "139": {
+      "category": 8
+    },
+    "140": {
+      "category": 10,
+      "en": "Wolves",
+      "ru": "Волки",
+      "need": [],
+      "img": "assets/resources/140-wolves.webp",
+      "tile": false
+    },
+    "141": {
+      "category": 10,
+      "en": "Bears",
+      "ru": "Медведи",
+      "need": [],
+      "img": "assets/resources/141-bears.webp",
+      "tile": false
+    },
+    "142": {
+      "category": 3
+    },
+    "143": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            142,
+            0.8
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "144": {
+      "category": 9,
+      "recipe": [
+        [
+          [
+            8,
+            0.8
+          ]
+        ],
+        [
+          [
+            142,
+            0.6
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "145": {
+      "category": 8,
+      "en": "Library",
+      "ru": "Библиотека",
+      "need": [],
+      "img": "assets/resources/145-library.webp",
+      "tile": false
+    },
+    "146": {
+      "category": 11,
+      "restricted": true
+    },
+    "147": {
+      "category": 5,
+      "recipe": [
+        [
+          [
+            146,
+            1
+          ]
+        ]
+      ],
+      "output": 6
+    },
+    "148": {
+      "category": 7,
+      "recipe": [
+        [
+          [
+            142,
+            2
+          ],
+          [
+            86,
+            1.5
+          ],
+          [
+            87,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "149": {
+      "category": 7,
+      "recipe": [
+        [
+          [
+            67,
+            0.25
+          ],
+          [
+            66,
+            1
+          ]
+        ],
+        [
+          [
+            87,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "150": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.02
+          ],
+          [
+            18,
+            0.05
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "151": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.05
+          ]
+        ],
+        [
+          [
+            78,
+            0.1
+          ],
+          [
+            79,
+            0.1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "152": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            119,
+            0.02
+          ],
+          [
+            18,
+            0.04
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "153": {
+      "category": 8,
+      "recipe": [
+        [
+          [
+            31,
+            0.5
+          ]
+        ],
+        [
+          [
+            85,
+            0.8
+          ],
+          [
+            148,
+            0.15
+          ],
+          [
+            66,
+            0.01
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "154": {
+      "category": 5
+    },
+    "155": {
+      "category": 5
+    },
+    "156": {
+      "category": 10,
+      "en": "Alligators",
+      "ru": "Alligators",
+      "need": [],
+      "img": "assets/resources/156-alligators.webp",
+      "tile": false
+    },
+    "157": {
+      "category": 10,
+      "en": "Gazelles",
+      "ru": "Gazelles",
+      "need": [],
+      "img": "assets/resources/157-gazelles.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "158": {
+      "category": 10,
+      "en": "Beavers",
+      "ru": "Beavers",
+      "need": [],
+      "img": "assets/resources/158-beavers.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "159": {
+      "category": 10,
+      "en": "Seals",
+      "ru": "Seals",
+      "need": [],
+      "img": "assets/resources/159-seals.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "160": {
+      "category": 10
+    },
+    "161": {
+      "category": 10
+    },
+    "162": {
+      "category": 10,
+      "en": "Penguins",
+      "ru": "Penguins",
+      "need": [],
+      "img": "assets/resources/162-penguins.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "163": {
+      "category": 5
+    },
+    "164": {
+      "category": 3,
+      "recipe": [
+        [
+          [
+            61,
+            0.3
+          ],
+          [
+            60,
+            0.3
+          ],
+          [
+            8,
+            1.2
+          ]
+        ],
+        [
+          [
+            24,
+            0.5
+          ]
+        ],
+        [
+          [
+            132,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "165": {
+      "category": 3
+    },
+    "166": {
+      "category": 5
+    },
+    "167": {
+      "category": 5
+    },
+    "168": {
+      "category": 7,
+      "recipe": [
+        [
+          [
+            60,
+            0.05
+          ]
+        ],
+        [
+          [
+            41,
+            0.2
+          ]
+        ],
+        [
+          [
+            166,
+            0.2
+          ]
+        ],
+        [
+          [
+            167,
+            0.2
+          ]
+        ],
+        [
+          [
+            39,
+            0.2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "169": {
+      "category": 6,
+      "recipe": [
+        [
+          [
+            18,
+            1
+          ]
+        ],
+        [
+          [
+            43,
+            0.5
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "170": {
+      "category": 7,
+      "recipe": [
+        [
+          [
+            66,
+            1
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "171": {
+      "category": 3,
+      "recipe": [
+        [
+          [
+            29,
+            2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    "172": {
+      "category": 10,
+      "en": "Giraffes",
+      "ru": "Giraffes",
+      "need": [],
+      "img": "assets/resources/172-giraffes.webp",
+      "tile": false,
+      "restricted": true
+    },
+    "173": {
+      "category": 10,
+      "en": "Hippos",
+      "ru": "Hippos",
+      "need": [],
+      "img": "assets/resources/173-hippos.webp",
+      "tile": false
+    },
+    "174": {
+      "category": 10,
+      "en": "Tigers",
+      "ru": "Tigers",
+      "need": [],
+      "img": "assets/resources/174-tigers.webp",
+      "tile": false
+    }
+  },
+  "policies": {
+    "1": {
+      "category": 1,
+      "effects": [
+        [
+          48,
+          30
+        ],
+        [
+          18,
+          30
+        ],
+        [
+          6,
+          75
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          41,
+          15
+        ],
+        [
+          74,
+          2
+        ]
+      ],
+      "en": "Band society",
+      "ru": "Общество банд",
+      "need": [],
+      "about": [
+        "The simplest form of society with loose organization and informal leadership.",
+        "Простейшая форма общества, со слабой организацией и неформальным руководством."
+      ]
+    },
+    "2": {
+      "category": 1,
+      "effects": [
+        [
+          48,
+          20
+        ],
+        [
+          33,
+          10
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          74,
+          2
+        ]
+      ],
+      "about": [
+        "One recognized leader to rule them all.",
+        "Один признанный лидер, чтобы управлять ими всеми."
+      ],
+      "replaces": 1,
+      "capital": 237
+    },
+    "3": {
+      "category": 1,
+      "effects": [
+        [
+          24,
+          true
+        ],
+        [
+          37,
+          2
+        ],
+        [
+          26,
+          3
+        ],
+        [
+          74,
+          6
+        ],
+        [
+          66,
+          10
+        ],
+        [
+          78,
+          true
+        ]
+      ],
+      "about": [
+        "The organisation of local administrations federated under a central government, allowing for the control multiple administrative regions.",
+        "Местные территориальные вожди управляют своей единственной территорией и выполняют приказы центральной власти."
+      ],
+      "policies": [
+        2,
+        26
+      ],
+      "replaces": 44,
+      "power": 20,
+      "coins": 20
+    },
+    "4": {
+      "category": 1,
+      "effects": [
+        [
+          25,
+          -50
+        ],
+        [
+          33,
+          8
+        ],
+        [
+          37,
+          4
+        ]
+      ],
+      "about": [
+        "The constitution of a Court hosting and entertaining subordinates and vassals directly in the capital to better control and manage them.",
+        "Создание Суда, принимающего и развлекающего подчиненных и вассалов непосредственно в столице, для лучшего контроля и управления ими."
+      ],
+      "policies": [
+        21
+      ],
+      "capital": 239,
+      "power": 20,
+      "coins": 400
+    },
+    "5": {
+      "category": 1,
+      "effects": [
+        [
+          39,
+          40
+        ],
+        [
+          41,
+          15
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          62,
+          15
+        ],
+        [
+          74,
+          3
+        ]
+      ],
+      "about": [
+        "Governance as a republic where statespigs rule in the name of the people.",
+        "Управление как республика, где государственные деятели правят от имени народа."
+      ],
+      "policies": [
+        20
+      ],
+      "capital": 243,
+      "coins": 100
+    },
+    "6": {
+      "category": 2,
+      "effects": [
+        [
+          51,
+          true
+        ],
+        [
+          4,
+          true
+        ],
+        [
+          6,
+          75
+        ],
+        [
+          2,
+          50
+        ]
+      ],
+      "en": "Gift economy",
+      "ru": "Экономика подарков",
+      "need": [],
+      "about": [
+        "A mode of exchange where valuables are not traded or sold, but rather given without an explicit agreement for immediate or future reward.",
+        "Режим обмена, в котором ценности не торгуются или продаются, а предоставляются без явного соглашения о немедленных или будущих вознаграждениях."
+      ],
+      "policies": [
+        32
+      ]
+    },
+    "7": {
+      "category": 2,
+      "effects": [
+        [
+          5,
+          20
+        ],
+        [
+          6,
+          -20
+        ],
+        [
+          66,
+          -5
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "about": [
+        "Immediate and reciprocal exchange of goods or services of equivalent value.",
+        "Немедленный и взаимный обмен эквивалентными ценностями."
+      ],
+      "replaces": 6
+    },
+    "8": {
+      "category": 2,
+      "effects": [
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          66,
+          -10
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          6,
+          -20
+        ],
+        [
+          73,
+          -15
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "about": [
+        "Having a reference valuable to facilitate exchanges and use as a unit for value measurement.",
+        "Для упрощения обмена, наличие назначенного товара, относительно которого производится отсчет ценности других товаров."
+      ],
+      "policies": [
+        7
+      ]
+    },
+    "9": {
+      "category": 2,
+      "effects": [
+        [
+          5,
+          10
+        ],
+        [
+          66,
+          -10
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          6,
+          -10
+        ],
+        [
+          73,
+          -30
+        ],
+        [
+          64,
+          -30
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "about": [
+        "A state-certified currency.",
+        "Государственная сертифицированная валюта."
+      ],
+      "policies": [
+        8,
+        26
+      ],
+      "power": 10
+    },
+    "10": {
+      "category": 3,
+      "effects": [
+        [
+          34,
+          1
+        ],
+        [
+          37,
+          -10
+        ],
+        [
+          39,
+          -10
+        ]
+      ],
+      "about": [
+        "\"I rule because I am superior.\"",
+        "«Я правлю, потому что я лучше остальных»."
+      ],
+      "policies": [
+        2
+      ],
+      "power": 5,
+      "coins": 10
+    },
+    "11": {
+      "category": 3,
+      "effects": [
+        [
+          36,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          40,
+          -1
+        ],
+        [
+          42,
+          -1
+        ]
+      ],
+      "en": "Divine leader",
+      "ru": "Божественный лидер",
+      "need": [],
+      "about": [
+        "\"I rule because I am a god.\"",
+        "«Я правлю, потому что я бог»."
+      ],
+      "restricted": true
+    },
+    "12": {
+      "category": 3,
+      "effects": [
+        [
+          36,
+          1
+        ]
+      ],
+      "en": "Divine representative",
+      "ru": "Божественный представитель",
+      "need": [],
+      "about": [
+        "\"I rule because I am chosen by the gods.\"",
+        "«Я правлю, потому что я избран богами»."
+      ],
+      "restricted": true
+    },
+    "13": {
+      "category": 3,
+      "effects": [
+        [
+          42,
+          1
+        ],
+        [
+          34,
+          -2
+        ],
+        [
+          40,
+          -1
+        ],
+        [
+          38,
+          -1
+        ]
+      ],
+      "about": [
+        "\"We are the people.\"",
+        "«Я правлю для народа»."
+      ],
+      "policies": [
+        28
+      ],
+      "power": 5,
+      "coins": 25
+    },
+    "14": {
+      "category": 3,
+      "effects": [
+        [
+          40,
+          1
+        ],
+        [
+          34,
+          -1
+        ]
+      ],
+      "about": [
+        "\"We rule in the name of the people.\"",
+        "«Я правлю от имени народа»."
+      ],
+      "policies": [
+        5
+      ],
+      "power": 5,
+      "coins": 25
+    },
+    "15": {
+      "category": 2,
+      "effects": [
+        [
+          10,
+          true
+        ],
+        [
+          63,
+          -10
+        ]
+      ],
+      "about": [
+        "Organized financial charges imposed upon taxpayers by the state.",
+        "Финансовые сборы, взимаемые с налогоплательщиков государством."
+      ],
+      "policies": [
+        26
+      ],
+      "power": 5
+    },
+    "16": {
+      "category": 1,
+      "effects": [
+        [
+          12,
+          true
+        ],
+        [
+          16,
+          true
+        ],
+        [
+          33,
+          2
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          41,
+          -10
+        ]
+      ],
+      "about": [
+        "Privileges for the leadership of your government granting them a percentage of a territory's wealth by right.",
+        "Привилегии для руководства вашего правительства, предоставляющие им процент от богатств территорий по праву."
+      ],
+      "policies": [
+        2
+      ],
+      "power": 5
+    },
+    "17": {
+      "category": 2,
+      "effects": [
+        [
+          17,
+          true
+        ],
+        [
+          65,
+          true
+        ]
+      ],
+      "about": [
+        "All classes of State workers receive a fixed salary from the government for their work.",
+        "Каждый служащий из всех классов гос. работников (учителя, строители, стражники и т.д)  получает фиксированную зарплату."
+      ],
+      "policies": [
+        7
+      ],
+      "power": 5
+    },
+    "18": {
+      "category": 2,
+      "effects": [
+        [
+          27,
+          true
+        ]
+      ],
+      "en": "Representative money",
+      "ru": "Представительские деньги",
+      "need": [],
+      "about": [
+        "A currency representing a claim on a commodity instead of being a commodity itself.",
+        "Валюта, представляющая право на товар вместо того, чтобы быть самим товаром."
+      ],
+      "restricted": true,
+      "policies": [
+        8
+      ],
+      "power": 12
+    },
+    "19": {
+      "category": 2,
+      "effects": [
+        [
+          6,
+          10
+        ],
+        [
+          28,
+          true
+        ]
+      ],
+      "about": [
+        "An early form of taxation where the government seizes a portion of all agricultural goods produced on its land.",
+        "Ранняя форма налогообложения, при которой правительство конфискует часть всех сельскохозяйственных товаров, произведенных на его земле."
+      ],
+      "policies": [
+        2,
+        7
+      ],
+      "power": 5
+    },
+    "20": {
+      "category": 1,
+      "effects": [
+        [
+          48,
+          5
+        ],
+        [
+          33,
+          -6
+        ],
+        [
+          39,
+          10
+        ],
+        [
+          37,
+          4
+        ],
+        [
+          22,
+          8
+        ]
+      ],
+      "about": [
+        "An institution of Civil Servants specialized in Lawmaking.",
+        "Институт государственных служащих, специализирующийся на законотворчестве."
+      ],
+      "policies": [
+        21
+      ],
+      "capital": 242,
+      "coins": 40
+    },
+    "21": {
+      "category": 1,
+      "effects": [
+        [
+          48,
+          5
+        ],
+        [
+          33,
+          -4
+        ],
+        [
+          37,
+          4
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          25,
+          -15
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "about": [
+        "A group of statespigs holding significant public offices making and implementing decisions on policies in conjunction with one another.",
+        "Совет госсвинов, занимающих значимые государственные должности, разрабатывает и реализует решения по вопросам политики в сочетании друг с другом."
+      ],
+      "policies": [
+        2,
+        26
+      ],
+      "capital": 241,
+      "coins": 20
+    },
+    "22": {
+      "category": 4,
+      "effects": [
+        [
+          50,
+          -40
+        ],
+        [
+          5,
+          -25
+        ],
+        [
+          6,
+          40
+        ],
+        [
+          7,
+          15
+        ]
+      ],
+      "en": "Food rationing",
+      "ru": "Ограничение продовольствия",
+      "need": [],
+      "about": [
+        "The rationing of food reduces the food consumption of each porco. In times of food shortage, it helps improve everyone's access to foods.",
+        "Ограничение продовольствия (\"еда по талонам\") снижает потребление пищи каждого порко. Во время нехватки еды это помогает улучшить доступ каждого к пище."
+      ],
+      "power": 15
+    },
+    "23": {
+      "category": 4,
+      "effects": [
+        [
+          53,
+          true
+        ]
+      ],
+      "about": [
+        "An aid paid by the state to every porco of a specific class of workers increasing their income.",
+        "Помощь, выплачиваемая государством каждому порко определенного рабочего класса, увеличивая их доход."
+      ],
+      "power": 5,
+      "coins": 2
+    },
+    "24": {
+      "category": 4,
+      "effects": [
+        [
+          54,
+          true
+        ]
+      ],
+      "about": [
+        "Project researchers get paid by the state proportionally to their current wealth and no longer reduce the workforce of the buildings in which they work.",
+        "Исследователям проектов платит государство пропорционально их текущему богатству и больше не сокращается рабочая сила зданий, где они работают."
+      ],
+      "power": 5
+    },
+    "25": {
+      "category": 3,
+      "effects": [
+        [
+          57,
+          1
+        ],
+        [
+          37,
+          -5
+        ]
+      ],
+      "about": [
+        "\"I rule because I am in charge of protecting the people.\"",
+        "«Я правлю, потому что я отвечаю за защиту людей»."
+      ],
+      "power": 5,
+      "coins": 10
+    },
+    "26": {
+      "category": 1,
+      "effects": [
+        [
+          52,
+          true
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "about": [
+        "The separation of the Leader and the Government's finances, the treasury manages the finances of the Government.",
+        "Разделение финансов Лидера и правительства, казначейство управляет финансами правительства."
+      ],
+      "policies": [
+        17
+      ],
+      "capital": 240,
+      "coins": 10
+    },
+    "28": {
+      "category": 1,
+      "effects": [
+        [
+          74,
+          -2
+        ],
+        [
+          48,
+          20
+        ],
+        [
+          41,
+          50
+        ],
+        [
+          62,
+          50
+        ],
+        [
+          76,
+          50
+        ],
+        [
+          55,
+          2
+        ]
+      ],
+      "about": [
+        "Governance as a direct democracy where citizens vote and participate in governance directly, and where the majority rules without any leader or representatives.",
+        "Управление как прямая демократия, где граждане голосуют и участвуют в управлении напрямую, и где большинство правит без какого-либо лидера или представителей."
+      ],
+      "policies": [
+        44
+      ],
+      "replaces": 2,
+      "capital": 246,
+      "coins": 40
+    },
+    "29": {
+      "category": 1,
+      "effects": [
+        [
+          48,
+          5
+        ],
+        [
+          33,
+          -4
+        ],
+        [
+          37,
+          8
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "about": [
+        "A council of trusted advisors assisting the Leader in governance matters, improving the administration of the State.",
+        "Совет доверенных советников, помогающих Лидеру в вопросах управления, улучшающих управление государством."
+      ],
+      "policies": [
+        2,
+        17
+      ],
+      "capital": 238,
+      "coins": 10
+    },
+    "30": {
+      "category": 3,
+      "effects": [
+        [
+          38,
+          0.8
+        ],
+        [
+          41,
+          -10
+        ],
+        [
+          26,
+          5
+        ],
+        [
+          66,
+          10
+        ]
+      ],
+      "about": [
+        "\"I rule for the elites.\"",
+        "Я правлю для элиты."
+      ],
+      "power": 5,
+      "coins": 10
+    },
+    "31": {
+      "category": 1,
+      "effects": [
+        [
+          14,
+          true
+        ],
+        [
+          26,
+          5
+        ],
+        [
+          37,
+          15
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          41,
+          -15
+        ]
+      ],
+      "about": [
+        "Oligarchy becomes cemented as an official birthright that comes with privileges and is transmitted by heredity, securing the status of the Oligarch families.",
+        "Олигархия закрепляется как официальное право по рождению, которое сопровождается привилегиями и передается по наследству, обеспечивая статус семей олигархов."
+      ],
+      "policies": [
+        2
+      ],
+      "power": 10,
+      "coins": 20
+    },
+    "32": {
+      "category": 2,
+      "effects": [
+        [
+          6,
+          5
+        ],
+        [
+          61,
+          true
+        ]
+      ],
+      "en": "Forced labor",
+      "ru": "Принудительный труд.",
+      "need": [],
+      "about": [
+        "All actives owe a portion of their time to the Government as forced labor.",
+        "Все свины обязаны выделять часть своего времени правительству в качестве принудительного труда."
+      ],
+      "power": 5
+    },
+    "33": {
+      "category": 1,
+      "effects": [
+        [
+          23,
+          true
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          39,
+          -10
+        ],
+        [
+          41,
+          -10
+        ]
+      ],
+      "about": [
+        "Offering gifts and payments to gain political support from influent Oligarchs.",
+        "Предлагая подарки и выплаты, чтобы получить политическую поддержку от влиятельных олигархов."
+      ],
+      "policies": [
+        2
+      ],
+      "capital": 237,
+      "power": 3
+    },
+    "34": {
+      "category": 1,
+      "effects": [
+        [
+          25,
+          -20
+        ],
+        [
+          74,
+          3
+        ]
+      ],
+      "about": [
+        "Government officials sent to subordinate territories to represent the State and improve control, communication and management.",
+        "Правительственные чиновники направляются на подчиненные территории, чтобы представлять государство и улучшать контроль, связь и управление."
+      ],
+      "power": 25,
+      "coins": 100
+    },
+    "35": {
+      "category": 4,
+      "effects": [
+        [
+          6,
+          -2
+        ]
+      ],
+      "about": [
+        "Justice is dealt by a council gathering all the family leaders of the tribe (enables Tribal council buildings).",
+        "Правосудие вершится советом, собирающим всех семейных лидеров племени (позволяет строить племенные советы)."
+      ],
+      "power": 5
+    },
+    "36": {
+      "category": 4,
+      "effects": [
+        [
+          6,
+          -6
+        ]
+      ],
+      "about": [
+        "Justice is dealt by a written code of laws enforced by Magistrates (enables Magistrate buildings).",
+        "Правосудие осуществляется в соответствии с письменным кодексом законов, применяемым магистратами (включая здания магистратов)."
+      ],
+      "replaces": 35,
+      "power": 15,
+      "coins": 30
+    },
+    "37": {
+      "category": 1,
+      "effects": [
+        [
+          48,
+          5
+        ],
+        [
+          33,
+          5
+        ],
+        [
+          37,
+          15
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          62,
+          -20
+        ]
+      ],
+      "about": [
+        "Favoritism granted to the Leader's relatives for position of power in the society resulting in more loyal Oligarchs at the cost of increased conflict.",
+        "Фаворитизм, предоставляемый родственникам Лидера за власть в обществе, приводит к появлению более лояльных олигархов ценой усиления конфликта."
+      ],
+      "capital": 237
+    },
+    "38": {
+      "category": 4,
+      "effects": [
+        [
+          69,
+          100
+        ],
+        [
+          62,
+          -30
+        ],
+        [
+          68,
+          -30
+        ],
+        [
+          41,
+          -30
+        ]
+      ],
+      "about": [
+        "Patrols of soldiers break in random homes at night to ransack and territorize the population so that they live in fear and constant reminder of the army's presence.",
+        "Патрули солдат врываются ночью в случайные дома, чтобы обыскивать и территориализировать население, чтобы оно жило в страхе и постоянном напоминании о присутствии армии."
+      ],
+      "power": 5,
+      "coins": 10
+    },
+    "39": {
+      "category": 4,
+      "effects": [
+        [
+          70,
+          10
+        ],
+        [
+          62,
+          -10
+        ],
+        [
+          68,
+          -10
+        ],
+        [
+          41,
+          -10
+        ],
+        [
+          67,
+          5
+        ]
+      ],
+      "about": [
+        "The practice of proceeding to summary public executions of people for petty crimes to serve as an example and instigate fear into the population.",
+        "Практика проведения суммарных публичных казней людей за мелкие преступления служит примером и вселяет страх в население."
+      ],
+      "power": 5
+    },
+    "40": {
+      "category": 2,
+      "effects": [
+        [
+          71,
+          30
+        ],
+        [
+          56,
+          -10
+        ],
+        [
+          70,
+          -20
+        ],
+        [
+          67,
+          10
+        ]
+      ],
+      "about": [
+        "A corrupted government looks the other way while organized gangs of bandits extort the population, in exchange for a fair share of their spoils.",
+        "Коррумпированное правительство смотрит в другую сторону, в то время как организованные банды бандитов вымогают деньги у населения в обмен на справедливую долю своей добычи."
+      ],
+      "policies": [
+        2,
+        7
+      ],
+      "power": 5
+    },
+    "41": {
+      "category": 4,
+      "effects": [
+        [
+          72,
+          -10
+        ]
+      ],
+      "about": [
+        "Indesirables of the community are banished from the city, never to return and leaving their family to a precarious existence.",
+        "Несокрушимые члены общины изгнаны из города, чтобы никогда не возвращаться и оставить свою семью на ненадежное существование."
+      ],
+      "power": 8
+    },
+    "42": {
+      "category": 4,
+      "effects": [
+        [
+          37,
+          5
+        ],
+        [
+          6,
+          -5
+        ],
+        [
+          67,
+          15
+        ]
+      ],
+      "about": [
+        "The right to pursue Blood feuds: retaliatory violence by the relatives of someone who has been killed, wronged or dishonored against the culprits or their relatives.",
+        "Право на кровную месть: ответное насилие со стороны родственников кого-либо, кто был убит, оскорблен или обесчещен, в отношении виновных или их родственников."
+      ],
+      "power": 1
+    },
+    "43": {
+      "category": 4,
+      "effects": [
+        [
+          37,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          41,
+          -10
+        ]
+      ],
+      "about": [
+        "The rich can escape their forced labor duties by paying another -usually the poor- to fulfill it on their place.",
+        "Богатые могут избежать своих принудительных трудовых обязанностей, заплатив другому - обычно бедному - за то, чтобы он выполнил их вместо них."
+      ],
+      "policies": [
+        32
+      ],
+      "power": 3
+    },
+    "44": {
+      "category": 1,
+      "effects": [
+        [
+          74,
+          -3
+        ],
+        [
+          62,
+          50
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          75,
+          2
+        ],
+        [
+          6,
+          -20
+        ],
+        [
+          66,
+          -20
+        ],
+        [
+          77,
+          true
+        ]
+      ],
+      "about": [
+        "Governance centralized and organized around a single city.",
+        "Централизованное правительство организованное для управления одним единственным городом."
+      ],
+      "coins": 10
+    },
+    "45": {
+      "category": 2,
+      "effects": [
+        [
+          79,
+          true
+        ]
+      ],
+      "ru": "Субсидирование цен",
+      "about": [
+        "The state caps the price of chosen resources in its territories and pays producers the difference from the treasury, making goods affordable to the population at the cost of state expenses and administration.",
+        "Государство ограничивает цену выбранных товаров на своих территориях и выплачивает производителям разницу из казны."
+      ],
+      "policies": [
+        8
+      ],
+      "power": 15
+    }
+  },
+  "effects": {
+    "48": {
+      "en": "State Power",
+      "ru": "Власть",
+      "type": 1,
+      "about": [
+        "Modifies the amount of State Power",
+        "изменяет силу власти"
+      ]
+    },
+    "18": {
+      "en": "capital administration",
+      "ru": "Администрация столицы",
+      "type": 1,
+      "about": [
+        "Modifies administration in the capital",
+        "изменяет администрацию в столице"
+      ]
+    },
+    "6": {
+      "en": "population conflict",
+      "ru": "конфликт населения",
+      "type": 2,
+      "about": [
+        "Modifies conflict of population",
+        "изменяет конфликтность населения"
+      ]
+    },
+    "42": {
+      "en": "importance of People's approval",
+      "ru": "Важность одобрения народа",
+      "type": 1,
+      "about": [
+        "How the people's approval factor affects Legitimacy.",
+        "Как фактор одобрения народа влияет на легитимность."
+      ]
+    },
+    "41": {
+      "en": "People's approval",
+      "ru": "Одобрение народа",
+      "type": 1,
+      "about": [
+        "How much the people approves the current governance.",
+        "Насколько люди одобряют нынешнее управление."
+      ]
+    },
+    "74": {
+      "en": "Expansion Points",
+      "ru": "Очки расширения",
+      "type": 1,
+      "about": [
+        "Modifies the amount of Expansion Points",
+        "Изменяет количество очков расширения"
+      ]
+    },
+    "33": {
+      "en": "Leader superiority",
+      "ru": "превосходство лидера",
+      "type": 1,
+      "about": [
+        "The amount of respect, power and influence the Leader has personally.",
+        "изменяет Легитимность за счёт превосходства лидера"
+      ]
+    },
+    "38": {
+      "en": "importance of Oligarchy",
+      "ru": "Важность олигархии",
+      "type": 1,
+      "about": [
+        "How the support of Oligarchy factor affects Legitimacy.",
+        "Как поддержка фактора олигархии влияет на легитимность."
+      ]
+    },
+    "21": {
+      "en": "Leader",
+      "ru": "Столичные лидеры",
+      "type": 1,
+      "about": [
+        "adds Leader in the capital",
+        "лидеры в столице"
+      ]
+    },
+    "22": {
+      "en": "capital Oligarchs",
+      "ru": "Столичная знать",
+      "type": 1,
+      "about": [
+        "adds Oligarchs in the capital",
+        "знать в столице"
+      ]
+    },
+    "24": {
+      "en": "multiple cities",
+      "ru": "Несколько городов.",
+      "type": 0,
+      "about": [
+        "Allows to grow non-capital regions beyond the Village status.",
+        "Позволяет региональным центрам, не являющимся столицами, подниматься выше статуса деревни."
+      ]
+    },
+    "37": {
+      "en": "Oligarchy's support",
+      "ru": "Поддержка олигархии",
+      "type": 1,
+      "about": [
+        "The amount of power and support from the Oligarchy.",
+        "Количество власти и поддержки со стороны Олигархии."
+      ]
+    },
+    "26": {
+      "en": "regional Oligarchs",
+      "ru": "Местная знать",
+      "type": 1,
+      "about": [
+        "adds Oligarchs in every region center",
+        "знатных на территории"
+      ]
+    },
+    "66": {
+      "en": "waste",
+      "ru": "Потери",
+      "type": 2,
+      "about": [
+        "Affects waste rate in all territories.",
+        "Влияет на количество потерь на всех территориях."
+      ]
+    },
+    "78": {
+      "en": "region claiming",
+      "ru": "фабрикация прав на региональные центры",
+      "type": 0,
+      "about": [
+        "Allows to fabricate claims on whole regions: the regional center and the other territories of the region belonging to the same state.",
+        "Позволяет фабриковать права (клаймы) на не-столичные региональные центры соседних регионов."
+      ]
+    },
+    "25": {
+      "en": "subordinates maintenance",
+      "ru": "Обслуживание подчиненных",
+      "type": 2,
+      "about": [
+        "Modifies the State Power maintenance cost of Nation subordinates.",
+        "Изменяет стоимость содержания государственной власти для подчиненных нации."
+      ]
+    },
+    "39": {
+      "en": "Representatives's support",
+      "ru": "Поддержка представителей",
+      "type": 1,
+      "about": [
+        "The amount of power and support from representatives of the People.",
+        "Количество власти и поддержки со стороны представителей народа."
+      ]
+    },
+    "62": {
+      "en": "population's Culture",
+      "ru": "Культура населения",
+      "type": 2,
+      "about": [
+        "Modifies Culture production of population",
+        "Изменяет производство культуры населения"
+      ]
+    },
+    "51": {
+      "en": "no money",
+      "ru": "Нет денег",
+      "type": 0,
+      "about": [
+        "There is no form of storable money.",
+        "Нет формы хранимых денег."
+      ]
+    },
+    "4": {
+      "en": "automatic distribution",
+      "ru": "автоматическое распространение",
+      "type": 0,
+      "about": [
+        "All resources are automatically available to the entire population and there is no need for distributors",
+        "все ресурсы автоматически доступны всему населению и в посредниках нет необходимости"
+      ]
+    },
+    "2": {
+      "en": "forced labor",
+      "ru": "принудительный труд",
+      "type": 2,
+      "about": [
+        "modifies the efficiency of forced labor.",
+        "Изменяет кол-во принудительного труда"
+      ]
+    },
+    "5": {
+      "en": "building efficiency",
+      "ru": "эффективность строений",
+      "type": 2,
+      "about": [
+        "Modifies the efficiency of buildings",
+        "модифицирует эффективность строений"
+      ]
+    },
+    "20": {
+      "en": "territory administration",
+      "ru": "Администрация территории",
+      "type": 1,
+      "about": [
+        "Modifies administration in every territory",
+        "Изменяет администрацию каждой территории"
+      ]
+    },
+    "3": {
+      "en": "dynamic prices",
+      "ru": "динамические цены",
+      "type": 0,
+      "about": [
+        "Resources and valuables have dynamic prices based on the supply and demand of the population",
+        "цены на ресурсы и ценности зависят от спроса населения и предложения"
+      ]
+    },
+    "73": {
+      "en": "forced labor tolerance",
+      "ru": "Терпимость к принудительному труду",
+      "type": 2,
+      "about": [
+        "Modifies the Loyalty penalty in territories caused by forced labor.",
+        "Изменяет штраф за лояльность на территориях, вызванных принудительным трудом."
+      ]
+    },
+    "64": {
+      "en": "leader contributions",
+      "ru": "Вклад лидера",
+      "type": 2,
+      "about": [
+        "Modifies the amount of monies earned from the Leader's Wealth",
+        "Изменяет количество денег, полученных от богатства лидера."
+      ]
+    },
+    "34": {
+      "en": "importance of the Leader's superiority",
+      "ru": "важность превосходства лидера",
+      "type": 1,
+      "about": [
+        "How the Leader's superiority factor affects Legitimacy",
+        "как сильно превосходство лидера влияет на Легитимность"
+      ]
+    },
+    "36": {
+      "en": "importance of religion",
+      "ru": "важность религиозности",
+      "type": 1,
+      "about": [
+        "How the religious support factor affects Legitimacy",
+        "как сильно религиозность влияет на Легитимность"
+      ]
+    },
+    "40": {
+      "en": "importance of representatives power",
+      "ru": "Важность власти представителей",
+      "type": 1,
+      "about": [
+        "How much the Representative's support factor affects Legitimacy.",
+        "Насколько фактор поддержки Представителя влияет на Легитимность."
+      ]
+    },
+    "10": {
+      "en": "income tax",
+      "ru": "подоходный налог",
+      "type": 0,
+      "about": [
+        "A tax applied to all the incomes of the population in the territory",
+        "налог, налагаемый на все доходы населения территории"
+      ]
+    },
+    "63": {
+      "en": "privileges tolerance",
+      "ru": "Привилегии во вред лояльности",
+      "type": 2,
+      "about": [
+        "Modifies the Loyalty penalty in territories caused by privileges.",
+        "Изменяет штраф за лояльность на территориях, вызванный привилегиями."
+      ]
+    },
+    "12": {
+      "en": "Leader's privileges",
+      "ru": "Привилегии лидеров",
+      "type": 0,
+      "about": [
+        "The leader gets a share of the capital's produced wealth as privileges.",
+        "Лидеры получают часть богатства территории в качестве привилегии"
+      ]
+    },
+    "16": {
+      "en": "Officials privileges",
+      "ru": "Привилегии Чиновников",
+      "type": 0,
+      "about": [
+        "The Officials class gets a share of the territory's produced wealth as privileges.",
+        "Класс чиновников получают долю богатства территории в качестве привилегий."
+      ]
+    },
+    "17": {
+      "en": "Officials salary",
+      "ru": "Зарплата Чиновников",
+      "type": 0,
+      "about": [
+        "Officials get a salary paid directly by the government.",
+        "Госслужащие получают зарплату от государства"
+      ]
+    },
+    "65": {
+      "en": "State worker salaries",
+      "ru": "Зарплата гос. работников",
+      "type": 0,
+      "about": [
+        "All population classes of State workers get a salary paid directly by the government.",
+        "Государственные служащие всех категорий населения получают заработную плату, выплачиваемую непосредственно государством."
+      ]
+    },
+    "27": {
+      "en": "Wealth from precious metals",
+      "ru": "богатство из драгметаллов",
+      "type": 0,
+      "about": [
+        "increases the wealth of all territories for each unit of precious metals (gold and silver) in storages",
+        "увеличивает богатство всех территорий за каждую единицу драг. металлов (золота и серебра) на складах"
+      ]
+    },
+    "28": {
+      "en": "agricultural levies",
+      "ru": "Cельскохозяйственные сборы",
+      "type": 0,
+      "about": [
+        "A portion of all produced agricultural goods and livestock is seized by the government as a tax.",
+        "Часть всей производимой сельскохозяйственной продукции и домашнего скота изымается государством в качестве налога."
+      ]
+    },
+    "50": {
+      "en": "food consumption",
+      "ru": "потребление еды",
+      "type": 2,
+      "about": [
+        "Affects the amount of food required by porcos to satisfy their need for food",
+        "влияет на количество продовольствия, требующееся свинам, чтобы удовлетворить потребность в еде"
+      ]
+    },
+    "7": {
+      "en": "population stress",
+      "ru": "стресс населения",
+      "type": 2,
+      "about": [
+        "Modifies the stress of the population",
+        "изменяет стресс населения"
+      ]
+    },
+    "53": {
+      "en": "subvention",
+      "ru": "Пособие",
+      "type": 0,
+      "about": [
+        "A government aid given to each worker of a specified social class, to increase their income",
+        "помощь от государства, выделяемая каждому работнику конкретного социального класса, чтобы увеличить их доходы"
+      ]
+    },
+    "54": {
+      "en": "paid researchers",
+      "ru": "Оплачиваемые исследователи",
+      "type": 0,
+      "about": [
+        "Researchers get paid and no longer reduce the workforce of the buildings where they work.",
+        "Исследователям платят и они больше не снижают производительность зданий, где работают."
+      ]
+    },
+    "57": {
+      "en": "importance of the military",
+      "ru": "важность военной силы",
+      "type": 1,
+      "about": [
+        "How the military support affects Legitimacy",
+        "как сильно военная сила влияет на Легитимность"
+      ]
+    },
+    "52": {
+      "en": "separation of funds",
+      "ru": "Разделение фондов",
+      "type": 0,
+      "about": [
+        "The treasury of the government and the private properties of the Leader are now two separated things.",
+        "Государственная казна и частная собственность Вождя - это две отдельные вещи."
+      ]
+    },
+    "55": {
+      "en": "Leader's treasury contribution",
+      "ru": "Личный вклад лидера",
+      "type": 0,
+      "about": [
+        "The leader can contribute to the government's finances with his own wealth (this reduces his wealth).",
+        "Лидер может вкладывать в казну своё собственное богатство (уменьшая его)"
+      ]
+    },
+    "76": {
+      "en": "military support",
+      "ru": "военная поддержка",
+      "type": 2,
+      "about": [
+        "Modifies the military support capacity of territories.",
+        "Меняет размер военной поддержки территорий."
+      ]
+    },
+    "14": {
+      "en": "Oligarchic privileges",
+      "ru": "Привилегии знати",
+      "type": 0,
+      "about": [
+        "Oligarchs get a share of the territory wealth as a privilege.",
+        "Знать получает часть богатства территории в качестве привилегии"
+      ]
+    },
+    "61": {
+      "en": "forced labor",
+      "ru": "принудительный труд",
+      "type": 0,
+      "about": [
+        "Percentage of time Actives owe to the State as forced labor, at the detriment of building efficiency.",
+        "Процент времени, в течение которого свины обязаны заниматься общественными работами (трудом) в ущерб эффективности производства."
+      ]
+    },
+    "23": {
+      "en": "bribes",
+      "ru": "Взятки",
+      "type": 0,
+      "about": [
+        "Gifts and bribes paid to the Oligarch class, increasing their wealth and favoring their support.",
+        "Подарки и взятки, выплачиваемые классу олигархов, увеличивают их богатство и способствуют их поддержке."
+      ]
+    },
+    "69": {
+      "en": "State troops authority",
+      "ru": "Управление государственных войск",
+      "type": 2,
+      "about": [
+        "Modifies the authority of State troops affecting the Loyalty of all territories.",
+        "Изменяет власть государственных войск, влияя на лояльность всех территорий."
+      ]
+    },
+    "68": {
+      "en": "population's Life Quality",
+      "ru": "Качество жизни населения",
+      "type": 2,
+      "about": [
+        "Modifies the Life Quality of population",
+        "Изменяет качество жизни населения"
+      ]
+    },
+    "70": {
+      "en": "authority",
+      "ru": "Власть",
+      "type": 1,
+      "about": [
+        "Modifies the Loyalty from authority in all territories.",
+        "Изменяет лояльность от власти на всех территориях."
+      ]
+    },
+    "67": {
+      "en": "murders rate",
+      "ru": "Процент убийств",
+      "type": 2,
+      "about": [
+        "Modifies the percentage of population dying from violence per generation.",
+        "Изменяет процент населения, умирающего от насилия, в расчете на поколение."
+      ]
+    },
+    "71": {
+      "en": "extortion",
+      "ru": "Вымогательство",
+      "type": 2,
+      "about": [
+        "Population income stolen or robbed by criminals, half of which is then funneled into the Treasury as 'taxes'.",
+        "Доходы населения украдены или ограблены преступниками, половина которых затем направляется в казначейство в качестве «налогов»."
+      ]
+    },
+    "56": {
+      "en": "Military support",
+      "ru": "защитник народа",
+      "type": 1,
+      "about": [
+        "The amount of power and support from the military.",
+        "изменяет Легитимность за счёт военной силы"
+      ]
+    },
+    "72": {
+      "en": "population conflict",
+      "ru": "конфликт населения",
+      "type": 1,
+      "about": [
+        "Modifies conflict of population",
+        "изменяет конфликтность населения"
+      ]
+    },
+    "75": {
+      "en": "capital countryside",
+      "ru": "региональные территории столицы",
+      "type": 1,
+      "about": [
+        "Increases the maximum amount of Countryside territories of the capital.",
+        "Увеличивает максимальное количество региональных территорий в Столице."
+      ]
+    },
+    "77": {
+      "en": "single region limit",
+      "ru": "Лимит в один регион",
+      "type": 0,
+      "about": [
+        "Only allows for a single region center (the capital).",
+        "Разрешается иметь только один город или региональный центр (только Столица)."
+      ]
+    },
+    "79": {
+      "en": "price subsidies",
+      "ru": "Субсидирование цен",
+      "type": 0,
+      "about": [
+        "Allows setting subsidized prices on resources in each territory: the state pays the difference with the natural price",
+        "Позволяет устанавливать субсидируемые цены на ресурсы в каждой территории."
+      ]
+    }
+  }
+}

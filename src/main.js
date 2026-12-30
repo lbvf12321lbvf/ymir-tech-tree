@@ -51,6 +51,7 @@ function jumpToTech(id) {
 function switchLanguage() {
   toggleLanguage();
   translate(filter);
+  labelReference();
   layout();
   detail();
   apply();
@@ -67,6 +68,19 @@ async function prepareNeeds() {
 onIntent($('needs'), async () => (await prepareNeeds()).preload());
 $('needs').onclick = async () => (await prepareNeeds()).open();
 const openRoster = createRoster({ onResearch: jumpToTech, onLanguage: switchLanguage });
+function labelReference() {
+  const button = $('reference');
+  button.title = button.lastElementChild.textContent = tr('Reference', 'Справочник');
+  button.setAttribute('aria-label', button.title);
+}
+let reference;
+function prepareReference() {
+  return (reference ??= import('./reference.js').then(({ createReference }) =>
+    createReference({ onResearch: jumpToTech, onWarrior: openRoster, onLanguage: switchLanguage }),
+  ));
+}
+onIntent($('reference'), prepareReference);
+$('reference').onclick = async () => (await prepareReference())();
 function ancestry(id) {
   const set = new Set();
   function add(i) {
@@ -152,8 +166,8 @@ function layout() {
     el.setAttribute('aria-label', localName(t) + ' · ' + cats[t.category]);
     world.append(el);
     t.el = el;
-    el.onpointerenter = (e) => {
-      if (e.pointerType === 'mouse' && !drag) {
+    el.onpointerenter = el.onpointermove = (e) => {
+      if (e.pointerType === 'mouse' && !drag && !moving && preview !== t) {
         peek(t);
         prepareCard(t);
         if (!selected) {
@@ -196,7 +210,7 @@ function layout() {
 }
 
 edges.onpointermove = (e) => {
-  if (drag || e.pointerType !== 'mouse') return;
+  if (drag || moving || e.pointerType !== 'mouse') return;
   const l = links[e.target.dataset.line];
   if (!l) return;
   const tip = $('tip');
@@ -293,19 +307,56 @@ function scaleTree() {
     else t.el.removeAttribute('title');
   }
 }
-// Coalesce high-frequency wheel and pointer events into one paint per frame.
-let pendingFrame = 0;
+// While input is continuous, transform the whole tree once per frame.
+let pendingFrame = 0,
+  settleTimer = 0,
+  moving = false;
 function requestPaint() {
-  if (!pendingFrame) pendingFrame = requestAnimationFrame(apply);
+  if (!moving) {
+    moving = true;
+    clearTimeout(prepareTimer);
+    peek(null);
+    if (hover || edgeFocus) {
+      edgeFocus = hover = null;
+      $('tip').hidden = true;
+      paint();
+    }
+  }
+  clearTimeout(settleTimer);
+  settleTimer = setTimeout(() => {
+    moving = false;
+    // Snap back to pixel-aligned labels and the right level of detail.
+    if (lastScale !== z) apply();
+  }, 125);
+  if (!pendingFrame)
+    pendingFrame = requestAnimationFrame(() => {
+      pendingFrame = 0;
+      // Rebase extreme gestures so tiny overview markers don't grow into large blank cards.
+      if (z > 3 * lastScale || (z < 0.15 && lastScale >= 0.39)) scaleTree();
+      renderView();
+    });
 }
 function apply() {
+  clearTimeout(settleTimer);
+  moving = false;
   if (pendingFrame) cancelAnimationFrame(pendingFrame);
   pendingFrame = 0;
-  // Only explicit navigation actions center the tree, even when it fits the viewport.
   scaleTree();
-  world.style.transform = 'translate(' + Math.round(x) + 'px,' + Math.round(y) + 'px)';
+  renderView();
+}
+function renderView() {
+  const factor = z / lastScale;
+  world.style.transform =
+    'translate3d(' +
+    Math.round(x) +
+    'px,' +
+    Math.round(y) +
+    'px,0)' +
+    (factor === 1 ? '' : ' scale(' + factor + ')');
   if (preview) peek(preview);
-  $('scale').textContent = Math.round(z * 100) + '%';
+  const scale = $('scale'),
+    percent = Math.round(z * 100) + '%';
+  if (scale.textContent !== percent) scale.textContent = percent;
   if (!branch && !near) positionAges();
   map();
 }
@@ -433,7 +484,7 @@ function positionAges() {
     const name = short ? shortAges[i] : eras[i];
     if (label.textContent !== name) label.textContent = name;
     label.classList.toggle('short', short);
-    label.style.left = left + 'px';
+    label.style.transform = overview ? '' : 'translateX(' + Math.round(left) + 'px)';
     return span;
   });
   const visible = labels.map((label, i) => overview || spans[i] >= label.offsetWidth + 2);
@@ -570,7 +621,7 @@ $('details').onclick = (e) => {
   if (b) pick(+b.dataset.target);
 };
 document.addEventListener('keydown', (e) => {
-  if ($('help').open || $('roster').open || $('consumption').open) return;
+  if ($('help').open || $('roster').open || $('consumption').open || $('library').open) return;
   if (e.key === 'Escape') {
     if (!$('results').hidden) {
       $('results').hidden = true;
@@ -603,7 +654,6 @@ document.addEventListener('keydown', (e) => {
   moved = false;
 });
 function panBy(dx, dy) {
-  peek(null);
   x += dx;
   y += dy;
   requestPaint();
@@ -672,11 +722,6 @@ window.addEventListener('pointermove', (e) => {
   }
   if (!moved && Math.abs(u) + Math.abs(v) < 5) return;
   if (!view.hasPointerCapture(e.pointerId)) view.setPointerCapture(e.pointerId);
-  if (!moved && (edgeFocus || hover)) {
-    edgeFocus = hover = null;
-    $('tip').hidden = true;
-    paint();
-  }
   moved = true;
   view.classList.add('grabbing');
   x = drag.l + u;

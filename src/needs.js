@@ -77,6 +77,43 @@ export function createNeeds({ onResearch, onLanguage }) {
     sort = 'need',
     descending = false,
     units = 1;
+  const checked = new Set();
+  const population = $('population');
+  function updatePlan() {
+    $('clearPlan').hidden = !checked.size;
+    const count = population.valueAsNumber;
+    const valid = population.validity.valid && Number.isSafeInteger(count) && count > 0;
+    const groups = new Map();
+    for (const id of checked) {
+      const need = items[id].need;
+      groups.set(need, (groups.get(need) || 0) + 1);
+    }
+    // Divide each need independently. A ration serves one person.
+    for (const cell of list.querySelectorAll('[data-quantity]')) {
+      const id = cell.dataset.quantity;
+      if (!checked.has(id)) {
+        cell.textContent = '';
+        continue;
+      }
+      const row = items[id];
+      cell.textContent = valid
+        ? numberText(Math.ceil(count / (groups.get(row.need) * row.rations)))
+        : '—';
+    }
+  }
+  population.oninput = updatePlan;
+  function clearSelection() {
+    checked.clear();
+    for (const box of list.querySelectorAll('input[data-plan]')) box.checked = false;
+    updatePlan();
+  }
+  list.onchange = (e) => {
+    const id = e.target.dataset.plan;
+    if (!id) return;
+    if (e.target.checked) checked.add(id);
+    else checked.delete(id);
+    updatePlan();
+  };
   function matching() {
     const q = norm(search.value);
     const compare = (a, b) => label(a).localeCompare(label(b), tr('en', 'ru'));
@@ -159,25 +196,40 @@ export function createNeeds({ onResearch, onLanguage }) {
           '</button>',
       )
       .join('');
-    $('goodsHead').innerHTML = [
-      ['name', tr('Goods & services', 'Товары и услуги')],
-      ['rations', tr('People / unit', 'Чел. / ед.')],
-      ['quality', tr('Quality', 'Качество')],
-    ]
-      .map(
-        ([id, text]) =>
-          '<button data-sort="' +
-          id +
-          '">' +
-          text +
-          (id === sort ? (descending ? ' ↓' : ' ↑') : '') +
-          '</button>',
-      )
-      .join('');
+    $('goodsHead').innerHTML =
+      [
+        ['name', tr('Goods & services', 'Товары и услуги')],
+        ['rations', tr('People / unit', 'Чел. / ед.')],
+        ['quality', tr('Quality', 'Качество')],
+      ]
+        .map(
+          ([id, text]) =>
+            '<button data-sort="' +
+            id +
+            '">' +
+            text +
+            (id === sort ? (descending ? ' ↓' : ' ↑') : '') +
+            '</button>',
+        )
+        .join('') +
+      '<span class="needed">' +
+      tr('Needed', 'Нужно') +
+      '</span><button id="clearPlan" hidden>×</button>';
+    const clear = $('clearPlan');
+    clear.title = tr('Clear selection', 'Снять все отметки');
+    clear.setAttribute('aria-label', clear.title);
+    clear.onclick = clearSelection;
     list.innerHTML =
       filtered
         .map(
           (row) =>
+            '<div class="goodsRow"><label class="markGood"><input type="checkbox" data-plan="' +
+            row.id +
+            '" aria-label="' +
+            esc(label(row)) +
+            '"' +
+            (checked.has(row.id) ? ' checked' : '') +
+            '></label>' +
             '<button class="good" data-good="' +
             row.id +
             '" aria-pressed="' +
@@ -192,14 +244,18 @@ export function createNeeds({ onResearch, onLanguage }) {
             row.rations +
             '</b><b>' +
             numberText(row.quality) +
-            '</b></button>',
+            '</b><b class="needed" data-quantity="' +
+            row.id +
+            '" aria-live="polite"></b></button></div>',
         )
         .join('') || '<p class="empty">' + tr('No matches', 'Ничего не найдено') + '</p>';
+    updatePlan();
     if (reset) list.scrollTop = 0;
     watch();
     renderCard(active);
   }
   function localize() {
+    $('popLabel').textContent = tr('Population', 'Население');
     $('needsTitle').textContent = tr('Population needs', 'Потребности населения');
     $('needsLang').textContent = tr('RU', 'EN');
     $('needsBack').setAttribute('aria-label', tr('Back to list', 'К списку'));

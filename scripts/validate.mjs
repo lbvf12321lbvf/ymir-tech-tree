@@ -1,3 +1,4 @@
+import reference from '../data/reference.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { data, by, nodes, marks } from '../src/catalog.js';
@@ -124,6 +125,9 @@ console.log(
   Object.keys(consumption.categories).length,
   'needs',
 );
+for (const group of [reference.buildings, reference.resources]) {
+  for (const row of Object.values(group)) if (row.img) image(row.img);
+}
 const actual = new Set(
   readdirSync('assets', { recursive: true })
     .filter((p) => /\.(png|webp)$/.test(p))
