@@ -1,6 +1,7 @@
 import { onIntent, warmImages, observeImages } from '../artwork.js';
 import { data, by, army } from '../catalog.js';
 import { $, esc, localName, norm, tr } from '../ui.js';
+import { duelRows } from './duel-view.js';
 import { attributes, compareRows } from './stats.js';
 import {
   research,
@@ -172,6 +173,7 @@ export function createRoster({ onResearch, onLanguage }) {
     if (comparison) {
       if (id === comparison.a.id) return;
       comparison.b = army.get(id);
+      comparison.distance = 0;
       renderComparison();
     } else showUnit(army.get(id));
     roster.classList.add('reading');
@@ -229,10 +231,16 @@ export function createRoster({ onResearch, onLanguage }) {
     const b = e.target.closest('[data-unit]');
     if (b) focusUnit(+b.dataset.unit);
   };
+  card.onchange = (e) => {
+    if (e.target.id !== 'duelRange') return;
+    comparison.distance = Number(e.target.value);
+    renderComparison();
+    $('duelRange').focus({ preventScroll: true });
+  };
   card.onclick = (e) => {
     const tab = e.target.closest('[data-compare-view]');
     if (tab) {
-      comparison.gear = tab.dataset.compareView === 'gear';
+      comparison.view = tab.dataset.compareView;
       renderComparison();
       card.querySelector('[data-compare-view][aria-pressed=true]').focus({ preventScroll: true });
       return;
@@ -257,7 +265,7 @@ export function createRoster({ onResearch, onLanguage }) {
     onResearch(+b.dataset.target);
   };
   function startCompare() {
-    comparison = { a: army.get(activeUnit), b: null };
+    comparison = { a: army.get(activeUnit), b: null, view: 'stats', distance: 0 };
     roster.classList.add('comparing');
     roster.classList.remove('reading');
     unitCat = 0;
@@ -320,13 +328,17 @@ export function createRoster({ onResearch, onLanguage }) {
       esc(localName(u)) +
       '</span></th>';
     const swap = tr('Swap warriors', 'Поменять местами');
-    const gear = !!comparison.gear;
+    const { view, distance } = comparison;
+    const duel = view === 'duel';
+    const gear = view === 'gear';
     card.innerHTML =
       '<div class="statHead compareTools"><button data-compare-view="stats" aria-pressed="' +
-      !gear +
+      (view === 'stats') +
       '">' +
       tr('Stats', 'Параметры') +
-      '</button><button data-compare-view="gear" aria-pressed="' +
+      '</button><button data-compare-view="duel" aria-pressed="' +
+      duel +
+      '">1×1</button><button data-compare-view="gear" aria-pressed="' +
       gear +
       '">' +
       tr('Gear & tech', 'Экипировка и техи') +
@@ -338,18 +350,20 @@ export function createRoster({ onResearch, onLanguage }) {
       '" aria-label="' +
       swap +
       '"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="./assets/ui.svg#swap"></use></svg></button>' +
-      tr('Per unit', 'На бойца') +
+      (duel ? tr('Duel estimate', 'Прогноз 1×1') : tr('Per unit', 'На бойца')) +
       '</th>' +
       head(a) +
       head(b) +
       '</tr>' +
-      pairCosts(a, b, costs.slice(0, 1)) +
-      '</thead><tbody class="costRows">' +
-      pairCosts(a, b, costs.slice(1)) +
-      '</tbody>' +
-      (gear
-        ? requirementRows(a, b)
-        : '<tbody class="statRows">' + compareRows(a.stats, b.stats) + '</tbody>') +
+      (duel
+        ? '</thead>' + duelRows(a, b, distance)
+        : pairCosts(a, b, costs.slice(0, 1)) +
+          '</thead><tbody class="costRows">' +
+          pairCosts(a, b, costs.slice(1)) +
+          '</tbody>' +
+          (gear
+            ? requirementRows(a, b)
+            : '<tbody class="statRows">' + compareRows(a.stats, b.stats) + '</tbody>')) +
       '</table>';
     card.scrollTop = 0;
   }

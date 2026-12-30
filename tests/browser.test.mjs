@@ -240,6 +240,27 @@ test('Site and standalone file', async (t) => {
     await page.click('[data-unit="14"].portrait');
     await page.click('#compareStart');
     await page.click('[data-unit="16"].portrait');
+    await page.click('[data-compare-view="duel"]');
+    const odds = page.locator('[data-duel="win"] td');
+    assert.deepEqual(await odds.allTextContents(), ['3.4%', '88%']);
+    assert.deepEqual(await page.locator('[data-duel="half"] td').allTextContents(), ['4', '1']);
+    assert.deepEqual(await page.locator('[data-duel="likely"] td').allTextContents(), ['6', '2']);
+    await page.click('#compareSwap');
+    assert.deepEqual(await odds.allTextContents(), ['88%', '3.4%']);
+    await page.click('#compareSwap');
+    await page.click('[data-unit="11"].portrait');
+    const meleeOdds = await odds.allTextContents();
+    await page.selectOption('#duelRange', '8');
+    assert.notDeepEqual(await odds.allTextContents(), meleeOdds);
+    await page.click('#unitLang');
+    assert.equal(await page.locator('#duelRange').inputValue(), '8');
+    assert.match(await page.locator('.duelResult').innerText(), /Копьесвин/);
+    await page.setViewportSize({ width: 320, height: 700 });
+    assert(await page.locator('#unitCard').evaluate((el) => el.scrollWidth <= el.clientWidth));
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.click('#unitLang');
+    await page.click('[data-unit="16"].portrait');
+    assert.equal(await page.locator('#duelRange').count(), 0);
     await page.click('[data-compare-view="gear"]');
     assert.deepEqual(await page.locator('tr[data-cost="hire"] td').allTextContents(), [
       '4 + gear',
