@@ -247,6 +247,10 @@ test('Site and standalone file', async (t) => {
     assert.deepEqual(await odds.allTextContents(), ['68.1%', '29.1%']);
     await counts.last().fill('2');
     assert.deepEqual(await odds.allTextContents(), ['17.4%', '80%']);
+    const totals = (key) => page.locator('tr[data-cost="' + key + '"] td').allTextContents();
+    assert.deepEqual(await totals('hire'), ['16 + gear', '56 + gear']);
+    assert.deepEqual(await totals('army'), ['2.8', '6.2']);
+    assert.deepEqual(await totals('militia'), ['1.6', '5.6']);
     await page.click('#compareSwap');
     assert.equal(await counts.first().inputValue(), '2');
     assert.equal(await counts.last().inputValue(), '4');
@@ -290,7 +294,41 @@ test('Site and standalone file', async (t) => {
       '42,25',
       '10',
     ]);
+    await counts.first().fill('2');
+    await counts.last().fill('3');
+    assert.deepEqual(await totals('hire'), ['84,5', '30']);
+    assert.deepEqual(await page.locator('[data-gear="97"] td').allTextContents(), ['×2', '×3']);
+    assert.deepEqual(await page.locator('[data-total="population"] td').allTextContents(), [
+      '2',
+      '3',
+    ]);
+    await page.fill('[data-price="78"]', '9');
+    assert.deepEqual(await totals('hire'), ['86', '30']);
+    await page.click('[data-compare-view="stats"]');
+    assert.deepEqual(await totals('hire'), ['86', '30']);
+    await page.click('#compareSwap');
+    await page.click('[data-class="7"]');
+    assert.equal(await page.locator('.portrait').count(), 8);
+    await page.fill('#unitSearch', 'крокодил');
+    await page.click('[data-unit="89"].portrait');
+    assert.deepEqual(await odds.allTextContents(), ['98,8%', '0,9%']);
+    assert.deepEqual(await totals('hire'), ['30', '—']);
+    await page.fill('#unitSearch', '');
+    await page.click('#compareSwap');
+    await page.click('[data-unit="17"].portrait');
+    assert.equal(await page.locator('[data-compare-view="gear"]').count(), 0);
+    assert.equal(await page.locator('tr[data-cost]').count(), 0);
+    assert.equal(await odds.count(), 2);
+    await page.click('[data-class="0"]');
     await page.click('[data-unit="62"].portrait');
+    await page.click('[data-compare-view="gear"]');
+    assert.deepEqual(await page.locator('[data-gear="109"] td').allTextContents(), ['—', '×12']);
+    await counts.last().fill('5');
+    assert.deepEqual(await page.locator('[data-gear="109"] td').allTextContents(), ['—', '×20']);
+    assert.deepEqual(await page.locator('[data-total="population"] td').allTextContents(), [
+      '—',
+      '20',
+    ]);
     await page.setViewportSize({ width: 360, height: 820 });
     await page.click('[data-gear="109"] [data-target="164"]');
     assert.equal(await page.locator('#details h2').textContent(), 'Латные доспехи');

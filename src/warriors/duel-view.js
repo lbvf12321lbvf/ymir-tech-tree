@@ -89,7 +89,7 @@ export function battleSummary(a, b, distance, amounts) {
   return pair(tr('Win chance', 'Шанс победы'), win.map(percent), 'win') + odds;
 }
 
-export function battleRows(a, b, distance, amounts) {
+export function countRow(a, b, amounts) {
   const label = tr('Fighters', 'Бойцы');
   const fields = [a, b].map(
     (unit, i) =>
@@ -103,9 +103,12 @@ export function battleRows(a, b, distance, amounts) {
       (Number.isFinite(amounts[i]) ? amounts[i] : '') +
       '">',
   );
+  return pair(label, fields, 'count');
+}
+export function battleRows(a, b, distance, amounts) {
   return (
     '<tbody>' +
-    pair(label, fields, 'count') +
+    countRow(a, b, amounts) +
     rangeRow(a, b, distance) +
     '</tbody>' +
     '<tbody id="battleSummary" aria-live="polite">' +

@@ -2,12 +2,13 @@
 // ground. Use the site's separate ballistic armor instead of the old shield mod.
 const chance = (delta) => Math.max(0.01, Math.min(0.98, 0.5 + 0.12 * delta));
 const momentum = (stats) => Math.min(4, (stats.mass * stats.move) / 500);
-const mounted = (unit) => unit.cat === 4 || unit.cat === 5;
+// The old calculator groups mounts, large units and wild animals as type 2.
+const mobileTarget = (unit) => [4, 5, 6].includes(unit.cat);
 
 function weightBonus(heavier, lighter) {
   if (heavier.stats.mass <= lighter.stats.mass) return 0;
   // A long weapon on foot cancels the heavier opponent's momentum bonus.
-  if (lighter.stats.reach > 2 && !mounted(lighter)) return 0;
+  if (lighter.stats.reach > 2 && !mobileTarget(lighter)) return 0;
   return momentum(heavier.stats);
 }
 
@@ -21,7 +22,7 @@ export function strike(attacker, target, distance = 0) {
   const ranged = distance > 0;
   if (ranged && distance > rangeOf(attacker)) return null;
   const skill = ranged
-    ? a.aim - b.defense + 2 - (5 * distance) / a.range - (mounted(target) ? b.move : 0)
+    ? a.aim - b.defense + 2 - (5 * distance) / a.range - (mobileTarget(target) ? b.move : 0)
     : a.attack -
       b.defense +
       (a.reach - b.reach) / 2 +

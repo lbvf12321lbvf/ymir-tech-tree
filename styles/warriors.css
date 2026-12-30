@@ -880,6 +880,13 @@
   }
 }
 
+.versus thead tr[data-duel='count'] th {
+  vertical-align: middle;
+  font-weight: 400;
+}
+.versus thead tr[data-duel='count'] td {
+  padding: 5px 0;
+}
 .versus .battleCount {
   width: calc(100% - 10px);
   max-width: 86px;

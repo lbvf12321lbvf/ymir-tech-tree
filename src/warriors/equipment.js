@@ -28,18 +28,18 @@ export function gearRow([id, qty]) {
 // Prices are local to the current page. Empty and zero are distinct.
 export const itemPrices = new Map();
 function recruitment(u) {
+  if (u.cat === 6) return '—';
   return u.tech > 0
     ? research(u.tech)
     : u.tech < 0
       ? tr('Special unit', 'Особый юнит')
       : tr('None', 'Не требуется');
 }
-export function hirePrice(u) {
-  if (!u.cost) return '—';
+function hirePrice(u, amount) {
   const gear = u.gear.reduce((sum, [id, q]) => sum + itemPrices.get(id) * q, 0);
   if (!Number.isFinite(gear))
-    return numberText(u.cost.training) + ' <small>' + tr('+ gear', '+ экип.') + '</small>';
-  return numberText(u.cost.training + gear);
+    return numberText(u.cost.training * amount) + ' <small>' + tr('+ gear', '+ экип.') + '</small>';
+  return numberText((u.cost.training + gear) * amount);
 }
 function priceField(id) {
   const value = itemPrices.get(id);
@@ -56,8 +56,15 @@ function priceField(id) {
     '" maxlength="12">'
   );
 }
-function costLabel(u, k) {
-  return !u.cost ? '—' : k === 'hire' ? hirePrice(u) : numberText(u.cost[k]);
+export function costLabel(u, k, amount = 1) {
+  if (!u.cost || !Number.isSafeInteger(amount) || amount < 1) return '—';
+  return k === 'hire' ? hirePrice(u, amount) : numberText(u.cost[k] * amount);
+}
+export function gearAmount(u, id, amount) {
+  const item = u.gear.find(([i]) => i === id);
+  return item && Number.isSafeInteger(amount) && amount > 0
+    ? '×' + numberText(item[1] * amount)
+    : '—';
 }
 export const costs = [
   ['hire', 'Hire price', 'Цена найма'],
@@ -86,7 +93,8 @@ export function singleCosts(u) {
     '</dl>'
   );
 }
-export function pairCosts(a, b, lines) {
+export function pairCosts(a, b, lines, amounts) {
+  if (!a.cost && !b.cost) return '';
   return lines
     .map(
       ([k, en, ru]) =>
@@ -96,18 +104,19 @@ export function pairCosts(a, b, lines) {
         iconFor(k) +
         tr(en, ru) +
         '</th>' +
-        [a, b].map((u) => '<td>' + costLabel(u, k) + '</td>').join('') +
+        [a, b].map((u, i) => '<td>' + costLabel(u, k, amounts[i]) + '</td>').join('') +
         '</tr>',
     )
     .join('');
 }
-export function requirementRows(a, b) {
+export function requirementRows(a, b, amounts) {
   const fighters = [a, b];
-  const row = (title, fn) =>
-    '<tr><th scope="row">' +
+  const row = (title, fn, key) =>
+    (key ? '<tr data-total="' + key + '">' : '<tr>') +
+    '<th scope="row">' +
     title +
     '</th>' +
-    fighters.map((f) => '<td>' + fn(f) + '</td>').join('') +
+    fighters.map((f, i) => '<td>' + fn(f, amounts[i]) + '</td>').join('') +
     '</tr>';
   const items = [...new Set(fighters.flatMap((f) => f.gear.map(([id]) => id)))];
   const canPrice = fighters.some((f) => f.cost);
@@ -131,12 +140,14 @@ export function requirementRows(a, b) {
         price +
         '</div></div></th>' +
         fighters
-          .map((u) => {
-            const item = u.gear.find(([i]) => i === id);
-            return item
-              ? '<td class="required">×' + numberText(item[1]) + '</td>'
-              : '<td class="absent">—</td>';
-          })
+          .map(
+            (u, i) =>
+              '<td class="' +
+              (u.gear.some(([resource]) => resource === id) ? 'required' : 'absent') +
+              '">' +
+              gearAmount(u, id, amounts[i]) +
+              '</td>',
+          )
           .join('') +
         '</tr>'
       );
@@ -144,8 +155,14 @@ export function requirementRows(a, b) {
     .join('');
   return (
     '<tbody class="requirements">' +
-    row(tr('Training', 'Обучение'), (u) => costLabel(u, 'training')) +
-    row(iconFor('population') + tr('Population', 'Население'), (u) => costLabel(u, 'population')) +
+    (canPrice
+      ? row(tr('Training', 'Обучение'), (u, n) => costLabel(u, 'training', n), 'training') +
+        row(
+          iconFor('population') + tr('Population', 'Население'),
+          (u, n) => costLabel(u, 'population', n),
+          'population',
+        )
+      : '') +
     row(tr('Recruitment tech', 'Технология найма'), recruitment) +
     '<tr><th class="kitHeading" colspan="3">' +
     tr('Equipment & production tech', 'Снаряжение и технологии производства') +

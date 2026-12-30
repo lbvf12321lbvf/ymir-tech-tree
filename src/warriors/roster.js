@@ -1,14 +1,15 @@
 import { onIntent, warmImages, observeImages } from '../artwork.js';
 import { data, by, army } from '../catalog.js';
 import { $, esc, localName, norm, tr } from '../ui.js';
-import { battleRows, battleSummary, duelRows } from './duel-view.js';
+import { battleRows, battleSummary, countRow, duelRows } from './duel-view.js';
 import { attributes, compareRows } from './stats.js';
 import {
   research,
   gearRow,
   readPrice,
   itemPrices,
-  hirePrice,
+  costLabel,
+  gearAmount,
   costs,
   pairCosts,
   singleCosts,
@@ -25,7 +26,7 @@ export function createRoster({ onResearch, onLanguage }) {
     activeUnit = 0,
     comparison = null;
   function groupOf(u) {
-    return u.tech < 0 ? 6 : u.cat;
+    return u.cat === 6 ? 7 : u.tech < 0 ? 6 : u.cat;
   }
   function classes() {
     return {
@@ -35,6 +36,7 @@ export function createRoster({ onResearch, onLanguage }) {
       4: tr('Cavalry', 'Конница'),
       5: tr('Elephants & mammoths', 'Слоны и мамонты'),
       6: tr('Special', 'Особые'),
+      7: tr('Animals', 'Звери'),
     };
   }
   function troopLabels() {
@@ -66,7 +68,7 @@ export function createRoster({ onResearch, onLanguage }) {
       .filter((u) => {
         if (unitCat && groupOf(u) !== unitCat) return false;
         if (!query) return true;
-        const keys = [u.en, u.ru],
+        const keys = [u.en, u.ru, ...(u.aliases || [])],
           techs = [u.tech];
         for (const [id] of u.gear) {
           const r = data.resources[id];
@@ -121,17 +123,26 @@ export function createRoster({ onResearch, onLanguage }) {
   card.addEventListener('input', (e) => {
     if (e.target.matches('.battleCount')) {
       const { a, b, distance, amounts } = comparison;
-      amounts[Number(e.target.dataset.side)] = e.target.valueAsNumber;
-      $('battleSummary').innerHTML = battleSummary(a, b, distance, amounts);
+      const i = Number(e.target.dataset.side),
+        unit = i ? b : a;
+      amounts[i] = e.target.valueAsNumber;
+      const summary = $('battleSummary');
+      if (summary) summary.innerHTML = battleSummary(a, b, distance, amounts);
+      for (const row of card.querySelectorAll('tr[data-cost],tr[data-total],tr[data-gear]')) {
+        const { cost, total, gear } = row.dataset;
+        row.cells[i + 1].innerHTML = gear
+          ? gearAmount(unit, Number(gear), amounts[i])
+          : costLabel(unit, cost || total, amounts[i]);
+      }
       return;
     }
     const input = e.target.closest('[data-price]');
     if (!input) return;
     readPrice(input, itemPrices);
-    const { a, b } = comparison;
+    const { a, b, amounts } = comparison;
     card
       .querySelectorAll('tr[data-cost="hire"] td')
-      .forEach((cell, i) => (cell.innerHTML = hirePrice(i ? b : a)));
+      .forEach((cell, i) => (cell.innerHTML = costLabel(i ? b : a, 'hire', amounts[i])));
   });
   function showUnit(u) {
     activeUnit = u?.id || 0;
@@ -157,10 +168,8 @@ export function createRoster({ onResearch, onLanguage }) {
       classes()[groupOf(u)] +
       '</small><h2>' +
       esc(localName(u)) +
-      '</h2><h3>' +
-      tr('Recruitment', 'Для найма') +
-      '</h3>' +
-      direct +
+      '</h2>' +
+      (u.cat === 6 ? '' : '<h3>' + tr('Recruitment', 'Для найма') + '</h3>' + direct) +
       '</div></div>' +
       '<div class="statHead"><h3>' +
       tr('Base stats', 'Базовые характеристики') +
@@ -169,10 +178,12 @@ export function createRoster({ onResearch, onLanguage }) {
       '</button></div>' +
       attributes(u.stats) +
       singleCosts(u) +
-      '<h3>' +
-      tr('Equipment per unit', 'Предметы на одного бойца') +
-      '</h3>' +
-      u.gear.map(gearRow).join('');
+      (u.gear.length
+        ? '<h3>' +
+          tr('Equipment per unit', 'Предметы на одного бойца') +
+          '</h3>' +
+          u.gear.map(gearRow).join('')
+        : '');
     card.scrollTop = 0;
   }
   function focusUnit(id) {
@@ -335,6 +346,8 @@ export function createRoster({ onResearch, onLanguage }) {
       esc(localName(u)) +
       '</span></th>';
     const swap = tr('Swap warriors', 'Поменять местами');
+    const animalsOnly = a.cat === 6 && b.cat === 6;
+    if (animalsOnly && comparison.view === 'gear') comparison.view = 'stats';
     const { view, distance, amounts } = comparison;
     const duel = view === 'duel';
     const gear = view === 'gear';
@@ -345,11 +358,15 @@ export function createRoster({ onResearch, onLanguage }) {
       tr('Stats', 'Параметры') +
       '</button><button data-compare-view="duel" aria-pressed="' +
       duel +
-      '">1×1</button><button data-compare-view="gear" aria-pressed="' +
-      gear +
-      '">' +
-      tr('Gear & tech', 'Экипировка и техи') +
-      '</button><button id="compareDone">' +
+      '">1×1</button>' +
+      (animalsOnly
+        ? ''
+        : '<button data-compare-view="gear" aria-pressed="' +
+          gear +
+          '">' +
+          tr('Gear & tech', 'Экипировка и техи') +
+          '</button>') +
+      '<button id="compareDone">' +
       tr('Done', 'Готово') +
       '</button></div>' +
       '<table class="versus"><thead><tr><th scope="col"><button id="compareSwap" title="' +
@@ -360,7 +377,7 @@ export function createRoster({ onResearch, onLanguage }) {
       (duel
         ? tr('Per fighter', 'На бойца')
         : gear
-          ? tr('Per unit', 'На бойца')
+          ? tr('Group totals', 'На отряд')
           : tr('Battle estimate', 'Прогноз боя')) +
       '</th>' +
       head(a) +
@@ -369,19 +386,23 @@ export function createRoster({ onResearch, onLanguage }) {
       (duel
         ? '</thead>' + duelRows(a, b, distance)
         : (gear
-            ? pairCosts(a, b, costs.slice(0, 1)) + '</thead>'
+            ? countRow(a, b, amounts) + pairCosts(a, b, costs.slice(0, 1), amounts) + '</thead>'
             : '</thead>' + battleRows(a, b, distance, amounts)) +
           '<tbody class="costRows">' +
-          (gear
+          (gear || (!a.cost && !b.cost)
             ? ''
             : '<tr class="duelTitle"><td colspan="3">' +
-              tr('Per unit', 'На бойца') +
+              tr('Group totals', 'На отряд') +
               '</td></tr>') +
-          pairCosts(a, b, gear ? costs.slice(1) : costs) +
+          pairCosts(a, b, gear ? costs.slice(1) : costs, amounts) +
           '</tbody>' +
           (gear
-            ? requirementRows(a, b)
-            : '<tbody class="statRows">' + compareRows(a.stats, b.stats) + '</tbody>')) +
+            ? requirementRows(a, b, amounts)
+            : '<tbody class="statRows"><tr class="duelTitle"><td colspan="3">' +
+              tr('Per unit', 'На бойца') +
+              '</td></tr>' +
+              compareRows(a.stats, b.stats) +
+              '</tbody>')) +
       '</table>';
     card.scrollTop = 0;
   }
