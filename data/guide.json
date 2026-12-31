@@ -6,39 +6,35 @@
     ],
     [
       "p",
-      "Drag, use the arrow keys or slide two fingers to pan. Shift + wheel pans vertically. Zoom with the mouse wheel or pinch. At low zoom, hover over a symbol for its full name. Hover over an arrow to trace a connection. Select a technology to see its unlocks on the full map. Choose Direct links to isolate adjacent technologies, or Prerequisites for all earlier steps. Press Esc to go back."
+      "Select a technology to see what it requires and unlocks. A → B means you need A before B. Dashed arrows mark alternatives within a group."
     ],
     [
       "p",
-      "Arrows point from a prerequisite to the technology that needs it. Dashed arrows indicate alternatives within one group. The detail panel shows AND and OR explicitly."
+      "Use Direct links to see connected technologies or Prerequisites to see the full research path."
+    ],
+    [
+      "p",
+      "Drag to move the map. Scroll or pinch to zoom. Press Esc to go back."
     ],
     [
       "h3",
-      "Age boundaries"
+      "Ages"
     ],
     [
       "p",
-      "The guides estimate the earliest metal tier for local production. They account for prerequisite groups, project materials, and the earliest workplace for the required researcher class, including its construction materials. For example, Education needs scribes, whose first workplace requires Bronze working. Diagnosis needs Education. If every building unlocked by a technology needs saws or pickaxes, the map places it no earlier than Iron working for saws or Steel for pickaxes. If either tool opens a building, the earliest option wins. This placement also carries through required technology chains. It does not add tools to the project cost. Alternative projects use the earliest applicable route. Arrows show direct technology requirements. Trading and discoveries can change what is available. The two Palentir gifts have no assigned age."
+      "Age markers estimate when you can research a technology using local materials, tools and workplaces. Trade may let you start sooner."
     ],
     [
       "h3",
-      "Projects"
+      "Research"
     ],
     [
       "p",
-      "Difficulty and upkeep are base values. The optimal team size is the number of researchers before diminishing returns. Research points measure the work needed. Knowledge space is the capacity used to store the technology."
-    ],
-    [
-      "h3",
-      "Data source"
+      "Research points show how much work a technology takes. Knowledge space shows how much room it occupies. Beyond the optimal team size, each extra researcher contributes less."
     ],
     [
       "p",
-      "Unofficial reference for Ymir 1.0.0.77. Technology requirements come from database_techs. Names, categories and descriptions come from the game’s English and Russian txt_techs.txt and txt_ui.txt. Missing translations use the original game keys."
-    ],
-    [
-      "p",
-      "All matching entries from seven game tables are listed, including buildings, products, policies, units, territory types, formation actions and war goals. Entries can have other requirements such as materials or policy choices. Tier badges come from the building records. Open Warriors to see unit stats and equipment. Recruitment requirements are shown separately from the research needed to produce each item. Idea triggers and player progress are not tracked."
+      "Unofficial guide based on Ymir 1.0.0.77 game data."
     ]
   ],
   "ru": [
@@ -48,39 +44,35 @@
     ],
     [
       "p",
-      "Перемещайте карту мышью, стрелками или движением двух пальцев. Shift + колёсико сдвигает карту по вертикали. Для изменения масштаба крутите колёсико или разводите и сводите пальцы. При сильном отдалении наведите курсор на значок, чтобы увидеть название. Наведите на стрелку, чтобы проследить связь. Нажмите на технологию, чтобы открыть карточку рядом с деревом. Кнопка «Связи» оставляет на экране только соседние технологии, а «Вся цепочка» показывает все предшествующие шаги. Esc возвращает к обзору."
+      "Нажмите на технологию, чтобы узнать, что для неё нужно и что она открывает. А → Б означает, что для Б сначала нужно изучить А. Если стрелки пунктирные, достаточно одного варианта из группы."
     ],
     [
       "p",
-      "Стрелки ведут от требования к технологии. Пунктирные стрелки обозначают альтернативы внутри одной группы. В карточках условия разделены на «и» и «или»."
+      "«Связи» показывают прямые зависимости, а «Вся цепочка» — все предыдущие шаги."
+    ],
+    [
+      "p",
+      "Перетаскивайте карту мышью. Меняйте масштаб колёсиком или двумя пальцами. Esc возвращает на шаг назад."
     ],
     [
       "h3",
-      "Границы эпох"
+      "Эпохи"
     ],
     [
       "p",
-      "Линии показывают расчётную эпоху при собственном производстве. Учитываются обязательные технологии, материалы проекта и первое доступное рабочее место для исследователей вместе с затратами на его строительство. Например, для образования нужны писари, а их первое здание требует обработки бронзы. Поэтому диагностика, зависящая от образования, тоже попадает в бронзовый век. Если для каждой открываемой постройки нужны пилы или кирки, технология показана не раньше железного века для пил и стального для кирок. Если одну постройку можно возвести с пилами, а другую только с кирками, достаточно железного века. Размещение учитывается и дальше по цепочке обязательных технологий. В стоимость исследования эти инструменты не добавляются. Из альтернатив берётся самый ранний вариант. Стрелки показывают прямые требования технологий. Торговля и находки могут изменить доступность ресурсов. Два дара Палентира показаны без эпохи."
+      "Эпоха зависит от доступности материалов, инструментов и рабочих мест. Расчёт предполагает собственное производство. Торговля может открыть доступ раньше."
     ],
     [
       "h3",
-      "Проекты"
+      "Исследования"
     ],
     [
       "p",
-      "Сложность и содержание указаны по базовым значениям. Оптимальное число исследователей показывает, после какого количества вклад дополнительных работников снижается. Очки исследования показывают объём работы. Объём знаний показывает, сколько места занимает изученная технология."
-    ],
-    [
-      "h3",
-      "Источник данных"
+      "Очки исследования показывают объём работы, а объём знаний — сколько места занимает технология. Если команда больше оптимальной, вклад каждого нового исследователя снижается."
     ],
     [
       "p",
-      "Неофициальный справочник Ymir 1.0.0.77. Требования к технологиям взяты из database_techs. Названия, категории и описания взяты из английских и русских файлов игры txt_techs.txt и txt_ui.txt. Если перевода нет, показан исходный ключ игры."
-    ],
-    [
-      "p",
-      "Показаны все совпадения в семи таблицах игры. Это постройки и рельеф, производство и услуги, политики, юниты, типы территорий, действия отрядов и цели войны. Тиры взяты из записей построек. В разделе «Воины» показаны характеристики, снаряжение и технологии для его производства. Требования для найма указаны отдельно. Для строительства и найма могут понадобиться дополнительные ресурсы или политики. Прогресс игрока и появление идей не учитываются. При отсутствии русского перевода используется английское название."
+      "Неофициальный справочник по данным игры Ymir 1.0.0.77."
     ]
   ]
 }
