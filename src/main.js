@@ -212,17 +212,9 @@ function paint() {
   for (const q of shown) {
     const pre = t?.pre.includes(q.id),
       post = t?.next.includes(q.id);
+    const dim = filter >= 0 ? filter !== q.category : selected && !branch;
     const className =
-      'node' +
-      (q === t
-        ? ' chosen'
-        : pre
-          ? ' before'
-          : post
-            ? ' after'
-            : (selected && !branch) || (filter >= 0 && filter !== q.category)
-              ? ' dim'
-              : '');
+      'node' + (q === t ? ' chosen' : pre ? ' before' : post ? ' after' : dim ? ' dim' : '');
     if (q.el.className !== className) q.el.className = className;
     const pressed = String(q.id === selected);
     if (q.el.getAttribute('aria-pressed') !== pressed) q.el.setAttribute('aria-pressed', pressed);
@@ -538,8 +530,6 @@ function pick(id, toggle = true) {
   peek(null);
   selected = id;
   side.hidden = false;
-  filter = -1;
-  $('cat').value = '-1';
   if (near || branch) return mode(near ? 'direct' : 'chain');
   drawMode();
   detail();

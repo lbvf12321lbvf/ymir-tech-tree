@@ -83,7 +83,16 @@ test('Site and standalone file', async (t) => {
       .dispatchEvent('pointermove', { pointerType: 'mouse' });
     assert.equal(await page.locator('#lit > *').count(), 0);
     assert.equal(await page.locator('#normal g[opacity]').count(), 0);
+    const category = page.locator('#cat');
+    const checkCategory = async () => {
+      assert.equal(await category.inputValue(), '5');
+      assert.equal(await page.locator('.node[data-id="108"]:not(.dim)').count(), 1);
+      assert.equal(await page.locator('.node[data-id="74"].dim').count(), 1);
+    };
+    await category.selectOption('5');
     await page.click('.node[data-id="21"]');
+    await checkCategory();
+    assert.equal(await page.locator('.node.before[data-id="2"]').count(), 1);
     assert((await page.locator('#lit > *').count()) > 0);
     assert((await page.locator('#eras span:visible').count()) > 0);
     assert(await page.locator('#direct').isVisible());
@@ -92,9 +101,31 @@ test('Site and standalone file', async (t) => {
     await page.click('#back');
     await page.click('#chain');
     await page.keyboard.press('Escape');
+    await checkCategory();
+    await page.click('#details [data-target="2"]');
+    await checkCategory();
     await page.click('#close');
+    await checkCategory();
+    await page.fill('#q', 'Diagnosis');
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#details h2').innerText(), 'Diagnosis');
+    await checkCategory();
+    await page.click('#lang');
+    await checkCategory();
+    await page.click('#lang');
+    await page.click('#close');
+    await checkCategory();
+    await page.click('#reference');
+    await page.fill('#refQuery', 'Large house');
+    await page.click('#refCard [data-tier="12"]');
+    await page.click('#refCard [data-go="tech"][data-id="74"]');
+    assert.equal(await category.inputValue(), '5');
+    assert.equal(await page.locator('.node.chosen[data-id="74"]').count(), 1);
+    await page.click('#close');
+    await checkCategory();
     await page.click('#fit');
     await page.click('#home');
+    assert.equal(await category.inputValue(), '-1');
     const position = () =>
       page.locator('#world').evaluate(async (world) => {
         await new Promise(requestAnimationFrame);
