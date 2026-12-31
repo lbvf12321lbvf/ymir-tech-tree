@@ -15,6 +15,12 @@ import {
   families,
 } from '../src/reference-model.js';
 
+test('Stored wealth is present for each resource and retains fractional precision', () => {
+  assert(Object.values(resources).every((r) => Number.isFinite(r.wealth) && r.wealth >= 0));
+  assert.equal(resources[65].wealth, 0.11390625);
+  assert.equal(resources[8].wealth, 0.01);
+});
+
 test('Reference links resolve without changing the tree', () => {
   for (const group of [buildings, resources, policies])
     for (const r of Object.values(group)) {
@@ -98,6 +104,8 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     await p.click('[data-tab="resource"]');
     await p.fill('#refQuery', 'Бобры');
     assert.equal(await p.locator('.refName h2').innerText(), 'Beavers');
+    assert.match(await p.locator('#refCard').innerText(), /Stored wealth per unit/);
+    assert.equal(await p.locator('#refCard .refLine strong').innerText(), '0.0375');
     assert.deepEqual(await p.locator('#refCard .refLink b').allTextContents(), ['×2', '×3']);
     await p.click('#refCard [data-go="building"][data-id="130"]');
     assert.deepEqual(

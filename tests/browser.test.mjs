@@ -248,7 +248,7 @@ test('Site and standalone file', async (t) => {
     await counts.last().fill('2');
     assert.deepEqual(await odds.allTextContents(), ['17.4%', '80%']);
     const totals = (key) => page.locator('tr[data-cost="' + key + '"] td').allTextContents();
-    assert.deepEqual(await totals('hire'), ['16 + gear', '56 + gear']);
+    assert.deepEqual(await totals('hire'), ['150.6', '145.3']);
     assert.deepEqual(await totals('army'), ['2.8', '6.2']);
     assert.deepEqual(await totals('militia'), ['1.6', '5.6']);
     await page.click('#compareSwap');
@@ -256,6 +256,12 @@ test('Site and standalone file', async (t) => {
     assert.equal(await counts.last().inputValue(), '4');
     assert.deepEqual(await odds.allTextContents(), ['80%', '17.4%']);
     await page.click('[data-compare-view="duel"]');
+    const lossCells = page.locator('[data-duel="losses"] td');
+    const before = await lossCells.allTextContents();
+    assert.equal(before.length, 2);
+    await counts.first().fill('7');
+    assert.notDeepEqual(await lossCells.allTextContents(), before);
+    await counts.first().fill('2');
     await page.click('#compareSwap');
     assert.deepEqual(await page.locator('[data-duel="half"] td').allTextContents(), ['4', '1']);
     assert.deepEqual(await page.locator('[data-duel="likely"] td').allTextContents(), ['6', '2']);
@@ -270,8 +276,20 @@ test('Site and standalone file', async (t) => {
     await page.click('#compareSwap');
     await page.click('[data-unit="11"].portrait');
     const meleeOdds = await odds.allTextContents();
-    await page.selectOption('#duelRange', '8');
+    await page.fill('#duelRange', '8');
     assert.notDeepEqual(await odds.allTextContents(), meleeOdds);
+    await page.click('[data-compare-view="duel"]');
+    assert.equal(await page.locator('[data-compare-view="duel"]').innerText(), 'Battle');
+    assert.deepEqual(await page.locator('[data-duel="turns"] td').allTextContents(), ['—', '3']);
+    const flat = await odds.allTextContents();
+    await page.selectOption('[data-height="1"]', '2');
+    assert.notDeepEqual(await odds.allTextContents(), flat);
+    const elevated = await odds.allTextContents();
+    await page.click('#compareSwap');
+    assert.deepEqual(await odds.allTextContents(), elevated.reverse());
+    assert.equal(await page.locator('[data-height="0"]').inputValue(), '2');
+    await page.click('#compareSwap');
+    await page.selectOption('[data-height="1"]', '0');
     await page.click('#unitLang');
     assert.equal(await page.locator('#duelRange').inputValue(), '8');
     assert.match(await page.locator('.duelResult').innerText(), /Копьесвин/);
@@ -283,10 +301,14 @@ test('Site and standalone file', async (t) => {
     assert.equal(await page.locator('#duelRange').count(), 0);
     await page.click('[data-compare-view="gear"]');
     assert.deepEqual(await page.locator('tr[data-cost="hire"] td').allTextContents(), [
-      '4 + gear',
-      '28 + gear',
+      '37.65',
+      '72.65',
     ]);
     await page.click('#unitLang');
+    await page.fill('[data-price="97"]', '0');
+    assert.deepEqual(await totals('hire'), ['36,65', '71,65']);
+    await page.fill('[data-price="97"]', '');
+    assert.deepEqual(await totals('hire'), ['37,65', '72,65']);
     for (const id of [97, 110, 103, 114]) await page.fill('[data-price="' + id + '"]', '1,5');
     await page.fill('[data-price="78"]', '8.25');
     await page.click('#compareSwap');

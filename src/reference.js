@@ -175,6 +175,10 @@ function resourceCard(r) {
     )
     .join('');
   return (
+    line(
+      tr('Stored wealth per unit', 'Богатство за единицу на складе'),
+      r.wealth.toLocaleString(english ? 'en' : 'ru', { maximumFractionDigits: 12 }),
+    ) +
     '<div class="refSub">' +
     tr('Used for', 'Применение') +
     '</div>' +

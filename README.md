@@ -21,9 +21,13 @@ Select **Warriors** in the toolbar. Search by unit, item or technology in either
 
 Hover over a stat icon to see its name. The first icon shows Strength from the unit record. Choose **Compare** on a warrior and select another portrait. The first stays pinned while you browse the roster. Use the arrows to swap the two warriors. A dash means the stat does not apply.
 
-**Gear & tech** shows a single row per item with the quantity for each warrior. The direct recruitment technology is separate from the research for producing the equipment. The prices you enter are wholesale prices for one item, shared across both columns. They stay in memory only until the page reloads. Missing prices leave the hire price in the form “training + gear”. Zero is a valid price.
+**Battle** estimates win chances, average casualties, the 10th–90th percentile range for losses and average survivors. Enter both group sizes. Distance defaults to the longer weapon range. Set it to zero for immediate melee. Each side’s elevation is 0–3. Their difference modifies ranged accuracy and damage using Battle Calculator 0.6.
 
-The figures are per unit, based on the installed Ymir 1.0.0.77 unit table and the calculations in stat_unit_price and refresh_form_upkeep. The training component for one regular recruit is ten times the base equipment upkeep. The army adds 0.3 in pay per unit to militia upkeep. The estimates exclude troop overhead, policies, state-owned stock and final in-game rounding. Special entries have no ordinary recruitment quote.
+The approach model assumes both groups close at their movement speeds until one can fire. Shooters hold and expend ammunition at their average fire rate. A moving target is harder to hit. Once either group reaches melee range, surviving fighters attack simultaneously until one or both groups are eliminated. This estimate excludes cover, morale and formation limits.
+
+**Gear & tech** shares prices across both groups. Camels, spears and padded armor start at 12, 1 and 11. Other defaults use median observed asking prices or, for missing items, stored wealth multiplied by the median price-to-wealth ratio across quoted equipment. Enter a local price, including zero, or clear the field to restore the estimate. The resource reference shows the base wealth contributed by a single properly stored item.
+
+Group totals scale with the number of recruits, based on the installed Ymir 1.0.0.77 unit table and the calculations in stat_unit_price and refresh_form_upkeep. The training component for one regular recruit is ten times the base equipment upkeep. The army adds 0.3 in pay per unit to militia upkeep. The estimates exclude troop overhead, policies, state-owned stock and final in-game rounding. Special entries have no ordinary recruitment quote.
 
 The roster includes 42 combat units and three special entries. The latter have a negative requirement in the game table and are listed separately. Stat names are mapped from the numeric columns of the unit records using the game’s UI terminology. They have not been individually verified in live combat. This unofficial reference uses Ymir portraits, equipment and stat icons from the installed game. These assets belong to their respective owners.
 
@@ -81,6 +85,10 @@ See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves th
 
 В разделе «Анлок» у построек указаны размеры и материалы, а у хранилищ и домов также показаны ячейки хранения или число семей.
 
-Во вкладке **«Экипировка и техи»** показаны технология найма, количество каждого предмета и технологии для производства. Введите местные оптовые цены за штуку. Одна цена используется для обоих бойцов до перезагрузки страницы. Пока не заполнены все цены для бойца, показана стоимость обучения плюс снаряжение. Ноль считается введённой ценой.
+Во вкладке **«Битва»** задайте численность обеих сторон. Прогноз показывает шансы на победу, средние потери, диапазон от 10-го до 90-го процентиля потерь и среднее число выживших. Начальная дистанция в очках движения по умолчанию равна максимальной дальности стрельбы. Ноль означает сразу ближний бой. Разница высот отрядов влияет на точность и урон по формулам Battle Calculator 0.6.
 
-Расчёт приведён на одного бойца по данным Ymir 1.0.0.77. Стоимость обучения равна десятикратному базовому содержанию снаряжения. В регулярной армии добавляется 0,3 на жалованье. Отдельные расходы на отряд, государственные запасы, политики и окончательное округление в игре в оценку не входят. Для особых юнитов без обычного найма показаны прочерки.
+В модели отряды сближаются со своими скоростями. В пределах дальности стрелки останавливаются и расходуют боезапас с учётом темпа стрельбы. В движущуюся цель попасть сложнее. Как только один отряд достаёт до другого в ближнем бою, выжившие одновременно атакуют до гибели одной или обеих сторон. Укрытия, мораль и ограничения строя в расчёт не входят.
+
+Во вкладке **«Экипировка и техи»** цены общие для обоих отрядов. Для верблюдов, копий и стёганых доспехов заданы 12, 1 и 11. Для остальных предметов взяты медианные цены предложений продавцов. Если предложений не было, богатство предмета умножено на медианное отношение цены к богатству для снаряжения с известной ценой. Можно ввести свою цену, включая ноль. Очистка поля возвращает исходную оценку. В справочнике ресурсов показан вклад единицы товара в богатство территории при правильном хранении.
+
+Затраты учитывают численность отряда и рассчитаны по данным Ymir 1.0.0.77. Стоимость обучения равна десятикратному базовому содержанию снаряжения. В регулярной армии добавляется 0,3 на жалованье. Отдельные расходы на отряд, государственные запасы, политики и окончательное округление в игре в оценку не входят. Для особых юнитов без обычного найма показаны прочерки.

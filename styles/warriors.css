@@ -887,7 +887,7 @@
 .versus thead tr[data-duel='count'] td {
   padding: 5px 0;
 }
-.versus .battleCount {
+.versus :is(.battleCount, .battleHeight, #duelRange) {
   width: calc(100% - 10px);
   max-width: 86px;
   min-width: 0;
@@ -901,7 +901,7 @@
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
-.versus .battleCount:focus {
+.versus :is(.battleCount, .battleHeight, #duelRange):focus {
   outline: 1px solid var(--accent);
 }
 .versus .duelStart label {
@@ -909,15 +909,12 @@
   align-items: center;
   justify-content: space-between;
   color: var(--muted);
+  gap: 8px;
+  text-align: left;
 }
-#duelRange {
-  background: #102329;
-  color: var(--paper);
-  border: 1px solid #46616a;
-  border-radius: 5px;
-  padding: 5px;
-  max-width: 72%;
-  font-size: 13px;
+.versus [data-duel='losses'] td,
+.versus [data-duel='survivors'] td {
+  font-weight: 600;
 }
 .versus [data-duel='win'] td {
   font-size: 21px;

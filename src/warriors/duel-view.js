@@ -3,8 +3,8 @@ import { battleOdds, duel, maxStates, rangeOf } from './duel.js';
 
 function percent(value) {
   if (value == null) return '—';
-  if (value > 0 && value < 0.001) return '&lt;' + numberText(0.1) + '%';
-  if (value < 1 && value > 0.999) return '&gt;' + numberText(99.9) + '%';
+  if (value < 0.001) return '&lt;' + numberText(0.1) + '%';
+  if (value > 0.999) return '&gt;' + numberText(99.9) + '%';
   return numberText(Math.round(value * 1000) / 10) + '%';
 }
 
@@ -21,35 +21,38 @@ const pair = (label, values, key) =>
   values[1] +
   '</td></tr>';
 
-function rangeRow(a, b, distance) {
-  const maxRange = Math.max(rangeOf(a), rangeOf(b));
-  const range = maxRange
-    ? band(
-        '<label>' +
-          tr('Start', 'Начало боя') +
-          '<select id="duelRange"><option value="0">' +
-          tr('Melee', 'Ближний бой') +
-          '</option>' +
-          Array.from(
-            { length: maxRange },
-            (_, i) =>
-              '<option value="' +
-              (i + 1) +
-              '" ' +
-              (distance === i + 1 ? 'selected' : '') +
-              '>' +
-              tr('One volley at ', 'Залп с дистанции ') +
-              (i + 1) +
-              '</option>',
-          ).join('') +
-          '</select></label>',
-        'duelStart',
-      )
-    : '';
-
-  return range;
+function rangeRows({ a, b, distance, heights }) {
+  if (!rangeOf(a) && !rangeOf(b)) return '';
+  const label = tr('Height', 'Высота');
+  const controls = [a, b].map(
+    (unit, i) =>
+      '<select class="battleHeight" data-height="' +
+      i +
+      '" aria-label="' +
+      label +
+      ' · ' +
+      esc(localName(unit)) +
+      '">' +
+      [0, 1, 2, 3]
+        .map((n) => '<option ' + (heights[i] === n ? 'selected' : '') + '>' + n + '</option>')
+        .join('') +
+      '</select>',
+  );
+  return (
+    band(
+      '<label>' +
+        tr('Distance · movement cost', 'Дистанция · очки движения') +
+        '<input type="number" id="duelRange" min="0" step="any" inputmode="decimal" value="' +
+        (Number.isFinite(distance) ? distance : '') +
+        '"></label>',
+      'duelStart',
+    ) + pair(label, controls, 'height')
+  );
 }
-export function battleSummary(a, b, distance, amounts) {
+
+export function battleSummary({ a, b, distance, amounts, heights, view }) {
+  if (!Number.isFinite(distance) || distance < 0)
+    return band(tr('Enter a distance of 0 or more.', 'Укажите дистанцию от 0.'), 'duelResult');
   if (!amounts.every((n) => Number.isInteger(n) && n > 0) || amounts[0] * amounts[1] > maxStates) {
     const message = amounts.every((n) => Number.isInteger(n) && n > 0)
       ? tr(
@@ -62,7 +65,9 @@ export function battleSummary(a, b, distance, amounts) {
         );
     return band(message, 'duelResult');
   }
-  const { win, draw } = battleOdds(duel(a, b, distance), ...amounts);
+  const combat = duel(a, b, distance, heights[0] - heights[1]);
+  const { win, draw, losses } =
+    amounts[0] === 1 && amounts[1] === 1 ? combat : battleOdds(combat, ...amounts);
   const winner = Math.abs(win[0] - win[1]) < 1e-12 ? null : win[0] > win[1] ? a : b;
   const result =
     draw > Math.max(...win)
@@ -86,7 +91,11 @@ export function battleSummary(a, b, distance, amounts) {
     'duelResult',
   );
 
-  return pair(tr('Win chance', 'Шанс победы'), win.map(percent), 'win') + odds;
+  return (
+    pair(tr('Win chance', 'Шанс победы'), win.map(percent), 'win') +
+    odds +
+    (view === 'duel' ? detailRows(a, b, combat, losses) : '')
+  );
 }
 
 export function countRow(a, b, amounts) {
@@ -105,20 +114,56 @@ export function countRow(a, b, amounts) {
   );
   return pair(label, fields, 'count');
 }
-export function battleRows(a, b, distance, amounts) {
+export function battleRows(comparison) {
+  const { a, b, amounts } = comparison;
   return (
     '<tbody>' +
     countRow(a, b, amounts) +
-    rangeRow(a, b, distance) +
+    rangeRows(comparison) +
     '</tbody>' +
     '<tbody id="battleSummary" aria-live="polite">' +
-    battleSummary(a, b, distance, amounts) +
+    battleSummary(comparison) +
     '</tbody>'
   );
 }
 
-export function duelRows(a, b, distance) {
-  const { counts, melee, volley } = duel(a, b, distance);
+function detailRows(a, b, { counts, melee, rounds }, losses) {
+  const shooters = [a, b].map(rangeOf);
+  const first = shooters.map((_, i) => rounds.find((r) => r.shots[i]));
+  const ranged = shooters.some(Boolean)
+    ? band(tr('Ranged combat', 'Дальний бой'), 'duelTitle') +
+      pair(
+        tr('Movement', 'Скорость'),
+        [a, b].map((u) => numberText(u.stats.move)),
+        'movement',
+      ) +
+      pair(
+        tr('Range', 'Дальность'),
+        shooters.map((n) => (n ? numberText(n) : '—')),
+        'range',
+      ) +
+      pair(
+        tr('Max firing turns', 'Ходов стрельбы, макс.'),
+        shooters.map((r, i) => (r ? numberText(rounds.filter((t) => t.shots[i]).length) : '—')),
+        'turns',
+      ) +
+      (rounds.length
+        ? pair(
+            tr('Turns to first shot', 'Ходов до выстрела'),
+            first.map((r) => (r ? numberText(r.turn) : '—')),
+            'delay',
+          ) +
+          pair(
+            tr('First volley · kill chance', 'Шанс убить за первый залп'),
+            first.map((r, i) => percent(r?.shots[i]?.kill)),
+            'volley',
+          )
+        : '')
+    : '';
+  const mean = (key) => losses.map((l) => numberText(Math.round(l[key] * 10) / 10));
+  const span = losses.map(({ low, high }) =>
+    low === high ? numberText(low) : numberText(low) + '–' + numberText(high),
+  );
   const detail = (label, key) =>
     pair(
       label,
@@ -127,27 +172,20 @@ export function duelRows(a, b, distance) {
     );
   const qty = (i) => counts.map((c) => (c[i] == null ? '—' : numberText(c[i])));
   return (
-    '<tbody class="duelRows">' +
-    rangeRow(a, b, distance) +
+    pair(tr('Avg. losses', 'Средние потери'), mean('mean'), 'losses') +
+    pair(tr('Typical losses', 'Диапазон потерь'), span, 'interval') +
+    pair(tr('Avg. survivors', 'В среднем выживет'), mean('survivors'), 'survivors') +
+    ranged +
     band(
       tr('Fighters needed against one opponent', 'Сколько бойцов нужно против одного'),
       'duelTitle',
     ) +
     pair(tr('&gt; 50% win chance', 'Победа &gt; 50%'), qty(0), 'half') +
     pair(tr('≥ 90% win chance', 'Победа ≥ 90%'), qty(1), 'likely') +
-    (distance
-      ? band(tr('Opening volley', 'Первый залп'), 'duelTitle') +
-        pair(
-          tr('Kill chance', 'Шанс убить'),
-          volley.map((s) => percent(s?.kill)),
-          'volley',
-        )
-      : '') +
     band(tr('Melee · per cycle', 'Ближний бой · за цикл'), 'duelTitle') +
     detail(tr('Hit', 'Попадание'), 'hit') +
     detail(tr('Pierce armor', 'Пробитие'), 'pierce') +
     detail(tr('Fatal wound', 'Смертельная рана'), 'wound') +
-    detail(tr('Kill per cycle', 'Убить за цикл'), 'kill') +
-    '</tbody>'
+    detail(tr('Kill per cycle', 'Убить за цикл'), 'kill')
   );
 }

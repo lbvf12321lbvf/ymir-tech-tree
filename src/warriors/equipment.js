@@ -1,3 +1,4 @@
+import defaults from '../../data/gear-prices.json' with { type: 'json' };
 import { data, by } from '../catalog.js';
 import { esc, localName, numberText, tr, resourceArt, iconFor } from '../ui.js';
 export function research(i) {
@@ -25,8 +26,10 @@ export function gearRow([id, qty]) {
     '</b></div>'
   );
 }
-// Prices are local to the current page. Empty and zero are distinct.
-export const itemPrices = new Map();
+// Both sides use the same local price. Clearing an override restores the estimate.
+export const itemPrices = new Map(
+  Object.entries(defaults).map(([id, price]) => [Number(id), price]),
+);
 function recruitment(u) {
   if (u.cat === 6) return '—';
   return u.tech > 0
@@ -170,8 +173,8 @@ export function requirementRows(a, b, amounts) {
     (canPrice
       ? '<tr><td colspan="3" class="priceHint">' +
         tr(
-          'Enter local wholesale prices per item to calculate the hire price.',
-          'Для расчёта цены найма укажите местные оптовые цены за штуку.',
+          'Estimated unit prices · Clear to restore',
+          'Примерные цены за штуку · Очистите для сброса',
         ) +
         '</td></tr>'
       : '') +
@@ -185,5 +188,6 @@ export function readPrice(input, prices) {
   const valid = /^(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw);
   input.setAttribute('aria-invalid', String(!valid && !!raw));
   if (valid) prices.set(id, Number(raw));
+  else if (!raw) prices.set(id, defaults[id]);
   else prices.delete(id);
 }
