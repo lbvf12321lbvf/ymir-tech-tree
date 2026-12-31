@@ -21,9 +21,11 @@ Select **Warriors** in the toolbar. Search by unit, item or technology in either
 
 Hover over a stat icon to see its name. The first icon shows Strength from the unit record. Choose **Compare** on a warrior and select another portrait. The first stays pinned while you browse the roster. Use the arrows to swap the two warriors. A dash means the stat does not apply.
 
-**Battle** estimates win chances, average casualties, the 10th–90th percentile range for losses and average survivors. Enter both group sizes. Distance defaults to the longer weapon range. Set it to zero for immediate melee. Each side’s elevation is 0–3. Their difference modifies ranged accuracy and damage using Battle Calculator 0.6.
+**Battle** estimates win chances, mean losses, the 10th–90th percentile loss range and mean survivors. Enter the full route's **Movement cost** and the **straight-line distance** to the opponent. An empty cost defaults to the distance. Zero starts in melee. The estimate spreads the cost evenly along the route. Terrain already included in the cost is counted once.
 
-The approach model assumes both groups close at their movement speeds until one can fire. Shooters hold and expend ammunition at their average fire rate. A moving target is harder to hit. Once either group reaches melee range, surviving fighters attack simultaneously until one or both groups are eliminated. This estimate excludes cover, morale and formation limits.
+Enter each side’s map height. In the installed Ymir 1.0.0.77, the height difference divided by five modifies aim (−5 to +2) and damage (−3 to +3). Distance bands, moving targets, small ranged groups, armor and wounds follow the ordinary attack calculations in that build.
+
+This is an estimate for two groups in the open. The model uses half steps, shooters holding position in range, average ammunition consumption, constant elevation and simultaneous attacks until elimination. It omits path geometry, changes of orders, flanking, charging, cover, formation limits and morale.
 
 **Gear & tech** shares prices across both groups. Camels, spears and padded armor start at 12, 1 and 11. Other defaults use median observed asking prices or, for missing items, stored wealth multiplied by the median price-to-wealth ratio across quoted equipment. Enter a local price, including zero, or clear the field to restore the estimate. The resource reference shows the base wealth contributed by a single properly stored item.
 
@@ -85,9 +87,11 @@ See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves th
 
 В разделе «Анлок» у построек указаны размеры и материалы, а у хранилищ и домов также показаны ячейки хранения или число семей.
 
-Во вкладке **«Битва»** задайте численность обеих сторон. Прогноз показывает шансы на победу, средние потери, диапазон от 10-го до 90-го процентиля потерь и среднее число выживших. Начальная дистанция в очках движения по умолчанию равна максимальной дальности стрельбы. Ноль означает сразу ближний бой. Разница высот отрядов влияет на точность и урон по формулам Battle Calculator 0.6.
+Во вкладке **«Битва»** заданы шансы на победу, средние потери, диапазон от 10-го до 90-го процентиля потерь и среднее число выживших. Введите **Movement cost** всего маршрута и **дистанцию по прямой**. Если стоимость пути оставить пустой, она равна дистанции. При нуле бой начинается врукопашную. Модель распределяет стоимость равномерно по пути. Уклон учитывается один раз в стоимости маршрута.
 
-В модели отряды сближаются со своими скоростями. В пределах дальности стрелки останавливаются и расходуют боезапас с учётом темпа стрельбы. В движущуюся цель попасть сложнее. Как только один отряд достаёт до другого в ближнем бою, выжившие одновременно атакуют до гибели одной или обеих сторон. Укрытия, мораль и ограничения строя в расчёт не входят.
+Введите высоты обеих сторон по карте. В установленной Ymir 1.0.0.77 перепад высот делится на пять и даёт поправку к меткости от −5 до +2 и к урону от −3 до +3. Расчёт учитывает интервалы дальности, движение цели, размер группы стрелков, броню и вероятность смертельной раны по формулам обычной атаки этой версии.
+
+Модель оценивает бой двух групп на открытой местности. Длительность шага принята равной 0,5. Стрелки в пределах дальности останавливаются, боезапас расходуется со средним темпом стрельбы. Высота постоянна, атаки одновременные до гибели одной или обеих сторон. Форма маршрута, смена приказов, фланги, разгон, укрытия, ограничения строя и мораль не учитываются.
 
 Во вкладке **«Экипировка и техи»** цены общие для обоих отрядов. Для верблюдов, копий и стёганых доспехов заданы 12, 1 и 11. Для остальных предметов взяты медианные цены предложений продавцов. Если предложений не было, богатство предмета умножено на медианное отношение цены к богатству для снаряжения с известной ценой. Можно ввести свою цену, включая ноль. Очистка поля возвращает исходную оценку. В справочнике ресурсов показан вклад единицы товара в богатство территории при правильном хранении.
 

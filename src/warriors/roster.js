@@ -1,6 +1,6 @@
 import { onIntent, warmImages, observeImages } from '../artwork.js';
 import { data, by, army } from '../catalog.js';
-import { $, esc, localName, norm, tr } from '../ui.js';
+import { $, esc, localName, norm, tr, numberText } from '../ui.js';
 import { rangeOf } from './duel.js';
 import { battleRows, battleSummary, countRow } from './duel-view.js';
 import { attributes, compareRows } from './stats.js';
@@ -122,9 +122,16 @@ export function createRoster({ onResearch, onLanguage }) {
     else showUnit(list.find((u) => u.id === activeUnit) || list[0]);
   }
   card.addEventListener('input', (e) => {
-    if (e.target.matches('#duelRange, .battleHeight')) {
-      if (e.target.id === 'duelRange') comparison.distance = e.target.valueAsNumber;
-      else comparison.heights[Number(e.target.dataset.height)] = Number(e.target.value);
+    if (e.target.matches('#duelRange, #movementCost, .battleHeight')) {
+      if (e.target.id === 'duelRange') {
+        comparison.distance = e.target.valueAsNumber;
+        $('movementCost').placeholder = Number.isFinite(comparison.distance)
+          ? numberText(comparison.distance)
+          : '';
+      } else if (e.target.id === 'movementCost') {
+        comparison.movementCost =
+          e.target.value === '' && !e.target.validity.badInput ? null : e.target.valueAsNumber;
+      } else comparison.heights[Number(e.target.dataset.height)] = e.target.valueAsNumber;
       $('battleSummary').innerHTML = battleSummary(comparison);
       return;
     }
@@ -196,9 +203,14 @@ export function createRoster({ onResearch, onLanguage }) {
   function focusUnit(id) {
     if (comparison) {
       if (id === comparison.a.id) return;
+      const wasRanged = comparison.b && (rangeOf(comparison.a) || rangeOf(comparison.b));
       comparison.b = army.get(id);
-      comparison.distance = Math.max(rangeOf(comparison.a), rangeOf(comparison.b));
-      comparison.heights = [0, 0];
+      const maxRange = Math.max(rangeOf(comparison.a), rangeOf(comparison.b));
+      if (!wasRanged || !maxRange) {
+        comparison.distance = maxRange;
+        comparison.heights = [0, 0];
+        comparison.movementCost = null;
+      }
       renderComparison();
     } else showUnit(army.get(id));
     roster.classList.add('reading');

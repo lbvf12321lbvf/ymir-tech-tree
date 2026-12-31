@@ -1,19 +1,42 @@
-// Attack probabilities from Battle Calculator 0.6 with roster ballistic armor.
-const chance = (delta) => Math.max(0.01, Math.min(0.98, 0.5 + 0.12 * delta));
-const momentum = (stats) => Math.min(4, (stats.mass * stats.move) / 500);
-// The old calculator groups mounts, large units and wild animals as type 2.
-const mobileTarget = (unit) => [4, 5, 6].includes(unit.cat);
-
-function weightBonus(heavier, lighter) {
-  if (heavier.stats.mass <= lighter.stats.mass) return 0;
-  // A long weapon on foot cancels the heavier opponent's momentum bonus.
-  if (lighter.stats.reach > 2 && !mobileTarget(lighter)) return 0;
-  return momentum(heavier.stats);
-}
-
+// Local Ymir 1.0.0.77 combat_solver and attack_solver, ordinary attacks.
+// The approach and simultaneous group resolution are estimates.
+const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
+const step = 0.5;
 export function rangeOf({ stats }) {
   return stats.shot > 0 && stats.fire > 0 && stats.ammo > 0 ? stats.range : 0;
 }
+
+export function elevation(difference) {
+  return { aim: clamp(difference / 5, -5, 2), damage: clamp(difference / 5, -3, 3) };
+}
+
+// Percent of range used, and the percent adjustment to ranged skill.
+// A threshold is passed only when the distance strictly exceeds it.
+const bands = [
+  [80, -50],
+  [75, -40],
+  [70, -30],
+  [65, -22],
+  [60, -15],
+  [50, -5],
+  [40, 0],
+  [35, 2],
+  [30, 5],
+  [25, 8],
+  [20, 12],
+  [15, 16],
+  [10, 20],
+];
+function distanceBonus(distance, range) {
+  const used = (100 * distance) / range;
+  return (bands.find(([limit]) => used > limit + 1e-9)?.[1] ?? 25) / 100;
+}
+
+function firingSkill(aim) {
+  return clamp(10 * aim + 15 * clamp((aim / 2) ** 2, 0, 1), 5, 90) / 100;
+}
+
+const effective = (n) => n + Math.floor(n / 5);
 
 export function strike(
   attacker,
@@ -26,33 +49,42 @@ export function strike(
   const a = attacker.stats,
     b = target.stats;
   const ranged = distance > 0;
-  if (ranged && distance > rangeOf(attacker) + 1e-9) return null;
-  const skill = ranged
-    ? a.aim -
-      b.defense +
-      2 -
-      (5 * distance) / a.range +
-      height -
-      (moving || mobileTarget(target) ? b.move : 0)
-    : a.attack -
-      b.defense +
-      (a.reach - b.reach) / 2 +
-      weightBonus(attacker, target) -
-      weightBonus(target, attacker);
-  const damage = ranged ? a.shot + height : a.damage;
+  if (ranged && (!rangeOf(attacker) || distance > a.range + 1e-9)) return null;
+  const bonus = elevation(height);
+  const massDiff = Math.round(b.mass / 800) - Math.round(a.mass / 800);
+  const leverage = ranged ? 0 : Math.max(0, a.reach - 2) * 2.5 * clamp(massDiff, 0, 2);
+  const damage = Math.max(0.5, ranged ? a.shot + bonus.damage : a.damage + 0.75 * leverage);
   const armor = ranged ? b.protection : b.armor;
-  const hit = chance(skill);
-  const wound = chance(damage - b.tough);
-  const pierce =
-    1 - Math.min(0.98, Math.max(0, armor - Math.max(0, damage - 5)) * (ranged ? 0.16 : 0.14));
-  const kill = Math.min(0.99, hit * pierce * wound * (ranged ? fire : a.rate));
-  return { hit, pierce, wound, kill };
+  const armorFactor = Math.max(2, (ranged ? 16 : 14) - Math.max(0, damage - 5));
+  const pierce = 1 - clamp(armor * armorFactor, 0, 90) / 100;
+  const wound = clamp(50 + 12 * (damage - b.tough), 1, 90) / 100;
+  const skill = Math.max(0.25, a.attack + 0.75 * (a.reach - b.reach) + 1.5 * leverage);
+  const aim = ranged
+    ? a.aim * (1 + distanceBonus(distance, a.range)) + bonus.aim - (moving ? 0.75 * b.move : 0)
+    : 0;
+  const hit = ranged
+    ? firingSkill(Math.max(0.25, aim))
+    : clamp(50 + 15 * (skill - b.defense), 5, 90) / 100;
+  const rate = step * (ranged ? fire : a.rate);
+  const kill = hit * pierce * wound;
+  // Only the four smallest ranged groups have a skill penalty. Store their
+  // per-attack probabilities so that losses can affect the next volley.
+  const small = ranged
+    ? [0, 1, 2, 3, 4].map(
+        (n) => firingSkill(Math.max(0.25, aim - a.aim * (5 - n) * 0.06)) * pierce * wound,
+      )
+    : null;
+  return { hit, pierce, wound, kill, rate, small };
 }
 
 // Above both ranges the two sides advance to first contact. Thereafter
 // shooters hold and spend ammo at their average rate, other units close.
 // Each entry is a simultaneous exchange, conditional on both sides surviving.
-function approach(a, b, distance, height) {
+function approach(a, b, distance, height, movementCost) {
+  if (!distance || !movementCost) return [];
+  // The path cost already includes terrain. Spread it evenly across the
+  // straight-line distance, without applying a second slope modifier.
+  const costPerTile = movementCost / distance;
   const units = [a, b],
     ranges = units.map(rangeOf);
   const ammo = units.map((u) => u.stats.ammo);
@@ -60,88 +92,112 @@ function approach(a, b, distance, height) {
   const rounds = [];
   const firstRange = Math.max(...ranges);
   // While both are out of range they close continuously. No ammo is spent.
-  let turn = Math.max(0, distance - firstRange) / (a.stats.move + b.stats.move);
+  let turn =
+    (Math.max(0, distance - firstRange) * costPerTile) / (step * (a.stats.move + b.stats.move));
   distance = Math.min(distance, firstRange);
   while (distance > contact + 1e-9) {
     const firing = ranges.map((range, i) => distance <= range + 1e-9 && ammo[i] > 1e-9);
     if (!firing.some(Boolean)) break;
     const shots = units.map((unit, i) => {
       if (!firing[i]) return null;
-      const rate = Math.min(unit.stats.fire, ammo[i]);
-      ammo[i] -= rate;
+      const rate = Math.min(unit.stats.fire, ammo[i] / step);
+      ammo[i] -= rate * step;
       return strike(unit, units[1 - i], distance, i ? -height : height, !firing[1 - i], rate);
     });
     rounds.push({ distance, shots, turn });
     turn++;
-    distance -= (firing[0] ? 0 : a.stats.move) + (firing[1] ? 0 : b.stats.move);
+    const closingSpeed = (firing[0] ? 0 : a.stats.move) + (firing[1] ? 0 : b.stats.move);
+    if (closingSpeed > 0) distance -= (step * closingSpeed) / costPerTile;
   }
   return rounds;
 }
 
-export function duel(a, b, distance = 0, height = 0) {
+export function duel(a, b, distance = 0, height = 0, movementCost = distance) {
   const melee = [strike(a, b), strike(b, a)];
-  const rounds = approach(a, b, distance, height);
+  const rounds = approach(a, b, distance, height, movementCost);
   const exchanges = [melee, ...rounds.map((r) => r.shots).reverse()];
   const [p, q] = melee.map((s) => s.kill);
   if (![p, q].every((v) => v > Number.EPSILON && v < 1))
     throw new RangeError('Invalid attack probabilities');
   const one = battleOdds({ melee, rounds }, 1, 1);
-  return { melee, rounds, ...one, counts: [thresholds(exchanges, 0), thresholds(exchanges, 1)] };
+  return {
+    melee,
+    rounds,
+    height,
+    ...one,
+    counts: [thresholds(exchanges, 0), thresholds(exchanges, 1)],
+  };
 }
 
-// Compute n vs one backwards from melee through all ranged turns. If only
-// the lone opponent hits, use the n-1 result for the following turn.
+// For n vs one, the group needs only its probability of zero kills.
+// The solo opponent can inflict several losses in a single exchange.
 function thresholds(exchanges, side) {
   const stages = exchanges.map((pair) => ({
-    miss: 1,
-    fail: 1 - (pair[side]?.kill ?? 0),
-    reply: pair[1 - side]?.kill ?? 0,
-    previous: 0,
+    group: pair[side],
+    reply: killCounts(1, Infinity, pair[1 - side])[1],
+    wins: [0],
   }));
   let half = null;
-  const limit =
-    exchanges.length + 1 + Math.ceil(Math.log(0.1) / Math.log1p(-exchanges[0][side].kill));
-  for (let n = 1; n <= limit; n++) {
-    let win = 0;
-    for (const [i, stage] of stages.entries()) {
-      const { reply, previous } = stage;
-      stage.miss *= stage.fail;
-      const hit = 1 - stage.miss;
-      const decisive = hit * (n === 1 ? 1 - reply : 1) + stage.miss * reply * previous;
-      if (i === 0) {
-        win = decisive / (hit + stage.miss * reply);
-        stage.previous = win;
-      } else {
-        stage.previous = win;
-        win = decisive + stage.miss * (1 - reply) * win;
+  for (let n = 1; n <= maxStates; n++) {
+    for (let i = 0; i < stages.length; i++) {
+      const { group, reply, wins } = stages[i];
+      const miss = missChance(group, n);
+      const next = i === 0 ? wins : stages[i - 1].wins;
+      let win = 0;
+      for (let k = 0; k < reply.length && k < n; k++) {
+        // A simultaneous wipe contributes to neither side's wins.
+        win += reply[k] * (1 - miss + miss * (next[n - k] ?? 0));
       }
+      wins.push(i === 0 ? win / (1 - miss * reply[0]) : win);
     }
-    if (!half && win > 0.5) half = n;
-    if (win >= 0.9) return [half, n];
+    const result = stages.at(-1).wins[n];
+    if (!half && result > 0.5) half = n;
+    if (result >= 0.9) return [half, n];
   }
-  throw new RangeError('Unreachable group threshold');
+  return [half, null];
 }
 
-// Each pair of surviving headcounts is a state. Bound the work for an
-// interactive calculation even when a very large number is pasted.
 export const maxStates = 25000;
+function attacks(s, n) {
+  return (s.small ? effective(n) : n) * (s.rate ?? 1);
+}
+function missChance(s, n) {
+  if (!s) return 1;
+  const p = s.small?.[n] ?? s.kill;
+  const count = attacks(s, n);
+  return (1 - p) ** Math.floor(count) * (1 - (count % 1) * p);
+}
 
-// Binomial kill counts for 0..n attackers, merging all overkill into cap.
-function killCounts(n, cap, p) {
+// Add a single independent attack. Excess kills share the last bucket.
+function addAttack(prev, cap, p) {
+  const row = new Float64Array(Math.min(prev.length + 1, cap + 1));
+  for (let k = 0; k < prev.length; k++) {
+    row[k] += prev[k] * (1 - p);
+    row[Math.min(k + 1, cap)] += prev[k] * p;
+  }
+  let end = row.length;
+  while (end > 1 && row[end - 1] < 1e-19) end--;
+  return end === row.length ? row : row.subarray(0, end);
+}
+
+function killCounts(n, cap, s) {
   const rows = [Float64Array.of(1)];
-  if (!p) return Array(n + 1).fill(rows[0]);
+  if (!s) return Array(n + 1).fill(rows[0]);
+  let full = rows[0],
+    completed = 0;
   for (let i = 1; i <= n; i++) {
-    const prev = rows[i - 1],
-      row = new Float64Array(Math.min(i, cap) + 1);
-    for (let k = 0; k < prev.length; k++) {
-      row[k] += prev[k] * (1 - p);
-      row[Math.min(k + 1, cap)] += prev[k] * p;
+    const count = attacks(s, i);
+    const p = s.small?.[i] ?? s.kill;
+    if (i <= 5 && s.small) {
+      full = rows[0];
+      completed = 0;
     }
-    // Trim negligible upper tails before using these rows in the joint
-    // distribution. Keep at least the mode, even for very small rates.
-    let end = row.length;
-    while (end > 1 && row[end - 1] < 1e-19) end--;
-    rows.push(end === row.length ? row : row.subarray(0, end));
+    while (completed < Math.floor(count)) {
+      full = addAttack(full, cap, p);
+      completed++;
+    }
+    // Stochastic rounding is a further attack with probability count % 1.
+    rows.push(count % 1 ? addAttack(full, cap, p * (count % 1)) : full);
   }
   return rows;
 }
@@ -159,13 +215,14 @@ export function battleOdds(combat, left, right) {
   const terminal = new Float64Array(size);
   // Reuse binomial tables throughout a stationary exchange of fire.
   const last = [];
-  function distribution(i, n, cap, p) {
-    if (last[i]?.p !== p) last[i] = { p, rows: killCounts(n, cap, p) };
+  function distribution(i, n, cap, attack) {
+    const key = attack ? [attack.rate, attack.kill, ...(attack.small ?? [])].join(',') : 'none';
+    if (last[i]?.key !== key) last[i] = { key, rows: killCounts(n, cap, attack) };
     return last[i].rows;
   }
   function exchange(pair, melee) {
-    const a = distribution(0, left, right, pair[0]?.kill ?? 0);
-    const b = distribution(1, right, left, pair[1]?.kill ?? 0);
+    const a = distribution(0, left, right, pair[0]);
+    const b = distribution(1, right, left, pair[1]);
     const next = melee ? states : new Float64Array(size);
     for (let i = left; i > 0; i--) {
       const attack = a[i];

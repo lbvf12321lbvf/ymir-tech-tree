@@ -887,7 +887,7 @@
 .versus thead tr[data-duel='count'] td {
   padding: 5px 0;
 }
-.versus :is(.battleCount, .battleHeight, #duelRange) {
+.versus :is(.battleCount, .battleHeight, #duelRange, #movementCost) {
   width: calc(100% - 10px);
   max-width: 86px;
   min-width: 0;
@@ -901,8 +901,12 @@
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
-.versus :is(.battleCount, .battleHeight, #duelRange):focus {
+.versus :is(.battleCount, .battleHeight, #duelRange, #movementCost):focus {
   outline: 1px solid var(--accent);
+}
+#movementCost::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
 }
 .versus .duelStart label {
   display: flex;
