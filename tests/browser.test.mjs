@@ -23,6 +23,48 @@ test('Site and standalone file', async (t) => {
     page.setDefaultTimeout(5000);
     await page.goto(address);
     assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+    const links = page.locator('footer nav a');
+    assert.deepEqual(await links.evaluateAll((anchors) => anchors.map((a) => a.href)), [
+      'https://github.com/lbvf12321lbvf/ymir-tech-tree',
+      'https://discord.gg/cwJD5Ds',
+      'https://ymir-online.com/',
+      'https://store.steampowered.com/app/378360/Ymir/',
+    ]);
+    assert(
+      await links.evaluateAll(async (anchors) => {
+        for (const a of anchors) {
+          if (
+            !a.getAttribute('aria-label') ||
+            a.target !== '_blank' ||
+            !a.relList.contains('noopener')
+          )
+            return false;
+          const img = a.querySelector('img');
+          if (img) await img.decode();
+          else if (!a.querySelector('svg')?.getBBox().width) return false;
+        }
+        return true;
+      }),
+    );
+    for (const width of [320, 390, 486, 851, 1161, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      assert(
+        await page.locator('footer').evaluate((f) => {
+          const mini = f.querySelector('canvas').getBoundingClientRect();
+          return (
+            f.scrollWidth <= f.clientWidth &&
+            mini.width > 0 &&
+            [...f.querySelectorAll('a')].every((link) => {
+              const r = link.getBoundingClientRect();
+              return (
+                r.width >= 32 && r.height >= 32 && (r.right <= mini.left || r.top >= mini.bottom)
+              );
+            })
+          );
+        }),
+        'footer width ' + width,
+      );
+    }
     assert.equal(await page.locator('.node').count(), nodes.length);
     const pairs = nodes.flatMap((n) => n.pre.map((id) => id + '-' + n.id)).sort();
     assert.deepEqual(

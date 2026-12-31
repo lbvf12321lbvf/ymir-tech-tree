@@ -84,7 +84,12 @@ export function translate(filter) {
   $('cat').value = filter;
   $('lang').textContent = tr('RU', 'EN');
   $('q').placeholder = tr('Find technology', 'Найти технологию');
+  $('siteLinks').setAttribute('aria-label', tr('Ymir links', 'Ссылки Ymir'));
   const labels = {
+    githubLink: tr('Tech tree on GitHub', 'Дерево технологий на GitHub'),
+    discordLink: tr('Official Ymir Discord server', 'Официальный сервер Ymir в Discord'),
+    ymirLink: tr('Official Ymir website', 'Официальный сайт Ymir'),
+    steamLink: tr('Ymir on Steam', 'Ymir в Steam'),
     cat: tr('Highlight category', 'Выделить категорию'),
     q: $('q').placeholder,
     info: tr('Sources and controls', 'Источники и управление'),

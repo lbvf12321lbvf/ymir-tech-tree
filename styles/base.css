@@ -430,3 +430,85 @@ dialog::backdrop {
     flex: none;
   }
 }
+
+#siteLinks {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+#siteLinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  gap: 7px;
+  padding: 0 9px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #bed1d1;
+  font-size: 13px;
+}
+#siteLinks svg {
+  color: var(--gold);
+  stroke-width: 2.5;
+}
+#siteLinks a:is(:hover, :focus-visible) {
+  background: #284247;
+  color: var(--gold);
+}
+#siteLinks a:focus-visible {
+  outline: 2px solid var(--gold);
+}
+#siteLinks a:hover img {
+  filter: brightness(1.2);
+}
+@media (max-width: 1160px) {
+  #siteLinks a {
+    padding: 0;
+  }
+  #siteLinks span {
+    display: none;
+  }
+}
+@media (min-width: 851px) and (max-width: 940px) {
+  footer {
+    gap: 7px;
+    padding-inline: 10px;
+  }
+  #mini {
+    width: 160px;
+  }
+}
+@media (max-width: 620px) {
+  #mini {
+    width: min(155px, calc(100vw - 365px));
+  }
+}
+@media (max-width: 485px) {
+  footer {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    flex: none;
+  }
+  footer .space {
+    display: none;
+  }
+  #mini {
+    width: calc(100vw - 225px);
+    justify-self: end;
+  }
+  #siteLinks {
+    grid-column: 1/-1;
+    grid-row: 2;
+    justify-content: space-around;
+  }
+  #siteLinks a {
+    font-size: 12px;
+    gap: 5px;
+    height: 32px;
+  }
+  #siteLinks span {
+    display: inline;
+  }
+}

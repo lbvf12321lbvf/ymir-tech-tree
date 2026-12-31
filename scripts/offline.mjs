@@ -49,6 +49,11 @@ html = html.replace(
   /href="\.\/(assets\/[^"]+\.(?:png|webp))"/g,
   (_, url) => 'href="' + embed(url) + '"',
 );
+// Keep the footer icons available without a connection.
+for (const [tag, path] of html.matchAll(/src="\.\/(assets\/links\/[a-z]+\.svg)"/g)) {
+  const icon = await readFile(path);
+  html = html.replace(tag, 'src="data:image/svg+xml;base64,' + icon.toString('base64') + '"');
+}
 for (const [tag, path] of html.matchAll(
   /<link\s+rel="stylesheet"\s+href="\.\/(styles\/[\w-]+\.css)(?:\?v=\d+)?"\s*\/?>/g,
 )) {
