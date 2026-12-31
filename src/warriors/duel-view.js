@@ -1,5 +1,5 @@
 import { esc, localName, tr, numberText } from '../ui.js';
-import { battleOdds, duel, elevation, maxStates, rangeOf } from './duel.js';
+import { battleOdds, duel, elevation, maxStates, openingRange, rangeOf } from './duel.js';
 
 function percent(value) {
   if (value == null) return '—';
@@ -21,56 +21,46 @@ const pair = (label, values, key) =>
   values[1] +
   '</td></tr>';
 
-function rangeRows({ a, b, distance, movementCost, heights }) {
-  if (!rangeOf(a) && !rangeOf(b)) return '';
-  const label = tr('Height', 'Высота');
-  const controls = [a, b].map(
-    (unit, i) =>
-      '<input type="number" class="battleHeight" step="any" inputmode="decimal" data-height="' +
-      i +
-      '" aria-label="' +
-      label +
-      ' · ' +
-      esc(localName(unit)) +
-      '" value="' +
-      (Number.isFinite(heights[i]) ? heights[i] : '') +
-      '">',
-  );
-  const field = (label, id, value, placeholder = '') =>
+function rangeRows({ a, b, movementCost, heightGap }) {
+  const range = openingRange(a, b);
+  if (!range) return '';
+  const field = (label, id, value, attrs) =>
     band(
-      '<label>' +
+      '<label><span>' +
         label +
-        '<input type="number" id="' +
+        '</span><input type="number" step="any" id="' +
         id +
-        '" min="0" step="any" inputmode="decimal" placeholder="' +
-        placeholder +
-        '" value="' +
+        '" ' +
+        attrs +
+        ' value="' +
         (Number.isFinite(value) ? value : '') +
         '"></label>',
       'duelStart',
     );
+  const heightLabel =
+    tr('Height difference at range ', 'Перепад высот на дальности ') +
+    numberText(range) +
+    '<small>' +
+    tr('+ left higher · − right higher', '+ выше слева · − выше справа') +
+    '</small>';
   return (
     field(
       tr('Movement cost', 'Стоимость пути · Movement cost'),
       'movementCost',
       movementCost,
-      Number.isFinite(distance) ? numberText(distance) : '',
-    ) +
-    field(tr('Straight-line distance', 'Дистанция по прямой'), 'duelRange', distance) +
-    pair(label, controls, 'height')
+      'min="0" inputmode="decimal" placeholder="' + numberText(range) + '"',
+    ) + field(heightLabel, 'heightGap', heightGap, '')
   );
 }
 
-export function battleSummary({ a, b, distance, movementCost, amounts, heights, view }) {
+export function battleSummary({ a, b, movementCost, amounts, heightGap, view }) {
   if (movementCost != null && (!Number.isFinite(movementCost) || movementCost < 0))
     return band(
       tr('Enter a movement cost of 0 or more.', 'Укажите стоимость пути от 0.'),
       'duelResult',
     );
-  if (!heights.every(Number.isFinite))
-    return band(tr('Enter both heights.', 'Введите высоту обеих сторон.'), 'duelResult');
-  if (!Number.isFinite(distance) || distance < 0)
-    return band(tr('Enter a distance of 0 or more.', 'Укажите дистанцию от 0.'), 'duelResult');
+  if (!Number.isFinite(heightGap))
+    return band(tr('Enter the height difference.', 'Введите перепад высот.'), 'duelResult');
   if (!amounts.every((n) => Number.isInteger(n) && n > 0) || amounts[0] * amounts[1] > maxStates) {
     const message = amounts.every((n) => Number.isInteger(n) && n > 0)
       ? tr(
@@ -83,7 +73,7 @@ export function battleSummary({ a, b, distance, movementCost, amounts, heights, 
         );
     return band(message, 'duelResult');
   }
-  const combat = duel(a, b, distance, heights[0] - heights[1], movementCost ?? distance);
+  const combat = duel(a, b, movementCost ?? undefined, heightGap);
   const { win, draw, losses } =
     amounts[0] === 1 && amounts[1] === 1 ? combat : battleOdds(combat, ...amounts);
   const winner = Math.abs(win[0] - win[1]) < 1e-12 ? null : win[0] > win[1] ? a : b;
@@ -145,10 +135,10 @@ export function battleRows(comparison) {
   );
 }
 
-function detailRows(a, b, { counts, melee, rounds, height }, losses, amounts) {
+function detailRows(a, b, { counts, melee, rounds }, losses, amounts) {
   const shooters = [a, b].map(rangeOf);
   const first = shooters.map((_, i) => rounds.find((r) => r.shots[i]));
-  const bonuses = shooters.map((range, i) => (range ? elevation(i ? -height : height) : null));
+  const bonuses = first.map((r, i) => (r ? elevation(i ? -r.height : r.height) : null));
   const signed = (n) => (n > 0 ? '+' : '') + numberText(n);
   const ranged = shooters.some(Boolean)
     ? band(tr('Ranged combat', 'Дальний бой'), 'duelTitle') +
@@ -163,7 +153,7 @@ function detailRows(a, b, { counts, melee, rounds, height }, losses, amounts) {
         'range',
       ) +
       pair(
-        tr('Height · aim / damage', 'Высота · меткость / урон'),
+        tr('First shot · aim / damage from height', 'Первый выстрел · меткость / урон от высоты'),
         bonuses.map((b) => (b ? signed(b.aim) + ' / ' + signed(b.damage) : '—')),
         'elevation',
       ) +

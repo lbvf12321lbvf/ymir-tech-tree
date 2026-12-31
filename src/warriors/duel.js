@@ -77,44 +77,41 @@ export function strike(
   return { hit, pierce, wound, kill, rate, small };
 }
 
-// Above both ranges the two sides advance to first contact. Thereafter
-// shooters hold and spend ammo at their average rate, other units close.
-// Each entry is a simultaneous exchange, conditional on both sides surviving.
-function approach(a, b, distance, height, movementCost) {
-  if (!distance || !movementCost) return [];
-  // The path cost already includes terrain. Spread it evenly across the
-  // straight-line distance, without applying a second slope modifier.
-  const costPerTile = movementCost / distance;
+export function openingRange(a, b) {
+  return Math.max(rangeOf(a), rangeOf(b));
+}
+
+// The longer-ranged group opens fire immediately. A single height difference
+// defines a uniform slope. Only movement cost controls the speed of approach.
+function approach(a, b, movementCost, heightGap) {
+  const start = openingRange(a, b);
+  if (!start || !movementCost) return [];
   const units = [a, b],
     ranges = units.map(rangeOf);
   const ammo = units.map((u) => u.stats.ammo);
   const contact = Math.max(a.stats.reach, b.stats.reach);
   const rounds = [];
-  const firstRange = Math.max(...ranges);
-  // While both are out of range they close continuously. No ammo is spent.
-  let turn =
-    (Math.max(0, distance - firstRange) * costPerTile) / (step * (a.stats.move + b.stats.move));
-  distance = Math.min(distance, firstRange);
+  let distance = start;
   while (distance > contact + 1e-9) {
     const firing = ranges.map((range, i) => distance <= range + 1e-9 && ammo[i] > 1e-9);
     if (!firing.some(Boolean)) break;
+    const height = heightGap * (distance / start);
     const shots = units.map((unit, i) => {
       if (!firing[i]) return null;
       const rate = Math.min(unit.stats.fire, ammo[i] / step);
       ammo[i] -= rate * step;
       return strike(unit, units[1 - i], distance, i ? -height : height, !firing[1 - i], rate);
     });
-    rounds.push({ distance, shots, turn });
-    turn++;
+    rounds.push({ distance, height, shots, turn: rounds.length });
     const closingSpeed = (firing[0] ? 0 : a.stats.move) + (firing[1] ? 0 : b.stats.move);
-    if (closingSpeed > 0) distance -= (step * closingSpeed) / costPerTile;
+    if (closingSpeed > 0) distance -= (step * closingSpeed * start) / movementCost;
   }
   return rounds;
 }
 
-export function duel(a, b, distance = 0, height = 0, movementCost = distance) {
+export function duel(a, b, movementCost = openingRange(a, b), heightGap = 0) {
   const melee = [strike(a, b), strike(b, a)];
-  const rounds = approach(a, b, distance, height, movementCost);
+  const rounds = approach(a, b, movementCost, heightGap);
   const exchanges = [melee, ...rounds.map((r) => r.shots).reverse()];
   const [p, q] = melee.map((s) => s.kill);
   if (![p, q].every((v) => v > Number.EPSILON && v < 1))
@@ -123,7 +120,6 @@ export function duel(a, b, distance = 0, height = 0, movementCost = distance) {
   return {
     melee,
     rounds,
-    height,
     ...one,
     counts: [thresholds(exchanges, 0), thresholds(exchanges, 1)],
   };

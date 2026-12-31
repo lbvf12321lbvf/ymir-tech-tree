@@ -275,23 +275,21 @@ test('Site and standalone file', async (t) => {
     assert.deepEqual(await odds.allTextContents(), ['50.6%', '32.4%']);
     await page.click('#compareSwap');
     await page.click('[data-unit="11"].portrait');
-    const meleeOdds = await odds.allTextContents();
-    await page.fill('#duelRange', '8');
-    assert.notDeepEqual(await odds.allTextContents(), meleeOdds);
+    assert.equal(await page.locator('#duelRange').count(), 0);
+    assert.equal(await page.locator('#heightGap').count(), 1);
+    assert.equal(await page.locator('#movementCost').getAttribute('placeholder'), '20');
+    await page.fill('#movementCost', '40');
     await page.click('[data-compare-view="duel"]');
     assert.equal(await page.locator('[data-compare-view="duel"]').innerText(), 'Battle');
-    assert.deepEqual(await page.locator('[data-duel="turns"] td').allTextContents(), ['—', '5']);
-    const flat = await odds.allTextContents();
-    await page.fill('#movementCost', '16');
-    assert.equal(await page.locator('#duelRange').inputValue(), '8');
-    assert.deepEqual(await page.locator('[data-duel="turns"] td').allTextContents(), ['—', '10']);
-    assert.notDeepEqual(await odds.allTextContents(), flat);
+    assert.deepEqual(await page.locator('[data-duel="turns"] td').allTextContents(), ['—', '35']);
+    const slow = await odds.allTextContents();
     await page.fill('#movementCost', '');
-    assert.deepEqual(await odds.allTextContents(), flat);
-    await page.fill('[data-height="1"]', '');
+    assert.deepEqual(await page.locator('[data-duel="turns"] td').allTextContents(), ['—', '18']);
+    const flat = await odds.allTextContents();
+    assert.notDeepEqual(slow, flat);
+    await page.fill('#heightGap', '');
     assert.equal(await odds.count(), 0);
-    await page.fill('[data-height="0"]', '21.5');
-    await page.fill('[data-height="1"]', '33.5');
+    await page.fill('#heightGap', '-12');
     assert.deepEqual(await page.locator('[data-duel="elevation"] td').allTextContents(), [
       '—',
       '+2 / +2.4',
@@ -300,19 +298,18 @@ test('Site and standalone file', async (t) => {
     const elevated = await odds.allTextContents();
     await page.click('#compareSwap');
     assert.deepEqual(await odds.allTextContents(), elevated.reverse());
-    assert.equal(await page.locator('[data-height="0"]').inputValue(), '33.5');
+    assert.equal(await page.locator('#heightGap').inputValue(), '12');
     await page.click('#compareSwap');
-    await page.fill('[data-height="1"]', '0');
-    await page.fill('[data-height="0"]', '0');
     await page.click('#unitLang');
-    assert.equal(await page.locator('#duelRange').inputValue(), '8');
+    assert.equal(await page.locator('#heightGap').inputValue(), '-12');
+    await page.fill('#heightGap', '0');
     assert.match(await page.locator('.duelResult').innerText(), /Копьесвин/);
     await page.setViewportSize({ width: 320, height: 700 });
     assert(await page.locator('#unitCard').evaluate((el) => el.scrollWidth <= el.clientWidth));
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.click('#unitLang');
     await page.click('[data-unit="16"].portrait');
-    assert.equal(await page.locator('#duelRange').count(), 0);
+    assert.equal(await page.locator('#heightGap, #movementCost').count(), 0);
     await page.click('[data-compare-view="gear"]');
     assert.deepEqual(await page.locator('tr[data-cost="hire"] td').allTextContents(), [
       '37.65',

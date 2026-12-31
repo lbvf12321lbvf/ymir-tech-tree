@@ -39,12 +39,12 @@ test('A ranged attack respects distance, ammunition and ballistic armor', () => 
   assert.equal(rangeOf({ ...bow, stats: { ...bow.stats, ammo: 0 } }), 0);
   close(strike(bow, spear, 8).pierce, 0.52);
   close(strike(bow, spear, 8).kill, 0.0616512);
-  const melee = duel(bow, spear);
+  const melee = duel(bow, spear, 0);
   const approach = duel(bow, spear, 8);
-  assert.equal(approach.rounds.length, 5);
+  assert.equal(approach.rounds.length, 7);
   const misses = approach.rounds.reduce((p, r) => p * (1 - r.shots[0].small[1] * 0.5), 1);
   close(approach.win[0], 1 - misses + misses * melee.win[0]);
-  assert.equal(duel(bow, spear, spear.stats.reach).rounds.length, 0);
+  assert.equal(melee.rounds.length, 0);
   const flat = duel(bow, spear, 20);
   const high = duel(bow, spear, 20, 2);
   const low = duel(bow, spear, 20, -2);
@@ -54,8 +54,7 @@ test('A ranged attack respects distance, ammunition and ballistic armor', () => 
   const faster = { ...spear, stats: { ...spear.stats, move: 4 } };
   assert(duel(bow, faster, 20).rounds.length < flat.rounds.length);
   assert.equal(duel(bow, spear, 100).rounds[0].distance, 20);
-  close(duel(bow, spear, 100).rounds[0].turn, 40);
-  assert(duel(bow, faster, 100).rounds[0].turn < 40);
+  close(duel(bow, spear, 100).rounds[0].turn, 0);
   const limited = { ...bow, stats: { ...bow.stats, ammo: 2 } };
   assert.equal(duel(limited, spear, 20).rounds.length, 4);
   const cross = army.get(47);
@@ -72,18 +71,35 @@ test('A ranged attack respects distance, ammunition and ballistic armor', () => 
   close(result.win[0], swapped.win[1]);
 });
 
-test('Movement cost controls approach independently of straight-line range and elevation', () => {
+test('Movement cost changes approach time, never the opening range or initial height', () => {
   const a = army.get(11),
     b = army.get(14);
-  const cheap = duel(a, b, 18, 2, 18),
-    costly = duel(a, b, 18, 2, 36);
-  assert.equal(costly.rounds.length, 31);
-  assert.equal(cheap.rounds.length, 16);
+  const cheap = duel(a, b, 20, 2),
+    costly = duel(a, b, 40, 2);
+  assert.equal(cheap.rounds.length, 18);
+  assert.equal(costly.rounds.length, 35);
   close(costly.rounds[0].shots[0].kill, cheap.rounds[0].shots[0].kill);
   assert(costly.win[0] > cheap.win[0]);
-  assert.equal(duel(a, b, 18, 20, 18).rounds.length, cheap.rounds.length);
-  assert.equal(duel(a, b, 18, 0, 0).rounds.length, 0);
-  close(duel(a, b, 40, 0, 80).rounds[0].turn, 20);
+  assert.equal(duel(a, b, 20, 20).rounds.length, cheap.rounds.length);
+  assert.equal(duel(a, b, 0).rounds.length, 0);
+  assert.deepEqual(duel(a, b).rounds, duel(a, b, 20).rounds);
+});
+
+test('Height follows closing distance and stays fixed when both units fire', () => {
+  const long = army.get(11),
+    short = army.get(47);
+  const { rounds } = duel(long, short, 20, 12);
+  const first = rounds.find((r) => r.shots[1]);
+  assert.equal(rounds[0].height, 12);
+  assert.equal(rounds[0].distance, 20);
+  assert(first.turn > 0 && first.distance <= 16 && first.height < 12);
+  close(first.height, (12 * first.distance) / 20);
+  close(first.shots[1].kill, strike(short, long, first.distance, -first.height).kill);
+  close(rounds[first.turn + 1].height, first.height);
+  assert.deepEqual(
+    duel(short, long, 20, -12).rounds.map((r) => -r.height),
+    rounds.map((r) => r.height),
+  );
 });
 
 test('Map heights are unrestricted. Only their effects are capped', () => {
@@ -93,6 +109,10 @@ test('Map heights are unrestricted. Only their effects are capped', () => {
   assert.deepEqual(elevation(-57), { aim: -5, damage: -3 });
   const a = army.get(11),
     b = army.get(14);
+  // At >80% range the distance modifier halves Bowpig's base aim (3).
+  close(strike(a, b, 20).hit, (10 * 1.5 + 15 * (1.5 / 2) ** 2) / 100);
+  close(strike(a, b, 16.01).hit, strike(a, b, 20).hit);
+  assert(strike(a, b, 16).hit > strike(a, b, 20).hit);
   close(strike(a, b, 10).hit, 0.45);
   close(strike(a, b, 10.01).hit, 0.435);
   close(strike(a, b, 20, 0, true).hit, 0.05);

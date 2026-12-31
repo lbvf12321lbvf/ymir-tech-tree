@@ -1,7 +1,7 @@
 import { onIntent, warmImages, observeImages } from '../artwork.js';
 import { data, by, army } from '../catalog.js';
-import { $, esc, localName, norm, tr, numberText } from '../ui.js';
-import { rangeOf } from './duel.js';
+import { $, esc, localName, norm, tr } from '../ui.js';
+import { openingRange } from './duel.js';
 import { battleRows, battleSummary, countRow } from './duel-view.js';
 import { attributes, compareRows } from './stats.js';
 import {
@@ -122,16 +122,11 @@ export function createRoster({ onResearch, onLanguage }) {
     else showUnit(list.find((u) => u.id === activeUnit) || list[0]);
   }
   card.addEventListener('input', (e) => {
-    if (e.target.matches('#duelRange, #movementCost, .battleHeight')) {
-      if (e.target.id === 'duelRange') {
-        comparison.distance = e.target.valueAsNumber;
-        $('movementCost').placeholder = Number.isFinite(comparison.distance)
-          ? numberText(comparison.distance)
-          : '';
-      } else if (e.target.id === 'movementCost') {
+    if (e.target.matches('#movementCost, #heightGap')) {
+      if (e.target.id === 'movementCost') {
         comparison.movementCost =
           e.target.value === '' && !e.target.validity.badInput ? null : e.target.valueAsNumber;
-      } else comparison.heights[Number(e.target.dataset.height)] = e.target.valueAsNumber;
+      } else comparison.heightGap = e.target.valueAsNumber;
       $('battleSummary').innerHTML = battleSummary(comparison);
       return;
     }
@@ -203,12 +198,11 @@ export function createRoster({ onResearch, onLanguage }) {
   function focusUnit(id) {
     if (comparison) {
       if (id === comparison.a.id) return;
-      const wasRanged = comparison.b && (rangeOf(comparison.a) || rangeOf(comparison.b));
+      const wasRanged = comparison.b && openingRange(comparison.a, comparison.b);
       comparison.b = army.get(id);
-      const maxRange = Math.max(rangeOf(comparison.a), rangeOf(comparison.b));
+      const maxRange = openingRange(comparison.a, comparison.b);
       if (!wasRanged || !maxRange) {
-        comparison.distance = maxRange;
-        comparison.heights = [0, 0];
+        comparison.heightGap = 0;
         comparison.movementCost = null;
       }
       renderComparison();
@@ -291,7 +285,7 @@ export function createRoster({ onResearch, onLanguage }) {
     if (e.target.closest('#compareSwap')) {
       [comparison.a, comparison.b] = [comparison.b, comparison.a];
       comparison.amounts.reverse();
-      comparison.heights.reverse();
+      comparison.heightGap = -comparison.heightGap;
       renderComparison();
       $('compareSwap').focus({ preventScroll: true });
       return;
@@ -302,7 +296,14 @@ export function createRoster({ onResearch, onLanguage }) {
     onResearch(+b.dataset.target);
   };
   function startCompare() {
-    comparison = { a: army.get(activeUnit), b: null, view: 'stats', distance: 0, amounts: [1, 1] };
+    comparison = {
+      a: army.get(activeUnit),
+      b: null,
+      view: 'stats',
+      heightGap: 0,
+      movementCost: null,
+      amounts: [1, 1],
+    };
     roster.classList.add('comparing');
     roster.classList.remove('reading');
     unitCat = 0;
