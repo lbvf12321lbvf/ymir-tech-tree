@@ -92,25 +92,28 @@ export function compileTree({
       }
     }
   }
-  // Saws and pickaxes affect presentation only. Never charge them to a project.
-  const tools = new Map(
-    settings.toolResources.map((id) => [
-      id,
-      Math.max(0, ...resources[id].need.map((t) => get(t).researchAge)),
-    ]),
-  );
+  // Construction affects map placement only. Compare complete building options,
+  // never the cheapest material across different buildings.
+  const researchTier = (ids) => Math.max(0, ...ids.map((id) => get(id).researchAge));
   for (const t of nodes) {
     if (t.researchAge === null) {
       t.age = null;
       continue;
     }
+    t.age = Math.max(t.researchAge, prerequisiteAge(t, 'age'));
     const builds = t.gives.filter((item) => item.type === 'bd');
-    const first = builds.length
-      ? Math.min(
-          ...builds.map((b) => Math.max(0, ...b.materials.map(([id]) => tools.get(id) ?? 0))),
-        )
-      : 0;
-    t.age = Math.max(t.researchAge, first, prerequisiteAge(t, 'age'));
+    if (!builds.length) continue;
+    // A later joint unlock (e.g. Tax collector needs Bronze working too)
+    // must not delay an independently usable technology such as Tributes.
+    const hasOtherUse =
+      t.effects?.length ||
+      t.expand ||
+      t.gives.some((item) => item.type !== 'bd' && researchTier(item.need) <= t.age);
+    if (hasOtherUse && builds.every((b) => researchTier(b.need) > t.age)) continue;
+    const first = Math.min(
+      ...builds.map((b) => researchTier([...b.need, ...production(b.materials)])),
+    );
+    t.age = Math.max(t.age, first);
   }
   return { by, nodes };
 }
