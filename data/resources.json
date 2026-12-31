@@ -248,7 +248,7 @@
   },
   "29": {
     "en": "Hides",
-    "ru": "Hides",
+    "ru": "Шкуры",
     "need": [],
     "img": "assets/resources/29-hides.webp",
     "tile": true
@@ -1257,7 +1257,7 @@
   },
   "160": {
     "en": "Bisons",
-    "ru": "Bisons",
+    "ru": "Бизоны",
     "need": [
       108
     ],
@@ -1265,7 +1265,7 @@
   },
   "161": {
     "en": "Yaks",
-    "ru": "Yaks",
+    "ru": "Яки",
     "need": [
       108
     ],

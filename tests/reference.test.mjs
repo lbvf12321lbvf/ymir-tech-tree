@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { serve } from '../scripts/serve.mjs';
-import { by } from '../src/catalog.js';
+import { by, data } from '../src/catalog.js';
 import {
   buildings,
   resources,
@@ -19,6 +19,20 @@ test('Stored wealth is present for each resource and retains fractional precisio
   assert(Object.values(resources).every((r) => Number.isFinite(r.wealth) && r.wealth >= 0));
   assert.equal(resources[65].wealth, 0.11390625);
   assert.equal(resources[8].wealth, 0.01);
+});
+
+test('Each linked unlock and research ingredient has an entry in the reference', () => {
+  const tables = { bd: buildings, res: resources, civ: policies };
+  for (const item of data.outputs) {
+    const table = tables[item.type];
+    if (!table) continue;
+    const row = table[item.id];
+    assert.equal(row?.id, item.id);
+    for (const language of ['en', 'ru']) assert.equal(row[language], item[language]);
+  }
+  for (const projects of Object.values(data.projects)) {
+    for (const project of projects) for (const [id] of project.items) assert(resources[id]);
+  }
 });
 
 test('Reference links resolve without changing the tree', () => {
@@ -181,5 +195,88 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     assert.equal(await p.locator('.node').count(), 198);
     assert.deepEqual(errors, []);
     await p.close();
+  }
+});
+
+test('Tree links, policy effects and building previews on desktop and mobile', async (t) => {
+  const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
+  t.after(() => browser.close());
+  const { server, url } = await serve();
+  t.after(() => server.close());
+  for (const address of [url, new URL('../dist/Ymir-Tech-Tree.html', import.meta.url).href]) {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    page.setDefaultTimeout(6000);
+    await page.goto(address);
+    const find = async (name) => {
+      await page.fill('#q', name);
+      await page.keyboard.press('Enter');
+    };
+    const checkTarget = async (selector, kind, name) => {
+      await page.click(selector);
+      await page.waitForSelector('#library[open] #refCard h2');
+      assert.equal(await page.locator('#refCard h2').innerText(), name);
+      assert.equal(
+        await page.locator('#refTabs [aria-pressed=true]').getAttribute('data-tab'),
+        kind,
+      );
+      assert.equal(await page.locator('#refList [aria-pressed=true]').count(), 1);
+      assert.equal(await page.locator('#refQuery').inputValue(), '');
+    };
+    await find('Pottery');
+    await checkTarget('.projectItems .supply[data-id="8"] img', 'resource', 'Wood');
+    await page.fill('#refQuery', 'Iron');
+    await page.click('#refClose');
+    await checkTarget('[data-unlock="res-18"] .entryLink span', 'resource', 'Clay');
+    await page.click('#refClose');
+    await find('Code of laws');
+    const policy = '[data-unlock="civ-36"]';
+    await page.click(policy + ' .entryToggle');
+    assert.equal(await page.locator(policy + ' summary b').innerText(), '-6%');
+    await page.click(policy + ' summary');
+    assert(await page.locator(policy + ' details p').isVisible());
+    await checkTarget(policy + ' [data-go="policy"][data-id="35"]', 'policy', 'Tribal council');
+    await page.click('#refClose');
+    assert(await page.locator(policy + ' details[open]').isVisible());
+    await page.click(policy + ' .entryToggle');
+    assert(await page.locator(policy + ' .entryPreview').isHidden());
+    await checkTarget(policy + ' .entryLink', 'policy', 'Code of Laws');
+    await page.click('#refClose');
+    await find('Arch building');
+    const house = '[data-unlock="bd-12"]';
+    await page.click(house + ' .entryToggle');
+    assert.match(await page.locator(house + ' .entryPreview').innerText(), /Life quality/);
+    await checkTarget(house + ' .buildingArt', 'building', 'Large house');
+    assert.equal(
+      await page.locator('#refCard [data-tier="12"]').getAttribute('aria-pressed'),
+      'true',
+    );
+    await page.click('#refCard [data-go="resource"][data-id="9"]');
+    await page.click('#refBack');
+    assert.equal(
+      await page.locator('#refCard [data-tier="12"]').getAttribute('aria-pressed'),
+      'true',
+    );
+    await page.click('#refClose');
+    assert.equal(await page.locator('#details h2').innerText(), 'Arch building');
+    await page.click('#lang');
+    await page.setViewportSize({ width: 320, height: 700 });
+    await page.click(house + ' .entryToggle');
+    assert(await page.locator('#side').evaluate((el) => el.scrollWidth <= el.clientWidth));
+    await checkTarget(house + ' .material .supply[data-id="9"]', 'resource', resources[9].ru);
+    await page.click('#refBack');
+    assert(await page.locator('#refList [aria-pressed=true]').isVisible());
+    await page.click('#refClose');
+    await checkTarget(house + ' .tier', 'building', buildings[12].ru);
+    await page.click('#refClose');
+    await checkTarget(
+      house + ' .materialResearch [data-go="resource"]',
+      'resource',
+      resources[4].ru,
+    );
+    await page.click('#refClose');
+    assert.deepEqual(errors, []);
+    await page.close();
   }
 });

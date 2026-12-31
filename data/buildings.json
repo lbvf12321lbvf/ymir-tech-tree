@@ -2627,7 +2627,7 @@
   {
     "id": 97,
     "en": "Flatten",
-    "ru": "Flatten",
+    "ru": "Выровнять",
     "need": [
       66
     ],
@@ -6933,7 +6933,7 @@
   {
     "id": 250,
     "en": "Primitive platform",
-    "ru": "Primitive platform",
+    "ru": "Примитивная платформа",
     "need": [
       66
     ],
@@ -6964,7 +6964,7 @@
   {
     "id": 251,
     "en": "Stoneblocs platform",
-    "ru": "Stoneblocs platform",
+    "ru": "Платформа из каменных блоков",
     "need": [
       65
     ],
@@ -6991,7 +6991,7 @@
   {
     "id": 252,
     "en": "Mudbricks platform",
-    "ru": "Mudbricks platform",
+    "ru": "Саманная платформа",
     "need": [
       67,
       58
@@ -7019,7 +7019,7 @@
   {
     "id": 253,
     "en": "Bricks platform",
-    "ru": "Bricks platform",
+    "ru": "Кирпичная платформа",
     "need": [
       69
     ],
@@ -7046,7 +7046,7 @@
   {
     "id": 254,
     "en": "Bricks high platform",
-    "ru": "Bricks high platform",
+    "ru": "Высокая кирпичная платформа",
     "need": [
       74
     ],
@@ -7073,7 +7073,7 @@
   {
     "id": 255,
     "en": "Stoneblocs high platform",
-    "ru": "Stoneblocs high platform",
+    "ru": "Высокая платформа из каменных блоков",
     "need": [
       74
     ],
@@ -7100,7 +7100,7 @@
   {
     "id": 256,
     "en": "Wooden bridge",
-    "ru": "Wooden bridge",
+    "ru": "Деревянный мост",
     "need": [
       81
     ],
@@ -7123,7 +7123,7 @@
   {
     "id": 257,
     "en": "Stone bridge",
-    "ru": "Stone bridge",
+    "ru": "Каменный мост",
     "need": [
       74
     ],
@@ -7150,7 +7150,7 @@
   {
     "id": 259,
     "en": "Rise",
-    "ru": "Rise",
+    "ru": "Поднять",
     "need": [
       68,
       81
@@ -7174,7 +7174,7 @@
   {
     "id": 260,
     "en": "Level",
-    "ru": "Level",
+    "ru": "Сровнять",
     "need": [
       70,
       81
@@ -7198,7 +7198,7 @@
   {
     "id": 263,
     "en": "Saltworks",
-    "ru": "Saltworks",
+    "ru": "Солеварня",
     "need": [
       120
     ],
@@ -7226,7 +7226,7 @@
   {
     "id": 264,
     "en": "Milk Pasture",
-    "ru": "Milk Pasture",
+    "ru": "Молочное пастбище",
     "need": [
       108
     ],
@@ -7257,7 +7257,7 @@
   {
     "id": 265,
     "en": "Egg Pasture",
-    "ru": "Egg Pasture",
+    "ru": "Пастбище для получения яиц",
     "need": [
       108
     ],
@@ -7288,7 +7288,7 @@
   {
     "id": 266,
     "en": "Sustainment walls",
-    "ru": "Sustainment walls",
+    "ru": "Подпорные стены",
     "need": [
       70,
       64
@@ -7315,8 +7315,8 @@
   },
   {
     "id": 267,
-    "en": "txt_roadbrck_n",
-    "ru": "txt_roadbrck_n",
+    "en": "Brick road",
+    "ru": "Кирпичная дорога",
     "need": [
       70,
       69
@@ -7340,7 +7340,7 @@
   {
     "id": 268,
     "en": "Cobblestone sidewalks",
-    "ru": "Cobblestone sidewalks",
+    "ru": "Мощёные тротуары",
     "need": [
       81,
       66
@@ -7368,7 +7368,7 @@
   {
     "id": 269,
     "en": "Bricks fence",
-    "ru": "Bricks fence",
+    "ru": "Кирпичный забор",
     "need": [
       70,
       69
@@ -7392,7 +7392,7 @@
   {
     "id": 270,
     "en": "Hedges",
-    "ru": "Hedges",
+    "ru": "Живая изгородь",
     "need": [
       2
     ],
@@ -7415,7 +7415,7 @@
   {
     "id": 271,
     "en": "Megalithic colonnade",
-    "ru": "Megalithic colonnade",
+    "ru": "Мегалитическая колоннада",
     "need": [
       66
     ],
@@ -7442,7 +7442,7 @@
   {
     "id": 272,
     "en": "Megalithic wall",
-    "ru": "Megalithic wall",
+    "ru": "Мегалитическая стена",
     "need": [
       63,
       66

@@ -1509,8 +1509,7 @@
     },
     "97": {
       "family": "txt_ter_flatten",
-      "category": 15,
-      "ru": "Выровнять"
+      "category": 15
     },
     "98": {
       "family": "txt_platf1_n",
@@ -3799,43 +3798,35 @@
     },
     "250": {
       "family": "txt_platf_prim_n",
-      "category": 7,
-      "ru": "Примитивная платформа"
+      "category": 7
     },
     "251": {
       "family": "txt_pltfrm_stoneblocs_n",
-      "category": 12,
-      "ru": "Платформа из каменных блоков"
+      "category": 12
     },
     "252": {
       "family": "txt_pltfrm_mud_n",
-      "category": 7,
-      "ru": "Саманная платформа"
+      "category": 7
     },
     "253": {
       "family": "txt_pltfrm_brick_n",
-      "category": 7,
-      "ru": "Кирпичная платформа"
+      "category": 7
     },
     "254": {
       "family": "txt_pltfrm_hbrick_n",
-      "category": 7,
-      "ru": "Высокая кирпичная платформа"
+      "category": 7
     },
     "255": {
       "family": "txt_pltfrm_hstoneblocs_n",
-      "category": 12,
-      "ru": "Высокая платформа из каменных блоков"
+      "category": 12
     },
     "256": {
       "family": "txt_bridgewood_n",
-      "category": 6,
-      "ru": "Деревянный мост"
+      "category": 6
     },
     "257": {
       "family": "txt_bridgestone_n",
-      "category": 6,
-      "ru": "Каменный мост"
+      "category": 6
     },
     "258": {
       "family": "txt_pontoon_n",
@@ -3861,13 +3852,11 @@
     },
     "259": {
       "family": "txt_ter_rise",
-      "category": 15,
-      "ru": "Поднять"
+      "category": 15
     },
     "260": {
       "family": "txt_ter_level",
-      "category": 15,
-      "ru": "Сровнять"
+      "category": 15
     },
     "261": {
       "family": "txt_ter_smooth",
@@ -3923,7 +3912,6 @@
       "products": [
         164
       ],
-      "ru": "Солеварня",
       "desirability": [
         -2,
         7
@@ -3931,49 +3919,39 @@
     },
     "264": {
       "family": "txt_pastrmilk_n",
-      "category": 11,
-      "ru": "Молочное пастбище"
+      "category": 11
     },
     "265": {
       "family": "txt_pastregg_n",
-      "category": 11,
-      "ru": "Пастбище для получения яиц"
+      "category": 11
     },
     "266": {
       "family": "txt_ter_sustain",
-      "category": 15,
-      "ru": "Подпорные стены"
+      "category": 15
     },
     "267": {
       "family": "txt_roadbrck_n",
-      "category": 6,
-      "ru": "Кирпичная дорога",
-      "en": "Brick road"
+      "category": 6
     },
     "268": {
       "family": "txt_swlk_cobstn_n",
-      "category": 6,
-      "ru": "Мощёные тротуары"
+      "category": 6
     },
     "269": {
       "family": "txt_fencebrick_n",
-      "category": 8,
-      "ru": "Кирпичный забор"
+      "category": 8
     },
     "270": {
       "family": "txt_hfence_n",
-      "category": 8,
-      "ru": "Живая изгородь"
+      "category": 8
     },
     "271": {
       "family": "txt_mglthicfence_n",
-      "category": 8,
-      "ru": "Мегалитическая колоннада"
+      "category": 8
     },
     "272": {
       "family": "txt_mglthicwall_n",
-      "category": 7,
-      "ru": "Мегалитическая стена"
+      "category": 7
     },
     "273": {
       "family": "txt_prmtvwall_n",
@@ -4389,7 +4367,6 @@
     },
     "29": {
       "category": 3,
-      "ru": "Шкуры",
       "wealth": 0.02
     },
     "30": {
@@ -6334,7 +6311,6 @@
           4
         ]
       ],
-      "ru": "Бизоны",
       "wealth": 0.0375
     },
     "161": {
@@ -6349,7 +6325,6 @@
           3
         ]
       ],
-      "ru": "Яки",
       "wealth": 0.0375
     },
     "162": {
@@ -7755,7 +7730,6 @@
           true
         ]
       ],
-      "ru": "Субсидирование цен",
       "about": [
         "The state caps the price of chosen resources in its territories and pays producers the difference from the treasury, making goods affordable to the population at the cost of state expenses and administration.",
         "Государство ограничивает цену выбранных товаров на своих территориях и выплачивает производителям разницу из казны."

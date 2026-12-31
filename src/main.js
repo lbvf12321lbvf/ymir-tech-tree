@@ -79,7 +79,7 @@ function prepareReference() {
   ));
 }
 onIntent($('reference'), prepareReference);
-$('reference').onclick = async () => (await prepareReference())();
+$('reference').onclick = async () => (await prepareReference()).open();
 function ancestry(id) {
   const set = new Set();
   function add(i) {
@@ -582,7 +582,35 @@ $('cat').onchange = (e) => {
 };
 $('info').onclick = () => $('help').showModal();
 $('dismiss').onclick = () => $('help').close();
-$('details').onclick = (e) => {
+$('details').onclick = async (e) => {
+  const toggle = e.target.closest('.entryToggle');
+  if (toggle) {
+    const panel = $(toggle.getAttribute('aria-controls'));
+    const expanding = panel.hidden;
+    if (expanding && !panel.hasChildNodes()) {
+      const entry = toggle.previousElementSibling.dataset;
+      const library = await prepareReference();
+      if (!toggle.isConnected) return;
+      library.preview(panel, entry.go, Number(entry.id));
+    }
+    panel.hidden = !expanding;
+    toggle.setAttribute('aria-expanded', String(expanding));
+    if (expanding) {
+      const row = toggle.closest('.req');
+      row.scrollIntoView({ block: row.offsetHeight > side.clientHeight ? 'start' : 'nearest' });
+    }
+    return;
+  }
+  const link = e.target.closest('[data-go]');
+  if (link) {
+    const { go, id } = link.dataset;
+    if (go === 'tech') jumpToTech(+id);
+    else {
+      const library = await prepareReference();
+      if (link.isConnected) library.open(go, +id);
+    }
+    return;
+  }
   const unit = e.target.closest('[data-unit]');
   if (unit) {
     openRoster(+unit.dataset.unit);

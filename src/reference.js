@@ -58,8 +58,8 @@ function link(r, kind, qty, alt = false) {
 const technologies = (r) =>
   heading(txt(names.tech), r.need.map((id) => link(by[id], 'tech')).join(''));
 const category = (r) => (r.kind === 'tech' ? txt(names.tech) : txt(categories[r.kind][r.category]));
-function buildingCard(b) {
-  const group = families.get(b.family);
+function buildingCard(b, inline = false) {
+  const group = inline ? [b] : families.get(b.family);
   let table = '';
   function metric(label, read, show = String) {
     const values = group.map(read);
@@ -104,28 +104,29 @@ function buildingCard(b) {
   metric(tr('Health', 'Здоровье'), (r) => r.health, signed);
   metric(tr('Life quality', 'Качество жизни'), (r) => r.life, signed);
   metric(tr('Storage', 'Хранилище'), (r) => r.slots?.join(' × '));
-  const tiers = group.some((r) => r.tier)
-    ? '<thead><tr><th>' +
-      tr('Tier', 'Тир') +
-      '</th>' +
-      group
-        .map(
-          (r) =>
-            '<th><button data-tier="' +
-            r.id +
-            '" aria-pressed="' +
-            (b === r) +
-            '">' +
-            roman[r.tier] +
-            '</button></th>',
-        )
-        .join('') +
-      '</tr></thead>'
-    : '';
+  const tiers =
+    !inline && group.some((r) => r.tier)
+      ? '<thead><tr><th>' +
+        tr('Tier', 'Тир') +
+        '</th>' +
+        group
+          .map(
+            (r) =>
+              '<th><button data-tier="' +
+              r.id +
+              '" aria-pressed="' +
+              (b === r) +
+              '">' +
+              roman[r.tier] +
+              '</button></th>',
+          )
+          .join('') +
+        '</tr></thead>'
+      : '';
   const staff = b.staff
     ? line(tr('Profession', 'Профессия'), esc(localName(workers[b.staff[0]])))
     : '';
-  return (
+  const stats =
     description(b) +
     '<table class="refCompare">' +
     tiers +
@@ -141,7 +142,10 @@ function buildingCard(b) {
       )
         .map((r) => link(r, 'resource'))
         .join(''),
-    ) +
+    );
+  if (inline) return stats;
+  return (
+    stats +
     heading(
       tr('Construction', 'Строительство'),
       b.materials.map(([id, n]) => link(resources[id], 'resource', n)).join(''),
@@ -249,7 +253,7 @@ function effectPreview(r, query) {
   if (r.about) return txt(r.about);
   return txt(names[r.kind]);
 }
-function policyCard(p) {
+function policyCard(p, inline = false) {
   const fx = p.effects
     .map(([id, v]) => {
       const effect = effects[id];
@@ -272,7 +276,7 @@ function policyCard(p) {
     description(p) +
     heading(txt(names.effect), fx) +
     heading(tr('Base upkeep', 'Базовое содержание'), costs) +
-    technologies(p) +
+    (inline ? '' : technologies(p)) +
     heading(
       tr('Requires active policies', 'Действующие политики'),
       (p.policies || []).map((id) => link(policies[id], 'policy')).join(''),
@@ -291,6 +295,17 @@ function techCard(t) {
     link(t, 'tech')
   );
 }
+const entries = { building: buildings, resource: resources, policy: policies };
+
+function preview(panel, kind, id) {
+  const row = entries[kind][id];
+  panel.innerHTML = kind === 'building' ? buildingCard(row, true) : policyCard(row, true);
+  for (const img of panel.querySelectorAll('img[data-src]')) {
+    img.src = img.dataset.src;
+    delete img.dataset.src;
+  }
+}
+
 export function createReference({ onResearch, onWarrior, onLanguage }) {
   const modal = $('library'),
     query = $('refQuery'),
@@ -402,6 +417,10 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     list.scrollTop = 0;
     watchList();
     show(prefer || rows[0]);
+    if (prefer) revealSelected();
+  }
+  function revealSelected() {
+    list.querySelector('[aria-pressed=true]')?.scrollIntoView({ block: 'nearest' });
   }
   function reset() {
     modal.classList.remove('reading');
@@ -414,6 +433,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     else {
       modal.classList.remove('reading');
       $('refBack').hidden = true;
+      revealSelected();
       list.querySelector('[aria-pressed=true]')?.focus({ preventScroll: true });
     }
   }
@@ -451,7 +471,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
       else onWarrior(id);
       return;
     }
-    const next = { building: buildings, resource: resources, policy: policies }[kind][id];
+    const next = entries[kind][id];
     history.push({ row: selected, scroll: card.scrollTop });
     show(next);
   };
@@ -473,14 +493,19 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
   mobile.addEventListener('change', () => {
     if (modal.open) show(selected, card.scrollTop);
   });
-  return () => {
+  function open(kind, id) {
     if (modal.open) return;
+    const target = entries[kind]?.[id];
+    if (target) tab = kind;
     $('results').hidden = true;
     query.value = '';
     controls();
+    history.length = 0;
+    modal.classList.toggle('reading', !!target);
     modal.showModal();
-    reset();
-    if (!mobile.matches) query.focus();
-    else $('refClose').focus();
-  };
+    draw(target);
+    if (!mobile.matches && !target) query.focus();
+    else $('refClose').focus({ preventScroll: true });
+  }
+  return { open, preview };
 }

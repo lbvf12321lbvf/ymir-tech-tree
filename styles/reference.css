@@ -103,7 +103,7 @@
 .refName,
 .refLink,
 .refLine,
-#refCard summary {
+:is(#refCard, .entryPreview) summary {
   display: flex;
   gap: 10px;
   align-items: center;
@@ -113,7 +113,7 @@
 .refRow,
 .refLink,
 .refLine,
-#refCard details {
+:is(#refCard, .entryPreview) details {
   border-bottom: 1px solid #2d454b;
 }
 .refRow {
@@ -154,7 +154,7 @@
 }
 .refRow:hover,
 .refLink:hover,
-#refCard summary:hover {
+:is(#refCard, .entryPreview) summary:hover {
   background: #1b353b;
 }
 #library img {
@@ -249,7 +249,7 @@
   background: #3b4038;
 }
 .refLine,
-#refCard summary {
+:is(#refCard, .entryPreview) summary {
   padding: 9px 3px;
   justify-content: space-between;
 }
@@ -272,7 +272,7 @@
   color: #8ab7b6;
 }
 .refLink b,
-#refCard summary b {
+:is(#refCard, .entryPreview) summary b {
   font-weight: 500;
   color: var(--gold);
   white-space: nowrap;
@@ -280,22 +280,22 @@
 .refOr {
   padding: 4px 0 0 4px;
 }
-#refCard summary {
+:is(#refCard, .entryPreview) summary {
   cursor: pointer;
 }
-#refCard summary::before {
+:is(#refCard, .entryPreview) summary::before {
   content: '›';
   color: #8ab7b6;
   font-size: 18px;
   line-height: 1;
 }
-#refCard details[open] summary::before {
+:is(#refCard, .entryPreview) details[open] summary::before {
   transform: rotate(90deg);
 }
-#refCard summary b {
+:is(#refCard, .entryPreview) summary b {
   margin-left: auto;
 }
-#refCard details p {
+:is(#refCard, .entryPreview) details p {
   margin: 0 0 10px 17px;
   font-size: 13px;
 }

@@ -17,15 +17,47 @@ function unlockArt(u) {
   if (u.type === 'bd') return '<img class="buildingArt" alt="" src="' + u.img + '">';
   return u.type === 'res' ? resourceArt(u.id) : '';
 }
-function supply([id, n]) {
+function referenceButton(kind, id, content, classes = '') {
   return (
-    '<span class="supply">' +
+    '<button class="' +
+    classes +
+    '" data-go="' +
+    kind +
+    '" data-id="' +
+    id +
+    '" aria-haspopup="dialog">' +
+    content +
+    '</button>'
+  );
+}
+function supply([id, n]) {
+  return referenceButton(
+    'resource',
+    id,
     resourceArt(id) +
-    '<span>' +
-    esc(localName(data.resources[id])) +
-    '&nbsp;×' +
-    numberText(n) +
-    '</span></span>'
+      '<span>' +
+      esc(localName(data.resources[id])) +
+      '&nbsp;×' +
+      numberText(n) +
+      '</span>',
+    'supply',
+  );
+}
+const referenceKinds = { bd: 'building', res: 'resource', civ: 'policy' };
+function unlockLabel(u, name, tier, previewId) {
+  const kind = referenceKinds[u.type];
+  const content = unlockArt(u) + '<span>' + esc(name) + '</span>' + tier;
+  if (!kind) return '<div class="item">' + content + '</div>';
+  const title = referenceButton(kind, u.id, content, 'item entryLink');
+  if (!previewId) return title;
+  return (
+    '<div class="entryHead">' +
+    title +
+    '<button class="entryToggle" aria-expanded="false" aria-controls="' +
+    previewId +
+    '" aria-label="' +
+    esc(tr('Details · ', 'Подробности · ') + name) +
+    '"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></button></div>'
   );
 }
 function materialResearch(u) {
@@ -37,7 +69,7 @@ function materialResearch(u) {
     for (const tech of r.need) {
       if (by[tech].researchAge <= unlocked) continue;
       if (!later.has(tech)) later.set(tech, []);
-      later.get(tech).push(esc(localName(r)));
+      later.get(tech).push(referenceButton('resource', id, esc(localName(r))));
     }
   }
   if (!later.size) return '';
@@ -223,15 +255,12 @@ function outputs(t) {
           ? '<small class="about">' + esc(tr(...u.about)) + '</small>'
           : '';
       const warrior = type === 'unit' && army.get(u.id);
-      const labelItem = warrior
-        ? fighterLink(warrior)
-        : '<div class="item">' +
-          unlockArt(u) +
-          '<span>' +
-          esc(title(u)) +
-          '</span>' +
-          tier +
-          '</div>';
+      const previewId =
+        type === 'bd' || type === 'civ' ? 'preview-' + referenceKinds[type] + '-' + u.id : '';
+      const labelItem = warrior ? fighterLink(warrior) : unlockLabel(u, title(u), tier, previewId);
+      const preview = previewId
+        ? '<div class="entryPreview" id="' + previewId + '" hidden></div>'
+        : '';
       text.push(
         '<div class="req" data-unlock="' +
           type +
@@ -242,6 +271,7 @@ function outputs(t) {
           extra +
           buildingStats(u) +
           about +
+          preview +
           '</div>',
       );
     }
