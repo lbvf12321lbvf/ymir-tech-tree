@@ -85,6 +85,15 @@ export function translate(filter) {
   $('lang').textContent = tr('RU', 'EN');
   $('q').placeholder = tr('Find technology', 'Найти технологию');
   $('siteLinks').setAttribute('aria-label', tr('Ymir links', 'Ссылки Ymir'));
+  const { version, updated } = data.settings;
+  $('releaseLabel').textContent = 'Ymir ' + version + ' · ' + tr('Updated', 'Обновлено');
+  $('releaseDate').dateTime = updated;
+  $('releaseDate').textContent = new Date(updated).toLocaleDateString(tr('en-GB', 'ru-RU'), {
+    timeZone: 'UTC',
+    day: tr('numeric', '2-digit'),
+    month: tr('short', '2-digit'),
+    year: 'numeric',
+  });
   const labels = {
     githubLink: tr('Tech tree on GitHub', 'Дерево технологий на GitHub'),
     discordLink: tr('Official Ymir Discord server', 'Официальный сервер Ymir в Discord'),

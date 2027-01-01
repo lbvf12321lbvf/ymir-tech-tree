@@ -12,17 +12,17 @@
     <script type="importmap">
       {
         "imports": {
-          "./src/reference.js": "./src/reference.js?v=15",
+          "./src/reference.js": "./src/reference.js?v=16",
           "./src/reference-model.js": "./src/reference-model.js?v=6",
           "./data/reference.json": "./data/reference.json?v=15",
           "./data/guide.json": "./data/guide.json?v=2",
           "./data/layout.json": "./data/layout.json?v=3",
-          "./data/settings.json": "./data/settings.json?v=3",
+          "./data/settings.json": "./data/settings.json?v=4",
           "./src/tree/model.js": "./src/tree/model.js?v=3",
           "./src/tree/details.js": "./src/tree/details.js?v=14",
           "./src/tree/edges.js": "./src/tree/edges.js?v=6",
           "./src/needs.js": "./src/needs.js?v=6",
-          "./src/ui.js": "./src/ui.js?v=15",
+          "./src/ui.js": "./src/ui.js?v=16",
           "./src/artwork.js": "./src/artwork.js?v=3",
           "./src/warriors/equipment.js": "./src/warriors/equipment.js?v=11",
           "./src/warriors/duel.js": "./src/warriors/duel.js?v=13",
@@ -37,14 +37,14 @@
       }
     </script>
     <link rel="modulepreload" href="./src/catalog.js" />
-    <link rel="modulepreload" href="./src/ui.js?v=15" />
+    <link rel="modulepreload" href="./src/ui.js?v=16" />
     <link rel="modulepreload" href="./src/tree/details.js?v=14" />
-    <link rel="stylesheet" href="./styles/base.css?v=15" />
+    <link rel="stylesheet" href="./styles/base.css?v=16" />
     <link rel="stylesheet" href="./styles/tree.css?v=6" />
-    <link rel="stylesheet" href="./styles/details.css?v=14" />
+    <link rel="stylesheet" href="./styles/details.css?v=15" />
     <link rel="stylesheet" href="./styles/warriors.css?v=13" />
     <link rel="stylesheet" href="./styles/needs.css?v=6" />
-    <link rel="stylesheet" href="./styles/reference.css?v=14" />
+    <link rel="stylesheet" href="./styles/reference.css?v=15" />
   </head>
   <body>
     <header>
@@ -148,41 +148,52 @@
       <div id="l1" class="line legend"></div>
       <div id="l2" class="line legend"></div>
       <div class="space"></div>
-      <nav id="siteLinks" aria-label="Ymir links">
-        <a
-          id="githubLink"
-          href="https://github.com/lbvf12321lbvf/ymir-tech-tree"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="./assets/links/github.svg" width="19" height="19" alt="" />
-          <span>GitHub</span>
-        </a>
-        <a
-          id="discordLink"
-          href="https://discord.gg/cwJD5Ds"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="./assets/links/discord.svg" width="19" height="19" alt="" />
-          <span>Discord</span>
-        </a>
-        <a id="ymirLink" href="https://ymir-online.com/" target="_blank" rel="noopener noreferrer">
-          <svg width="22" height="22" viewBox="0 0 40 40" aria-hidden="true">
-            <use href="./assets/ui.svg#logo"></use>
-          </svg>
-          <span>Ymir</span>
-        </a>
-        <a
-          id="steamLink"
-          href="https://store.steampowered.com/app/378360/Ymir/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="./assets/links/steam.svg" width="19" height="19" alt="" />
-          <span>Steam</span>
-        </a>
-      </nav>
+      <div class="siteInfo">
+        <nav id="siteLinks" aria-label="Ymir links">
+          <a
+            id="githubLink"
+            href="https://github.com/lbvf12321lbvf/ymir-tech-tree"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./assets/links/github.svg" width="19" height="19" alt="" />
+            <span>GitHub</span>
+          </a>
+          <a
+            id="discordLink"
+            href="https://discord.gg/cwJD5Ds"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./assets/links/discord.svg" width="19" height="19" alt="" />
+            <span>Discord</span>
+          </a>
+          <a
+            id="ymirLink"
+            href="https://ymir-online.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="22" height="22" viewBox="0 0 40 40" aria-hidden="true">
+              <use href="./assets/ui.svg#logo"></use>
+            </svg>
+            <span>Ymir</span>
+          </a>
+          <a
+            id="steamLink"
+            href="https://store.steampowered.com/app/378360/Ymir/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./assets/links/steam.svg" width="19" height="19" alt="" />
+            <span>Steam</span>
+          </a>
+        </nav>
+        <small>
+          <span id="releaseLabel"></span>
+          <time id="releaseDate"></time>
+        </small>
+      </div>
       <canvas id="mini" aria-label="Обзор дерева" title="Перейти к участку дерева"></canvas>
     </footer>
     <dialog id="roster" aria-labelledby="rosterTitle">

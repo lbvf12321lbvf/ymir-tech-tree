@@ -46,13 +46,22 @@ test('Site and standalone file', async (t) => {
         return true;
       }),
     );
-    for (const width of [320, 390, 486, 851, 1161, 1440]) {
+    const release = page.locator('footer small');
+    assert((await release.innerText()).includes('Ymir ' + data.settings.version + ' · Updated'));
+    assert.equal(
+      await page.locator('#releaseDate').getAttribute('datetime'),
+      data.settings.updated,
+    );
+    for (const width of [320, 390, 486, 621, 851, 941, 1161, 1440]) {
       await page.setViewportSize({ width, height: 900 });
       assert(
         await page.locator('footer').evaluate((f) => {
           const mini = f.querySelector('canvas').getBoundingClientRect();
+          const stamp = f.querySelector('small').getBoundingClientRect();
           return (
             f.scrollWidth <= f.clientWidth &&
+            stamp.height > 0 &&
+            (stamp.right <= mini.left || stamp.top >= mini.bottom) &&
             mini.width > 0 &&
             [...f.querySelectorAll('a')].every((link) => {
               const r = link.getBoundingClientRect();
@@ -111,6 +120,11 @@ test('Site and standalone file', async (t) => {
     assert.equal(await page.locator('#details h2').innerText(), 'Diagnosis');
     await checkCategory();
     await page.click('#lang');
+    assert((await release.innerText()).includes('Обновлено'));
+    assert.equal(
+      await page.locator('#releaseDate').innerText(),
+      data.settings.updated.split('-').reverse().join('.'),
+    );
     await checkCategory();
     await page.click('#lang');
     await page.click('#close');

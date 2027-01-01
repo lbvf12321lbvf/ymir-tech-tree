@@ -270,19 +270,14 @@ function effectPreview(r, query) {
 }
 function policyCard(p, inline = false) {
   const fx = p.effects
-    .map(([id, v]) => {
-      const effect = effects[id];
-      const score = effectValue(id, v);
-      return (
-        '<details><summary>' +
-        esc(localName(effect)) +
-        '<b>' +
-        score +
-        '</b></summary>' +
-        description(effect) +
-        '</details>'
-      );
-    })
+    .map(
+      ([id, v]) =>
+        '<div class="refLine policyEffect"><span>' +
+        esc(localName(effects[id])) +
+        '</span><b>' +
+        effectValue(id, v) +
+        '</b></div>',
+    )
     .join('');
   const costs =
     (p.power ? line(tr('State power', 'Власть государства'), fmt(p.power)) : '') +

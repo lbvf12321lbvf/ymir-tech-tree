@@ -232,7 +232,7 @@ footer {
   min-height: 57px;
   background: #14262d;
   border-top: 1px solid var(--line);
-  padding: 8px 18px;
+  padding: 5px 18px;
   gap: 18px;
   position: relative;
   z-index: 2;
@@ -431,9 +431,21 @@ dialog::backdrop {
   }
 }
 
+.siteInfo {
+  text-align: center;
+}
+.siteInfo small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.2;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
 #siteLinks {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
 }
 #siteLinks a {
@@ -482,7 +494,7 @@ dialog::backdrop {
 }
 @media (max-width: 620px) {
   #mini {
-    width: min(155px, calc(100vw - 365px));
+    width: min(155px, calc(100vw - 408px));
   }
 }
 @media (max-width: 485px) {
@@ -498,9 +510,11 @@ dialog::backdrop {
     width: calc(100vw - 225px);
     justify-self: end;
   }
-  #siteLinks {
+  .siteInfo {
     grid-column: 1/-1;
     grid-row: 2;
+  }
+  #siteLinks {
     justify-content: space-around;
   }
   #siteLinks a {

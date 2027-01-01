@@ -102,8 +102,7 @@
 .refRow,
 .refName,
 .refLink,
-.refLine,
-:is(#refCard, .entryPreview) summary {
+.refLine {
   display: flex;
   gap: 10px;
   align-items: center;
@@ -112,8 +111,7 @@
 }
 .refRow,
 .refLink,
-.refLine,
-:is(#refCard, .entryPreview) details {
+.refLine {
   border-bottom: 1px solid #2d454b;
 }
 .refRow {
@@ -153,8 +151,7 @@
   border-radius: 5px;
 }
 .refRow:hover,
-.refLink:hover,
-:is(#refCard, .entryPreview) summary:hover {
+.refLink:hover {
   background: #1b353b;
 }
 #library img {
@@ -248,12 +245,9 @@
   color: var(--gold);
   background: #3b4038;
 }
-.refLine,
-:is(#refCard, .entryPreview) summary {
+.refLine {
   padding: 9px 3px;
   justify-content: space-between;
-}
-.refLine {
   color: #b9d1d2;
 }
 .refLine strong {
@@ -271,33 +265,18 @@
 .refLink span:last-child {
   color: #8ab7b6;
 }
+.policyEffect {
+  color: var(--paper);
+  padding-block: 7px;
+}
 .refLink b,
-:is(#refCard, .entryPreview) summary b {
+.policyEffect b {
   font-weight: 500;
   color: var(--gold);
   white-space: nowrap;
 }
 .refOr {
   padding: 4px 0 0 4px;
-}
-:is(#refCard, .entryPreview) summary {
-  cursor: pointer;
-}
-:is(#refCard, .entryPreview) summary::before {
-  content: '›';
-  color: #8ab7b6;
-  font-size: 18px;
-  line-height: 1;
-}
-:is(#refCard, .entryPreview) details[open] summary::before {
-  transform: rotate(90deg);
-}
-:is(#refCard, .entryPreview) summary b {
-  margin-left: auto;
-}
-:is(#refCard, .entryPreview) details p {
-  margin: 0 0 10px 17px;
-  font-size: 13px;
 }
 @media (max-width: 1430px) {
   #reference span {

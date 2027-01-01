@@ -33,7 +33,7 @@ Give each new entry a unique `[column, row]` in `layout.json` and a research pro
 
 Use `need` on the unlocked record to list its required technology IDs. Keep each building tier separate. Item lists use `[resource ID, quantity]` pairs. Artwork paths are relative to the repository root and case-sensitive. To replace an icon without editing JSON, replace the WebP file at its existing path. Both WebP and PNG are supported. Use lossless WebP for small icons and high-quality WebP for portraits.
 
-The import map in `index.html` versions modules and data that must change together. When switching image formats, update these versions together to avoid cached references to retired files.
+For each site release, set `updated` in `data/settings.json` to the publication date (YYYY-MM-DD). The `version` field identifies the game build. The import map in `index.html` versions modules and data that must change together. Bump changed files together to avoid stale cached references.
 
 ## Checks
 

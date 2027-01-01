@@ -17,9 +17,18 @@ import {
 
 test('Combat stats belong to the six defensive tower profiles', () => {
   const towers = [210, 100, 101, 102, 103, 222].map((id) => buildings[id].combat);
-  assert.deepEqual(towers.map((t) => t.range), [12, 20, 23, 26, 28, 32]);
-  assert.deepEqual(towers.map((t) => t.strength), [28, 31, 50, 80, 102, 117]);
-  assert.deepEqual(towers.map((t) => t.tough), [18, 25, 40, 65, 80, 80]);
+  assert.deepEqual(
+    towers.map((t) => t.range),
+    [12, 20, 23, 26, 28, 32],
+  );
+  assert.deepEqual(
+    towers.map((t) => t.strength),
+    [28, 31, 50, 80, 102, 117],
+  );
+  assert.deepEqual(
+    towers.map((t) => t.tough),
+    [18, 25, 40, 65, 80, 80],
+  );
   assert(towers.every((t) => t.ammo === 100 && t.mass === 500));
   assert.equal(buildings[221].combat, undefined); // The monument shares a translation key.
 });
@@ -159,9 +168,20 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     await p.click('#refCard [data-go="resource"][data-id="3"]');
     assert.equal(await p.locator('.refName h2').innerText(), 'Saws');
     await p.click('[data-tab="policy"]');
+    await p.fill('#refQuery', 'Coinage');
+    const scores = p.locator('#refCard .policyEffect b');
+    assert.deepEqual(await scores.allTextContents(), [
+      '+10%',
+      '-10%',
+      '+5',
+      '-10%',
+      '-30%',
+      '-30%',
+      '+1',
+    ]);
+    assert.equal(await p.locator('#refCard details, #refCard summary').count(), 0);
     await p.fill('#refQuery', 'Code of laws');
-    assert.equal(await p.locator('#refCard summary b').innerText(), '-6%');
-    await p.click('#refCard summary');
+    assert.equal(await scores.innerText(), '-6%');
     await p.click('#refCard [data-go="policy"][data-id="35"]');
     assert.equal(await p.locator('.refName h2').innerText(), 'Tribal council');
     await p.click('#refLang');
@@ -252,12 +272,11 @@ test('Tree links, policy effects and building previews on desktop and mobile', a
     await find('Code of laws');
     const policy = '[data-unlock="civ-36"]';
     await page.click(policy + ' .entryToggle');
-    assert.equal(await page.locator(policy + ' summary b').innerText(), '-6%');
-    await page.click(policy + ' summary');
-    assert(await page.locator(policy + ' details p').isVisible());
+    assert.equal(await page.locator(policy + ' .policyEffect b').innerText(), '-6%');
+    assert.equal(await page.locator(policy + ' details').count(), 0);
     await checkTarget(policy + ' [data-go="policy"][data-id="35"]', 'policy', 'Tribal council');
     await page.click('#refClose');
-    assert(await page.locator(policy + ' details[open]').isVisible());
+    assert(await page.locator(policy + ' .policyEffect').isVisible());
     await page.click(policy + ' .entryToggle');
     assert(await page.locator(policy + ' .entryPreview').isHidden());
     await checkTarget(policy + ' .entryLink', 'policy', 'Code of Laws');
