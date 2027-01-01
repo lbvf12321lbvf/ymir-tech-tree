@@ -291,13 +291,21 @@
   border-radius: 4px;
   object-fit: contain;
 }
-#refCard .refCompare .buildingCostIcon,
-#outputs .buildingCostIcon {
+#refCard .refCompare :is(.buildingCostIcon, .buildingStatIcon),
+#outputs :is(.buildingCostIcon, .buildingStatIcon) {
   width: 18px;
   height: 18px;
   margin-right: 4px;
   vertical-align: middle;
   background: none;
+}
+/* Match the coin's visible size despite transparent padding in the game art. */
+.refCompare .buildingStatIcon {
+  transform: scale(1.55);
+}
+.refCompare .desirabilityIcon {
+  transform: scale(1.22);
+  filter: hue-rotate(-48deg) brightness(1.7);
 }
 #outputs .buildingCost {
   white-space: nowrap;

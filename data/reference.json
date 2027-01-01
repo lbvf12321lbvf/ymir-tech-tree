@@ -1327,18 +1327,34 @@
       "category": 11
     },
     "82": {
+      "desirability": [
+        0.4,
+        2
+      ],
       "family": "txt_road1_n",
       "category": 6
     },
     "83": {
+      "desirability": [
+        1.2,
+        2
+      ],
       "family": "txt_road3_n",
       "category": 6
     },
     "84": {
+      "desirability": [
+        2,
+        2
+      ],
       "family": "txt_road4_n",
       "category": 6
     },
     "85": {
+      "desirability": [
+        3,
+        2
+      ],
       "family": "txt_road5_n",
       "category": 6
     },
@@ -2943,46 +2959,90 @@
       ]
     },
     "184": {
+      "desirability": [
+        0.8,
+        2
+      ],
       "family": "txt_road2_n",
       "category": 6
     },
     "185": {
+      "desirability": [
+        3,
+        2
+      ],
       "family": "txt_road7_n",
       "category": 6
     },
     "186": {
+      "desirability": [
+        3.5,
+        2
+      ],
       "family": "txt_road6_n",
       "category": 6
     },
     "187": {
+      "desirability": [
+        1,
+        4
+      ],
       "family": "txt_garden1_n",
       "category": 8
     },
     "188": {
+      "desirability": [
+        1,
+        4
+      ],
       "family": "txt_garden2_n",
       "category": 8
     },
     "189": {
+      "desirability": [
+        0.5,
+        3
+      ],
       "family": "txt_grass_n",
       "category": 8
     },
     "190": {
+      "desirability": [
+        0.25,
+        3
+      ],
       "family": "txt_fence1_n",
       "category": 8
     },
     "191": {
+      "desirability": [
+        0.35,
+        3
+      ],
       "family": "txt_fence2_n",
       "category": 8
     },
     "192": {
+      "desirability": [
+        1,
+        4
+      ],
       "family": "txt_flowerbed_n",
       "category": 8
     },
     "193": {
+      "desirability": [
+        2,
+        2
+      ],
       "family": "txt_road8_n",
       "category": 6
     },
     "194": {
+      "desirability": [
+        2,
+        2
+      ],
       "family": "txt_road9_n",
       "category": 6
     },
@@ -3250,6 +3310,10 @@
       ]
     },
     "214": {
+      "desirability": [
+        0.25,
+        3
+      ],
       "family": "txt_fence3_n",
       "category": 8
     },
@@ -4041,22 +4105,42 @@
       "category": 15
     },
     "267": {
+      "desirability": [
+        2,
+        2
+      ],
       "family": "txt_roadbrck_n",
       "category": 6
     },
     "268": {
+      "desirability": [
+        0.1,
+        2
+      ],
       "family": "txt_swlk_cobstn_n",
       "category": 6
     },
     "269": {
+      "desirability": [
+        0.3,
+        3
+      ],
       "family": "txt_fencebrick_n",
       "category": 8
     },
     "270": {
+      "desirability": [
+        0.25,
+        3
+      ],
       "family": "txt_hfence_n",
       "category": 8
     },
     "271": {
+      "desirability": [
+        0.3,
+        3
+      ],
       "family": "txt_mglthicfence_n",
       "category": 8
     },

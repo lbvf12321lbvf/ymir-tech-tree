@@ -93,6 +93,24 @@ test('Building upkeep separates coins and administration for every tier and infr
   }
 });
 
+test('Fences, landscaping and paving contribute tile desirability to effect search', () => {
+  const found = search('effect', 'building', 'Desirability', 'en', true);
+  for (const [id, value, radius] of [
+    [190, 0.25, 3],
+    [191, 0.35, 3],
+    [214, 0.25, 3],
+    [269, 0.3, 3],
+    [270, 0.25, 3],
+    [187, 1, 4],
+    [186, 3.5, 2],
+    [268, 0.1, 2],
+  ]) {
+    assert.deepEqual(buildings[id].desirability, [value, radius]);
+    assert(found.includes(buildings[id]), buildings[id].en);
+  }
+  assert.equal(buildings[249].desirability, undefined);
+});
+
 test('Siting, builders, fortifications and policy dependencies are tier-specific', () => {
   assert.deepEqual(
     [33, 145, 178].map((id) => buildings[id].shore),
@@ -369,6 +387,11 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
         .innerText(),
       '25',
     );
+    await p.fill('#refQuery', 'Wooden fence');
+    const attraction = p.locator('#refCard .desirabilityIcon');
+    await attraction.evaluate((img) => img.decode());
+    assert.equal(await attraction.locator('xpath=../../td').innerText(), '+0.25');
+    assert.equal(await costRow('Desirability radius').innerText(), '3');
     await p.fill('#refQuery', 'Rope ferry');
     assert.equal(await costRow('Base upkeep').innerText(), '0.1');
     await p.click('#refLang');
@@ -622,6 +645,10 @@ test('Tree links, policy effects and building previews on desktop and mobile', a
     ]);
     await page.click(academy + ' .entryToggle');
     const stats = page.locator(academy + ' .entryPreview .refCompare');
+    await stats.waitFor();
+    assert.equal(await stats.locator('.buildingStatIcon').count(), 2);
+    for (const icon of await stats.locator('.buildingStatIcon').all())
+      await icon.evaluate((img) => img.decode());
     assert.equal(await stats.locator('.workerPortrait').getAttribute('title'), 'Philosophers');
     assert.match(await stats.innerText(), /Base upkeep\s+20\s+Administration cost\s+10/);
     for (const img of await stats.locator('.buildingCostIcon').all())

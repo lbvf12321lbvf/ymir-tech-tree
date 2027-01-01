@@ -220,7 +220,12 @@ function buildingCard(b, inline = false) {
   }
   metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
   const yesNo = (value) => (value ? tr('Yes', 'Да') : tr('No', 'Нет'));
-  metric(tr('Builders required', 'Нужны строители'), (r) => r.builders, yesNo);
+  metric(
+    `<img class="buildingStatIcon" src="${resources[123].img}" alt="">` +
+      tr('Builders required', 'Нужны строители'),
+    (r) => r.builders,
+    yesNo,
+  );
   metric(tr('Min. spacing (tiles)', 'Между такими зданиями, клеток'), (r) => r.spacing);
   metric(
     tr('Shore required', 'Нужен берег'),
@@ -281,7 +286,12 @@ function buildingCard(b, inline = false) {
     (v) => signed(v * 100) + '%',
   );
   metric(tr('Distribution limit per cycle', 'Лимит продаж за цикл'), (r) => r.distribution);
-  metric(tr('Desirability', 'Привлекательность'), (r) => r.desirability?.[0], signed);
+  metric(
+    `<img class="buildingStatIcon desirabilityIcon" src="${data.icons.desirability}" alt="">` +
+      txt(buildingEffects.desirability),
+    (r) => r.desirability?.[0],
+    signed,
+  );
   metric(tr('Desirability radius', 'Радиус влияния'), (r) => r.desirability?.[1]);
   metric(tr('Households', 'Семьи'), (r) => r.households);
   metric(tr('Health', 'Здоровье'), (r) => r.health, signed);
