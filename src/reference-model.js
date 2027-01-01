@@ -106,6 +106,21 @@ for (const f of data.fighters) for (const [id, n] of f.gear) uses[id].gear.push(
 
 export const clean = (value) =>
   value.toLowerCase().replaceAll('ё', 'е').replaceAll('ï', 'i').trim();
+export const buildingEffects = {
+  health: ['Health', 'Здоровье'],
+  desirability: ['Desirability', 'Привлекательность'],
+  distribution: ['Distribution limit per cycle', 'Лимит продаж за цикл'],
+  rate: ['Base efficiency', 'Базовая эффективность'],
+  bonus: ['Efficiency bonus', 'Бонус эффективности'],
+  life: ['Life quality', 'Качество жизни'],
+  slots: ['Storage', 'Хранилище'],
+  households: ['Households', 'Семьи'],
+};
+export const effectLabels = new Map([
+  ...Object.entries(buildingEffects),
+  ...Object.entries(effects).map(([id, fx]) => [id, [fx.en, fx.ru]]),
+  ...catalog.tech.flatMap((t) => t.effects.map((pair, i) => [`tech-${t.id}-${i}`, pair])),
+]);
 const index = new Map();
 function add(row, words, extraWords = []) {
   const names = [row.en, row.ru].map(clean);
@@ -121,7 +136,9 @@ for (const row of catalog.building) {
       b.en,
       b.ru,
       b.about,
-      b.health && 'health здоровье life quality качество жизни',
+      Object.entries(buildingEffects)
+        .filter(([key]) => b[key] != null)
+        .map(([, pair]) => pair),
       b.slots && 'storage capacity хранение вместимость',
       b.households && 'households семьи жилье',
       (b.rate || b.bonus) &&
@@ -153,14 +170,22 @@ for (const p of catalog.policy)
     }),
   ]);
 for (const t of catalog.tech)
-  add(
-    t,
-    [t.effects, t.expand && 'expansion points очки расширения'],
-    [t.descriptionEn, t.descriptionRu],
-  );
+  add(t, [t.effects, t.expand && effectLabels.get('74')], [t.descriptionEn, t.descriptionRu]);
 for (const f of catalog.warrior) add(f, [f.aliases]);
 
-export function search(kind, category, query, language) {
+// A picked effect must be granted by the entry. Free text also searches descriptions.
+function grants(row, q) {
+  const matches = (pair) => pair.some((name) => clean(name) === q);
+  if (row.kind === 'policy')
+    return row.effects.some(([id]) => matches(effectLabels.get(String(id))));
+  if (row.kind === 'tech')
+    return (row.expand && matches(effectLabels.get('74'))) || row.effects.some(matches);
+  return Object.entries(buildingEffects).some(
+    ([key, pair]) => matches(pair) && families.get(row.family).some((b) => b[key] != null),
+  );
+}
+
+export function search(kind, category, query, language, pickedEffect = false) {
   const q = clean(query);
   const words = q.split(/\s+/).filter(Boolean);
   const mixed = kind === 'all' || kind === 'effect';
@@ -170,6 +195,7 @@ export function search(kind, category, query, language) {
     related = [];
   for (const row of catalog[kind]) {
     if (category && String(mixed ? row.kind : row.category) !== category) continue;
+    if (kind === 'effect' && pickedEffect && !grants(row, q)) continue;
     const { names, text, all } = index.get(row);
     if (!q || names.includes(q)) exact.push(row);
     else if (names.some((name) => name.startsWith(q))) prefixes.push(row);

@@ -597,7 +597,7 @@ $('details').onclick = async (e) => {
     if (go === 'tech') jumpToTech(+id);
     else {
       const library = await prepareReference();
-      if (link.isConnected) library.open(go, +id);
+      if (link.isConnected) library.open(go, id);
     }
     return;
   }

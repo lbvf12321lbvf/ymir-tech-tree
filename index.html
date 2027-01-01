@@ -12,8 +12,8 @@
     <script type="importmap">
       {
         "imports": {
-          "./src/reference.js": "./src/reference.js?v=18",
-          "./src/reference-model.js": "./src/reference-model.js?v=8",
+          "./src/reference.js": "./src/reference.js?v=19",
+          "./src/reference-model.js": "./src/reference-model.js?v=9",
           "./src/biomes.js": "./src/biomes.js?v=2",
           "./data/biomes.json": "./data/biomes.json?v=1",
           "./data/reference.json": "./data/reference.json?v=15",
@@ -21,7 +21,7 @@
           "./data/layout.json": "./data/layout.json?v=3",
           "./data/settings.json": "./data/settings.json?v=4",
           "./src/tree/model.js": "./src/tree/model.js?v=3",
-          "./src/tree/details.js": "./src/tree/details.js?v=14",
+          "./src/tree/details.js": "./src/tree/details.js?v=15",
           "./src/tree/edges.js": "./src/tree/edges.js?v=6",
           "./src/needs.js": "./src/needs.js?v=6",
           "./src/ui.js": "./src/ui.js?v=16",
@@ -40,13 +40,13 @@
     </script>
     <link rel="modulepreload" href="./src/catalog.js" />
     <link rel="modulepreload" href="./src/ui.js?v=16" />
-    <link rel="modulepreload" href="./src/tree/details.js?v=14" />
+    <link rel="modulepreload" href="./src/tree/details.js?v=15" />
     <link rel="stylesheet" href="./styles/base.css?v=16" />
     <link rel="stylesheet" href="./styles/tree.css?v=6" />
     <link rel="stylesheet" href="./styles/details.css?v=15" />
     <link rel="stylesheet" href="./styles/warriors.css?v=13" />
     <link rel="stylesheet" href="./styles/needs.css?v=6" />
-    <link rel="stylesheet" href="./styles/reference.css?v=17" />
+    <link rel="stylesheet" href="./styles/reference.css?v=18" />
   </head>
   <body>
     <header>
@@ -261,7 +261,10 @@
         <section id="refShelf">
           <div id="refTabs"></div>
           <div class="refTools">
-            <input type="search" id="refQuery" autocomplete="off" />
+            <div class="refSearch">
+              <select id="refEffect" hidden></select>
+              <input type="search" id="refQuery" autocomplete="off" />
+            </div>
             <select id="refCategory"></select>
           </div>
           <div id="refList"></div>
@@ -273,6 +276,6 @@
       <button id="dismiss">×</button>
       <section id="guide"></section>
     </dialog>
-    <script type="module" src="./src/main.js?v=16"></script>
+    <script type="module" src="./src/main.js?v=17"></script>
   </body>
 </html>

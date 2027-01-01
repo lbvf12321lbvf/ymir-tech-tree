@@ -13,6 +13,8 @@ import {
   policies,
   categories,
   effects,
+  effectLabels,
+  buildingEffects,
   families,
   uses,
   workers,
@@ -189,7 +191,7 @@ function buildingCard(b, inline = false) {
 }
 function wealth(r) {
   const label = tr('Stored wealth per unit', 'Богатство за единицу на складе');
-  const amount = r.wealth.toLocaleString(english ? 'en' : 'ru', { maximumFractionDigits: 12 });
+  const amount = r.wealth.toLocaleString(english ? 'en' : 'ru', { maximumSignificantDigits: 2 });
   return `<span class="refWealth" title="${label}"><img src="${data.icons.wealth}" alt="${label}">${amount}</span>`;
 }
 function resourceCard(r) {
@@ -240,7 +242,12 @@ function resourceCard(r) {
       u.animals,
       'resource',
     ) +
-    technologies(r)
+    (u.projects.some(([tech]) => r.need.includes(tech.id))
+      ? heading(
+          tr('Production technology', 'Технология производства'),
+          r.need.map((id) => link(by[id], 'tech')).join(''),
+        )
+      : technologies(r))
   );
 }
 function effectValue(id, v) {
@@ -250,24 +257,26 @@ function effectValue(id, v) {
 }
 function effectPreview(r, query) {
   const q = clean(query);
+  if (r.kind === 'tech') {
+    const summary = r.expand
+      ? esc(localName(effects[74])) + ' ' + signed(r.expand)
+      : r.effects.map(txt).join(' · ');
+    return txt(types.tech) + ' · ' + summary;
+  }
   if (!q) return txt(names[r.kind]);
   const match = (pair) => pair?.some((text) => clean(text).includes(q));
   if (r.kind === 'building') {
-    for (const [key, field] of [
-      ['health', ['Health', 'Здоровье']],
-      ['desirability', ['Desirability', 'Привлекательность']],
-      ['distribution', ['Distribution limit per cycle', 'Лимит продаж за цикл']],
-      ['rate', ['Base efficiency', 'Базовая эффективность']],
-      ['life', ['Life quality', 'Качество жизни']],
-    ]) {
-      if (r[key] != null && match(field)) {
+    for (const [key, field] of Object.entries(buildingEffects)) {
+      if (match(field) && families.get(r.family).some((b) => b[key] != null)) {
         const scores = [
           ...new Set(
             families.get(r.family).map((b) => {
               const v = b[key];
               if (v == null) return '—';
               if (key === 'rate') return fmt(v * 100) + '%';
-              if (key === 'distribution') return fmt(v);
+              if (key === 'bonus') return signed(v * 100) + '%';
+              if (key === 'slots') return v.join(' × ');
+              if (key === 'distribution' || key === 'households') return fmt(v);
               return signed(key === 'desirability' ? v[0] : v);
             }),
           ),
@@ -277,29 +286,21 @@ function effectPreview(r, query) {
     }
   }
   if (r.kind === 'policy') {
-    const fx = r.effects.find(
-      ([id]) => match([effects[id].en, effects[id].ru]) || match(effects[id].about),
-    );
+    const fx =
+      r.effects.find(([id]) => effectLabels.get(String(id)).some((s) => clean(s) === q)) ||
+      r.effects.find(([id]) => match([effects[id].en, effects[id].ru])) ||
+      r.effects.find(([id]) => match(effects[id].about));
     if (fx) return esc(localName(effects[fx[0]])) + ' ' + effectValue(...fx);
-  }
-  if (r.kind === 'tech') {
-    const line = r.effects.find(match);
-    if (line) return txt(line);
   }
   if (r.about) return txt(r.about);
   return txt(names[r.kind]);
 }
+function effectButton(key, value = '') {
+  const label = txt(effectLabels.get(String(key)));
+  return `<button class="refLine policyEffect" data-go="effect" data-id="${key}"><span>${label}</span><b>${value}</b></button>`;
+}
 function policyCard(p, inline = false) {
-  const fx = p.effects
-    .map(
-      ([id, v]) =>
-        '<div class="refLine policyEffect"><span>' +
-        esc(localName(effects[id])) +
-        '</span><b>' +
-        effectValue(id, v) +
-        '</b></div>',
-    )
-    .join('');
+  const fx = p.effects.map(([id, v]) => effectButton(id, effectValue(id, v))).join('');
   const costs =
     (p.power ? line(tr('State power', 'Власть государства'), fmt(p.power)) : '') +
     (p.coins ? line(tr('Coins', 'Монеты'), fmt(p.coins)) : '');
@@ -326,8 +327,8 @@ function techCard(t) {
   const info = tr(t.descriptionEn, t.descriptionRu);
   return (
     (info ? '<p>' + esc(info) + '</p>' : '') +
-    (t.expand ? line(tr('Expansion points', 'Очки расширения'), signed(t.expand)) : '') +
-    t.effects.map((pair) => '<p>' + txt(pair) + '</p>').join('') +
+    (t.expand ? effectButton(74, signed(t.expand)) : '') +
+    t.effects.map((_, i) => effectButton(`tech-${t.id}-${i}`)).join('') +
     openAction(t, tr('Show in tree', 'Показать на дереве'))
   );
 }
@@ -356,6 +357,7 @@ function preview(panel, kind, id) {
 export function createReference({ onResearch, onWarrior, onLanguage }) {
   const modal = $('library'),
     query = $('refQuery'),
+    picker = $('refEffect'),
     filter = $('refCategory'),
     list = $('refList'),
     card = $('refCard');
@@ -390,6 +392,14 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
           ? tr('Biome or resource', 'Биом или ресурс')
           : tr('Search', 'Поиск');
     query.setAttribute('aria-label', query.placeholder);
+    picker.hidden = tab !== 'effect';
+    if (!picker.hidden) {
+      picker.setAttribute('aria-label', tr('Choose an effect', 'Выбрать эффект'));
+      const choices = new Set([...effectLabels.values()].map((pair) => tr(...pair)));
+      picker.replaceChildren(new Option(tr('All effects', 'Все эффекты'), ''));
+      for (const name of [...choices].sort((a, b) => a.localeCompare(b, english ? 'en' : 'ru')))
+        picker.add(new Option(name, name));
+    }
     filter.hidden = tab === 'biome';
     if (filter.hidden) {
       filter.replaceChildren();
@@ -407,7 +417,9 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
           : categories[tab];
     filter.replaceChildren(
       new Option(
-        tab === 'all' ? tr('All types', 'Все типы') : tr('All categories', 'Все категории'),
+        tab === 'all' || tab === 'effect'
+          ? tr('All types', 'Все типы')
+          : tr('All categories', 'Все категории'),
         '',
       ),
     );
@@ -457,7 +469,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     watchCard();
   }
   function draw(prefer = null) {
-    rows = search(tab, filter.value, query.value, english ? 'en' : 'ru');
+    rows = search(tab, filter.value, query.value, english ? 'en' : 'ru', !!picker.value);
     list.innerHTML =
       rows
         .map((r, i) => {
@@ -519,7 +531,14 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     reset();
     if (!mobile.matches) query.focus();
   };
-  query.oninput = reset;
+  picker.onchange = () => {
+    query.value = picker.value;
+    reset();
+  };
+  query.oninput = () => {
+    picker.value = '';
+    reset();
+  };
   filter.onchange = reset;
   list.onclick = (e) => {
     const button = e.target.closest('[data-row]');
@@ -532,6 +551,10 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
   card.onclick = (e) => {
     const btn = e.target.closest('button');
     if (!btn) return;
+    if (btn.dataset.go === 'effect') {
+      open('effect', btn.dataset.id);
+      return;
+    }
     modal.classList.add('reading');
     if (btn.dataset.tier) {
       show(buildings[btn.dataset.tier], card.scrollTop);
@@ -559,8 +582,11 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
   };
   $('refLang').onclick = () => {
     const category = filter.value;
+    const effect =
+      tab === 'effect' && [...effectLabels.values()].find((pair) => tr(...pair) === picker.value);
     onLanguage();
     controls();
+    if (effect) query.value = picker.value = tr(...effect);
     filter.value = category;
     draw(selected);
   };
@@ -568,15 +594,16 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     if (modal.open) show(selected, card.scrollTop);
   });
   function open(kind, id) {
-    if (modal.open) return;
+    if (modal.open && kind !== 'effect') return;
     const target = entries[kind]?.[id];
-    tab = target ? kind : 'all';
+    tab = target || kind === 'effect' ? kind : 'all';
     $('results').hidden = true;
     query.value = '';
     controls();
+    if (tab === 'effect') query.value = picker.value = tr(...effectLabels.get(String(id)));
     history.length = 0;
     modal.classList.toggle('reading', !!target);
-    modal.showModal();
+    if (!modal.open) modal.showModal();
     draw(target);
     if (!mobile.matches && !target) query.focus();
     else $('refClose').focus({ preventScroll: true });

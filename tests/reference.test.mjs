@@ -13,6 +13,7 @@ import {
   workers,
   categories,
   effects,
+  effectLabels,
   uses,
   search,
   families,
@@ -85,6 +86,15 @@ test('Combat stats belong to the six defensive tower profiles', () => {
   );
   assert(towers.every((t) => t.ammo === 100 && t.mass === 500));
   assert.equal(buildings[221].combat, undefined); // The monument shares a translation key.
+});
+
+test('All effect picker labels have results in either language', () => {
+  for (const pair of effectLabels.values()) {
+    for (const term of pair) assert(search('effect', '', term, 'en', true).length, term);
+  }
+  const direct = search('effect', '', 'building efficiency', 'en', true);
+  assert.equal(direct.length, 5);
+  assert(direct.every((row) => row.effects.some(([id]) => id === 5)));
 });
 
 test('Stored wealth is present for each resource and retains fractional precision', () => {
@@ -238,7 +248,7 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     assert.equal(await p.locator('.refName h2').innerText(), 'Beavers');
     assert.doesNotMatch(await p.locator('#refCard').innerText(), /Stored wealth per unit/);
     assert.equal(await p.locator('.refWealth img').getAttribute('alt'), 'Stored wealth per unit');
-    assert.equal(await p.locator('.refWealth').innerText(), '0.0375');
+    assert.equal(await p.locator('.refWealth').innerText(), '0.038');
     await p.locator('.refWealth img').evaluate((img) => img.decode());
     assert.deepEqual(await p.locator('#refCard .refLink b').allTextContents(), ['×2', '×3']);
     await p.click('#refCard [data-go="building"][data-id="130"]');
@@ -282,6 +292,27 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
       '+1',
     ]);
     assert.equal(await p.locator('#refCard details, #refCard summary').count(), 0);
+    await p.fill('#refQuery', 'Regional Administration');
+    await p.click('#refCard [data-go="effect"][data-id="74"] span');
+    assert.equal(await activeTab.innerText(), 'Effects');
+    assert.equal(await p.locator('#refQuery').inputValue(), 'Expansion Points');
+    assert.equal(await p.locator('#refEffect').inputValue(), 'Expansion Points');
+    await p.selectOption('#refCategory', 'tech');
+    assert.equal(await p.locator('#refList .refRow').count(), 8);
+    assert(
+      (await p.locator('#refList small').allTextContents()).every((s) =>
+        /Expansion Points \+[12]/.test(s),
+      ),
+    );
+    await p.click('#refCard [data-go="effect"]');
+    assert.equal(await p.locator('#refCategory').inputValue(), '');
+    await p.selectOption('#refEffect', "Oligarchy's support");
+    assert.equal(await p.locator('#refQuery').inputValue(), "Oligarchy's support");
+    await p.click('#refLang');
+    assert.equal(await p.locator('#refQuery').inputValue(), 'Поддержка олигархии');
+    await p.click('#refLang');
+    await p.click('[data-tab="policy"]');
+    assert(await p.locator('#refEffect').isHidden());
     await p.fill('#refQuery', 'Code of laws');
     assert.equal(await scores.innerText(), '-6%');
     await p.click('#refCard [data-go="policy"][data-id="35"]');
@@ -291,7 +322,14 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     await p.click('#refBack');
     await p.click('#refBack');
     await p.click('[data-tab="effect"]');
+    await p.selectOption('#refEffect', 'Очки расширения');
+    await p.locator('.refRow').first().click();
+    await p.click('#refCard [data-go="effect"][data-id="74"]');
+    assert(await p.locator('#refList').isVisible());
+    assert.equal(await p.locator('#refQuery').inputValue(), 'Очки расширения');
+    assert(await p.locator('#refShelf').evaluate((el) => el.scrollWidth <= el.clientWidth));
     await p.fill('#refQuery', 'health');
+    assert.equal(await p.locator('#refEffect').inputValue(), '');
     await p.locator('.refRow').filter({ hasText: 'Доктор' }).first().click();
     assert.match(await p.locator('#refCard').innerText(), /здоровье/);
     assert(await p.locator('#refCard').evaluate((el) => el.scrollWidth <= el.clientWidth));
@@ -315,7 +353,7 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     await p.click('#refBack');
     await p.fill('#refQuery', 'Cement');
     await p.locator('.refRow').first().click();
-    assert.equal(await p.locator('.refWealth').innerText(), '0,095646972656');
+    assert.equal(await p.locator('.refWealth').innerText(), '0,096');
     assert(await p.locator('#refCard').evaluate((el) => el.scrollWidth <= el.clientWidth));
     await p.click('#refClose');
     await p.click('#needs');
@@ -397,12 +435,30 @@ test('Tree links, policy effects and building previews on desktop and mobile', a
     await page.click(policy + ' .entryToggle');
     assert.equal(await page.locator(policy + ' .policyEffect b').innerText(), '-6%');
     assert.equal(await page.locator(policy + ' details').count(), 0);
+    await page.click(policy + ' .policyEffect b');
+    assert.equal(await page.locator('#refQuery').inputValue(), 'population conflict');
+    await page.click('#refClose');
     await checkTarget(policy + ' [data-go="policy"][data-id="35"]', 'policy', 'Tribal council');
     await page.click('#refClose');
     assert(await page.locator(policy + ' .policyEffect').isVisible());
     await page.click(policy + ' .entryToggle');
     assert(await page.locator(policy + ' .entryPreview').isHidden());
     await checkTarget(policy + ' .entryLink', 'policy', 'Code of Laws');
+    await page.click('#refClose');
+    await find('Irrigation');
+    await page.click('#outputs .effect');
+    assert.equal(await page.locator('#refQuery').inputValue(), 'Fields efficiency +0.1');
+    assert.equal(await page.locator('#refList .refRow').count(), 2);
+    await page.click('#refClose');
+    await find('Coke');
+    assert.match(await page.locator('.projectItems [data-id="59"]').innerText(), /60/);
+    assert.match(
+      await page.locator('[data-unlock="res-59"]').innerText(),
+      /required for this research/,
+    );
+    await checkTarget('.projectItems [data-id="59"]', 'resource', 'Coal');
+    assert.equal(await page.locator('.refWealth').innerText(), '0.0056');
+    assert.match(await page.locator('#refCard').innerText(), /Production technology/i);
     await page.click('#refClose');
     await find('Arch building');
     const house = '[data-unlock="bd-12"]';

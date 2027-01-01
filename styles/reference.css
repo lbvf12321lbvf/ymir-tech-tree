@@ -70,6 +70,7 @@
   padding-block: 13px;
 }
 #refQuery,
+#refEffect,
 #refCategory {
   background: #0d1f26;
   border: 1px solid #40575e;
@@ -80,8 +81,50 @@
   min-width: 0;
   padding-inline: 10px;
 }
-#refQuery {
+.refSearch {
+  position: relative;
   flex: 1;
+  min-width: 0;
+}
+#refQuery {
+  width: 100%;
+}
+/* Keep the native picker arrow visible beside the editable effect name. */
+#refEffect {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  font-size: 14px;
+  color: transparent;
+  appearance: none;
+  background: #0d1f26;
+}
+#refEffect option {
+  color: var(--paper);
+  background: #0d1f26;
+}
+.refSearch:has(#refEffect:not([hidden]))::after {
+  content: '';
+  position: absolute;
+  top: 13px;
+  right: 12px;
+  width: 7px;
+  height: 7px;
+  border: solid var(--muted);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+#refEffect:not([hidden]) + #refQuery {
+  position: relative;
+  width: calc(100% - 32px);
+  border-radius: 6px 0 0 6px;
+  padding-right: 3px;
+  text-overflow: ellipsis;
+}
+.refSearch:has(#refEffect:not([hidden])) + #refCategory {
+  max-width: 34%;
 }
 #refCategory {
   max-width: 43%;
@@ -294,6 +337,17 @@
 .policyEffect {
   color: var(--paper);
   padding-block: 7px;
+}
+#outputs button.effect {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+}
+.policyEffect:is(:hover, :focus-visible) span,
+#outputs button.effect:is(:hover, :focus-visible) {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .refLink b,
 .policyEffect b {

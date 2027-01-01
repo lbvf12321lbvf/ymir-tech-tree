@@ -215,11 +215,19 @@ function outputs(t) {
     action: tr('Formation actions', 'Действия отрядов'),
     war: tr('War goals', 'Цели войны'),
   };
-  const effects = t.effects.map((pair) => esc(tr(...pair)));
+  const text = t.effects.map((pair, i) =>
+    referenceButton('effect', `tech-${t.id}-${i}`, esc(tr(...pair)), 'effect'),
+  );
   if (t.expand)
-    effects.unshift('+' + t.expand + ' ' + tr('Expansion Points', 'к очкам расширения'));
+    text.unshift(
+      referenceButton(
+        'effect',
+        74,
+        '+' + t.expand + ' ' + tr('Expansion Points', 'к очкам расширения'),
+        'effect',
+      ),
+    );
   const title = (u) => tr(u.en, u.ru);
-  const text = effects.map((e) => '<p class="effect">' + e + '</p>');
   if (!english && t.id === 185)
     text.push(
       '<small class="fxnote">В английской версии указано +7 подчинённых для лидера нации.</small>',
@@ -250,8 +258,13 @@ function outputs(t) {
             .join(' + ') +
           '</small>'
         : '';
-      const about =
-        u.about && t.gives.length <= 2
+      const researchInput =
+        type === 'res' && data.projects[t.id]?.some((p) => p.items.some(([id]) => id === u.id));
+      const about = researchInput
+        ? '<small class="about">' +
+          tr('Also required for this research.', 'Нужно и для самого исследования.') +
+          '</small>'
+        : u.about && t.gives.length <= 2
           ? '<small class="about">' + esc(tr(...u.about)) + '</small>'
           : '';
       const warrior = type === 'unit' && army.get(u.id);
