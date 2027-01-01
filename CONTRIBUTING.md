@@ -16,6 +16,8 @@ Create a branch in your fork and submit a pull request to `main`. Mention the ga
 | Artwork and shared symbols | `assets/`, `assets/ui.svg`, `data/icons.json` |
 | Help and interface labels | `data/guide.json`, `src/ui.js` and the relevant view |
 | Tree rules, arrows and panels | `src/tree/` |
+| Policy IDs that allow earlier use than building upgrades | `policyBeforeBuildings` in `data/settings.json` |
+| Tower combat stats | `combat` on building records in `data/reference.json` |
 | Comparison, prices and stats | `src/warriors/` |
 | Entry point and styling | `index.html`, `src/main.js`, `styles/` |
 

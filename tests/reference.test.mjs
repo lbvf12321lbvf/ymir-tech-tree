@@ -15,6 +15,15 @@ import {
   families,
 } from '../src/reference-model.js';
 
+test('Combat stats belong to the six defensive tower profiles', () => {
+  const towers = [210, 100, 101, 102, 103, 222].map((id) => buildings[id].combat);
+  assert.deepEqual(towers.map((t) => t.range), [12, 20, 23, 26, 28, 32]);
+  assert.deepEqual(towers.map((t) => t.strength), [28, 31, 50, 80, 102, 117]);
+  assert.deepEqual(towers.map((t) => t.tough), [18, 25, 40, 65, 80, 80]);
+  assert(towers.every((t) => t.ammo === 100 && t.mass === 500));
+  assert.equal(buildings[221].combat, undefined); // The monument shares a translation key.
+});
+
 test('Stored wealth is present for each resource and retains fractional precision', () => {
   assert(Object.values(resources).every((r) => Number.isFinite(r.wealth) && r.wealth >= 0));
   assert.equal(resources[65].wealth, 0.11390625);
@@ -224,6 +233,16 @@ test('Tree links, policy effects and building previews on desktop and mobile', a
       assert.equal(await page.locator('#refList [aria-pressed=true]').count(), 1);
       assert.equal(await page.locator('#refQuery').inputValue(), '');
     };
+    await find('Guards');
+    const tower = '[data-unlock="bd-103"]';
+    await page.click(tower + ' .entryToggle');
+    const combat = page.locator(tower + ' .entryPreview .refCompare');
+    await combat.waitFor();
+    assert.equal(await combat.locator('.statArt').count(), 9);
+    assert.match(await combat.innerText(), /Range\s+28/);
+    await checkTarget(tower + ' .entryLink', 'building', 'Heavy tower');
+    assert.match(await page.locator('#refCard .refCompare').innerText(), /Strength\s+102/);
+    await page.click('#refClose');
     await find('Pottery');
     await checkTarget('.projectItems .supply[data-id="8"] img', 'resource', 'Wood');
     await page.fill('#refQuery', 'Iron');
@@ -276,6 +295,11 @@ test('Tree links, policy effects and building previews on desktop and mobile', a
       resources[4].ru,
     );
     await page.click('#refClose');
+    await find('Стража');
+    await page.click(tower + ' .entryToggle');
+    await combat.waitFor();
+    assert.match(await combat.innerText(), /Дальность\s+28/);
+    assert(await page.locator('#side').evaluate((el) => el.scrollWidth <= el.clientWidth));
     assert.deepEqual(errors, []);
     await page.close();
   }

@@ -37,13 +37,15 @@ The roster includes 42 combat units and three special entries. The latter have a
 
 Building rows show dimensions, materials and, when present, storage slots or households. Quantities are the base values for the listed tier.
 
+Expand a tower under Guards or open it in Buildings for combat stats. Values come from the Ymir 1.0.0.77 combat profiles in logs_test.txt. The four Arrow tower profiles match the Watchtower, Wooden, Stone and Heavy towers by armor, toughness, skill, damage and range. The Primitive and Black towers have separate profiles.
+
 ## Sources
 
 The game’s database_techs table supplies the technologies and their prerequisite references. The game’s English and Russian txt_techs.txt and txt_ui.txt supply the localized text. Entries without names in either language retain their original keys. The two Palentir gifts have no positive prerequisite ID.
 
 The tree estimates the earliest age with local production. It checks prerequisites, project materials and researcher workplaces, then compares the full material lists of the buildings you can unlock. The earliest viable option wins. Town Hall needs axes (Copper), while the Magistrate needs shovels and planks (Bronze).
 
-A later building with a separate technology requirement does not delay an earlier independent use. For example, Tributes unlocks policies before Bronze working enables the Tax collector. Map placement carries through required technology chains. Construction materials stay separate from research costs. Arrows show direct research requirements. Trade, discoveries and idea triggers are outside the estimate. The two Palentir gifts have no assigned age.
+A later building with a separate technology requirement does not delay an earlier independent use. For example, Tributes unlocks policies before Bronze working enables the Tax collector. Transaction tracking leads to Council in the Copper Age before the Scribe becomes available. Coinage works through the Currency and Treasury policies in the Bronze Age. The tier IV Merchant and Tavern need iron tools. Map placement carries through required technology chains. Construction materials stay separate from research costs. Arrows show direct research requirements. Trade, discoveries and idea triggers are outside the estimate. The two Palentir gifts have no assigned age.
 
 Mining tools requires Metallurgy and a choice of Bronze working or Iron working. It stays in the Bronze Age. Shield can use Obsidian weapons instead of Spear and stays in the Stone Age. The two later alternatives appear as dashed links pointing back to earlier entries.
 
@@ -73,6 +75,8 @@ See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves th
 
 ## На русском
 
+Боевые характеристики башен можно посмотреть в справочнике зданий или раскрыть в карточке «Стража». Для Тёмной башни откройте её карточку в справочнике. Значения взяты из журнала Ymir 1.0.0.77.
+
 В разделе «Потребности» собраны товары и услуги для девяти потребностей. Нажмите заголовок столбца, чтобы сравнить число порций или качество. Выберите товар и введите количество. Расчёт предполагает, что каждый получит одну порцию. Итоговая прибавка к качеству жизни зависит от обеспеченности населения и других потребностей.
 
 В конце карточки каждой технологии есть «Применение». В основе подсказок лежат данные игры и материалы участников Porcopedia (Ymir Wiki на Fandom, CC BY-NC-SA). Названия статей и номера версий сохранены в `data/sources.json`.
@@ -87,7 +91,7 @@ See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves th
 
 Пунктирные стрелки обозначают альтернативы. Эпоха рассчитывается для собственного производства. Дерево учитывает требования технологий, материалы проекта и рабочие места исследователей. Для каждой постройки проверяется весь список материалов. Из подходящих вариантов выбирается самый ранний. Для ратуши нужны топоры (медный век), для магистрата — лопаты и доски (бронзовый век).
 
-Если у технологии есть самостоятельное применение, здание с отдельным требованием более поздней эпохи не задерживает её. Например, «Налоги» открывают политики ещё до появления сборщика налогов, которому нужна обработка бронзы. Эпоха учитывается дальше по цепочке обязательных технологий. Материалы стройки не входят в цену исследования. Торговля, находки и условия появления идей не учитываются. Два дара Палентира показаны без эпохи.
+Если у технологии есть самостоятельное применение, здание с отдельным требованием более поздней эпохи не задерживает её. Например, «Налоги» открывают политики ещё до появления сборщика налогов, которому нужна обработка бронзы. «Отслеживание транзакций» ведёт к «Совету» уже в медном веке. Для политики «Чеканка» нужны «Валюта» и «Казначейство». Это бронзовый век. Пилы понадобятся для построек IV тира. Эпоха учитывается дальше по цепочке обязательных технологий. Материалы стройки не входят в цену исследования. Торговля, находки и условия появления идей не учитываются. Два дара Палентира показаны без эпохи.
 
 Нажмите на материал, ресурс, политику или здание в карточке технологии, чтобы открыть запись в справочнике. Для здания сразу выбирается нужный тир. Стрелка вниз рядом с политикой или зданием раскрывает подробности прямо в дереве.
 

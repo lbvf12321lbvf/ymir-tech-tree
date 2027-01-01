@@ -7,6 +7,15 @@ test('The earliest alternative is enough', () => {
   assert.equal(by[154].age, 0);
   assert.equal(by[91].age, 2);
 });
+test('Council precedes the Scribe and Coinage precedes iron building upgrades', () => {
+  assert.equal(by[15].age, 1); // Transaction tracking leads to Council.
+  assert.equal(by[184].age, 1);
+  assert.equal(by[189].age, 1); // Tributaries follows Council.
+  assert.equal(by[198].age, 2); // The Treasury building needs shovels and planks.
+  assert.equal(by[13].age, 2);
+  assert.equal(by[38].researchAge, 1);
+  assert.equal(by[38].age, 2); // Both Storage hauling buildings require planks.
+});
 test('The first usable building sets the map age without changing the research cost', () => {
   assert.equal(by[17].researchAge, 0);
   assert.equal(by[17].age, 2); // Magistrate requires shovels, planks and stoneblocks.

@@ -1521,6 +1521,17 @@
     },
     "100": {
       "family": "txt_tow1_n",
+      "combat": {
+        "tough": 25,
+        "armor": 0,
+        "aim": 3,
+        "shot": 3,
+        "fire": 2,
+        "range": 20,
+        "ammo": 100,
+        "mass": 500,
+        "strength": 31
+      },
       "category": 9,
       "staff": [
         10,
@@ -1533,6 +1544,17 @@
     },
     "101": {
       "family": "txt_tow2_n",
+      "combat": {
+        "tough": 40,
+        "armor": 1,
+        "aim": 3,
+        "shot": 4,
+        "fire": 2,
+        "range": 23,
+        "ammo": 100,
+        "mass": 500,
+        "strength": 50
+      },
       "category": 9,
       "staff": [
         10,
@@ -1545,6 +1567,17 @@
     },
     "102": {
       "family": "txt_tow3_n",
+      "combat": {
+        "tough": 65,
+        "armor": 2,
+        "aim": 3,
+        "shot": 4,
+        "fire": 3,
+        "range": 26,
+        "ammo": 100,
+        "mass": 500,
+        "strength": 80
+      },
       "category": 9,
       "staff": [
         10,
@@ -1557,6 +1590,17 @@
     },
     "103": {
       "family": "txt_tow4_n",
+      "combat": {
+        "tough": 80,
+        "armor": 3,
+        "aim": 4,
+        "shot": 4,
+        "fire": 3,
+        "range": 28,
+        "ammo": 100,
+        "mass": 500,
+        "strength": 102
+      },
       "category": 9,
       "staff": [
         10,
@@ -3100,6 +3144,17 @@
     },
     "210": {
       "family": "txt_ftower1",
+      "combat": {
+        "tough": 18,
+        "armor": 0,
+        "aim": 3,
+        "shot": 7,
+        "fire": 2,
+        "range": 12,
+        "ammo": 100,
+        "mass": 500,
+        "strength": 28
+      },
       "category": 9,
       "staff": [
         10,
@@ -3216,6 +3271,17 @@
     },
     "222": {
       "family": "txt_drktwr_n",
+      "combat": {
+        "tough": 80,
+        "armor": 3,
+        "aim": 4,
+        "shot": 6,
+        "fire": 3,
+        "range": 32,
+        "ammo": 100,
+        "mass": 500,
+        "strength": 117
+      },
       "category": 9,
       "staff": [
         10,

@@ -1,5 +1,5 @@
 import { by } from './catalog.js';
-import { $, english, esc, tr, localName, numberText } from './ui.js';
+import { $, english, esc, tr, localName, numberText, iconFor } from './ui.js';
 import { observeImages } from './artwork.js';
 import {
   clean,
@@ -82,6 +82,21 @@ function buildingCard(b, inline = false) {
   }
   metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
   metric(tr('Workers', 'Работники'), (r) => r.staff?.[1]);
+  if (b.combat) {
+    for (const [key, en, ru] of [
+      ['strength', 'Strength', 'Сила'],
+      ['tough', 'Toughness', 'Стойкость'],
+      ['armor', 'Armor', 'Броня'],
+      ['range', 'Range', 'Дальность'],
+      ['aim', 'Ranged skill', 'Меткость'],
+      ['shot', 'Ranged damage', 'Урон на дистанции'],
+      ['fire', 'Fire rate', 'Темп стрельбы'],
+      ['ammo', 'Ammo', 'Боезапас'],
+      ['mass', 'Mass', 'Масса'],
+    ]) {
+      metric(iconFor(key) + tr(en, ru), (r) => r.combat?.[key]);
+    }
+  }
   metric(
     tr('Base efficiency', 'Базовая эффективность'),
     (r) => r.rate,

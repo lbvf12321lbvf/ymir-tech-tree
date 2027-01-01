@@ -103,15 +103,24 @@ export function compileTree({
     t.age = Math.max(t.researchAge, prerequisiteAge(t, 'age'));
     const builds = t.gives.filter((item) => item.type === 'bd');
     if (!builds.length) continue;
+    // Coinage can be used through its policy before the tier IV upgrades.
+    const policies = t.gives.filter(
+      (u) => u.type === 'civ' && settings.policyBeforeBuildings.includes(u.id),
+    );
     // A later joint unlock (e.g. Tax collector needs Bronze working too)
     // must not delay an independently usable technology such as Tributes.
     const hasOtherUse =
       t.effects?.length ||
       t.expand ||
       t.gives.some((item) => item.type !== 'bd' && researchTier(item.need) <= t.age);
-    if (hasOtherUse && builds.every((b) => researchTier(b.need) > t.age)) continue;
+    const jointOnly = builds.every((b) => researchTier(b.need) > t.age);
+    if (hasOtherUse && jointOnly) continue;
+    // Transaction tracking already leads to Council before Bronze unlocks
+    // the Scribe. Use research tiers here to avoid a circular display dependency.
     const first = Math.min(
       ...builds.map((b) => researchTier([...b.need, ...production(b.materials)])),
+      ...policies.map((u) => researchTier(u.need)),
+      ...(jointOnly ? t.next.map((id) => get(id).researchAge) : []),
     );
     t.age = Math.max(t.age, first);
   }
