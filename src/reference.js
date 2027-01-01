@@ -219,6 +219,15 @@ function buildingCard(b, inline = false) {
       '</tr>';
   }
   metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
+  metric(tr('Movement cost', 'Стоимость движения'), (r) => r.road?.movementCost, fmt);
+  metric(
+    tr('Traffic capacity', 'Пропускная способность'),
+    (r) => r.road?.trafficCapacity,
+    (value) =>
+      value === 0
+        ? `<span title="${tr('The tile data lists 0', 'В данных клетки указано 0')}">0</span>`
+        : fmt(value),
+  );
   const yesNo = (value) => (value ? tr('Yes', 'Да') : tr('No', 'Нет'));
   metric(
     `<img class="buildingStatIcon" src="${resources[123].img}" alt="">` +
@@ -346,7 +355,13 @@ function buildingCard(b, inline = false) {
       tr('Construction', 'Строительство'),
       b.materials.map(([id, n]) => link(resources[id], 'resource', n)).join(''),
     ) +
-    technologies(b)
+    technologies(b) +
+    (b.otherStairs
+      ? heading(
+          tr('Other stairs', 'Другой тип лестницы'),
+          link(buildings[b.otherStairs], 'building'),
+        )
+      : '')
   );
 }
 function wealth(r) {

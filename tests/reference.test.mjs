@@ -387,6 +387,17 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
         .innerText(),
       '25',
     );
+    await p.fill('#refQuery', 'Paved road');
+    assert.equal(await costRow('Movement cost').innerText(), '40');
+    assert.equal(await costRow('Traffic capacity').innerText(), '80');
+    await p.fill('#refQuery', 'Wooden stairs');
+    await p.click('#refCard [data-go="building"][data-id="219"]');
+    assert.equal(await p.locator('#refCard h2').innerText(), 'Stone stairs');
+    assert.equal(
+      await p.locator('#refCard [data-go="resource"][data-id="10"] b').innerText(),
+      '×3',
+    );
+    await p.click('#refBack');
     await p.fill('#refQuery', 'Wooden fence');
     const attraction = p.locator('#refCard .desirabilityIcon');
     await attraction.evaluate((img) => img.decode());
