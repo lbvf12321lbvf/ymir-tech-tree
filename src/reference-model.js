@@ -3,6 +3,7 @@ import extra from '../data/reference.json' with { type: 'json' };
 import climate from '../data/biomes.json' with { type: 'json' };
 import consumption from '../data/consumption.json' with { type: 'json' };
 import services from '../data/services.json' with { type: 'json' };
+import details from '../data/building-details.json' with { type: 'json' };
 
 export const { categories, effects } = extra;
 export const workers = { ...data.workers, ...extra.workers };
@@ -44,6 +45,7 @@ export const policies = entries(
 
 export const families = new Map();
 for (const b of Object.values(buildings)) {
+  Object.assign(b, details.buildings[b.id]);
   if (!families.has(b.family)) families.set(b.family, []);
   families.get(b.family).push(b);
 }
@@ -91,6 +93,39 @@ export const butcher = families.get('txt_butcher_n')[0];
 for (const animal of catalog.resource)
   for (const [id, qty] of animal.butchery || []) uses[id].animals.push([animal, qty]);
 export const butcherProducts = catalog.resource.filter((r) => uses[r.id].animals.length);
+
+// Compare one production option at a time. A building's workforce is shared
+// across all its recipes. Sites and annexes can further limit extraction.
+export function productionOptions(b) {
+  if (!b.rate) return [];
+  if (b.family === butcher.family) return catalog.resource.filter((r) => r.butchery);
+  return [...(b.products || []), ...(details.productGroups[b.productGroup] || [])].map(
+    (id) => resources[id],
+  );
+}
+
+export function productionCycle(b, option) {
+  const labor = b.rate * (b.staff?.[1] ?? 1);
+  if (b.family === butcher.family) {
+    const animals = (labor / resources[31].consumption.workforce) * details.animalsPerBatch;
+    return {
+      inputs: [[[option, animals]]],
+      outputs: option.butchery.map(([id, yieldPerAnimal]) => [
+        resources[id],
+        animals * yieldPerAnimal,
+      ]),
+    };
+  }
+  const recipe = option.service || option.consumption || details.recipes[option.id];
+  const batches = labor / recipe.workforce;
+  // A soil miner gathers existing charcoal. Only a kiln or clamp burns wood.
+  const slots = b.siteDependent ? [] : option.recipe || [];
+  return {
+    inputs: slots.map((slot) => slot.map(([id, amount]) => [resources[id], amount * batches])),
+    outputs: [[option, batches * recipe.output]],
+  };
+}
+
 for (const b of families.get(butcher.family))
   for (const product of butcherProducts) {
     const sources = uses[product.id].sources;

@@ -16,6 +16,8 @@ import {
   effects,
   effectLabels,
   serviceKeys,
+  productionOptions,
+  productionCycle,
   uses,
   search,
   families,
@@ -89,6 +91,75 @@ test('Building upkeep separates coins and administration for every tier and infr
     assert.equal(b.upkeep, buildings[b.id].upkeep);
     assert.equal(b.adminCost, buildings[b.id].adminCost);
   }
+});
+
+test('Siting, builders, fortifications and policy dependencies are tier-specific', () => {
+  assert.deepEqual(
+    [33, 145, 178].map((id) => buildings[id].shore),
+    ['shore', 'shore', 'fresh'],
+  );
+  assert.deepEqual(
+    [116, 161, 178].map((id) => buildings[id].spacing),
+    [15, 8, 25],
+  );
+  assert.equal(buildings[245].capitalOnly, true);
+  assert.equal(buildings[245].territoryLimit, undefined);
+  assert.equal(buildings[235].territoryLimit, 1);
+  assert.equal(buildings[235].capitalOnly, undefined);
+  assert.deepEqual(
+    [5, 6, 7, 8].map((id) => buildings[id].builders),
+    [false, false, true, true],
+  );
+  assert.deepEqual(
+    [78, 79, 80].map((id) => buildings[id].policy),
+    [7, 8, undefined],
+  );
+  assert.deepEqual(buildings[243].lockedBy, [20, 5]);
+  assert.equal(buildings[218].fortification.hp, 12);
+  assert.equal(buildings[112].fortification.factor, 20);
+  assert.deepEqual(buildings[255].fortification, { height: 16, hp: null });
+  for (const b of Object.values(buildings)) {
+    if (b.policy) assert(policies[b.policy]);
+    for (const id of b.lockedBy || []) assert(policies[id]);
+  }
+});
+
+test('Per-cycle base rates preserve recipe slots, alternatives, animal yields and product groups', () => {
+  for (const b of Object.values(buildings)) {
+    const options = productionOptions(b);
+    assert.equal(!!options.length, !!b.rate, b.en);
+    assert.equal(new Set(options).size, options.length, b.en);
+    for (const option of options) {
+      const { inputs, outputs } = productionCycle(b, option);
+      assert(outputs.length);
+      for (const [r, n] of [...outputs, ...inputs.flat()]) {
+        assert.equal(resources[r.id], r);
+        assert(Number.isFinite(n) && n > 0, b.en + ' / ' + r.en);
+      }
+    }
+  }
+  const cycle = (id, r) => productionCycle(buildings[id], resources[r]);
+  assert.deepEqual(cycle(203, 42), {
+    outputs: [[resources[42], 5]],
+    inputs: [
+      [
+        [resources[60], 0.25],
+        [resources[8], 1.5],
+      ],
+      [[resources[41], 1.25]],
+      [[resources[132], 0.5]],
+    ],
+  });
+  assert.equal(cycle(204, 42).outputs[0][1], 7.5);
+  assert.equal(cycle(196, 123).outputs[0][1], 6);
+  assert.equal(cycle(171, 130).inputs[0].length, 4);
+  assert.equal(cycle(130, 70).inputs[0][0][1], 0.4);
+  assert.equal(cycle(130, 70).outputs[0][1], 1.6);
+  assert.equal(cycle(127, 60).inputs.length, 0);
+  assert.equal(cycle(141, 60).inputs.length, 2);
+  assert(productionOptions(buildings[123]).includes(resources[65]));
+  assert(productionOptions(buildings[137]).includes(resources[167]));
+  assert(!productionOptions(buildings[137]).includes(resources[158]));
 });
 
 test('Combat stats belong to the six defensive tower profiles', () => {
@@ -304,6 +375,11 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     assert.equal(await costRow('Базовое содержание').innerText(), '0,1');
     await p.click('#refLang');
     await p.fill('#refQuery', 'Merchant');
+    assert.equal(await p.locator('#refCard [data-go="policy"][data-id="7"]').count(), 1);
+    await p.click('#refCard [data-tier="79"]');
+    assert.equal(await p.locator('#refCard [data-go="policy"][data-id="8"]').count(), 1);
+    await p.click('#refCard [data-tier="80"]');
+    assert.equal(await p.locator('#refCard [data-go="policy"]').count(), 0);
     assert.deepEqual(await costRow('Base upkeep').allTextContents(), ['0', '0', '0']);
     assert.equal(await costRow('Administration cost').count(), 0);
     assert.deepEqual(
@@ -314,6 +390,16 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
         .allTextContents(),
       ['8', '15', '20'],
     );
+    await p.fill('#refQuery', 'Foundry');
+    await p.selectOption('#refCard [data-production]', '65');
+    const output = p.locator('#refCard .cycleRows .refLink b');
+    assert.equal(await output.innerText(), '×0.36');
+    await p.click('#refCard [data-tier="124"]');
+    assert.equal(await output.innerText(), '×0.9');
+    await p.click('#refCard .cycleInputs [data-id="56"]');
+    assert.equal(await p.locator('#refCard h2').innerText(), 'Iron ore');
+    await p.click('#refBack');
+    assert.equal(await output.innerText(), '×0.9');
     await p.click('[data-tab="resource"]');
     await p.fill('#refQuery', 'Tavern');
     const card = p.locator('#refCard');

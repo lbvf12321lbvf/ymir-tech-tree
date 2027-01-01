@@ -370,6 +370,80 @@
 .refOr {
   padding: 4px 0 0 4px;
 }
+.cycleNote,
+.cycleChoice,
+.cycleInputs small {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.cycleNote {
+  display: block;
+  margin: 5px 0;
+}
+.cycleChoice,
+.cycleSlot,
+.cycleSlot > span,
+.cycleSlot button {
+  display: flex;
+  min-width: 0;
+  gap: 6px;
+  align-items: center;
+}
+.cycleChoice {
+  margin: 9px 0 2px;
+  justify-content: space-between;
+}
+.cycleChoice select {
+  min-width: 0;
+  max-width: 72%;
+  border-radius: 5px;
+  padding: 5px 8px;
+  background: #10242b;
+  border: 1px solid #46616a;
+  color: var(--paper);
+}
+.cycleRows .refLink {
+  border: 0;
+}
+.cycleRows + .cycleRows {
+  border-top: 1px solid #345057;
+}
+.cycleInputs {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  padding: 0 2px 8px;
+}
+.cycleInputs > small {
+  padding-top: 5px;
+}
+.cycleSlot {
+  flex-wrap: wrap;
+  gap: 2px 6px;
+}
+.cycleSlot button {
+  font-size: 13px;
+  padding: 3px 0;
+  color: #c6d8d7;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.cycleSlot button:is(:hover, :focus-visible) {
+  color: var(--teal);
+}
+.cycleSlot b {
+  color: var(--gold);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+#refCard .cycleSlot img,
+#outputs .cycleSlot img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
 .biomeArt {
   width: 36px;
   height: 36px;

@@ -19,7 +19,8 @@ import {
   biomes,
   buildings,
   butcher,
-  butcherProducts,
+  productionOptions,
+  productionCycle,
   resources,
   policies,
   categories,
@@ -113,6 +114,87 @@ function usage(r) {
       : '')
   );
 }
+function buildingPolicies(b) {
+  const locks = b.lockedBy || [];
+  const required = Object.values(policies).filter((p) => p.capital === b.id);
+  return (
+    heading(
+      tr('Required to operate', 'Для работы нужна политика'),
+      b.policy ? link(policies[b.policy], 'policy') : '',
+    ) +
+    heading(
+      tr('Cannot disable while active', 'Нельзя отключить при активной политике'),
+      locks.map((id) => link(policies[id], 'policy')).join(''),
+    ) +
+    heading(
+      tr('Required in the capital for', 'В столице требуется для политик'),
+      required.map((p) => link(p, 'policy')).join(''),
+    )
+  );
+}
+function cycleRows(b, option) {
+  const { inputs, outputs } = productionCycle(b, option);
+  const costs = inputs
+    .map((slot) =>
+      slot
+        .map(
+          ([r, n], index) =>
+            `<span>${index ? '<small>' + tr('or', 'или') + '</small>' : ''}
+            <button data-go="resource" data-id="${r.id}">${art(r)}${title(r)} <b>×${fmt(n)}</b></button></span>`,
+        )
+        .join(''),
+    )
+    .map((slot) => '<div class="cycleSlot">' + slot + '</div>')
+    .join('');
+  return (
+    '<div class="cycleRows">' +
+    outputs.map(([r, n]) => link(r, 'resource', n)).join('') +
+    (costs
+      ? '<div class="cycleInputs"><small>' +
+        tr('Consumes', 'Расход') +
+        '</small><div>' +
+        costs +
+        '</div></div>'
+      : '') +
+    (option.service ? usage(option) : '') +
+    '</div>'
+  );
+}
+const productChoice = new Map();
+function production(b) {
+  const options = productionOptions(b);
+  if (!options.length) return '';
+  const slaughter = b.family === butcher.family;
+  const choose = slaughter || options.length > 4;
+  const selected = options.find((r) => r.id === productChoice.get(b.family)) || options[0];
+  const note = [
+    b.staff && tr('Full staff', 'Полный штат'),
+    b.siteDependent && tr('Limited by available sites', 'Зависит от доступных участков'),
+    !choose && options.length > 1 && tr('One product at a time', 'По одному продукту'),
+  ]
+    .filter(Boolean)
+    .join(' · ');
+  const select = choose
+    ? `<label class="cycleChoice">${slaughter ? tr('Animal', 'Животное') : tr('Product', 'Продукт')}
+    <select data-production="${b.id}">${options.map((r) => '<option value="' + r.id + '"' + (r === selected ? ' selected' : '') + '>' + title(r) + '</option>').join('')}</select></label>`
+    : '';
+  return heading(
+    tr('Base output per cycle', 'Базовый выпуск за цикл'),
+    (note ? '<small class="cycleNote">' + note + '</small>' : '') +
+      select +
+      (choose ? [selected] : options).map((r) => cycleRows(b, r)).join(''),
+  );
+}
+function bindProduction(panel) {
+  const select = panel.querySelector('[data-production]');
+  if (!select) return;
+  select.onchange = () => {
+    const b = buildings[select.dataset.production];
+    productChoice.set(b.family, Number(select.value));
+    panel.querySelector('.cycleRows').outerHTML = cycleRows(b, resources[select.value]);
+    loadPreviewImages(panel);
+  };
+}
 function buildingCard(b, inline = false) {
   const group = inline ? [b] : families.get(b.family);
   let table = '';
@@ -136,6 +218,27 @@ function buildingCard(b, inline = false) {
       '</tr>';
   }
   metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
+  const yesNo = (value) => (value ? tr('Yes', 'Да') : tr('No', 'Нет'));
+  metric(tr('Builders required', 'Нужны строители'), (r) => r.builders, yesNo);
+  metric(tr('Min. spacing (tiles)', 'Между такими зданиями, клеток'), (r) => r.spacing);
+  metric(
+    tr('Shore required', 'Нужен берег'),
+    (r) => r.shore,
+    (v) => (v === 'fresh' ? tr('Fresh water', 'Пресный водоём') : yesNo(v)),
+  );
+  metric(tr('Capital only', 'Только в столице'), (r) => r.capitalOnly, yesNo);
+  metric(tr('Limit per territory', 'Лимит на территорию'), (r) => r.territoryLimit);
+  metric(
+    tr('Base durability', 'Базовая прочность'),
+    (r) => r.fortification && (r.fortification.hp ?? '—'),
+  );
+  metric(tr('Breach resistance (est.)', 'Стойкость к пролому (оценка)'), (r) => {
+    // Across all 11 walls and gates the tile traversal cost is 5000 + 50 ×
+    // this product. It is a comparative estimate, not a battle damage formula.
+    const f = r.fortification;
+    return f?.factor && f.hp * f.factor;
+  });
+  metric(tr('Platform height', 'Высота платформы'), (r) => r.fortification?.height);
   for (const [key, en, ru] of buildingCosts) {
     if (key === 'adminCost' && !group.some((r) => r.adminCost)) continue;
     const label = tr(en, ru);
@@ -209,15 +312,20 @@ function buildingCard(b, inline = false) {
     table +
     '</tbody></table>' +
     staff +
-    heading(
-      tr('Produces', 'Производит'),
-      (b.family === butcher.family
-        ? butcherProducts
-        : (b.products || []).map((id) => resources[id])
-      )
-        .map((r) => link(r, 'resource') + (r.service ? usage(r) : ''))
-        .join(''),
-    );
+    buildingPolicies(b) +
+    (b.id === 221 || b.id === 222
+      ? heading(
+          tr('Monument construction', 'Строительство монументов'),
+          link(resources[124], 'resource') +
+            '<small class="cycleNote">' +
+            tr(
+              'Architects supply plans for major monuments. No requirement is listed for this specific building.',
+              'Архитекторы готовят чертежи для крупных монументов. Для этой постройки отдельное требование не указано.',
+            ) +
+            '</small>',
+        )
+      : '') +
+    production(b);
   if (inline) return stats;
   return (
     stats +
@@ -412,6 +520,10 @@ const entries = { building: buildings, resource: resources, biome: biomes, polic
 function preview(panel, kind, id) {
   const row = entries[kind][id];
   panel.innerHTML = kind === 'building' ? buildingCard(row, true) : policyCard(row, true);
+  bindProduction(panel);
+  loadPreviewImages(panel);
+}
+function loadPreviewImages(panel) {
   for (const img of panel.querySelectorAll('img[data-src]')) {
     img.src = img.dataset.src;
     delete img.dataset.src;
@@ -535,6 +647,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
         : '') +
       body[row.kind](row);
     card.scrollTop = scroll;
+    bindProduction(card);
     watchCard();
   }
   function draw(prefer = null) {
