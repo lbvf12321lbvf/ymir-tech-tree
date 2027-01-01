@@ -1,8 +1,10 @@
 import { by } from './catalog.js';
 import { $, english, esc, tr, localName, numberText, iconFor } from './ui.js';
 import { observeImages } from './artwork.js';
+import { biomeArt, biomeCard, biomeRow, resourceBiomes } from './biomes.js';
 import {
   clean,
+  biomes,
   buildings,
   butcher,
   butcherProducts,
@@ -19,6 +21,7 @@ import {
 const names = {
   building: ['Buildings', 'Здания'],
   resource: ['Resources', 'Ресурсы'],
+  biome: ['Biomes', 'Биомы'],
   policy: ['Laws & policies', 'Законы и политики'],
   effect: ['Effects', 'Эффекты'],
   tech: ['Technologies', 'Технологии'],
@@ -34,6 +37,7 @@ const title = (r) =>
 const line = (label, value) =>
   '<div class="refLine"><span>' + label + '</span><strong>' + value + '</strong></div>';
 function art(r, lazy = false) {
+  if (r.kind === 'biome') return biomeArt(r);
   if (!r.img) return '';
   return '<img alt="" decoding="async" ' + (lazy ? 'data-src' : 'src') + '="' + r.img + '">';
 }
@@ -57,7 +61,11 @@ function link(r, kind, qty, alt = false) {
 }
 const technologies = (r) =>
   heading(txt(names.tech), r.need.map((id) => link(by[id], 'tech')).join(''));
-const category = (r) => (r.kind === 'tech' ? txt(names.tech) : txt(categories[r.kind][r.category]));
+function category(r) {
+  if (r.kind === 'tech') return txt(names.tech);
+  if (r.kind === 'biome') return tr('Biome', 'Биом');
+  return txt(categories[r.kind][r.category]);
+}
 function buildingCard(b, inline = false) {
   const group = inline ? [b] : families.get(b.family);
   let table = '';
@@ -198,6 +206,7 @@ function resourceCard(r) {
       tr('Stored wealth per unit', 'Богатство за единицу на складе'),
       r.wealth.toLocaleString(english ? 'en' : 'ru', { maximumFractionDigits: 12 }),
     ) +
+    resourceBiomes(r) +
     '<div class="refSub">' +
     tr('Used for', 'Применение') +
     '</div>' +
@@ -305,7 +314,7 @@ function techCard(t) {
     link(t, 'tech')
   );
 }
-const entries = { building: buildings, resource: resources, policy: policies };
+const entries = { building: buildings, resource: resources, biome: biomes, policy: policies };
 
 function preview(panel, kind, id) {
   const row = entries[kind][id];
@@ -334,7 +343,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     $('refClose').setAttribute('aria-label', tr('Close', 'Закрыть'));
     $('refBack').setAttribute('aria-label', tr('Back', 'Назад'));
     $('refLang').textContent = tr('RU', 'EN');
-    $('refTabs').innerHTML = ['building', 'resource', 'policy', 'effect']
+    $('refTabs').innerHTML = ['building', 'resource', 'biome', 'policy', 'effect']
       .map(
         (k) =>
           '<button data-tab="' +
@@ -349,8 +358,15 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     query.placeholder =
       tab === 'effect'
         ? tr('Find an effect, e.g. health', 'Найти эффект, например здоровье')
-        : tr('Search', 'Поиск');
+        : tab === 'biome'
+          ? tr('Biome or resource', 'Биом или ресурс')
+          : tr('Search', 'Поиск');
     query.setAttribute('aria-label', query.placeholder);
+    filter.hidden = tab === 'biome';
+    if (filter.hidden) {
+      filter.replaceChildren();
+      return;
+    }
     filter.setAttribute('aria-label', tr('Category', 'Категория'));
     const options =
       tab === 'effect'
@@ -378,6 +394,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     const body = {
       building: buildingCard,
       resource: resourceCard,
+      biome: biomeCard,
       policy: policyCard,
       tech: techCard,
     };
@@ -403,6 +420,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     list.innerHTML =
       rows
         .map((r, i) => {
+          if (r.kind === 'biome') return biomeRow(r, query.value, i);
           const tiers = r.family ? families.get(r.family) : [];
           const info = tab === 'effect' ? effectPreview(r, query.value) : category(r);
           const tier =

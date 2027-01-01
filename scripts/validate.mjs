@@ -1,4 +1,5 @@
 import reference from '../data/reference.json' with { type: 'json' };
+import climate from '../data/biomes.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { data, by, nodes, marks } from '../src/catalog.js';
@@ -10,6 +11,22 @@ for (const file of readdirSync('data').filter((name) => name.endsWith('.json')))
 }
 import consumption from '../data/consumption.json' with { type: 'json' };
 const paths = new Set();
+assert.equal(climate.version, data.settings.version, 'Review biomes for the new game version');
+const biomeKeys = new Set();
+for (const [id, b] of Object.entries(climate.biomes)) {
+  bilingual(b, 'biome ' + id);
+  assert(b.key && !biomeKeys.has(b.key), 'Duplicate or missing biome key ' + id);
+  biomeKeys.add(b.key);
+  assert.match(b.color, /^#[0-9a-f]{6}$/i);
+  for (const key of ['wild', 'farm', 'terrain', 'bonus']) {
+    assert.equal(new Set(b[key]).size, b[key].length, b.key + ' duplicate ' + key);
+    for (const rid of b[key]) {
+      assert(reference.resources[rid], b.key + ' unknown resource ' + rid);
+      assert(!climate.noPreference.includes(rid), 'Contradictory biome data for ' + rid);
+    }
+  }
+}
+for (const rid of climate.noPreference) assert(reference.resources[rid], 'Unknown resource ' + rid);
 function image(path) {
   assert.match(path, /^assets\/[a-z]+\/[a-z0-9_-]+\.(?:png|webp)$/, String(path));
   paths.add(path);

@@ -18,8 +18,13 @@ Create a branch in your fork and submit a pull request to `main`. Mention the ga
 | Tree rules, arrows and panels | `src/tree/` |
 | Policy IDs that allow earlier use than building upgrades | `policyBeforeBuildings` in `data/settings.json` |
 | Tower combat stats | `combat` on building records in `data/reference.json` |
+| Biomes, wild resources, crops and livestock | `data/biomes.json`, `src/biomes.js`, `src/reference-model.js` |
 | Comparison, prices and stats | `src/warriors/` |
 | Entry point and styling | `index.html`, `src/main.js`, `styles/` |
+
+### Editing biomes
+
+Use resource IDs in each biome record. The resource cards and search index use these same lists. For Ymir 1.0.0.77, `wild` uses the explicit climate slots of `database_tile_objects` and their resource IDs. `farm` uses the cultivation and pasture slots in `database_ressources`. `terrain` covers surface materials and vegetation from `database_climates` and their resource mappings. `bonus` records positive climate modifiers in `database_terrain`. A modifier identifies a preference, and deposits can also occur elsewhere. Keep resources without specific climate data out of these lists.
 
 ### Editing a tip
 

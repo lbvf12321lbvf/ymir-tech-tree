@@ -5,6 +5,8 @@ import { serve } from '../scripts/serve.mjs';
 import { by, data } from '../src/catalog.js';
 import {
   buildings,
+  biomes,
+  biomeGroups,
   resources,
   policies,
   workers,
@@ -14,6 +16,26 @@ import {
   search,
   families,
 } from '../src/reference-model.js';
+
+test('Biome links preserve separate natural, farming and deposit records', () => {
+  assert.equal(Object.keys(biomes).length, 14);
+  for (const b of Object.values(biomes)) {
+    for (const key of biomeGroups) {
+      for (const id of b[key]) assert(resources[id].biomes[key].includes(b));
+    }
+  }
+  const ids = (rows) => rows.map((b) => b.id).sort((a, b) => a - b);
+  assert.deepEqual(ids(resources[81].biomes.wild), [13]);
+  assert.deepEqual(ids(resources[81].biomes.farm), [12]);
+  assert.deepEqual(ids(resources[32].biomes.wild), [3, 5]);
+  assert.deepEqual(ids(resources[32].biomes.farm), [3, 4, 5, 9, 11]);
+  assert.deepEqual(ids(resources[57].biomes.bonus), [9, 10]);
+  assert.deepEqual(ids(search('biome', '', 'мамонты', 'en')), [12, 13]);
+  assert.deepEqual(ids(search('biome', '', 'taiga', 'ru')), [12]);
+  assert.deepEqual(ids(search('biome', '', 'рис', 'ru')), [7]);
+  assert(resources[54].noPreference);
+  assert(Object.values(resources[42].biomes).every((rows) => !rows.length));
+});
 
 test('Combat stats belong to the six defensive tower profiles', () => {
   const towers = [210, 100, 101, 102, 103, 222].map((id) => buildings[id].combat);
@@ -124,6 +146,27 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     await p.goto(address);
     assert.equal(await p.locator('#library[open]').count(), 0);
     await p.click('#reference');
+    await p.click('[data-tab="biome"]');
+    assert.equal(await p.locator('.biomeRow').count(), 14);
+    assert(await p.locator('#refCategory').isHidden());
+    await p.fill('#refQuery', 'Fish');
+    assert.equal(await p.locator('.biomePreview img').count(), 0);
+    assert.equal(await p.locator('#refCard [data-go="resource"][data-id="30"]').count(), 1);
+    await p.fill('#refQuery', 'mammoths');
+    assert.equal(await p.locator('.biomeRow').count(), 2);
+    await p.locator('.biomeRow').filter({ hasText: 'Tundra' }).click();
+    await p.click('#refCard [data-go="resource"][data-id="81"]');
+    assert.equal(await p.locator('.refName h2').innerText(), 'Mammoths');
+    assert.equal(await p.locator('.biomeTags button').count(), 2);
+    await p.click('#refCard [data-go="biome"][data-id="12"]');
+    assert.equal(await p.locator('.refName h2').innerText(), 'Taïga');
+    await p.click('#refBack');
+    assert.equal(await p.locator('.refName h2').innerText(), 'Mammoths');
+    await p.click('#refBack');
+    assert.equal(await p.locator('.refName h2').innerText(), 'Tundra');
+    assert.equal(await p.locator('#refQuery').inputValue(), 'mammoths');
+    await p.click('[data-tab="building"]');
+    assert(await p.locator('#refCategory').isVisible());
     await p.fill('#refQuery', 'Merchant');
     assert.deepEqual(
       await p
@@ -194,6 +237,15 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     assert.match(await p.locator('#refCard').innerText(), /здоровье/);
     assert(await p.locator('#refCard').evaluate((el) => el.scrollWidth <= el.clientWidth));
     await p.click('#refBack');
+    await p.click('[data-tab="biome"]');
+    assert(await p.locator('#refTabs').evaluate((el) => el.scrollWidth <= el.clientWidth));
+    await p.fill('#refQuery', 'рис');
+    await p.click('.biomeRow');
+    assert.equal(await p.locator('.refName h2').innerText(), 'Муссонный');
+    assert(await p.locator('#refCard').evaluate((el) => el.scrollWidth <= el.clientWidth));
+    await p.click('#refCard [data-go="resource"][data-id="53"]');
+    assert.equal(await p.locator('.refName h2').innerText(), 'Рис');
+    assert.equal(await p.locator('.biomeTags button').count(), 1);
     await p.click('#refClose');
     await p.click('#needs');
     await p.fill('#population', '150');

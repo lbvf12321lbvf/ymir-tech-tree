@@ -55,6 +55,10 @@ Recruitment requirements are separate from the technologies needed to produce eq
 
 The bilingual usage notes summarize game data and contributions to Porcopedia (Ymir Wiki on Fandom, CC BY-NC-SA). The notes are paraphrased and translated. `data/sources.json` records the article title and revision for each wiki-based note, or the game version for notes based solely on game data. Gameplay values come from the game tables.
 
+## Biomes
+
+In Reference → Biomes, search for a biome or a resource. The two columns distinguish wild finds from farming or breeding. Select a resource to see the corresponding biomes. A dash means the game tables list no match. Local terrain and water still affect what you find.
+
 ## Population needs
 
 Open **Needs** to compare the 45 goods and services assigned to nine needs in the Ymir 1.0.0.77 resource table. Search either language, select a group, or sort by name, people served or satisfaction quality. Set a quantity to see how many people can receive one ration each. The calculation assumes full distribution. The quality score describes satisfaction of that need. The actual Life Quality bonus depends on the population and the rest of its consumption.
@@ -74,6 +78,8 @@ For a standalone file, run `npm ci` followed by `npm run offline`. Open `dist/Ym
 See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves the root of the main branch directly. Keep the generated offline file out of Git.
 
 ## На русском
+
+В разделе «Справочник → Биомы» можно искать биом или ресурс. В таблицах отдельно показано, что встречается в природе и что можно выращивать или разводить. Нажмите на ресурс, чтобы посмотреть подходящие биомы. Прочерк означает, что в таблицах игры нет такой связи. Наличие ресурса на конкретном участке зависит и от местных условий.
 
 Боевые характеристики башен можно посмотреть в справочнике зданий или раскрыть в карточке «Стража». Для Тёмной башни откройте её карточку в справочнике. Значения взяты из журнала Ymir 1.0.0.77.
 

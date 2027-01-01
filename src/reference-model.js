@@ -1,5 +1,6 @@
 import { data, nodes } from './catalog.js';
 import extra from '../data/reference.json' with { type: 'json' };
+import climate from '../data/biomes.json' with { type: 'json' };
 
 export const { categories, effects } = extra;
 export const workers = { ...data.workers, ...extra.workers };
@@ -15,6 +16,17 @@ function entries(kind, rows, existing) {
 const indexed = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
 export const buildings = entries('building', extra.buildings, indexed(data.buildings));
 export const resources = entries('resource', extra.resources, data.resources);
+export const biomes = entries('biome', climate.biomes, {});
+export const biomeGroups = ['wild', 'farm', 'terrain', 'bonus'];
+for (const r of Object.values(resources)) {
+  r.biomes = Object.fromEntries(biomeGroups.map((key) => [key, []]));
+  r.noPreference = climate.noPreference.includes(r.id);
+}
+for (const b of Object.values(biomes)) {
+  for (const key of biomeGroups) {
+    for (const id of b[key]) resources[id].biomes[key].push(b);
+  }
+}
 export const policies = entries(
   'policy',
   extra.policies,
@@ -30,6 +42,7 @@ for (const group of families.values()) group.sort((a, b) => (a.tier || 0) - (b.t
 export const catalog = {
   building: [...families.values()].map((group) => group[0]),
   resource: Object.values(resources),
+  biome: Object.values(biomes),
   policy: Object.values(policies),
 };
 
@@ -80,7 +93,8 @@ for (const t of nodes) {
 }
 for (const f of data.fighters) for (const [id, n] of f.gear) uses[id].gear.push([f, n]);
 
-export const clean = (value) => value.toLowerCase().replaceAll('ё', 'е').trim();
+export const clean = (value) =>
+  value.toLowerCase().replaceAll('ё', 'е').replaceAll('ï', 'i').trim();
 const index = new Map();
 function add(row, words) {
   index.set(row, clean([row.en, row.ru, ...words.flat(Infinity)].filter(Boolean).join(' ')));
@@ -104,7 +118,18 @@ for (const row of catalog.building) {
     ]),
   );
 }
-for (const row of catalog.resource) add(row, []);
+for (const row of catalog.resource)
+  add(
+    row,
+    Object.values(row.biomes)
+      .flat()
+      .map((b) => [b.en, b.ru]),
+  );
+for (const b of catalog.biome)
+  add(
+    b,
+    biomeGroups.flatMap((key) => b[key].map((id) => [resources[id].en, resources[id].ru])),
+  );
 for (const p of catalog.policy)
   add(p, [
     p.about,
