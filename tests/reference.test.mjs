@@ -72,6 +72,25 @@ test('Biome links preserve separate natural, farming and deposit records', () =>
   assert(Object.values(resources[42].biomes).every((rows) => !rows.length));
 });
 
+test('Building upkeep separates coins and administration for every tier and infrastructure entry', () => {
+  const rows = Object.values(buildings);
+  for (const row of rows) {
+    assert(Number.isFinite(row.upkeep) && row.upkeep >= 0, row.en);
+    if (row.adminCost != null) assert(Number.isFinite(row.adminCost) && row.adminCost > 0, row.en);
+  }
+  assert.equal(rows.filter((b) => b.upkeep > 0).length, 96);
+  assert.equal(rows.filter((b) => b.adminCost).length, 32);
+  assert.equal(buildings[235].upkeep, 15);
+  assert.equal(buildings[220].upkeep, 5);
+  assert.equal(buildings[86].upkeep, 0.1);
+  assert.equal(buildings[196].adminCost, 0.5);
+  assert.equal(buildings[171].upkeep, 0);
+  for (const b of data.buildings) {
+    assert.equal(b.upkeep, buildings[b.id].upkeep);
+    assert.equal(b.adminCost, buildings[b.id].adminCost);
+  }
+});
+
 test('Combat stats belong to the six defensive tower profiles', () => {
   const towers = [210, 100, 101, 102, 103, 222].map((id) => buildings[id].combat);
   assert.deepEqual(
@@ -265,7 +284,28 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     assert.equal(await p.locator('#refQuery').inputValue(), 'mammoths');
     await p.click('[data-tab="building"]');
     assert(await p.locator('#refCategory').isVisible());
+    const costRow = (label) =>
+      p.locator('#refCard .refCompare tr').filter({ hasText: label }).locator('td');
+    await p.fill('#refQuery', 'Library');
+    assert.deepEqual(await costRow('Base upkeep').allTextContents(), ['15', '25']);
+    assert.deepEqual(await costRow('Administration cost').allTextContents(), ['4', '6']);
+    await p.click('#refCard [data-tier="158"]');
+    assert.equal(
+      await p
+        .locator('#refCard .refCompare tr')
+        .filter({ hasText: 'Base upkeep' })
+        .locator('td.active')
+        .innerText(),
+      '25',
+    );
+    await p.fill('#refQuery', 'Rope ferry');
+    assert.equal(await costRow('Base upkeep').innerText(), '0.1');
+    await p.click('#refLang');
+    assert.equal(await costRow('Базовое содержание').innerText(), '0,1');
+    await p.click('#refLang');
     await p.fill('#refQuery', 'Merchant');
+    assert.deepEqual(await costRow('Base upkeep').allTextContents(), ['0', '0', '0']);
+    assert.equal(await costRow('Administration cost').count(), 0);
     assert.deepEqual(
       await p
         .locator('.refCompare tr')
@@ -470,6 +510,17 @@ test('Tree links, policy effects and building previews on desktop and mobile', a
       assert.equal(await page.locator('#refList [aria-pressed=true]').count(), 1);
       assert.equal(await page.locator('#refQuery').inputValue(), '');
     };
+    await find('Academia');
+    const academy = '[data-unlock="bd-209"]';
+    assert.deepEqual(await page.locator(academy + ' .buildingCost').allTextContents(), [
+      'Base upkeep 20',
+      'Administration cost 10',
+    ]);
+    await page.click(academy + ' .entryToggle');
+    const stats = page.locator(academy + ' .entryPreview .refCompare');
+    assert.match(await stats.innerText(), /Base upkeep\s+20\s+Administration cost\s+10/);
+    for (const img of await stats.locator('.buildingCostIcon').all())
+      await img.evaluate((el) => el.decode());
     await find('Guards');
     const tower = '[data-unlock="bd-103"]';
     await page.click(tower + ' .entryToggle');

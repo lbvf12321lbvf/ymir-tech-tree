@@ -4,6 +4,7 @@
   "price": "assets/stats/price.webp",
   "wealth": "assets/stats/wealth.png",
   "upkeep": "assets/stats/upkeep.webp",
+  "adminCost": "assets/stats/admin-upkeep.png",
   "population": "assets/stats/population.webp",
   "toughness": "assets/stats/toughness.webp",
   "armor": "assets/stats/armor.webp",

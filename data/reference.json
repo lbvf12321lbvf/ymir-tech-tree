@@ -152,6 +152,7 @@
   },
   "buildings": {
     "1": {
+      "upkeep": 0,
       "family": "txt_hslum_n",
       "category": 0,
       "en": "Slum",
@@ -177,6 +178,7 @@
       ]
     },
     "2": {
+      "upkeep": 0,
       "family": "txt_hslum_n",
       "category": 0,
       "en": "Slum",
@@ -202,6 +204,7 @@
       ]
     },
     "3": {
+      "upkeep": 0,
       "family": "txt_hslum_n",
       "category": 0,
       "en": "Slum",
@@ -227,6 +230,7 @@
       ]
     },
     "4": {
+      "upkeep": 0,
       "family": "txt_hslum_n",
       "category": 0,
       "en": "Slum",
@@ -328,6 +332,7 @@
       ]
     },
     "13": {
+      "upkeep": 0,
       "family": "txt_storegrnd_n",
       "category": 4,
       "en": "Ground storage",
@@ -454,6 +459,7 @@
       ]
     },
     "25": {
+      "upkeep": 0,
       "family": "txt_gather_n",
       "category": 1,
       "en": "Gathering camp",
@@ -521,6 +527,7 @@
       ]
     },
     "29": {
+      "upkeep": 0,
       "family": "txt_hunter_n",
       "category": 1,
       "en": "Hunter",
@@ -628,6 +635,7 @@
       ]
     },
     "37": {
+      "upkeep": 0,
       "family": "txt_woodc_n",
       "category": 1,
       "en": "Woodcutter",
@@ -699,6 +707,7 @@
       ]
     },
     "41": {
+      "upkeep": 0,
       "family": "txt_stonecut_n",
       "category": 1,
       "en": "Stonecutter camp",
@@ -898,6 +907,7 @@
       ]
     },
     "53": {
+      "upkeep": 0,
       "family": "txt_toolmk_n",
       "category": 2,
       "en": "Tool-maker",
@@ -1330,6 +1340,7 @@
       "category": 6
     },
     "86": {
+      "upkeep": 0.1,
       "family": "txt_ropeferry_n",
       "category": 6,
       "en": "Rope ferry",
@@ -1476,6 +1487,7 @@
       ]
     },
     "96": {
+      "upkeep": 0,
       "family": "txt_flint_n",
       "category": 1,
       "en": "Flint collector",
@@ -1628,6 +1640,7 @@
       "category": 10
     },
     "109": {
+      "upkeep": 0,
       "family": "txt_stairs1_n",
       "category": 13,
       "en": "Wooden stairs",
@@ -1650,6 +1663,7 @@
       ]
     },
     "110": {
+      "upkeep": 4,
       "family": "txt_gate1_n",
       "category": 14,
       "en": "Wooden gate",
@@ -2134,6 +2148,8 @@
       ]
     },
     "145": {
+      "upkeep": 1,
+      "adminCost": 1,
       "family": "txt_dock_n",
       "category": 3,
       "en": "Docks",
@@ -2178,6 +2194,8 @@
       ]
     },
     "146": {
+      "upkeep": 1,
+      "adminCost": 1,
       "family": "txt_dock_n",
       "category": 3,
       "en": "Docks",
@@ -2226,6 +2244,8 @@
       ]
     },
     "147": {
+      "upkeep": 1,
+      "adminCost": 1,
       "family": "txt_dock_n",
       "category": 3,
       "en": "Docks",
@@ -2274,6 +2294,8 @@
       ]
     },
     "148": {
+      "upkeep": 1,
+      "adminCost": 1,
       "family": "txt_landock_n",
       "category": 3,
       "en": "Caravanserai",
@@ -2318,6 +2340,8 @@
       ]
     },
     "149": {
+      "upkeep": 1,
+      "adminCost": 1,
       "family": "txt_landock_n",
       "category": 3,
       "en": "Caravanserai",
@@ -2366,6 +2390,8 @@
       ]
     },
     "150": {
+      "upkeep": 1,
+      "adminCost": 1,
       "family": "txt_landock_n",
       "category": 3,
       "en": "Caravanserai",
@@ -2821,6 +2847,7 @@
       ]
     },
     "178": {
+      "upkeep": 0,
       "family": "txt_watercol_n",
       "category": 1,
       "en": "Water collector",
@@ -3166,6 +3193,7 @@
       ]
     },
     "211": {
+      "upkeep": 0.2,
       "family": "txt_wall1_n",
       "category": 7,
       "en": "Palisade",
@@ -3192,6 +3220,7 @@
       "category": 7
     },
     "213": {
+      "upkeep": 0,
       "family": "txt_items_n",
       "category": 4,
       "en": "Items",
@@ -3309,6 +3338,7 @@
       ]
     },
     "224": {
+      "upkeep": 0,
       "family": "txt_prisoncamp_n",
       "category": 4,
       "en": "Prison camp",
@@ -3344,6 +3374,7 @@
       ]
     },
     "225": {
+      "upkeep": 0,
       "family": "txt_orchuts_n_orc",
       "category": 0,
       "en": "Orcish dwellings",
@@ -3375,6 +3406,7 @@
       "health": 6
     },
     "226": {
+      "upkeep": 0,
       "family": "txt_orcbutcher_n_orc",
       "category": 2,
       "en": "Orc butcher",
@@ -3419,6 +3451,7 @@
       ]
     },
     "227": {
+      "upkeep": 0,
       "family": "txt_orcmine_n_orc",
       "category": 2,
       "en": "Orcish mine",
@@ -3463,6 +3496,7 @@
       ]
     },
     "228": {
+      "upkeep": 1,
       "family": "txt_platf2_n_orc",
       "category": 12,
       "en": "Cobblestones platform",
@@ -3486,6 +3520,8 @@
       "orc": true
     },
     "229": {
+      "upkeep": 1,
+      "adminCost": 1,
       "family": "txt_tow3_n_orc",
       "category": 9,
       "en": "Stone tower",
@@ -3530,6 +3566,7 @@
       ]
     },
     "230": {
+      "upkeep": 0.2,
       "family": "txt_wall5_n_orc",
       "category": 7,
       "en": "Stoneblocks wall",
@@ -3553,6 +3590,7 @@
       "orc": true
     },
     "231": {
+      "upkeep": 0.1,
       "family": "txt_batlm3_n_orc",
       "category": 10,
       "en": "Machicolated stone battlements",
@@ -3846,6 +3884,7 @@
       ]
     },
     "249": {
+      "upkeep": 0,
       "family": "txt_roadpath_n",
       "category": 6,
       "en": "Path",
@@ -3895,6 +3934,7 @@
       "category": 6
     },
     "258": {
+      "upkeep": 0.5,
       "family": "txt_pontoon_n",
       "category": 6,
       "en": "Pontoon",
@@ -3925,6 +3965,7 @@
       "category": 15
     },
     "261": {
+      "upkeep": 0,
       "family": "txt_ter_smooth",
       "category": 15,
       "en": "Smooth",
@@ -3947,6 +3988,7 @@
       ]
     },
     "262": {
+      "upkeep": 0,
       "family": "txt_roadstele_n",
       "category": 6,
       "en": "Road Stele",
@@ -4020,6 +4062,7 @@
       "category": 7
     },
     "273": {
+      "upkeep": 0.1,
       "family": "txt_prmtvwall_n",
       "category": 7,
       "en": "Primitive wall",

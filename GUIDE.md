@@ -59,6 +59,8 @@ The bilingual usage notes summarize game data and contributions to Porcopedia (Y
 
 **All** searches names, descriptions and effects in both languages. Filter by type to narrow the results. A technology or warrior card can take you to the tree or roster.
 
+Building cards show base upkeep in coins and administration use for each tier. The tree shows icons for nonzero costs. Salaries and territory adjustments are separate. The two values come from fields 21 and 22 of the Ymir 1.0.0.77 building table, counting from zero.
+
 Select an effect to find services, buildings, policies and technologies that provide it. For example, select Entertainment to see the Tavern and Theater. Each unit of Tavern service covers 40 people at satisfaction quality 1.
 
 Service values come from the Ymir 1.0.0.77 resource table. The field mapping was inferred from the game descriptions and comparisons between services. Fields 47–53 cover culture, education, health, conflict, waste, administration and authority. Fields 65 and 70 cover state power and research points. These are base values. The actual health, education, conflict and waste effects depend on population access. The reference and Needs share consumption data from `data/consumption.json`. Additional service values are in `data/services.json`.
@@ -88,6 +90,8 @@ See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves th
 ## На русском
 
 Вкладка **«Всё»** в справочнике ищет по названиям, описаниям и эффектам на обоих языках. Результаты можно отфильтровать по типу. Из карточки технологии можно перейти к дереву, из карточки воина — к отрядам.
+
+В карточках зданий можно сравнить базовое содержание в монетах и расход администрации по тирам. В дереве значки показывают ненулевые расходы. Зарплаты и поправки на статус территории учитываются отдельно в игре.
 
 Нажмите на эффект, чтобы найти связанные услуги, здания, политики и технологии. Например, «Развлечения» покажут таверну и театр. Единицы услуги таверны хватает на 40 человек при качестве удовлетворения 1. В карточках указаны базовые значения. Влияние на здоровье, образование, конфликты и потери зависит от доступности услуги для населения.
 

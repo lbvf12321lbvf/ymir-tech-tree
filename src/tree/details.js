@@ -12,6 +12,8 @@ import {
   numberText,
   resourceArt,
   iconFor,
+  buildingCosts,
+  costIcon,
 } from '../ui.js';
 function unlockArt(u) {
   if (u.type === 'bd') return '<img class="buildingArt" alt="" src="' + u.img + '">';
@@ -93,6 +95,13 @@ function materialResearch(u) {
 function buildingStats(u) {
   if (!u.size) return '';
   const rows = [tr('Size ', 'Размер ') + u.size.join(' × ')];
+  for (const [key, en, ru] of buildingCosts) {
+    if (!u[key]) continue;
+    const label = tr(en, ru);
+    rows.push(
+      `<span class="buildingCost" title="${label}">${costIcon(key, label)}<span class="srStat">${label} </span>${numberText(u[key])}</span>`,
+    );
+  }
   if (u.households) rows.push(tr('Households ', 'Семей ') + u.households);
   if (u.slots) rows.push(tr('Storage slots ', 'Ячейки хранения ') + u.slots.join(' × '));
   const cost = u.materials.map(supply);

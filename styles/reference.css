@@ -282,6 +282,18 @@
   font-variant-numeric: tabular-nums;
   margin-top: 16px;
 }
+#refCard .refCompare .buildingCostIcon,
+#outputs .buildingCostIcon {
+  width: 18px;
+  height: 18px;
+  margin-right: 4px;
+  vertical-align: middle;
+  background: none;
+}
+#outputs .buildingCost {
+  white-space: nowrap;
+  color: var(--gold);
+}
 .refCompare th,
 .refCompare td {
   font-size: 14px;

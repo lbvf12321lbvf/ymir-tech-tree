@@ -32,6 +32,12 @@ export const medal = (c) =>
 export const localName = (u) => tr(u.en, u.ru);
 export const numberText = (n) =>
   Number(n.toFixed(2)).toLocaleString(tr('en', 'ru'), { maximumFractionDigits: 2 });
+export const buildingCosts = [
+  ['upkeep', 'Base upkeep', 'Базовое содержание'],
+  ['adminCost', 'Administration cost', 'Расход администрации'],
+];
+export const costIcon = (key, label) =>
+  `<img class="buildingCostIcon" src="${data.icons[key]}" alt="" title="${esc(label)}">`;
 export function resourceArt(id, defer = false) {
   const r = data.resources[id];
   return (

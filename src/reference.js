@@ -1,5 +1,16 @@
 import { by, data } from './catalog.js';
-import { $, english, esc, tr, localName, numberText, iconFor, medal } from './ui.js';
+import {
+  $,
+  english,
+  esc,
+  tr,
+  localName,
+  numberText,
+  iconFor,
+  medal,
+  buildingCosts,
+  costIcon,
+} from './ui.js';
 import { attributes } from './warriors/stats.js';
 import { observeImages } from './artwork.js';
 import { biomeArt, biomeCard, biomeRow, resourceBiomes } from './biomes.js';
@@ -125,6 +136,11 @@ function buildingCard(b, inline = false) {
       '</tr>';
   }
   metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
+  for (const [key, en, ru] of buildingCosts) {
+    if (key === 'adminCost' && !group.some((r) => r.adminCost)) continue;
+    const label = tr(en, ru);
+    metric(costIcon(key, label) + label, (r) => r[key] ?? 0, fmt);
+  }
   metric(tr('Workers', 'Работники'), (r) => r.staff?.[1]);
   if (b.combat) {
     for (const [key, en, ru] of [
