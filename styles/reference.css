@@ -282,6 +282,15 @@
   font-variant-numeric: tabular-nums;
   margin-top: 16px;
 }
+#refCard .refCompare .workerPortrait,
+#outputs .refCompare .workerPortrait {
+  width: 24px;
+  height: 24px;
+  margin-right: 5px;
+  vertical-align: middle;
+  border-radius: 4px;
+  object-fit: contain;
+}
 #refCard .refCompare .buildingCostIcon,
 #outputs .buildingCostIcon {
   width: 18px;

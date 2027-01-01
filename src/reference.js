@@ -56,6 +56,7 @@ const types = {
 const txt = (pair) => esc(tr(...pair));
 const roman = ['', 'I', 'II', 'III', 'IV'];
 const fmt = (n) => n.toLocaleString(english ? 'en' : 'ru', { maximumFractionDigits: 4 });
+const cycleQty = (n) => n.toLocaleString(english ? 'en' : 'ru', { maximumSignificantDigits: 3 });
 const signed = (n) => (n > 0 ? '+' : '') + fmt(n);
 const heading = (title, content) => (content ? '<h3>' + title + '</h3>' + content : '');
 const description = (r) => (r.about ? '<p>' + txt(r.about) + '</p>' : '');
@@ -69,7 +70,7 @@ function art(r, lazy = false) {
   if (!r.img) return '';
   return '<img alt="" decoding="async" ' + (lazy ? 'data-src' : 'src') + '="' + r.img + '">';
 }
-function link(r, kind, qty, alt = false) {
+function link(r, kind, qty, alt = false, formatQty = fmt) {
   const suffix = r.tier ? ' ' + roman[r.tier] : '';
   return (
     '<button class="refLink" data-go="' +
@@ -83,7 +84,7 @@ function link(r, kind, qty, alt = false) {
     suffix +
     '</span>' +
     (alt ? '<small>' + tr('Alternative', 'Вариант') + '</small>' : '') +
-    (qty != null ? '<b>×' + fmt(qty) + '</b>' : '') +
+    (qty != null ? '<b>×' + formatQty(qty) + '</b>' : '') +
     '<span aria-hidden="true">→</span></button>'
   );
 }
@@ -140,7 +141,7 @@ function cycleRows(b, option) {
         .map(
           ([r, n], index) =>
             `<span>${index ? '<small>' + tr('or', 'или') + '</small>' : ''}
-            <button data-go="resource" data-id="${r.id}">${art(r)}${title(r)} <b>×${fmt(n)}</b></button></span>`,
+            <button data-go="resource" data-id="${r.id}">${art(r)}${title(r)} <b>×${cycleQty(n)}</b></button></span>`,
         )
         .join(''),
     )
@@ -148,7 +149,7 @@ function cycleRows(b, option) {
     .join('');
   return (
     '<div class="cycleRows">' +
-    outputs.map(([r, n]) => link(r, 'resource', n)).join('') +
+    outputs.map(([r, n]) => link(r, 'resource', n, false, cycleQty)).join('') +
     (costs
       ? '<div class="cycleInputs"><small>' +
         tr('Consumes', 'Расход') +
@@ -244,7 +245,11 @@ function buildingCard(b, inline = false) {
     const label = tr(en, ru);
     metric(costIcon(key, label) + label, (r) => r[key] ?? 0, fmt);
   }
-  metric(tr('Workers', 'Работники'), (r) => r.staff?.[1]);
+  const worker = b.staff && workers[b.staff[0]];
+  const portrait = worker
+    ? `<img class="workerPortrait" src="${data.icons[worker.icon]}" alt="" title="${esc(localName(worker))}">`
+    : '';
+  metric(portrait + tr('Workers', 'Работники'), (r) => r.staff?.[1]);
   if (b.combat) {
     for (const [key, en, ru] of [
       ['strength', 'Strength', 'Сила'],
@@ -301,9 +306,7 @@ function buildingCard(b, inline = false) {
           .join('') +
         '</tr></thead>'
       : '';
-  const staff = b.staff
-    ? line(tr('Profession', 'Профессия'), esc(localName(workers[b.staff[0]])))
-    : '';
+  const staff = worker ? line(tr('Profession', 'Профессия'), esc(localName(worker))) : '';
   const stats =
     description(b) +
     '<table class="refCompare">' +

@@ -245,7 +245,7 @@ test('Reference links resolve without changing the tree', () => {
       for (const id of r.need) assert(by[id], r.en);
     }
   for (const b of Object.values(buildings)) {
-    if (b.staff) assert(workers[b.staff[0]], b.en);
+    if (b.staff) assert(data.icons[workers[b.staff[0]].icon], b.en);
     for (const product of b.products || []) assert(resources[product], b.en);
     for (const [id, n] of b.materials)
       assert(uses[id].construction.some(([row, qty]) => row === b && qty === n));
@@ -390,6 +390,24 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
         .allTextContents(),
       ['8', '15', '20'],
     );
+    await p.fill('#refQuery', 'Bakery');
+    const portrait = p.locator('#refCard .refCompare .workerPortrait');
+    assert.equal(await portrait.getAttribute('title'), 'Artisans');
+    await portrait.evaluate((img) => img.decode());
+    const cakes = p.locator('#refCard .cycleRows').last().locator('b');
+    assert.deepEqual(await cakes.allTextContents(), [
+      '×1.33',
+      '×0.0667',
+      ...Array(4).fill('×0.267'),
+    ]);
+    await p.click('#refLang');
+    assert.equal(await portrait.getAttribute('title'), 'Ремесленники');
+    assert.deepEqual(await cakes.allTextContents(), [
+      '×1,33',
+      '×0,0667',
+      ...Array(4).fill('×0,267'),
+    ]);
+    await p.click('#refLang');
     await p.fill('#refQuery', 'Foundry');
     await p.selectOption('#refCard [data-production]', '65');
     const output = p.locator('#refCard .cycleRows .refLink b');
@@ -604,6 +622,7 @@ test('Tree links, policy effects and building previews on desktop and mobile', a
     ]);
     await page.click(academy + ' .entryToggle');
     const stats = page.locator(academy + ' .entryPreview .refCompare');
+    assert.equal(await stats.locator('.workerPortrait').getAttribute('title'), 'Philosophers');
     assert.match(await stats.innerText(), /Base upkeep\s+20\s+Administration cost\s+10/);
     for (const img of await stats.locator('.buildingCostIcon').all())
       await img.evaluate((el) => el.decode());
