@@ -59,6 +59,10 @@ The bilingual usage notes summarize game data and contributions to Porcopedia (Y
 
 **All** searches names, descriptions and effects in both languages. Filter by type to narrow the results. A technology or warrior card can take you to the tree or roster.
 
+Select an effect to find services, buildings, policies and technologies that provide it. For example, select Entertainment to see the Tavern and Theater. Each unit of Tavern service covers 40 people at satisfaction quality 1.
+
+Service values come from the Ymir 1.0.0.77 resource table. The field mapping was inferred from the game descriptions and comparisons between services. Fields 47–53 cover culture, education, health, conflict, waste, administration and authority. Fields 65 and 70 cover state power and research points. These are base values. The actual health, education, conflict and waste effects depend on population access. The reference and Needs share consumption data from `data/consumption.json`. Additional service values are in `data/services.json`.
+
 In Reference → Biomes, search for a biome or a resource. The two columns distinguish wild finds from farming or breeding. Select a resource to see the corresponding biomes. A dash means the game tables list no match. Local terrain and water still affect what you find.
 
 Fish are listed for every biome with a shoreline. Small fish spawn along shores, while larger fish depend on local fishing spots (Ymir, New Dawn progress update, 9 November 2025).
@@ -84,6 +88,8 @@ See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves th
 ## На русском
 
 Вкладка **«Всё»** в справочнике ищет по названиям, описаниям и эффектам на обоих языках. Результаты можно отфильтровать по типу. Из карточки технологии можно перейти к дереву, из карточки воина — к отрядам.
+
+Нажмите на эффект, чтобы найти связанные услуги, здания, политики и технологии. Например, «Развлечения» покажут таверну и театр. Единицы услуги таверны хватает на 40 человек при качестве удовлетворения 1. В карточках указаны базовые значения. Влияние на здоровье, образование, конфликты и потери зависит от доступности услуги для населения.
 
 В разделе «Справочник → Биомы» можно искать биом или ресурс. В таблицах отдельно показано, что встречается в природе и что можно выращивать или разводить. Нажмите на ресурс, чтобы посмотреть подходящие биомы. Прочерк означает, что в таблицах игры нет такой связи. Мелкая рыба встречается у берегов водоёмов в любом биоме. Крупная рыба водится лишь на отдельных глубоководных участках.
 

@@ -3262,7 +3262,7 @@
       ]
     },
     "221": {
-      "family": "txt_ftower1",
+      "family": "monolith",
       "category": 3,
       "rate": 1,
       "products": [
@@ -7809,7 +7809,7 @@
   "effects": {
     "48": {
       "en": "State Power",
-      "ru": "Власть",
+      "ru": "Государственная власть",
       "type": 1,
       "about": [
         "Modifies the amount of State Power",
@@ -8259,7 +8259,7 @@
     },
     "70": {
       "en": "authority",
-      "ru": "Власть",
+      "ru": "Авторитет",
       "type": 1,
       "about": [
         "Modifies the Loyalty from authority in all territories.",

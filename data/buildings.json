@@ -5982,6 +5982,10 @@
       ]
     ],
     "tier": 4,
+    "about": [
+      "Philosophers improve education and culture and contribute to research.",
+      "Философы повышают уровень образования и культуры и участвуют в исследованиях."
+    ],
     "img": "assets/buildings/icon_bdg_academia.webp"
   },
   {
@@ -6236,8 +6240,8 @@
   },
   {
     "id": 221,
-    "en": "Primitive tower",
-    "ru": "Примитивная башня",
+    "en": "Monolith",
+    "ru": "Монолит",
     "need": [
       175
     ],
@@ -6260,10 +6264,6 @@
       ]
     ],
     "tier": 4,
-    "about": [
-      "A primitive defensive tower made of wood. Fires javelins.",
-      "Примитивная сторожевая башня из дерева. Пускает дротики."
-    ],
     "img": "assets/buildings/icon_bdg_monolith.webp"
   },
   {

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { serve } from '../scripts/serve.mjs';
 import { by, data } from '../src/catalog.js';
+import consumption from '../data/consumption.json' with { type: 'json' };
 import {
   catalog,
   buildings,
@@ -14,6 +15,7 @@ import {
   categories,
   effects,
   effectLabels,
+  serviceKeys,
   uses,
   search,
   families,
@@ -95,6 +97,35 @@ test('All effect picker labels have results in either language', () => {
   const direct = search('effect', '', 'building efficiency', 'en', true);
   assert.equal(direct.length, 5);
   assert(direct.every((row) => row.effects.some(([id]) => id === 5)));
+});
+
+test('Consumption and services share their values and link effects to providers', () => {
+  const services = catalog.resource.filter((r) => r.category === 8);
+  assert.equal(services.length, 21);
+  for (const [id, item] of Object.entries(consumption.items)) {
+    const { category, ...stats } = resources[id].consumption;
+    assert.deepEqual(stats, item);
+    assert.equal(category, consumption.categories[item.need]);
+  }
+  for (const r of services) {
+    assert(uses[r.id].sources.length, r.en);
+    assert(r.service.purpose || serviceKeys(r).length, r.en);
+    for (const key of serviceKeys(r)) {
+      for (const term of effectLabels.get(key)) {
+        assert(search('effect', 'resource', term, 'en', true).includes(r), term);
+        const providers = search('effect', 'building', term, 'ru', true);
+        for (const b of uses[r.id].sources)
+          assert(
+            providers.some((p) => p.family === b.family),
+            b.en,
+          );
+      }
+    }
+  }
+  assert.deepEqual(resources[138].service.effects, { culture: 4, education: 8, research: 2 });
+  assert.equal(resources[153].service.effects.culture, -1);
+  assert(!search('effect', 'building', 'Social', 'en', true).includes(buildings[210]));
+  assert(search('effect', 'building', 'Social', 'en', true).includes(buildings[221]));
 });
 
 test('Stored wealth is present for each resource and retains fractional precision', () => {
@@ -244,6 +275,31 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
       ['8', '15', '20'],
     );
     await p.click('[data-tab="resource"]');
+    await p.fill('#refQuery', 'Tavern');
+    const card = p.locator('#refCard');
+    assert.match(
+      await card.innerText(),
+      /Entertainment\s+People per unit\s+40\s+Satisfaction quality\s+1/,
+    );
+    await p.click('#refCard [data-go="building"][data-id="171"]');
+    assert.match(await card.innerText(), /Entertainment\s+People per unit\s+40/);
+    await p.click('#refCard [data-id="need-8"]');
+    assert.equal(await p.locator('#refQuery').inputValue(), 'Entertainment');
+    await p.selectOption('#refCategory', 'resource');
+    assert.equal(await p.locator('.refRow').count(), 2);
+    await p.click('[data-tab="resource"]');
+    await p.selectOption('#refCategory', '8');
+    assert.equal(await p.locator('.refRow').count(), 21);
+    for (const button of await p.locator('.refRow').all()) {
+      await button.click();
+      assert.doesNotMatch(await card.innerText(), /No direct uses|undefined|NaN/);
+      assert.match(await card.innerText(), /Workforce/);
+    }
+    await p.fill('#refQuery', 'Академия');
+    assert.deepEqual(await card.locator('.policyEffect b').allTextContents(), ['+4', '+8', '+2']);
+    await p.click('#refCard [data-go="building"][data-id="209"]');
+    assert.match(await card.innerText(), /Research points\s+\+2/);
+    await p.selectOption('#refCategory', '');
     await p.fill('#refQuery', 'Бобры');
     assert.equal(await p.locator('.refName h2').innerText(), 'Beavers');
     assert.doesNotMatch(await p.locator('#refCard').innerText(), /Stored wealth per unit/);

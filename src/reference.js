@@ -15,6 +15,8 @@ import {
   effects,
   effectLabels,
   buildingEffects,
+  serviceKeys,
+  providedServices,
   families,
   uses,
   workers,
@@ -78,6 +80,27 @@ const technologies = (r) =>
 function category(r) {
   if (r.kind === 'warrior' && r.cat === 6) return tr('Wildlife', 'Дикие животные');
   return txt(categories[r.kind]?.[r.category] || types[r.kind]);
+}
+const serviceValue = (key, value) =>
+  signed(value) + (key === 'waste' || key === 'conflict' ? '%' : '');
+function usage(r) {
+  const s = r.service;
+  const item = r.consumption;
+  if (!s && !item) return '';
+  const reach = item?.rations ?? s?.rations;
+  const need = item && esc(localName(item.category));
+  const label = tr('Need', 'Потребность');
+  return (
+    (s?.purpose ? '<p>' + txt(s.purpose) + '</p>' : '') +
+    (item ? (s ? effectButton('need-' + item.need, need, label) : line(label, need)) : '') +
+    (reach ? line(tr('People per unit', 'Человек на единицу'), fmt(reach)) : '') +
+    (item ? line(tr('Satisfaction quality', 'Качество удовлетворения'), fmt(item.quality)) : '') +
+    (s
+      ? Object.entries(s.effects)
+          .map(([key, value]) => effectButton(key, serviceValue(key, value)))
+          .join('')
+      : '')
+  );
 }
 function buildingCard(b, inline = false) {
   const group = inline ? [b] : families.get(b.family);
@@ -176,7 +199,7 @@ function buildingCard(b, inline = false) {
         ? butcherProducts
         : (b.products || []).map((id) => resources[id])
       )
-        .map((r) => link(r, 'resource'))
+        .map((r) => link(r, 'resource') + (r.service ? usage(r) : ''))
         .join(''),
     );
   if (inline) return stats;
@@ -207,6 +230,7 @@ function resourceCard(r) {
       )
     : '';
   const reverse =
+    usage(r) +
     slaughter +
     section(tr('Production', 'Производство'), u.products, 'resource') +
     section(tr('Construction', 'Строительство'), u.construction, 'building') +
@@ -232,11 +256,18 @@ function resourceCard(r) {
         ) +
         '</p>') +
     heading(tr('Produced by', 'Производят'), u.sources.map((b) => link(b, 'building')).join('')) +
-    heading(
-      tr('Recipe', 'Рецепт') +
-        (r.output ? ' · ' + tr('output', 'выход') + ' ' + fmt(r.output) : ''),
-      recipe,
-    ) +
+    (r.service
+      ? heading(
+          tr('Production', 'Производство'),
+          line(tr('Workforce', 'Трудозатраты'), fmt(r.service.workforce)) +
+            line(tr('Output', 'Выход'), fmt(r.service.output)) +
+            recipe,
+        )
+      : heading(
+          tr('Recipe', 'Рецепт') +
+            (r.output ? ' · ' + tr('output', 'выход') + ' ' + fmt(r.output) : ''),
+          recipe,
+        )) +
     section(
       tr('Butchering · yield per unit', 'Разделка · выход с единицы'),
       u.animals,
@@ -263,8 +294,26 @@ function effectPreview(r, query) {
       : r.effects.map(txt).join(' · ');
     return txt(types.tech) + ' · ' + summary;
   }
-  if (!q) return txt(names[r.kind]);
   const match = (pair) => pair?.some((text) => clean(text).includes(q));
+  if (q || r.service) {
+    for (const service of providedServices(r)) {
+      const key = serviceKeys(service).find((k) => match(effectLabels.get(k)));
+      if (!key) continue;
+      const { rations, effects } = service.service;
+      const value = key.startsWith('need-')
+        ? fmt(rations) + tr(' people', ' чел.')
+        : serviceValue(key, effects[key]);
+      return (
+        (r.service ? tr('Service', 'Услуга') : txt(types.building)) +
+        ' · ' +
+        txt(effectLabels.get(key)) +
+        ' ' +
+        value
+      );
+    }
+  }
+  if (r.service) return r.service.purpose ? txt(r.service.purpose) : category(r);
+  if (!q) return txt(names[r.kind]);
   if (r.kind === 'building') {
     for (const [key, field] of Object.entries(buildingEffects)) {
       if (match(field) && families.get(r.family).some((b) => b[key] != null)) {
@@ -295,8 +344,7 @@ function effectPreview(r, query) {
   if (r.about) return txt(r.about);
   return txt(names[r.kind]);
 }
-function effectButton(key, value = '') {
-  const label = txt(effectLabels.get(String(key)));
+function effectButton(key, value = '', label = txt(effectLabels.get(String(key)))) {
   return `<button class="refLine policyEffect" data-go="effect" data-id="${key}"><span>${label}</span><b>${value}</b></button>`;
 }
 function policyCard(p, inline = false) {
@@ -413,7 +461,12 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
       tab === 'all'
         ? Object.fromEntries(Object.keys(types).map((key) => [key, names[key]]))
         : tab === 'effect'
-          ? { building: names.building, policy: names.policy, tech: names.tech }
+          ? {
+              building: names.building,
+              resource: ['Services', 'Услуги'],
+              policy: names.policy,
+              tech: names.tech,
+            }
           : categories[tab];
     filter.replaceChildren(
       new Option(
@@ -459,7 +512,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
       '</h2></div>' +
       (row.kind === 'resource' ? wealth(row) : '') +
       '</div>' +
-      (row.restricted && !row.butchery
+      (row.restricted && !row.butchery && !row.service
         ? '<p>' +
           tr('No standard research path listed.', 'Обычный путь исследования не указан.') +
           '</p>'

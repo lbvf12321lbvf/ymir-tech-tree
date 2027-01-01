@@ -10,6 +10,20 @@ for (const file of readdirSync('data').filter((name) => name.endsWith('.json')))
   assert.doesNotMatch(JSON.stringify(JSON.parse(text)), /\uFFFD/, file + ' contains broken text');
 }
 import consumption from '../data/consumption.json' with { type: 'json' };
+import services from '../data/services.json' with { type: 'json' };
+assert.equal(services.version, data.settings.version, 'Review services for the new game version');
+assert.deepEqual(
+  Object.keys(services.items),
+  Object.keys(reference.resources).filter((id) => reference.resources[id].category === 8),
+  'Every service needs a reference record',
+);
+for (const [id, service] of Object.entries(services.items)) {
+  const item = consumption.items[id] ?? service;
+  assert(item.workforce > 0 && item.output > 0, 'Invalid service production ' + id);
+  assert(item.need || service.purpose || Object.keys(service.effects).length, 'Missing use ' + id);
+  assert(Object.values(service.effects).every(Number.isFinite), 'Invalid service effects ' + id);
+  if (service.purpose) assert(service.purpose.length === 2 && service.purpose.every(Boolean));
+}
 const paths = new Set();
 assert.equal(climate.version, data.settings.version, 'Review biomes for the new game version');
 const biomeKeys = new Set();

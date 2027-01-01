@@ -1,6 +1,8 @@
 import { data, nodes } from './catalog.js';
 import extra from '../data/reference.json' with { type: 'json' };
 import climate from '../data/biomes.json' with { type: 'json' };
+import consumption from '../data/consumption.json' with { type: 'json' };
+import services from '../data/services.json' with { type: 'json' };
 
 export const { categories, effects } = extra;
 export const workers = { ...data.workers, ...extra.workers };
@@ -20,6 +22,10 @@ export const biomes = entries('biome', climate.biomes, {});
 export const fish = 30;
 export const biomeGroups = ['wild', 'farm', 'terrain', 'bonus'];
 for (const r of Object.values(resources)) {
+  const item = consumption.items[r.id];
+  if (item) r.consumption = { ...item, category: consumption.categories[item.need] };
+  const service = services.items[r.id];
+  if (service) r.service = { ...service, ...item };
   r.biomes = Object.fromEntries(biomeGroups.map((key) => [key, []]));
   r.noPreference = climate.noPreference.includes(r.id);
 }
@@ -53,6 +59,7 @@ export const catalog = {
 catalog.all = Object.values(catalog).flat();
 catalog.effect = [
   ...catalog.building,
+  ...catalog.resource.filter((r) => r.service),
   ...catalog.policy,
   ...catalog.tech.filter((t) => t.effects.length || t.expand),
 ];
@@ -116,11 +123,46 @@ export const buildingEffects = {
   slots: ['Storage', 'Хранилище'],
   households: ['Households', 'Семьи'],
 };
+const policyLabel = (id) => [effects[id].en, effects[id].ru];
+const serviceEffects = {
+  culture: ['Culture', 'Культура'],
+  education: ['Education', 'Образование'],
+  research: ['Research points', 'Очки исследования'],
+  conflict: policyLabel(6),
+  waste: policyLabel(66),
+  administration: policyLabel(20),
+  authority: policyLabel(70),
+  statePower: policyLabel(48),
+};
 export const effectLabels = new Map([
   ...Object.entries(buildingEffects),
-  ...Object.entries(effects).map(([id, fx]) => [id, [fx.en, fx.ru]]),
+  ...Object.entries(serviceEffects),
+  ...Object.keys(effects).map((id) => [id, policyLabel(id)]),
+  ...[8, 9].map((id) => {
+    const { en, ru } = consumption.categories[id];
+    return ['need-' + id, [en, ru]];
+  }),
   ...catalog.tech.flatMap((t) => t.effects.map((pair, i) => [`tech-${t.id}-${i}`, pair])),
 ]);
+// The service describes one unit of output, independent of the producer's tier and staff.
+export function serviceKeys(r) {
+  const keys = Object.keys(r.service.effects);
+  if (r.consumption) keys.push('need-' + r.consumption.need);
+  return keys;
+}
+export function providedServices(row) {
+  if (row.kind === 'resource') return row.service ? [row] : [];
+  if (row.kind !== 'building') return [];
+  const ids = families.get(row.family).flatMap((b) => b.products || []);
+  return [...new Set(ids)].map((id) => resources[id]).filter((r) => r.service);
+}
+const serviceTerms = (row) =>
+  providedServices(row).flatMap((r) => [
+    r.en,
+    r.ru,
+    r.service.purpose,
+    serviceKeys(r).map((key) => effectLabels.get(key)),
+  ]);
 const index = new Map();
 function add(row, words, extraWords = []) {
   const names = [row.en, row.ru].map(clean);
@@ -130,8 +172,8 @@ function add(row, words, extraWords = []) {
 }
 for (const row of catalog.building) {
   const group = families.get(row.family);
-  add(
-    row,
+  add(row, [
+    serviceTerms(row),
     group.map((b) => [
       b.en,
       b.ru,
@@ -147,15 +189,17 @@ for (const row of catalog.building) {
       b.desirability && 'desirability привлекательность радиус',
       b.orc && 'orc орки',
     ]),
-  );
+  ]);
 }
 for (const row of catalog.resource)
-  add(
-    row,
+  add(row, [
+    serviceTerms(row),
+    row.consumption?.category.en,
+    row.consumption?.category.ru,
     Object.values(row.biomes)
       .flat()
       .map((b) => [b.en, b.ru]),
-  );
+  ]);
 for (const b of catalog.biome)
   add(
     b,
@@ -180,6 +224,11 @@ function grants(row, q) {
     return row.effects.some(([id]) => matches(effectLabels.get(String(id))));
   if (row.kind === 'tech')
     return (row.expand && matches(effectLabels.get('74'))) || row.effects.some(matches);
+  if (
+    providedServices(row).some((r) => serviceKeys(r).some((key) => matches(effectLabels.get(key))))
+  )
+    return true;
+  if (row.kind !== 'building') return false;
   return Object.entries(buildingEffects).some(
     ([key, pair]) => matches(pair) && families.get(row.family).some((b) => b[key] != null),
   );

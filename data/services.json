@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0.77",
+  "items": {
+    "123": {
+      "workforce": 1,
+      "output": 2,
+      "purpose": [
+        "Provides professional construction for buildings and upgrades that require builders.",
+        "Обеспечивает строительство и улучшение зданий, для которых нужны строители."
+      ],
+      "effects": {}
+    },
+    "124": {
+      "workforce": 1,
+      "output": 1,
+      "purpose": [
+        "Architects draw up plans for monuments.",
+        "Архитекторы готовят чертежи для строительства монументов."
+      ],
+      "effects": {
+        "research": 0.5
+      }
+    },
+    "125": {
+      "workforce": 0.5,
+      "output": 1,
+      "purpose": [
+        "Provides transport capacity for trade routes between territories.",
+        "Обеспечивает перевозку грузов по торговым маршрутам между территориями."
+      ],
+      "effects": {}
+    },
+    "126": {
+      "workforce": 1,
+      "output": 1,
+      "rations": 60,
+      "effects": {
+        "waste": -30
+      }
+    },
+    "127": {
+      "workforce": 1,
+      "output": 1,
+      "rations": 80,
+      "effects": {
+        "culture": 1.5,
+        "conflict": -50
+      }
+    },
+    "128": {
+      "workforce": 1,
+      "output": 1,
+      "rations": 50,
+      "effects": {
+        "health": 8
+      }
+    },
+    "129": {
+      "effects": {
+        "culture": 3
+      }
+    },
+    "130": {
+      "effects": {}
+    },
+    "131": {
+      "effects": {
+        "culture": 1
+      }
+    },
+    "133": {
+      "workforce": 0.1,
+      "output": 1,
+      "purpose": [
+        "Needed to place and maintain trade orders.",
+        "Нужна для размещения и поддержания торговых заявок."
+      ],
+      "effects": {}
+    },
+    "134": {
+      "workforce": 1,
+      "output": 1,
+      "rations": 50,
+      "effects": {
+        "culture": 2,
+        "education": 5
+      }
+    },
+    "135": {
+      "workforce": 1,
+      "output": 1,
+      "rations": 50,
+      "effects": {
+        "health": 5
+      }
+    },
+    "136": {
+      "effects": {
+        "culture": 0.5,
+        "health": 5
+      }
+    },
+    "137": {
+      "workforce": 0.2,
+      "output": 1,
+      "effects": {
+        "administration": 1
+      }
+    },
+    "138": {
+      "workforce": 5,
+      "output": 1,
+      "rations": 50,
+      "effects": {
+        "culture": 4,
+        "education": 8,
+        "research": 2
+      }
+    },
+    "139": {
+      "workforce": 1,
+      "output": 1,
+      "effects": {
+        "authority": 1
+      }
+    },
+    "145": {
+      "workforce": 1,
+      "output": 1,
+      "effects": {
+        "culture": 2,
+        "research": 1
+      }
+    },
+    "150": {
+      "workforce": 0.3,
+      "output": 1,
+      "effects": {
+        "culture": 0.3,
+        "statePower": 1
+      }
+    },
+    "151": {
+      "workforce": 0.3,
+      "output": 1,
+      "rations": 60,
+      "effects": {
+        "waste": -10
+      }
+    },
+    "152": {
+      "workforce": 1,
+      "output": 1,
+      "rations": 100,
+      "effects": {
+        "culture": 0.5,
+        "conflict": -25
+      }
+    },
+    "153": {
+      "workforce": 1,
+      "output": 1,
+      "effects": {
+        "culture": -1,
+        "authority": 3
+      }
+    }
+  }
+}
