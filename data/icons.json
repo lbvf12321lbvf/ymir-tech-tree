@@ -2,6 +2,7 @@
   "strength": "assets/stats/strength.webp",
   "form": "assets/stats/form.webp",
   "price": "assets/stats/price.webp",
+  "wealth": "assets/stats/wealth.png",
   "upkeep": "assets/stats/upkeep.webp",
   "population": "assets/stats/population.webp",
   "toughness": "assets/stats/toughness.webp",

@@ -1,5 +1,5 @@
 import { english, esc, localName, tr } from './ui.js';
-import { clean, resources } from './reference-model.js';
+import { clean, fish, resources } from './reference-model.js';
 
 // One small monochrome map symbol per climate. The fill uses the game's map colour.
 const symbols = {
@@ -30,7 +30,7 @@ const sortByName = (a, b) => localName(a).localeCompare(localName(b), english ? 
 const name = (row) => esc(localName(row));
 const resourceArt = (r) => `<img data-src="${r.img}" alt="" decoding="async">`;
 const animal = (r) => r.category === 10;
-const fish = 30;
+const shores = () => tr('Along shores', 'У берегов');
 const gathered = (id) => id === fish || id === 87;
 const farmLabel = (r) =>
   animal(r) ? tr('Breeding', 'Разведение') : tr('Cultivation', 'Выращивание');
@@ -50,7 +50,7 @@ export function biomeRow(b, query, index) {
   if (matches.length === 1) {
     const r = matches[0];
     const labels = [
-      b.wild.includes(r.id) && tr('Wild', 'В природе'),
+      b.wild.includes(r.id) && (r.id === fish ? shores() : tr('Wild', 'В природе')),
       b.farm.includes(r.id) && farmLabel(r),
       b.bonus.includes(r.id) && bonusLabel(),
       b.terrain.includes(r.id) && tr('Terrain', 'Рельеф'),
@@ -87,21 +87,14 @@ export function resourceBiomes(r) {
           : tr('Wild & cultivation', 'В природе и на полях'),
         wild,
       )
-    : chips(tr('In the wild', 'В природе'), wild) + chips(farmLabel(r), farm);
+    : chips(r.id === fish ? shores() : tr('In the wild', 'В природе'), wild) +
+      chips(farmLabel(r), farm);
   const groups =
     natural +
     chips(tr('Terrain & vegetation', 'Рельеф и растительность'), terrain) +
     chips(bonusLabel(), bonus);
   if (!groups) return '';
-  const note =
-    r.id === fish
-      ? tr(
-          'Fish also occur in other biomes. The species depends on the water body.',
-          'Рыба встречается и в других биомах. Вид зависит от водоёма.',
-        )
-      : r.id === 60
-        ? tr('From peat deposits.', 'Из залежей торфа.')
-        : '';
+  const note = r.id === 60 ? tr('From peat deposits.', 'Из залежей торфа.') : '';
   return (
     '<h3>' +
     tr('Biomes', 'Биомы') +
@@ -118,7 +111,12 @@ export function biomeCard(b) {
       ? `<span class="biomeYes" aria-label="${tr('Yes', 'Да')}">✓</span>`
       : `<span aria-label="${tr('Not listed', 'Не указано')}">—</span>`;
   const item = (r) => {
-    const label = r.id === 60 ? tr('Peat → Charcoal', 'Торф → уголь') : name(r);
+    const label =
+      r.id === 60
+        ? tr('Peat → Charcoal', 'Торф → уголь')
+        : r.id === fish
+          ? name(r) + ' · ' + shores()
+          : name(r);
     return `<button data-go="resource" data-id="${r.id}">${resourceArt(r)}${label}</button>`;
   };
   function table(rows, label, action) {

@@ -120,7 +120,7 @@
   font-size: 15px;
   line-height: 1.3;
 }
-.refRow span,
+.refRow span:not(.medal),
 .refLink span:first-of-type {
   flex: 1;
   overflow-wrap: anywhere;
@@ -171,9 +171,35 @@
   width: 52px;
   height: 52px;
 }
+#refCard .statChip .statArt {
+  width: 26px;
+  height: 26px;
+  background: none;
+}
+.refWealth {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+  color: var(--gold);
+  cursor: help;
+}
+#refCard .refWealth img {
+  width: 22px;
+  height: 22px;
+  background: none;
+}
 .refName {
   margin-bottom: 14px;
   gap: 14px;
+}
+.refName:has(.refWealth) {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+.refName:has(.refWealth) > div {
+  max-width: calc(100% - 52px - 14px);
 }
 .refName small {
   color: var(--gold);
@@ -395,6 +421,7 @@
   }
   #refTabs button {
     font-size: 12px;
+    padding-inline: 0;
   }
 }
 @media (max-width: 380px) {
@@ -467,9 +494,6 @@
   }
   #library.reading #refShelf {
     display: none;
-  }
-  #refTabs {
-    gap: 6px;
   }
   .refCompare th,
   .refCompare td {

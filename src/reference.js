@@ -1,5 +1,6 @@
-import { by } from './catalog.js';
-import { $, english, esc, tr, localName, numberText, iconFor } from './ui.js';
+import { by, data } from './catalog.js';
+import { $, english, esc, tr, localName, numberText, iconFor, medal } from './ui.js';
+import { attributes } from './warriors/stats.js';
 import { observeImages } from './artwork.js';
 import { biomeArt, biomeCard, biomeRow, resourceBiomes } from './biomes.js';
 import {
@@ -19,12 +20,22 @@ import {
 } from './reference-model.js';
 
 const names = {
+  all: ['All', 'Всё'],
   building: ['Buildings', 'Здания'],
   resource: ['Resources', 'Ресурсы'],
   biome: ['Biomes', 'Биомы'],
   policy: ['Laws & policies', 'Законы и политики'],
   effect: ['Effects', 'Эффекты'],
   tech: ['Technologies', 'Технологии'],
+  warrior: ['Warriors', 'Воины'],
+};
+const types = {
+  building: ['Building', 'Здание'],
+  resource: ['Resource', 'Ресурс'],
+  biome: ['Biome', 'Биом'],
+  policy: ['Policy', 'Политика'],
+  tech: ['Technology', 'Технология'],
+  warrior: ['Warrior', 'Воин'],
 };
 const txt = (pair) => esc(tr(...pair));
 const roman = ['', 'I', 'II', 'III', 'IV'];
@@ -38,6 +49,7 @@ const line = (label, value) =>
   '<div class="refLine"><span>' + label + '</span><strong>' + value + '</strong></div>';
 function art(r, lazy = false) {
   if (r.kind === 'biome') return biomeArt(r);
+  if (r.kind === 'tech') return medal(r.category);
   if (!r.img) return '';
   return '<img alt="" decoding="async" ' + (lazy ? 'data-src' : 'src') + '="' + r.img + '">';
 }
@@ -62,9 +74,8 @@ function link(r, kind, qty, alt = false) {
 const technologies = (r) =>
   heading(txt(names.tech), r.need.map((id) => link(by[id], 'tech')).join(''));
 function category(r) {
-  if (r.kind === 'tech') return txt(names.tech);
-  if (r.kind === 'biome') return tr('Biome', 'Биом');
-  return txt(categories[r.kind][r.category]);
+  if (r.kind === 'warrior' && r.cat === 6) return tr('Wildlife', 'Дикие животные');
+  return txt(categories[r.kind]?.[r.category] || types[r.kind]);
 }
 function buildingCard(b, inline = false) {
   const group = inline ? [b] : families.get(b.family);
@@ -176,6 +187,11 @@ function buildingCard(b, inline = false) {
     technologies(b)
   );
 }
+function wealth(r) {
+  const label = tr('Stored wealth per unit', 'Богатство за единицу на складе');
+  const amount = r.wealth.toLocaleString(english ? 'en' : 'ru', { maximumFractionDigits: 12 });
+  return `<span class="refWealth" title="${label}"><img src="${data.icons.wealth}" alt="${label}">${amount}</span>`;
+}
 function resourceCard(r) {
   const u = uses[r.id];
   const section = (title, list, kind) =>
@@ -202,10 +218,6 @@ function resourceCard(r) {
     )
     .join('');
   return (
-    line(
-      tr('Stored wealth per unit', 'Богатство за единицу на складе'),
-      r.wealth.toLocaleString(english ? 'en' : 'ru', { maximumFractionDigits: 12 }),
-    ) +
     resourceBiomes(r) +
     '<div class="refSub">' +
     tr('Used for', 'Применение') +
@@ -307,11 +319,27 @@ function policyCard(p, inline = false) {
     heading(tr('Replaces', 'Заменяет'), p.replaces ? link(policies[p.replaces], 'policy') : '')
   );
 }
+function openAction(row, label) {
+  return `<button class="refLink" data-go="${row.kind}" data-id="${row.id}"><span>${label}</span><span aria-hidden="true">→</span></button>`;
+}
 function techCard(t) {
+  const info = tr(t.descriptionEn, t.descriptionRu);
   return (
+    (info ? '<p>' + esc(info) + '</p>' : '') +
     (t.expand ? line(tr('Expansion points', 'Очки расширения'), signed(t.expand)) : '') +
     t.effects.map((pair) => '<p>' + txt(pair) + '</p>').join('') +
-    link(t, 'tech')
+    openAction(t, tr('Show in tree', 'Показать на дереве'))
+  );
+}
+function warriorCard(f) {
+  return (
+    attributes(f.stats) +
+    openAction(f, tr('Open in Warriors', 'Открыть в разделе «Воины»')) +
+    (f.tech > 0 ? heading(txt(names.tech), link(by[f.tech], 'tech')) : '') +
+    heading(
+      tr('Equipment', 'Снаряжение'),
+      f.gear.map(([id, qty]) => link(resources[id], 'resource', qty)).join(''),
+    )
   );
 }
 const entries = { building: buildings, resource: resources, biome: biomes, policy: policies };
@@ -335,7 +363,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     watchCard = observeImages(card);
   const mobile = matchMedia('(max-width:760px)');
   const history = [];
-  let tab = 'building',
+  let tab = 'all',
     selected = null,
     rows = [];
   function controls() {
@@ -343,7 +371,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     $('refClose').setAttribute('aria-label', tr('Close', 'Закрыть'));
     $('refBack').setAttribute('aria-label', tr('Back', 'Назад'));
     $('refLang').textContent = tr('RU', 'EN');
-    $('refTabs').innerHTML = ['building', 'resource', 'biome', 'policy', 'effect']
+    $('refTabs').innerHTML = ['all', 'building', 'resource', 'biome', 'policy', 'effect']
       .map(
         (k) =>
           '<button data-tab="' +
@@ -351,7 +379,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
           '" aria-pressed="' +
           (tab === k) +
           '">' +
-          txt(names[k]) +
+          (k === 'policy' ? tr('Policies', 'Политики') : txt(names[k])) +
           '</button>',
       )
       .join('');
@@ -367,12 +395,22 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
       filter.replaceChildren();
       return;
     }
-    filter.setAttribute('aria-label', tr('Category', 'Категория'));
+    filter.setAttribute(
+      'aria-label',
+      tab === 'all' ? tr('Type', 'Тип') : tr('Category', 'Категория'),
+    );
     const options =
-      tab === 'effect'
-        ? { building: names.building, policy: names.policy, tech: names.tech }
-        : categories[tab];
-    filter.replaceChildren(new Option(tr('All categories', 'Все категории'), ''));
+      tab === 'all'
+        ? Object.fromEntries(Object.keys(types).map((key) => [key, names[key]]))
+        : tab === 'effect'
+          ? { building: names.building, policy: names.policy, tech: names.tech }
+          : categories[tab];
+    filter.replaceChildren(
+      new Option(
+        tab === 'all' ? tr('All types', 'Все типы') : tr('All categories', 'Все категории'),
+        '',
+      ),
+    );
     for (const [value, text] of Object.entries(options))
       if (text) filter.add(new Option(tr(...text), value));
   }
@@ -397,6 +435,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
       biome: biomeCard,
       policy: policyCard,
       tech: techCard,
+      warrior: warriorCard,
     };
     card.innerHTML =
       '<div class="refName">' +
@@ -405,7 +444,9 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
       category(row) +
       '</small><h2>' +
       title(row) +
-      '</h2></div></div>' +
+      '</h2></div>' +
+      (row.kind === 'resource' ? wealth(row) : '') +
+      '</div>' +
       (row.restricted && !row.butchery
         ? '<p>' +
           tr('No standard research path listed.', 'Обычный путь исследования не указан.') +
@@ -420,9 +461,14 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
     list.innerHTML =
       rows
         .map((r, i) => {
-          if (r.kind === 'biome') return biomeRow(r, query.value, i);
+          if (tab === 'biome') return biomeRow(r, query.value, i);
           const tiers = r.family ? families.get(r.family) : [];
-          const info = tab === 'effect' ? effectPreview(r, query.value) : category(r);
+          const info =
+            tab === 'effect'
+              ? effectPreview(r, query.value)
+              : tab === 'all' && categories[r.kind]
+                ? txt(types[r.kind]) + ' · ' + category(r)
+                : category(r);
           const tier =
             tiers.length > 1
               ? '<small>' + tiers.map((b) => roman[b.tier]).join(' · ') + '</small>'
@@ -524,7 +570,7 @@ export function createReference({ onResearch, onWarrior, onLanguage }) {
   function open(kind, id) {
     if (modal.open) return;
     const target = entries[kind]?.[id];
-    if (target) tab = kind;
+    tab = target ? kind : 'all';
     $('results').hidden = true;
     query.value = '';
     controls();

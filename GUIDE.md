@@ -55,9 +55,13 @@ Recruitment requirements are separate from the technologies needed to produce eq
 
 The bilingual usage notes summarize game data and contributions to Porcopedia (Ymir Wiki on Fandom, CC BY-NC-SA). The notes are paraphrased and translated. `data/sources.json` records the article title and revision for each wiki-based note, or the game version for notes based solely on game data. Gameplay values come from the game tables.
 
-## Biomes
+## Reference
+
+**All** searches names, descriptions and effects in both languages. Filter by type to narrow the results. A technology or warrior card can take you to the tree or roster.
 
 In Reference → Biomes, search for a biome or a resource. The two columns distinguish wild finds from farming or breeding. Select a resource to see the corresponding biomes. A dash means the game tables list no match. Local terrain and water still affect what you find.
+
+Fish are listed for every biome with a shoreline. Small fish spawn along shores, while larger fish depend on local fishing spots (Ymir, New Dawn progress update, 9 November 2025).
 
 ## Population needs
 
@@ -79,7 +83,9 @@ See CONTRIBUTING.md for the file map, examples and tests. GitHub Pages serves th
 
 ## На русском
 
-В разделе «Справочник → Биомы» можно искать биом или ресурс. В таблицах отдельно показано, что встречается в природе и что можно выращивать или разводить. Нажмите на ресурс, чтобы посмотреть подходящие биомы. Прочерк означает, что в таблицах игры нет такой связи. Наличие ресурса на конкретном участке зависит и от местных условий.
+Вкладка **«Всё»** в справочнике ищет по названиям, описаниям и эффектам на обоих языках. Результаты можно отфильтровать по типу. Из карточки технологии можно перейти к дереву, из карточки воина — к отрядам.
+
+В разделе «Справочник → Биомы» можно искать биом или ресурс. В таблицах отдельно показано, что встречается в природе и что можно выращивать или разводить. Нажмите на ресурс, чтобы посмотреть подходящие биомы. Прочерк означает, что в таблицах игры нет такой связи. Мелкая рыба встречается у берегов водоёмов в любом биоме. Крупная рыба водится лишь на отдельных глубоководных участках.
 
 Боевые характеристики башен можно посмотреть в справочнике зданий или раскрыть в карточке «Стража». Для Тёмной башни откройте её карточку в справочнике. Значения взяты из журнала Ymir 1.0.0.77.
 

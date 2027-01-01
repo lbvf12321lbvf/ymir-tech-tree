@@ -17,12 +17,15 @@ const indexed = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
 export const buildings = entries('building', extra.buildings, indexed(data.buildings));
 export const resources = entries('resource', extra.resources, data.resources);
 export const biomes = entries('biome', climate.biomes, {});
+export const fish = 30;
 export const biomeGroups = ['wild', 'farm', 'terrain', 'bonus'];
 for (const r of Object.values(resources)) {
   r.biomes = Object.fromEntries(biomeGroups.map((key) => [key, []]));
   r.noPreference = climate.noPreference.includes(r.id);
 }
 for (const b of Object.values(biomes)) {
+  // The climate table omits common shoreline fish, which spawn independently of climate.
+  if (!b.wild.includes(fish)) b.wild = [...b.wild, fish];
   for (const key of biomeGroups) {
     for (const id of b[key]) resources[id].biomes[key].push(b);
   }
@@ -44,7 +47,15 @@ export const catalog = {
   resource: Object.values(resources),
   biome: Object.values(biomes),
   policy: Object.values(policies),
+  tech: nodes.map((t) => ({ ...t, kind: 'tech' })),
+  warrior: data.fighters.map((f) => ({ ...f, kind: 'warrior' })),
 };
+catalog.all = Object.values(catalog).flat();
+catalog.effect = [
+  ...catalog.building,
+  ...catalog.policy,
+  ...catalog.tech.filter((t) => t.effects.length || t.expand),
+];
 
 // Keep reverse uses derived from the same quantities shown on the original cards.
 export const uses = Object.fromEntries(
@@ -96,8 +107,11 @@ for (const f of data.fighters) for (const [id, n] of f.gear) uses[id].gear.push(
 export const clean = (value) =>
   value.toLowerCase().replaceAll('ё', 'е').replaceAll('ï', 'i').trim();
 const index = new Map();
-function add(row, words) {
-  index.set(row, clean([row.en, row.ru, ...words.flat(Infinity)].filter(Boolean).join(' ')));
+function add(row, words, extraWords = []) {
+  const names = [row.en, row.ru].map(clean);
+  const text = clean([names, words].flat(Infinity).filter(Boolean).join(' '));
+  const details = [categories[row.kind]?.[row.category], extraWords].flat(Infinity).filter(Boolean);
+  index.set(row, { names, text, all: text + ' ' + clean(details.join(' ')) });
 }
 for (const row of catalog.building) {
   const group = families.get(row.family);
@@ -138,31 +152,34 @@ for (const p of catalog.policy)
       return [fx.en, fx.ru, fx.about];
     }),
   ]);
-const techEffects = nodes
-  .filter((t) => t.effects.length || t.expand)
-  .map((t) => ({ ...t, kind: 'tech' }));
-for (const t of techEffects) add(t, [t.effects, t.expand && 'expansion points очки расширения']);
-catalog.effect = [...catalog.building, ...catalog.policy, ...techEffects];
+for (const t of catalog.tech)
+  add(
+    t,
+    [t.effects, t.expand && 'expansion points очки расширения'],
+    [t.descriptionEn, t.descriptionRu],
+  );
+for (const f of catalog.warrior) add(f, [f.aliases]);
+
 export function search(kind, category, query, language) {
   const q = clean(query);
   const words = q.split(/\s+/).filter(Boolean);
-  const rank = (r) =>
-    [r.en, r.ru].some((name) => clean(name) === q)
-      ? 0
-      : [r.en, r.ru].some((name) => clean(name).startsWith(q))
-        ? 1
-        : 2;
-  const candidates = catalog[kind].filter(
-    (row) => category === '' || String(kind === 'effect' ? row.kind : row.category) === category,
-  );
-  const matches = candidates.filter((r) =>
-    words.every((w) => clean(r.en + ' ' + r.ru).includes(w)),
-  );
-  const result =
-    kind === 'effect' || !matches.length
-      ? candidates.filter((r) => words.every((w) => index.get(r).includes(w)))
-      : matches;
-  return result.sort(
-    (a, b) => rank(a) - rank(b) || a[language].localeCompare(b[language], language),
+  const mixed = kind === 'all' || kind === 'effect';
+  const exact = [],
+    prefixes = [],
+    titles = [],
+    related = [];
+  for (const row of catalog[kind]) {
+    if (category && String(mixed ? row.kind : row.category) !== category) continue;
+    const { names, text, all } = index.get(row);
+    if (!q || names.includes(q)) exact.push(row);
+    else if (names.some((name) => name.startsWith(q))) prefixes.push(row);
+    else if (words.every((w) => names.some((name) => name.includes(w)))) titles.push(row);
+    else if (words.every((w) => (kind === 'all' ? all : text).includes(w))) related.push(row);
+  }
+  // Dedicated tabs prefer names. Mixed searches also keep effects and other related entries.
+  const groups = [exact, prefixes, titles];
+  if (mixed || !groups.some((group) => group.length)) groups.push(related);
+  return groups.flatMap((group) =>
+    group.sort((a, b) => a[language].localeCompare(b[language], language)),
   );
 }
