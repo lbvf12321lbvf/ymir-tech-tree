@@ -219,7 +219,17 @@ function buildingCard(b, inline = false) {
       '</tr>';
   }
   metric(tr('Size', 'Размер'), (r) => r.size.join('×'));
-  metric(tr('Movement cost', 'Стоимость движения'), (r) => r.road?.movementCost, fmt);
+  metric(
+    tr('Movement cost', 'Стоимость движения'),
+    (r) => r.road?.movementCost ?? r.crossing?.movementCost,
+    fmt,
+  );
+  metric(
+    tr('Max. water depth', 'Макс. глубина воды'),
+    (r) => r.crossing?.maxWaterDepth,
+    (value) => fmt(value) + tr(' m', ' м'),
+  );
+  metric(tr('Crossing height', 'Высота переправы'), (r) => r.crossing?.height, fmt);
   metric(
     tr('Traffic capacity', 'Пропускная способность'),
     (r) => r.road?.trafficCapacity,

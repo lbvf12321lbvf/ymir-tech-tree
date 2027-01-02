@@ -1363,7 +1363,7 @@
       "family": "txt_ropeferry_n",
       "category": 6,
       "en": "Rope ferry",
-      "ru": "Rope ferry",
+      "ru": "Канатный паром",
       "img": "assets/buildings/icon_ropeferry.webp",
       "size": [
         1,
@@ -1377,8 +1377,8 @@
         ]
       ],
       "about": [
-        "The crudest form of water crossing: a raft going back and forth, attached to a rope. Slow, but able to cross water of any depth cheaply and does not block navigation.",
-        "The crudest form of water crossing: a raft going back and forth, attached to a rope. Slow, but able to cross water of any depth cheaply and does not block navigation."
+        "A cheap, slow rope ferry suitable for deep water. It has low traffic capacity and allows boats to pass.",
+        "Дешёвая медленная переправа, подходящая для глубокой воды. Пропускная способность низкая, суда могут проходить."
       ]
     },
     "87": {
@@ -4020,7 +4020,7 @@
       ],
       "about": [
         "Small wooden pontoons are cheap and facilitate traffic over water but can only be built on shallow water and do not allow navigation below.",
-        "Small wooden pontoons are cheap and facilitate traffic over water but can only be built on shallow water and do not allow navigation below."
+        "Дешёвая переправа для мелководья. Суда под понтоном пройти не могут."
       ]
     },
     "259": {

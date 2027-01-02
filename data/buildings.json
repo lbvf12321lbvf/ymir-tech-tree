@@ -7362,7 +7362,7 @@
     ],
     "about": [
       "Wooden bridges can be built over deeper water than pontoons, have higher traffic capacity, and allow navigation below.",
-      "Wooden bridges can be built over deeper water than pontoons, have higher traffic capacity, and allow navigation below."
+      "Деревянный мост пропускает больше трафика, чем понтон. Суда могут проходить под мостом."
     ],
     "img": "assets/buildings/icon_bridge_wood.webp"
   },
@@ -7390,7 +7390,7 @@
     ],
     "about": [
       "Stone bridges are expensive but they can be built over deep water and have higher traffic capacity than wooden bridges.",
-      "Stone bridges are expensive but they can be built over deep water and have higher traffic capacity than wooden bridges."
+      "Каменный мост подходит для глубокой воды и пропускает больше трафика, чем деревянный."
     ],
     "img": "assets/buildings/icon_bridge_stone.webp"
   },

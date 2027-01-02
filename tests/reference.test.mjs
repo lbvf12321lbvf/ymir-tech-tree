@@ -405,9 +405,23 @@ test('Reference search, tiers, links and mobile layout on both builds', async (t
     assert.equal(await costRow('Desirability radius').innerText(), '3');
     await p.fill('#refQuery', 'Rope ferry');
     assert.equal(await costRow('Base upkeep').innerText(), '0.1');
+    assert.equal(await costRow('Movement cost').innerText(), '120');
+    assert.equal(await costRow('Max. water depth').innerText(), '15 m');
     await p.click('#refLang');
     assert.equal(await costRow('Базовое содержание').innerText(), '0,1');
+    assert.equal(await costRow('Макс. глубина воды').innerText(), '15 м');
     await p.click('#refLang');
+    for (const [name, movement, depth, height] of [
+      ['Wooden bridge', '90', '8 m', '8'],
+      ['Stone bridge', '80', '15 m', '8'],
+      ['Pontoon', '90', '2 m', '2'],
+    ]) {
+      await p.fill('#refQuery', name);
+      assert.equal(await costRow('Movement cost').innerText(), movement);
+      assert.equal(await costRow('Max. water depth').innerText(), depth);
+      assert.equal(await costRow('Crossing height').innerText(), height);
+      assert.equal(await costRow('Traffic capacity').count(), 0);
+    }
     await p.fill('#refQuery', 'Merchant');
     assert.equal(await p.locator('#refCard [data-go="policy"][data-id="7"]').count(), 1);
     await p.click('#refCard [data-tier="79"]');
